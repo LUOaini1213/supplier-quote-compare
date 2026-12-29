@@ -76,7 +76,7 @@ NOT_LEAD = re.compile(r"warrant|guarantee|质保|保修|保用|valid|有效|cred
 MUST_NOT = re.compile(r"warrant|guarantee|质保|保修|保用|valid|有效|(?:sample|样品|打样)(?![^,;。]{0,12}(?:approv|confirm|确认|封样|ok))", I)
 TIME = re.compile(r"\d+(?:\s*(?:-|to|~|至|到)\s*\d+)?\s*(?:working |calendar |business |个)?(?:days?|weeks?|months?|天|工作日|周|星期|个月)", I)
 PAY = re.compile(r"payment|deposit|advance|\bt/?t\b|\bl/?c\b|letter of credit|net \d+|up\s?front|\bdown\b|days credit|付款|定金|订金|预付|月结|款到|先付|尾款|余款|信用证|账期|三七开|\d\s*%[^\n]{0,24}(?:before|on order|with order|发货前|出货前)", I)
-MOQ = re.compile(r"(?<![A-Za-z])moq(?![A-Za-z])|minimum|\bmin\.?\s|at least|起订|起做|最少|最低|起批|(?<=[张个只台支把件万])起", I)
+MOQ = re.compile(r"(?<![A-Za-z])moq(?![A-Za-z])|minimum|\bmin\.?\s|at least|起订|订货量|起做|最少|最低|起批|(?<=[张个只台支把件万])起", I)
 WARRANTY = re.compile(r"warrant|guarantee|质保|保修|保用|保[一二两三四五\d]+年", I)
 VALID = re.compile(r"valid|expir|有效期|有效至|天内有效", I)
 EXTRA = re.compile(r"mould|mold|tooling|plate charge|setup|set-up|surcharge|handling fee|document(?:ation)? fee|模具费|刀模费|开模费|制版费|版费|附加费|手续费", I)
@@ -115,7 +115,7 @@ def _fits_at(field: str, quote: str, t: str, i: int) -> bool:
 def read_by_rules(mail: dict, text: str, req: dict, loose: bool = True) -> dict:
     """只用关键词。loose：没有交期字样、但有一个天数时，也当成交期。给大模型补漏时不这么猜。"""
     q: dict = {f: [] for f in FIELDS}
-    packs = c.pack_sizes(text)
+    packs = c.pack_sizes(text, req.get("quantity"))
     tierish = []
     for s in sentences(text):
         if EXTRA.search(s) and c.currency_near(s):

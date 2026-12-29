@@ -59,7 +59,7 @@ SIGNS = {
     "price": r"unit price|price[sd]?\b|单价|报价|价格|/\s?pcs?\b|per (?:piece|unit|pc|dozen|kg|1,?000)|每[件个只台张把支套打]|一[件个只台张把支套]",
     "quote": r"\bquot(?:e|ation)|\boffer\b|proforma|报价|询价|enquiry|inquiry|\brfq\b",
     "term": r"\b(?:EXW|FCA|FOB|CFR|CNF|CIF|CIP|CPT|DAP|DDP|DDU)\b|ex[\s-]?works|出厂价|工厂交货|离岸价|到岸价|incoterms?",
-    "moq": r"(?<![A-Za-z])moq(?![A-Za-z])|minimum (?:order|quantity|run)|min\.? (?:order|qty)|起订|起做|最少|起批",
+    "moq": r"(?<![A-Za-z])moq(?![A-Za-z])|minimum (?:order|quantity|run)|min\.? (?:order|qty)|起订|订货量|起做|最少|起批",
     "lead": r"lead[\s-]?time|delivery (?:time|\d)|\d+\s*(?:working |calendar )?(?:days|weeks)|交期|交货|出货|\d+\s*天|weeks? (?:for|after|from)",
     "payment": r"\bt/?t\b|deposit|\bl/?c\b|net \d+|advance|payment (?:terms|by|is)|付款|定金|订金|预付|月结|余款|尾款",
     "warranty": r"warrant|guarantee|质保|保修|保用",

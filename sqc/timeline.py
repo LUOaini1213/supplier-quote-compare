@@ -18,7 +18,7 @@ def _field(value, quote: str, mail_id: str, how: str = "") -> dict:
 def read_fields(reading: dict, mail: dict, text: str, req: dict, tables: dict, country: str | None) -> dict:
     """把一封信的原话变成值。读不出值的不放进来。"""
     q, mid, out = reading["quotes"], mail["id"], {}
-    packs = c.pack_sizes(text)
+    packs = c.pack_sizes(text, req.get("quantity"))
     whole = mail["subject"] + "\n" + text
 
     # 单价，可能有几档
@@ -111,7 +111,7 @@ def _line_of(s: str, text: str) -> str:
     return text[a:b if b >= 0 else len(text)]
 
 
-FINAL = re.compile(r"改成|改为|最终|最后|特价|申请|可以做到|更正|应该是|新价|作废|\bps\b|p\.s|correct|revis|final|best (?:price|we can)|instead|now\b|special", I)
+FINAL = re.compile(r"改成|改为|应为|应该|实际|错误|正确|有误|actually|mistake|error|oops|最终|最后|特价|申请|可以做到|更正|应该是|新价|作废|\bps\b|p\.s|correct|revis|final|best (?:price|we can)|instead|now\b|special", I)
 
 
 def _settle(rows: list[dict], text: str) -> list[dict]:

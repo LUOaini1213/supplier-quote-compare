@@ -44,7 +44,8 @@ _NOT_NUMBER = re.compile("一般|一起|一定|一直|统一|万一|一下|一�
 
 def digits(text: str) -> str:
     """把中文和英文的数字换成阿拉伯数字，只用来读数，不用来当原话。"""
-    t = plain(text)
+    t = plain(text).replace("**", " ").replace("__", " ")
+    t = re.sub(r"(?m)^\s*(?:[*•\-]\s+|\d{1,2}[.)、]\s+)", " ", t)            # 项目符号和“1. 2. 3.”的编号不是数字
     t = _NOT_NUMBER.sub(lambda m: "\ue000" if m.group() == "百分之" else "·" * len(m.group()), t)
     t = re.sub("\ue000([零一二两三四五六七八九十百\\d.]+)", lambda m: f"{cn_number(m.group(1)) or m.group(1)}%", t)
     t = re.sub(r"(\d+(?:\.\d+)?)\s*万", lambda m: str(int(round(float(m.group(1)) * 10000))), t)

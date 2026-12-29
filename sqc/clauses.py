@@ -37,9 +37,22 @@ _U = rf"(?:{UNIT})(?![A-Za-z])"
 _UQ = _U.replace("each|ea|", "")          # 数量后面不会跟 each
 
 
-def pack_sizes(text: str) -> dict:
-    """邮件里写明的装箱数：每箱 50 个 / 50 pcs per carton / set of 2。"""
+def as_pieces(t: str, req: dict) -> str:
+    """把“3000 mats”“3000 块瑜伽垫”里的单位换成“件”。t 是 digits() 处理过的文字。"""
+    noun = (re.findall(r"[a-z]{3,}", req.get("product", "").lower().split(",")[0]) or ["\0"])[-1].rstrip("s")
+    t = re.sub(rf"(?<=\d)\s*{noun}(?:e?s)?(?![A-Za-z])", " pcs", t, flags=I)
+    t = re.sub(r"((?:起订|订货量|订单量)[^\d]{0,6}\d[\d,]*)\s*块(?!钱)", r"\1件", t)
+    # “块”既是钱也是量词：同一句另写了币种，或者数字正好是购买数量，就当量词
+    other_money = re.search(r"[$€£]|\b(?:USD|EUR|GBP|RMB|CNY|HKD)|美元|美金|欧元|英镑|人民币|港币|(?<!\d)元|\d\s*元", t, I)
+    return re.sub(r"(\d[\d,]*)\s*块(?!钱)", lambda m: m.group(1) + "件" if other_money or to_number(m.group(1), True) == req.get("quantity") else m.group(), t)
+
+
+def pack_sizes(text: str, qty: float | None = None) -> dict:
+    """邮件里写明的装箱数：每箱 50 个 / 50 pcs per carton / set of 2。对方把购买数量说成“3000 卷”，那一卷就是一件。"""
     t, out = digits(text), {}
+    for m in re.finditer(rf"({NUM})\s*({PACK})(?![A-Za-z])", t, I):
+        if qty and to_number(m.group(1), True) == qty:
+            out[_pack_key(m.group(2))] = 1
     for m in re.finditer(rf"({PACK}|sets?|套)s?\s+(?:of|contains?|=|holds?|含|装)\s*({NUM})", t, I):
         out[_pack_key(m.group(1))] = to_number(m.group(2), True)
     for m in re.finditer(rf"({NUM})\s*(?:{ONE})\s*(?:/|per|in (?:a|1|each)|a|to a|每|1)\s*({PACK}|sets?|套)(?![A-Za-z])", t, I):
@@ -80,7 +93,8 @@ def pieces_per(word: str, req: dict, packs: dict) -> tuple[float | None, str | N
 
 
 # ---------- 单价 ----------
-_A, _B = CUR_RE.replace("{tag}", "1"), CUR_RE.replace("{tag}", "2")
+_A = CUR_RE.replace("{tag}", "1")
+_B = CUR_RE.replace("{tag}", "2").replace("|(?<![美港欧日新澳加纽韩])元|块(?!钱?\\s*板)", "")      # 元、块只写在数字后面
 _C = CUR_RE.replace("{tag}", "3")
 TIME = r"(?:calendar|working|business|natural|个)?\s*(?:days?|weeks?|months?|years?|hrs?|hours?|天|日|工作日|周|星期|礼拜|月|年|小时)"
 DIMS = r'(?:mm|cm|m|"|oz|gsm|watts?|w|v|volts?|lm|k(?=\s*(?:led|lumen))|°c|d|安|级|寸|ml|l|litres?|inch(?:es)?|microns?|度)(?![A-Za-z])'
@@ -96,7 +110,7 @@ TOKEN = re.compile(rf"""
      (?P<pn>{NUM})?\s*(?P<pu>{_U}(?:\s+of\s+(?P<pof>\d+))?|[a-z]+(?=\b)))
  |(?P<each>\beach\b|\bapiece\b|\bea\b)
  |(?P<range>(?P<r1>{NUM})\s*(?P<rk>k)?\s*(?:-|~|to|至|到)\s*(?P<r2>{NUM})\s*k?\s*(?:{_UQ})?)
- |(?P<dim>(?:\bm|\bdn|\bphi|x|\*|×)\s*\d+(?:\.\d+)?(?:\s*[x*×]\s*\d+(?:\.\d+)?)*|{NUM}\s*(?:[x*×]\s*{NUM}\s*)+(?:mm|cm|m)?|{NUM}\s*{DIMS})
+ |(?P<dim>(?:\bm|\bdn|\bphi|\bx|(?<=\d)\s*[x*×])\s*\d+(?:\.\d+)?(?:\s*[x*×]\s*\d+(?:\.\d+)?)*|{NUM}\s*(?:[x*×]\s*{NUM}\s*)+(?:mm|cm|m)?|{NUM}\s*{DIMS})
  |(?P<qty>(?:(?P<ge>[≥≧>]=?)\s*)?(?P<q>{NUM})\s*(?P<qk>k(?![A-Za-z]))?\s*(?P<qu>{_UQ})?\s*(?P<dn>以下|以内|or\s+less|or\s+fewer|and\s+below)?(?P<up>\+|以上|起|and\s+up|and\s+above|or\s+more|up\b)?)
 """, I | re.X)
 
@@ -139,7 +153,7 @@ def _tokens(line: str) -> list[dict]:
 
 def read_prices(line: str, req: dict, packs: dict, trusted: bool = False) -> list[dict]:
     """一行里的价格。trusted：这行已经由大模型认定是单价行，没写币种的数字也收。"""
-    t = digits(line)
+    t = as_pieces(digits(line), req)
     toks = _tokens(t)
     money = [x for x in toks if x["k"] == "money" and not (NOT_UNIT_PRICE.search(t[max(0, x["s"] - 16):x["s"]]) or SIDE_COST.search(t[x["e"]:x["e"] + 14])
                                                          or TOTAL.search(t[max(0, x["s"] - 14):x["s"]]))]      # 样品价、总价都不是单价
@@ -316,16 +330,16 @@ def read_place(text: str, term: str, req: dict, tables: dict, whole: str = "") -
 # ---------- 数量 ----------
 def read_quantity(text: str, req: dict, packs: dict, price: tuple[float, str] | None = None, sure: bool = False) -> int | None:
     """起订量，换成件。sure：已经看过旁边有“起订”这类字，光一个整数也收。"""
-    t = digits(text)
+    t = re.sub(r"(\d)\s*块(?!钱)", r"\1件", as_pieces(digits(text), req))
     if re.search(r"\bno (?:moq|minimum)|without (?:any )?(?:moq|minimum)|没有起订|无起订|不限(?:起订|数量)|不设起订", t, I):
         return 1
     if re.search(r"container|集装箱|货柜|小柜|大柜|高柜|\b(?:fcl|20gp|40gp|40hq|40hc)\b", t, I) and not re.search(rf"{NUM}\s*(?:pcs|pieces|units|个|件|台|把|张|只|支|套)", t, I):
         return None                                   # 只写了一个柜，不知道是多少件
-    m = re.search(r"(?<![A-Za-z])moq(?![A-Za-z])|minimum|\bmin\b\.?|at least|起订量|起订|最少|最低|至少|起做|起批|起|below|under|less than|smaller than|fewer than", t, I)
+    m = re.search(r"(?<![A-Za-z])moq(?![A-Za-z])|minimum|\bmin\b\.?|at least|起订量|订货量|起订|最少|最低|至少|起做|起批|起|below|under|less than|smaller than|fewer than", t, I)
     toks = _tokens(t)
     q = [x for x in toks if x["k"] in ("qty", "bare")]
     val = [x for x in toks if x["k"] == "money"]
-    strict = re.search(r"(?<![A-Za-z])moq(?![A-Za-z])|minimum (?:order|qty|quantity|run|lot|value|purchase)|\bmin\.? ?(?:order|qty)|起订|起做|起批|order of", t, I)
+    strict = re.search(r"(?<![A-Za-z])moq(?![A-Za-z])|minimum (?:order|qty|quantity|run|lot|value|purchase)|\bmin\.? ?(?:order|qty)|起订|订货量|起做|起批|order of", t, I)
     if not q and val and strict and price and price[0] and price[1] == val[0]["cur"]:
         return int(-(-val[0]["v"] // price[0]))       # 起订金额换成件数，向上取整
     if not q:
@@ -336,7 +350,7 @@ def read_quantity(text: str, req: dict, packs: dict, price: tuple[float, str] | 
     if m and len(q) > 1:
         after = [x for x in q if x["s"] >= m.end() and x["s"] - m.end() <= 25]
         before = [x for x in q if x["e"] <= m.start() + 3 and m.start() - x["e"] <= 6]
-        zh_after = re.match(r"起订量|最少|最低|至少", m.group()) or (after and after[0]["s"] - m.end() <= 3)
+        zh_after = re.match(r"起订量|订货量|最少|最低|至少", m.group()) or (after and after[0]["s"] - m.end() <= 3)
         q = ([*after, *before] if zh_after or m.group()[0].isascii() else [*before, *after]) or q
     q = [x for x in q if x["v"] == int(x["v"]) and x["v"] >= 1 and (x.get("u") or x.get("sure") or strict or sure or (m and 0 <= x["s"] - m.end() <= 4))]
     if not q:                                         # “最低 4.2”说的是价钱
@@ -497,7 +511,7 @@ def read_certificates(text: str, req: dict) -> dict | None:
         for name in names:
             if name not in asked and any(name.upper() == a.split(":")[0].strip().upper() for a in asked):
                 continue                              # 同一个证书只认一次
-            m = re.search(cert_pattern(name), clause, 0 if name.isalpha() and name.isupper() and name != "ROHS" else I)
+            m = re.search(cert_pattern(name), clause, re.A if name.isalpha() and name.isupper() and name != "ROHS" else I)
             if not m:
                 continue
             canon = name

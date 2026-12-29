@@ -75,7 +75,7 @@ def lowest(mails: list[dict], texts: dict, req: dict, tables: dict) -> dict:
     for m in mails:
         text = texts[m["id"]]
         lines = read_by_rules(m, text, req)["quotes"]["price_lines"]
-        got = [p for line in lines for p in read_prices(line, req, pack_sizes(text), trusted=True)]
+        got = [p for line in lines for p in read_prices(line, req, pack_sizes(text, req["quantity"]), trusted=True)]
         if got:
             p = got[0]
             best.append((p["amount"] * tables["fx_to_usd"].get(p["currency"] or "USD", 1.0), m, text))

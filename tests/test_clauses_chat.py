@@ -205,3 +205,32 @@ def test_term_and_place():
 def test_a_total_is_not_a_unit_price():
     assert P("total USD 13,050 for 3,000 pcs") == []
     assert [x[0] for x in P("单价 4.35 美元，3000 个合计 13050 美元")] == [4.35]
+
+
+def test_list_marks_are_not_numbers():
+    assert P("1.  **单价:** 5.18欧元/个") == [(5.18, "EUR", None)] and P("*   **Unit Price:** $4.33 USD per mat") == [(4.33, "$", None)]
+    assert Q("2.  **Minimum Order (最低订货量):** 1000个") == 1000 and Q("3) MOQ: 500") == 500
+
+
+def test_the_product_itself_as_a_unit():
+    assert P("Unit Price: 5.84 for 1000 to 2999 chairs, 5.41 from 3000 chairs, 5.14 from 6000 chairs") == [(5.84, None, 1000), (5.41, None, 3000), (5.14, None, 6000)]
+    assert Q("we need an order of 2000 chairs at least") == 2000
+
+
+def test_kuai_is_money_or_a_counting_word():
+    assert P("41 块一台") == [(41.0, "CNY", None)] and P("3000 块的话每块 4.2 美元") == [(4.2, "USD", 3000)]
+    assert P("您要的 3000 块，单价 4.2 欧元") == [(4.2, "EUR", 3000)]
+    assert P("最低起订量为1000块。") == [] and Q("最低起订1500块") == 1500 and Q("满 2000 块起订") == 2000
+
+
+def test_a_roll_can_be_the_thing_itself():
+    from sqc.clauses import pack_sizes, read_prices
+    from test_clauses import R
+    text = "您要的 3000 卷，每十二卷 284.40 RMB"
+    p = read_prices("每十二卷 284.40 RMB", R, pack_sizes(text, 3000), True)[0]
+    assert round(p["amount"] / p["per"], 2) == 23.7
+    assert read_prices("每十二卷 284.40 RMB", R, pack_sizes("每十二卷 284.40 RMB", 3000), True)[0]["missing"] == "pack_size"
+
+
+def test_reach_next_to_chinese():
+    assert K("我们持有REACH证书")[0] == ["REACH"] and K("已通过REACH认证")[0] == ["REACH"] and K("the goods reach you soon") is None
