@@ -5,6 +5,7 @@ import re
 
 from . import companies
 from .clauses import pack_sizes, read_prices
+from .judge import must_state
 from .readers import read_by_rules
 
 I = re.I | re.A              # 不分大小写；英文单词的边界只看英文字母，中文紧挨着也算边界
@@ -35,10 +36,13 @@ def _brief(req: dict, tables: dict, currencies: set[str]) -> str:
     d = destination(req, tables)
     r = req["rules"]
     keep = {k: (v if len(v) < 12 else {kk: vv for kk, vv in v.items() if kk.endswith(">" + str(tables["regions"].get(d["country"])))}) for k, v in legs.items()}
+    if req.get("duty_percent") is not None:
+        keep["duty"] = {"default": {"percent_of_customs_value": req["duty_percent"]}}
+    keep["import_tax"] = {"percent_of_customs_value_and_duty": legs.get("import_tax", {}).get(d["country"], {"percent_of_customs_value_and_duty": 0}).get("percent_of_customs_value_and_duty", 0)}
     fx = {c: tables["fx_to_usd"][c] for c in sorted(currencies | {"USD", req["report_currency"]}) if c in tables["fx_to_usd"]}
     m3 = req.get("volume_m3_per_unit")
     return (f"Purchase request: {req['product']}, {req['quantity']} pcs, to {d['place']} ({d['country']}) via port {d['port']}, today {req['today']}. "
-            f"Volume {m3} m3 and weight {req.get('weight_kg_per_unit')} kg per piece. Duty {req.get('duty_percent')} %. Rules: {r}.\n"
+            f"Volume {m3} m3 and weight {req.get('weight_kg_per_unit')} kg per piece. Rules: {r}. Needed terms: {', '.join(must_state(req))}.\n"
             f"Exchange rates to USD: {fx}\nCost legs in USD for the whole order: {keep}\n")
 
 
