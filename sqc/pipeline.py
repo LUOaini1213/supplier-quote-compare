@@ -9,7 +9,7 @@ from . import ask, companies
 from .cost import load_tables
 from .judge import judge
 from .llm import LLM
-from .mailbox import SMALL, load_mails, other_product, own_text, pick
+from .mailbox import PUBLIC_MAIL, SMALL, domain, load_mails, other_product, own_text, pick
 from .readers import read_by_model, read_by_rules
 from .timeline import build, read_fields
 
@@ -61,7 +61,7 @@ def run(folder: str | pathlib.Path, method: str = "full", llm: LLM | None = None
     for g in companies.group(use, texts):
         gm = [by_id[i] for i in g["mail_ids"]]
         country = companies.country_of("\n".join(texts[m["id"]] for m in gm), g["traits"]["address"], tables)
-        items = [{"mail": m, "reading": readings[m["id"]], "text": texts[m["id"]], "sender_key": m["email"].rsplit("@", 1)[-1],
+        items = [{"mail": m, "reading": readings[m["id"]], "text": texts[m["id"]], "sender_key": m["email"] if domain(m) in PUBLIC_MAIL else domain(m),
                   "fields": read_fields(readings[m["id"]], m, texts[m["id"]], req, tables, country)} for m in gm]
         if not any(it["fields"].get("price") or it["fields"].get("term") for it in items) and not any(it["reading"]["kind"] in ("withdrawal", "go_back") for it in items):
             continue                                  # 问问题、寄样品之类，没有报价

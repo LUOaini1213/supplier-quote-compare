@@ -227,6 +227,8 @@ def build(items: list[dict], req: dict) -> dict:
                     r["each"] = round(r["each"] * mult, 6)
             state["price"] = {**old, "mail_id": mid, "quote": _status_quote(it)}
             what = f"在原价上乘以 {mult:g}"
+        if "price" in f and "valid_until" not in f:
+            state.pop("valid_until", None)            # 有了新价，旧价的有效期就不算了
         for k, v in f.items():
             if k == "price":
                 state[k] = _merge_price(state.get(k), v, req["quantity"], same)

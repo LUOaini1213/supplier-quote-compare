@@ -129,3 +129,10 @@ def test_void_price_with_a_new_one_is_not_a_withdrawal():
     assert price(r) == 8.2 and r["fields"]["moq"]["value"] == 500 and r["verdict"] == "comparable"
     _, r = after(FIRST, "We withdraw our offer of USD 8.60 per piece.")
     assert r["reasons"][0]["rule"] == "withdrawn"
+
+
+def test_the_old_expiry_date_does_not_follow_a_new_price():
+    _, r = after(FIRST + " Valid until 11 November 2026.", "Our new price is USD 8.30 per piece. Other terms unchanged.")
+    assert r["verdict"] == "comparable" and price(r) == 8.3
+    _, r = after(FIRST + " Valid until 11 November 2026.")
+    assert r["reasons"][0]["rule"] == "quote_valid"
