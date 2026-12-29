@@ -9,6 +9,7 @@
 from __future__ import annotations
 
 import json
+import math
 import pathlib
 import re
 import sys
@@ -170,7 +171,7 @@ def fill(template: str, facts: dict) -> str:
         for k in path.split("."):
             v = v[int(k)] if isinstance(v, list) else v[k]
         if form == "pct":
-            return f"{v * 100:.1f}%".replace(".0%", "%")
+            return f"{math.floor(v * 1000 + 1e-9) / 10:.1f}%".replace(".0%", "%")      # 舍去，不进位：94.95% 不写成 95%
         if form == "yes":
             return "到了" if v else "没到"
         return f"{v:,}" if isinstance(v, int) else str(v)

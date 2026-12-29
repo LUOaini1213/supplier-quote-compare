@@ -61,3 +61,10 @@ def test_a_short_chat_offer_is_still_picked():
 def test_buyer_on_a_public_mail_domain():
     box = [{**m("1", "li@example.com", "Quote", QUOTE), "to": "buyer@example.com"}]
     assert pick(box, REQ)["1"][0]
+
+
+def test_follow_ups_come_along_in_a_big_mailbox_too():
+    noise = [m(f"n{i}", f"team{i}@office.example", "minutes", "See the notes from Monday.") for i in range(100)]
+    box = noise + [m("1", "amy@lamp.example", "Quote", QUOTE), m("2", "amy@lamp.example", "Re: Quote", "We must withdraw our offer, sorry."), m("3", "boss@lamp.example", "price", "New price USD 5.80."),
+                   m("4", "zoe@other.example", "Re: bolts", "We must withdraw our offer, sorry.")]
+    assert [i for i, (ok, _) in pick(box, REQ).items() if ok] == ["1", "2", "3"]

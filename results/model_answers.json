@@ -116,6 +116,28 @@
 "status": ""
 }
 },
+"0839f6d8df2e8751895e4129": {
+"model": "qwen3.5:4b",
+"seconds": 7.4,
+"prompt_tokens": 613,
+"answer_tokens": 154,
+"answer": {
+"product": "bamboo cutting boards",
+"price_lines": [
+"44.28"
+],
+"trade_term": "CIF Felixstowe",
+"moq": "1000 boards",
+"lead_time": "5 weeks",
+"payment": "deposit of 50% of the total price and the remaining amount before shipment",
+"warranty": "18-month warranty",
+"certificates": "LFGB and ISO 9001 certificates",
+"valid_until": "",
+"extra_costs": [],
+"company": "Mekong Eco Mats",
+"status": ""
+}
+},
 "08966d81e9be6a3485e50572": {
 "model": "qwen3.5:4b",
 "seconds": 7.7,
@@ -419,6 +441,28 @@
 "landed_cost_per_unit": null
 }
 },
+"29de12d4a0e224d3d1a939e1": {
+"model": "qwen3.5:4b",
+"seconds": 6.8,
+"prompt_tokens": 520,
+"answer_tokens": 141,
+"answer": {
+"product": "bamboo cutting boards",
+"price_lines": [
+"2.42 USD each"
+],
+"trade_term": "CIF Felixstowe",
+"moq": "1500 boards",
+"lead_time": "30-day lead time",
+"payment": "after a 20% deposit. Full payment before shipment",
+"warranty": "12 month warranty",
+"certificates": "LFGB certificates",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
 "2a14b75521f871251f3f8901": {
 "model": "qwen3.5:4b",
 "seconds": 22.1,
@@ -439,6 +483,28 @@
 "extra_costs": [],
 "company": "",
 "status": "更正"
+}
+},
+"2a9fd04c525adec6ddfdd896": {
+"model": "qwen3.5:4b",
+"seconds": 7.6,
+"prompt_tokens": 694,
+"answer_tokens": 145,
+"answer": {
+"product": "Bamboo Cutting Boards",
+"price_lines": [
+"$3.55 US dollars per board"
+],
+"trade_term": "DDP Felixstowe",
+"moq": "5000 boards",
+"lead_time": "3 weeks from the date of your order",
+"payment": "",
+"warranty": "12 months",
+"certificates": "LFGB and ISO 9001",
+"valid_until": "",
+"extra_costs": [],
+"company": "Tanaka Sport KK",
+"status": ""
 }
 },
 "2aca0f5432710408af3e93a0": {
@@ -599,6 +665,28 @@
 "valid_until": "",
 "extra_costs": [],
 "company": "Nordlicht Supply Sp. z o.o.",
+"status": ""
+}
+},
+"382b4cbb6a867588d69d0b32": {
+"model": "qwen3.5:4b",
+"seconds": 6.9,
+"prompt_tokens": 543,
+"answer_tokens": 155,
+"answer": {
+"product": "bamboo cutting boards",
+"price_lines": [
+"2000 units, at a unit price of 2.95 euros each"
+],
+"trade_term": "FOB Ningbo",
+"moq": "",
+"lead_time": "55 days after you've made your deposit",
+"payment": "30% deposit with the remainder due before shipment",
+"warranty": "12-month warranty",
+"certificates": "LFGB and ISO 9001 certifications",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
 "status": ""
 }
 },
@@ -938,6 +1026,28 @@
 "status": ""
 }
 },
+"4e3acfcb6d22f1ee4cce27f5": {
+"model": "qwen3.5:4b",
+"seconds": 6.4,
+"prompt_tokens": 513,
+"answer_tokens": 138,
+"answer": {
+"product": "bamboo cutting boards",
+"price_lines": [
+"3.62 USD each"
+],
+"trade_term": "DDP Felixstowe",
+"moq": "500 min order",
+"lead_time": "30 day lead time",
+"payment": "30% deposit, rest before shipment",
+"warranty": "12 month warranty",
+"certificates": "LFGB certs",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
 "4ee108ec722b679227ed0f44": {
 "model": "qwen3.5:4b",
 "seconds": 8.0,
@@ -960,6 +1070,50 @@
 "status": ""
 }
 },
+"51da0c5e783a9edd095a62c0": {
+"model": "qwen3.5:4b",
+"seconds": 7.0,
+"prompt_tokens": 581,
+"answer_tokens": 142,
+"answer": {
+"product": "bamboo cutting boards",
+"price_lines": [
+"38.88 euros per dozen boards"
+],
+"trade_term": "FOB",
+"moq": "1500 boards",
+"lead_time": "30 days after the deposit",
+"payment": "50% deposit, the rest before shipment",
+"warranty": "6 months",
+"certificates": "LFGB",
+"valid_until": "",
+"extra_costs": [],
+"company": "福州舒博日用品厂",
+"status": ""
+}
+},
+"5243152ffdc19db20e045626": {
+"model": "qwen3.5:4b",
+"seconds": 6.8,
+"prompt_tokens": 551,
+"answer_tokens": 148,
+"answer": {
+"product": "竹制菜板",
+"price_lines": [
+"每块2.63欧元"
+],
+"trade_term": "CIF费舍尔茨瓦特",
+"moq": "1000块",
+"lead_time": "3周",
+"payment": "先付40%定金，余下部分在装运前支付",
+"warranty": "12个月",
+"certificates": "LFGB证书",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": "这个价格有误"
+}
+},
 "562d3e97120a7ab7d6e35c48": {
 "model": "qwen3.5:4b",
 "seconds": 4.8,
@@ -976,6 +1130,28 @@
 "payment": "",
 "warranty": "",
 "certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"57bd663362aab41823c49f39": {
+"model": "qwen3.5:4b",
+"seconds": 7.1,
+"prompt_tokens": 526,
+"answer_tokens": 139,
+"answer": {
+"product": "bamboo cutting boards",
+"price_lines": [
+"unit price 3.58 euros"
+],
+"trade_term": "FOB Shanghai",
+"moq": "min order 2000",
+"lead_time": "lead time 3 weeks",
+"payment": "20% deposit, rest before shipment",
+"warranty": "12 month warranty",
+"certificates": "LFGB certified",
 "valid_until": "",
 "extra_costs": [],
 "company": "",
@@ -1230,6 +1406,28 @@
 "status": ""
 }
 },
+"6a785ef37f82d9f762326e8b": {
+"model": "qwen3.5:4b",
+"seconds": 6.9,
+"prompt_tokens": 554,
+"answer_tokens": 148,
+"answer": {
+"product": "bamboo cutting boards",
+"price_lines": [
+"46.80 euros per dozen boards"
+],
+"trade_term": "FOB Qingdao",
+"moq": "500 boards",
+"lead_time": "25 days after the deposit",
+"payment": "40% deposit, and the rest before shipment",
+"warranty": "24-month warranty",
+"certificates": "LFGB and ISO 9001 certificates",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
 "6c8e519ebbdd5fbfbc8d2677": {
 "model": "qwen3.5:4b",
 "seconds": 33.0,
@@ -1251,6 +1449,28 @@
 "USD 900"
 ],
 "company": "Kelvin Works Ltd",
+"status": ""
+}
+},
+"6de4578a193cbbb287c448e2": {
+"model": "qwen3.5:4b",
+"seconds": 21.4,
+"prompt_tokens": 526,
+"answer_tokens": 137,
+"answer": {
+"product": "bamboo cutting boards",
+"price_lines": [
+"25.80 euros per dozen"
+],
+"trade_term": "CIF Felixstowe",
+"moq": "800 boards",
+"lead_time": "3 weeks",
+"payment": "40% deposit, 60% before shipment",
+"warranty": "12 months",
+"certificates": "LFGB certificates",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
 "status": ""
 }
 },
@@ -1492,6 +1712,28 @@
 "landed_cost_per_unit": null
 }
 },
+"7e528602d780bed899cf1af9": {
+"model": "qwen3.5:4b",
+"seconds": 6.7,
+"prompt_tokens": 528,
+"answer_tokens": 138,
+"answer": {
+"product": "竹制切割板",
+"price_lines": [
+"单价17.10元人民币每块"
+],
+"trade_term": "FOB上海",
+"moq": "5000块",
+"lead_time": "25天内发货",
+"payment": "收到50%的定金后",
+"warranty": "12个月的质保",
+"certificates": "已持有LFGB认证",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
 "7eb705b7a631dd519c42c0c2": {
 "model": "qwen3.5:4b",
 "seconds": 7.9,
@@ -1531,6 +1773,28 @@
 "valid_until": "",
 "extra_costs": [],
 "company": "",
+"status": ""
+}
+},
+"80fdf15987909b9fbf9cf0ba": {
+"model": "qwen3.5:4b",
+"seconds": 7.9,
+"prompt_tokens": 599,
+"answer_tokens": 175,
+"answer": {
+"product": "2000块竹制切割板（尺寸：38 x 25 cm）",
+"price_lines": [
+"单价为37.08欧元/12块（即单价为2.92欧元/块）"
+],
+"trade_term": "CIF Felixstowe",
+"moq": "2000块",
+"lead_time": "收到定金后25天内",
+"payment": "定金支付50%，剩余款项在发货前支付",
+"warranty": "",
+"certificates": "LFGB证书",
+"valid_until": "",
+"extra_costs": [],
+"company": "苏州柔伽新材料有限公司",
 "status": ""
 }
 },
@@ -1850,6 +2114,28 @@
 "status": ""
 }
 },
+"938c6243404138851c4fe482": {
+"model": "qwen3.5:4b",
+"seconds": 7.5,
+"prompt_tokens": 580,
+"answer_tokens": 141,
+"answer": {
+"product": "bamboo cutting boards",
+"price_lines": [
+"3.42"
+],
+"trade_term": "CFR Felixstowe",
+"moq": "1500 units",
+"lead_time": "5 weeks",
+"payment": "30% deposit followed by the balance upon shipment",
+"warranty": "24 months",
+"certificates": "LFGB certificate",
+"valid_until": "",
+"extra_costs": [],
+"company": "Mattora Sports Co., Ltd",
+"status": ""
+}
+},
 "93f938433379c7ccd7c9d03c": {
 "model": "qwen3.5:4b",
 "seconds": 7.4,
@@ -1892,6 +2178,28 @@
 "valid_until": "",
 "extra_costs": [],
 "company": "",
+"status": ""
+}
+},
+"9447b12f04cccce881ba0afa": {
+"model": "qwen3.5:4b",
+"seconds": 7.9,
+"prompt_tokens": 623,
+"answer_tokens": 165,
+"answer": {
+"product": "2000 Bamboo Cutting Boards (38 x 25 cm)",
+"price_lines": [
+"Unit Price: 3.63 Euros per board"
+],
+"trade_term": "FOB",
+"moq": "2000 boards",
+"lead_time": "18 days after the deposit",
+"payment": "50% deposit, the remaining 50% before shipment",
+"warranty": "24 months",
+"certificates": "LFGB and ISO 9001",
+"valid_until": "",
+"extra_costs": [],
+"company": "Zenfold Industries",
 "status": ""
 }
 },
@@ -1939,6 +2247,50 @@
 "status": ""
 }
 },
+"9699179b1d70a3f788207462": {
+"model": "qwen3.5:4b",
+"seconds": 7.3,
+"prompt_tokens": 623,
+"answer_tokens": 147,
+"answer": {
+"product": "竹制切割板",
+"price_lines": [
+"每块竹制切割板的单价为2.85欧元"
+],
+"trade_term": "FOB Shanghai",
+"moq": "1000块竹制切割板",
+"lead_time": "",
+"payment": "在预付款之后，您需要在发货前支付剩余款项",
+"warranty": "12个月的保修期",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "广州康体达贸易有限公司",
+"status": ""
+}
+},
+"99846f1a03093d6fcb2ec5c0": {
+"model": "qwen3.5:4b",
+"seconds": 6.9,
+"prompt_tokens": 527,
+"answer_tokens": 158,
+"answer": {
+"product": "2000块竹制切板（38x25cm）",
+"price_lines": [
+"单价3.53美元每块"
+],
+"trade_term": "Felixstowe交货",
+"moq": "最低订单量1000块",
+"lead_time": "订单定金30天后",
+"payment": "定金30%，余款在发货前支付",
+"warranty": "6个月保修",
+"certificates": "持有LFGB证书",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
 "99bbd1e487e74897cb6307f4": {
 "model": "qwen3.5:4b",
 "seconds": 7.7,
@@ -1958,6 +2310,30 @@
 "valid_until": "",
 "extra_costs": [],
 "company": "Packright Packaging (HK) Ltd",
+"status": ""
+}
+},
+"9a839748af7260699336d151": {
+"model": "qwen3.5:4b",
+"seconds": 8.0,
+"prompt_tokens": 598,
+"answer_tokens": 180,
+"answer": {
+"product": "bamboo cutting boards",
+"price_lines": [
+"2.32 euros for 500-1999 boards",
+"2.44 euros for 2000-4999 boards",
+"2.64 euros for 5000+ boards"
+],
+"trade_term": "FOB Shenzhen",
+"moq": "5000 boards",
+"lead_time": "3 weeks",
+"payment": "20% deposit, the rest before shipment",
+"warranty": "24 months",
+"certificates": "LFGB certificates",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
 "status": ""
 }
 },
@@ -2011,6 +2387,29 @@
 "valid_until": "",
 "extra_costs": [],
 "company": "",
+"status": ""
+}
+},
+"a11545f31c7274c7e41f1343": {
+"model": "qwen3.5:4b",
+"seconds": 7.8,
+"prompt_tokens": 644,
+"answer_tokens": 155,
+"answer": {
+"product": "bamboo cutting boards",
+"price_lines": [
+"2.50 Euros",
+"2.27 Euros"
+],
+"trade_term": "FOB",
+"moq": "1500 boards",
+"lead_time": "5 weeks",
+"payment": "30% deposit, the remaining 70% due before shipment",
+"warranty": "24 months",
+"certificates": "LFGB and ISO 9001",
+"valid_until": "",
+"extra_costs": [],
+"company": "Coral Bay Sports",
 "status": ""
 }
 },
@@ -2181,6 +2580,28 @@
 "valid_until": "",
 "extra_costs": [],
 "company": "",
+"status": ""
+}
+},
+"b083db5374797cca41f7e8c3": {
+"model": "qwen3.5:4b",
+"seconds": 8.3,
+"prompt_tokens": 689,
+"answer_tokens": 157,
+"answer": {
+"product": "bamboo cutting boards",
+"price_lines": [
+"The price for 12 units (1 dozen) is 40.80 euros."
+],
+"trade_term": "FOB Shenzhen",
+"moq": "",
+"lead_time": "18 days from the deposit",
+"payment": "20% deposit, and the balance upon shipment",
+"warranty": "18 months",
+"certificates": "LFGB and ISO 9001 certifications",
+"valid_until": "",
+"extra_costs": [],
+"company": "义乌市千步工艺品厂",
 "status": ""
 }
 },
@@ -2564,6 +2985,29 @@
 "status": ""
 }
 },
+"cde5010f11d818f2f092c0f5": {
+"model": "qwen3.5:4b",
+"seconds": 7.6,
+"prompt_tokens": 586,
+"answer_tokens": 160,
+"answer": {
+"product": "竹制菜板",
+"price_lines": [
+"32.34元/块",
+"29.40元/块"
+],
+"trade_term": "FOB宁波",
+"moq": "800块",
+"lead_time": "",
+"payment": "订金20%，余款在货物出运前支付",
+"warranty": "24个月",
+"certificates": "LFGB证书及ISO 9001认证",
+"valid_until": "",
+"extra_costs": [],
+"company": "东莞市展悦橡塑制品厂",
+"status": ""
+}
+},
 "d0f6d69f1fcf204450da3235": {
 "model": "qwen3.5:4b",
 "seconds": 34.7,
@@ -2751,6 +3195,28 @@
 "status": ""
 }
 },
+"db18dfead049b500928df37d": {
+"model": "qwen3.5:4b",
+"seconds": 6.8,
+"prompt_tokens": 567,
+"answer_tokens": 148,
+"answer": {
+"product": "bamboo cutting board",
+"price_lines": [
+"$3.82 USD"
+],
+"trade_term": "FOB Ningbo",
+"moq": "1500 boards",
+"lead_time": "25 days after your deposit",
+"payment": "40% deposit followed by the rest before shipment",
+"warranty": "12-month warranty",
+"certificates": "LFGB and ISO 9001 certificates",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": "corrected"
+}
+},
 "e161e7de2dfaa885531b1ead": {
 "model": "qwen3.5:4b",
 "seconds": 8.3,
@@ -2869,6 +3335,28 @@
 "status": ""
 }
 },
+"e76475717b19081d67877b63": {
+"model": "qwen3.5:4b",
+"seconds": 7.8,
+"prompt_tokens": 554,
+"answer_tokens": 184,
+"answer": {
+"product": "bamboo cutting boards",
+"price_lines": [
+"For 2000 boards, we've got a special price of $3.48 each for 500-4999 boards"
+],
+"trade_term": "DDP Felixstowe",
+"moq": "1000 or more",
+"lead_time": "18 days after your 30% deposit, and the rest goes in before we ship",
+"payment": "30% deposit, and the rest goes in before we ship",
+"warranty": "18-month warranty",
+"certificates": "LFGB certificates",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
 "e7f3ef6621bcdd57687eb052": {
 "model": "qwen3.5:4b",
 "seconds": 8.2,
@@ -2888,6 +3376,28 @@
 "valid_until": "",
 "extra_costs": [],
 "company": "福州舒博日用品厂",
+"status": ""
+}
+},
+"e8c188cad3dce31a2ff6048a": {
+"model": "qwen3.5:4b",
+"seconds": 6.0,
+"prompt_tokens": 517,
+"answer_tokens": 131,
+"answer": {
+"product": "bamboo cutting boards",
+"price_lines": [
+"4.34$"
+],
+"trade_term": "FOB Shanghai",
+"moq": "500",
+"lead_time": "18 days after deposit",
+"payment": "40% deposit, rest before ship",
+"warranty": "18 month warranty",
+"certificates": "LFGB cert.",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
 "status": ""
 }
 },
@@ -3042,6 +3552,28 @@
 "payment": "50% deposit and 50% before ship",
 "warranty": "",
 "certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"f6eb44ab5f81d1bde927e309": {
+"model": "qwen3.5:4b",
+"seconds": 6.3,
+"prompt_tokens": 502,
+"answer_tokens": 139,
+"answer": {
+"product": "bamboo cuttin's",
+"price_lines": [
+"3.92€ each"
+],
+"trade_term": "DDP Felixstowe",
+"moq": "min 800",
+"lead_time": "5wk lead",
+"payment": "pay 50% deposit, rest before ship",
+"warranty": "12mo warranty",
+"certificates": "LFGB cert",
 "valid_until": "",
 "extra_costs": [],
 "company": "",

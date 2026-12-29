@@ -52,7 +52,7 @@
 
 ## 考了多少分
 
-一共 {{total.companies}} 家、{{total.mails}} 封模拟邮件，分成几批。及格线在写程序之前就定好了（见 `docs/design.md`）。下面都是**第一次看的成绩**：程序当时没见过这一批，看完才改。
+一共 {{total.companies}} 家、{{total.mails}} 封模拟邮件，分成几批。及格线在写程序之前就定好了（见 `docs/design.md`）。下面都是**第一次看的成绩**：程序当时没见过这一批，看完才改。每一行只考一次。
 
 | 题 | 谁写的 | 看什么 | 及格线 | 大模型加程序（本方案） | 只用关键词规则 |
 |---|---|---|---|---:|---:|
@@ -72,7 +72,9 @@
 | | | 缺的条款找出 | 90% 以上 | {{first.third_author.full.missing_found}} / {{first.third_author.full.missing_terms}} | {{first.third_author.rules.missing_found}} / {{first.third_author.rules.missing_terms}} |
 | | | 缺条款却给了价格 | 不超过 2% | {{first.third_author.full.firm_price_given}} / {{first.third_author.full.companies_with_missing}} 家 | {{first.third_author.rules.firm_price_given}} / {{first.third_author.rules.companies_with_missing}} 家 |
 
-{{HONEST}}
+**第一次的成绩合起来看，没有全过及格线。** {{sum.full.companies}} 家里，本方案条款读对 {{sum.full.right_fields}} / {{sum.full.stated_fields}}（{{sum.full.field_accuracy|pct}}，要求 95%），缺的条款找出 {{sum.full.missing_found}} / {{sum.full.missing_terms}}（{{sum.full.missing_recall|pct}}，要求 90%），{{sum.full.companies_with_missing}} 家缺条款的里面错给价格 {{sum.full.firm_price_given}} 家（{{sum.full.firm_price_when_missing|pct}}，要求不超过 2%）。遇到没见过的写法还会读漏；多数时候它会去问，而不是猜。
+
+**大模型有用，但没有想象的那么大。** 只用关键词规则，后面的核对和计算一样，合起来是 {{sum.rules.right_fields}} / {{sum.rules.stated_fields}}（{{sum.rules.field_accuracy|pct}}），缺的条款找出 {{sum.rules.missing_found}} / {{sum.rules.missing_terms}}，错给价格 {{sum.rules.firm_price_given}} 家。大模型的好处主要在两处：一封信里报两个型号时能挑对；「去年是 1.10 美元」这种话不会当成报价。它的坏处是有时会改几个字，程序在信里找不到原话，只好当没写，最后一批就因此比关键词规则少读对 4 项。没有显卡、只想先试试的，用 `--method rules` 就行。
 
 同一个大模型一步作答（把要求、费用表和邮件都给它，让它直接说结论和到手成本），在留出的 {{onestep.held_out.companies}} 家上：条款读对 {{onestep.held_out.right_fields}} / {{onestep.held_out.stated_fields}}，缺的条款只找出 {{onestep.held_out.missing_found}} / {{onestep.held_out.missing_terms}}，结论对 {{onestep.held_out.verdict_right}} / {{onestep.held_out.companies}}，{{onestep.held_out.costs_total}} 家可以比的里面到手成本算对 {{onestep.held_out.costs_right}} 家。本方案这 {{full.held_out.costs_total}} 家算对 {{full.held_out.costs_right}} 家。让小模型自己算账是不行的。
 

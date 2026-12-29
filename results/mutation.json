@@ -1,6 +1,6 @@
 {
- "total": 28,
- "caught": 28,
+ "total": 30,
+ "caught": 30,
  "list": [
   {
    "broken": "FOB 的海运算成卖家付",
@@ -162,13 +162,25 @@
    "broken": "报过价的人的后续信不要了",
    "file": "sqc/mailbox.py",
    "caught": true,
-   "by": "tests/test_mailbox.py::test_follow_ups_come_along"
+   "by": "tests/test_mailbox.py::test_follow_ups_come_along_in_a_big_mailbox_too"
   },
   {
    "broken": "追问漏掉最后一项",
    "file": "sqc/ask.py",
    "caught": true,
    "by": "tests/test_judge.py::test_follow_up_asks_exactly_what_is_missing"
+  },
+  {
+   "broken": "网页里定金上限不起作用",
+   "file": "web/engine.js",
+   "caught": true,
+   "by": "tests/test_page.py::test_page_and_python_agree[change0-R1]"
+  },
+  {
+   "broken": "网页里海运没算进计税基数",
+   "file": "web/engine.js",
+   "caught": true,
+   "by": "tests/test_page.py::test_page_and_python_agree[change0-R1]"
   }
  ]
 }

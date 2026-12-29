@@ -110,27 +110,125 @@
    "costs_total": 0,
    "problems": []
   },
-  "all": {
-   "companies": 108,
-   "stated_fields": 849,
-   "right_fields": 849,
-   "invented_fields": 0,
-   "missing_terms": 51,
-   "missing_found": 51,
-   "missing_extra": 0,
-   "companies_with_missing": 45,
+  "third_author": {
+   "companies": 24,
+   "stated_fields": 198,
+   "right_fields": 198,
+   "invented_fields": 1,
+   "missing_terms": 16,
+   "missing_found": 16,
+   "missing_extra": 1,
+   "companies_with_missing": 13,
    "firm_price_given": 0,
-   "verdict_right": 108,
-   "rules_broken": 34,
-   "rules_right": 34,
-   "grouping_right": 108,
+   "verdict_right": 24,
+   "rules_broken": 10,
+   "rules_right": 10,
+   "grouping_right": 24,
    "extra_companies": 0,
    "field_accuracy": 1.0,
    "missing_recall": 1.0,
    "firm_price_when_missing": 0.0,
-   "costs_right": 35,
-   "costs_total": 35,
-   "problems": []
+   "costs_right": 8,
+   "costs_total": 8,
+   "problems": [
+    {
+     "set": "R10",
+     "company": "青岛海舒橡胶有限公司",
+     "wrong": [],
+     "invented": [],
+     "missing": [
+      "trade_term"
+     ],
+     "missing_found": [
+      "trade_term"
+     ],
+     "missing_extra": [
+      "named_place"
+     ],
+     "verdict": "does_not_meet",
+     "verdict_got": "does_not_meet"
+    },
+    {
+     "set": "R10",
+     "company": "上海伽一实业有限公司",
+     "wrong": [],
+     "invented": [
+      {
+       "field": "trade_term",
+       "got": "CIF"
+      }
+     ],
+     "missing": [
+      "named_place"
+     ],
+     "missing_found": [
+      "named_place"
+     ],
+     "missing_extra": [],
+     "verdict": "cannot_compare_yet",
+     "verdict_got": "cannot_compare_yet"
+    }
+   ]
+  },
+  "all": {
+   "companies": 132,
+   "stated_fields": 1047,
+   "right_fields": 1047,
+   "invented_fields": 1,
+   "missing_terms": 67,
+   "missing_found": 67,
+   "missing_extra": 1,
+   "companies_with_missing": 58,
+   "firm_price_given": 0,
+   "verdict_right": 132,
+   "rules_broken": 44,
+   "rules_right": 44,
+   "grouping_right": 132,
+   "extra_companies": 0,
+   "field_accuracy": 1.0,
+   "missing_recall": 1.0,
+   "firm_price_when_missing": 0.0,
+   "costs_right": 43,
+   "costs_total": 43,
+   "problems": [
+    {
+     "set": "R10",
+     "company": "青岛海舒橡胶有限公司",
+     "wrong": [],
+     "invented": [],
+     "missing": [
+      "trade_term"
+     ],
+     "missing_found": [
+      "trade_term"
+     ],
+     "missing_extra": [
+      "named_place"
+     ],
+     "verdict": "does_not_meet",
+     "verdict_got": "does_not_meet"
+    },
+    {
+     "set": "R10",
+     "company": "上海伽一实业有限公司",
+     "wrong": [],
+     "invented": [
+      {
+       "field": "trade_term",
+       "got": "CIF"
+      }
+     ],
+     "missing": [
+      "named_place"
+     ],
+     "missing_found": [
+      "named_place"
+     ],
+     "missing_extra": [],
+     "verdict": "cannot_compare_yet",
+     "verdict_got": "cannot_compare_yet"
+    }
+   ]
   }
  },
  "rules": {
@@ -304,26 +402,86 @@
    "costs_total": 0,
    "problems": []
   },
-  "all": {
-   "companies": 108,
-   "stated_fields": 849,
-   "right_fields": 845,
-   "invented_fields": 0,
-   "missing_terms": 51,
-   "missing_found": 51,
+  "third_author": {
+   "companies": 24,
+   "stated_fields": 198,
+   "right_fields": 198,
+   "invented_fields": 1,
+   "missing_terms": 16,
+   "missing_found": 16,
    "missing_extra": 1,
-   "companies_with_missing": 45,
+   "companies_with_missing": 13,
    "firm_price_given": 0,
-   "verdict_right": 107,
-   "rules_broken": 34,
-   "rules_right": 34,
-   "grouping_right": 108,
+   "verdict_right": 24,
+   "rules_broken": 10,
+   "rules_right": 10,
+   "grouping_right": 24,
    "extra_companies": 0,
-   "field_accuracy": 0.9953,
+   "field_accuracy": 1.0,
    "missing_recall": 1.0,
    "firm_price_when_missing": 0.0,
-   "costs_right": 33,
-   "costs_total": 35,
+   "costs_right": 8,
+   "costs_total": 8,
+   "problems": [
+    {
+     "set": "R10",
+     "company": "青岛海舒橡胶有限公司",
+     "wrong": [],
+     "invented": [],
+     "missing": [
+      "trade_term"
+     ],
+     "missing_found": [
+      "trade_term"
+     ],
+     "missing_extra": [
+      "named_place"
+     ],
+     "verdict": "does_not_meet",
+     "verdict_got": "does_not_meet"
+    },
+    {
+     "set": "R10",
+     "company": "上海伽一实业有限公司",
+     "wrong": [],
+     "invented": [
+      {
+       "field": "trade_term",
+       "got": "CIF"
+      }
+     ],
+     "missing": [
+      "named_place"
+     ],
+     "missing_found": [
+      "named_place"
+     ],
+     "missing_extra": [],
+     "verdict": "cannot_compare_yet",
+     "verdict_got": "cannot_compare_yet"
+    }
+   ]
+  },
+  "all": {
+   "companies": 132,
+   "stated_fields": 1047,
+   "right_fields": 1043,
+   "invented_fields": 1,
+   "missing_terms": 67,
+   "missing_found": 67,
+   "missing_extra": 2,
+   "companies_with_missing": 58,
+   "firm_price_given": 0,
+   "verdict_right": 131,
+   "rules_broken": 44,
+   "rules_right": 44,
+   "grouping_right": 132,
+   "extra_companies": 0,
+   "field_accuracy": 0.9962,
+   "missing_recall": 1.0,
+   "firm_price_when_missing": 0.0,
+   "costs_right": 41,
+   "costs_total": 43,
    "problems": [
     {
      "set": "R1",
@@ -381,6 +539,43 @@
       "currency"
      ],
      "verdict": "comparable",
+     "verdict_got": "cannot_compare_yet"
+    },
+    {
+     "set": "R10",
+     "company": "青岛海舒橡胶有限公司",
+     "wrong": [],
+     "invented": [],
+     "missing": [
+      "trade_term"
+     ],
+     "missing_found": [
+      "trade_term"
+     ],
+     "missing_extra": [
+      "named_place"
+     ],
+     "verdict": "does_not_meet",
+     "verdict_got": "does_not_meet"
+    },
+    {
+     "set": "R10",
+     "company": "上海伽一实业有限公司",
+     "wrong": [],
+     "invented": [
+      {
+       "field": "trade_term",
+       "got": "CIF"
+      }
+     ],
+     "missing": [
+      "named_place"
+     ],
+     "missing_found": [
+      "named_place"
+     ],
+     "missing_extra": [],
+     "verdict": "cannot_compare_yet",
      "verdict_got": "cannot_compare_yet"
     }
    ]
@@ -862,12 +1057,22 @@
     "full_company": null,
     "rules_company": null,
     "lowest_company": "Raj"
+   },
+   "R10": {
+    "should_be": "Brookvale Fitness Supply Ltd",
+    "cost": 2.9959,
+    "full": true,
+    "rules": true,
+    "lowest": false,
+    "full_company": "Hannah Reid",
+    "rules_company": "Hannah Reid",
+    "lowest_company": "Jonas Keller"
    }
   },
-  "n": 9,
+  "n": 10,
   "right": {
-   "full": 9,
-   "rules": 8,
+   "full": 10,
+   "rules": 9,
    "onestep": 1,
    "lowest": 0
   }
@@ -880,13 +1085,13 @@
   "extra": 1
  },
  "quotes": {
-  "mails": 118,
-  "dropped": 10,
+  "mails": 142,
+  "dropped": 11,
   "filled": 9
  },
  "total": {
-  "sets": 9,
-  "companies": 108,
-  "mails": 118
+  "sets": 10,
+  "companies": 132,
+  "mails": 142
  }
 }

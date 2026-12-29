@@ -1312,5 +1312,358 @@
     }
    ]
   }
+ },
+ "third_author": {
+  "tag": "third-author-first-look",
+  "commit": "f7c1ae71a8",
+  "sets": [
+   "R10"
+  ],
+  "full": {
+   "companies": 24,
+   "stated_fields": 198,
+   "right_fields": 188,
+   "invented_fields": 2,
+   "missing_terms": 16,
+   "missing_found": 15,
+   "missing_extra": 9,
+   "companies_with_missing": 13,
+   "firm_price_given": 0,
+   "verdict_right": 21,
+   "rules_broken": 10,
+   "rules_right": 10,
+   "grouping_right": 24,
+   "extra_companies": 0,
+   "field_accuracy": 0.9495,
+   "missing_recall": 0.9375,
+   "firm_price_when_missing": 0.0,
+   "problems": [
+    {
+     "company": "Zenfold Industries",
+     "wrong": [
+      {
+       "field": "unit_price",
+       "want": 3.63,
+       "got": null
+      },
+      {
+       "field": "currency",
+       "want": "EUR",
+       "got": null
+      }
+     ],
+     "invented": [],
+     "missing_not_found": [],
+     "missing_extra": [
+      "unit_price",
+      "currency"
+     ],
+     "verdict_ok": true
+    },
+    {
+     "company": "Pinewood Leisure GmbH",
+     "wrong": [
+      {
+       "field": "lead_time_days",
+       "want": 30,
+       "got": null
+      }
+     ],
+     "invented": [],
+     "missing_not_found": [],
+     "missing_extra": [
+      "lead_time"
+     ],
+     "verdict_ok": false
+    },
+    {
+     "company": "义乌市千步工艺品厂",
+     "wrong": [
+      {
+       "field": "unit_price",
+       "want": 3.4,
+       "got": 40.8
+      }
+     ],
+     "invented": [],
+     "missing_not_found": [],
+     "missing_extra": [],
+     "verdict_ok": true
+    },
+    {
+     "company": "青岛海舒橡胶有限公司",
+     "wrong": [],
+     "invented": [],
+     "missing_not_found": [],
+     "missing_extra": [
+      "named_place"
+     ],
+     "verdict_ok": true
+    },
+    {
+     "company": "Kaveri Rubber Works",
+     "wrong": [
+      {
+       "field": "warranty_months",
+       "want": 12,
+       "got": null
+      }
+     ],
+     "invented": [],
+     "missing_not_found": [],
+     "missing_extra": [
+      "warranty"
+     ],
+     "verdict_ok": true
+    },
+    {
+     "company": "苏州柔伽新材料有限公司",
+     "wrong": [
+      {
+       "field": "moq",
+       "want": 2000,
+       "got": null
+      }
+     ],
+     "invented": [],
+     "missing_not_found": [],
+     "missing_extra": [
+      "moq"
+     ],
+     "verdict_ok": true
+    },
+    {
+     "company": "Vantaa Fitness Oy",
+     "wrong": [
+      {
+       "field": "moq",
+       "want": 1000,
+       "got": null
+      }
+     ],
+     "invented": [],
+     "missing_not_found": [],
+     "missing_extra": [
+      "moq"
+     ],
+     "verdict_ok": false
+    },
+    {
+     "company": "广州康体达贸易有限公司",
+     "wrong": [],
+     "invented": [
+      {
+       "field": "payment",
+       "got": {
+        "deposit_percent": 100.0,
+        "credit_days": 0,
+        "lc": false
+       }
+      }
+     ],
+     "missing_not_found": [
+      "payment"
+     ],
+     "missing_extra": [],
+     "verdict_ok": false
+    },
+    {
+     "company": "上海伽一实业有限公司",
+     "wrong": [
+      {
+       "field": "unit_price",
+       "want": 2.63,
+       "got": null
+      },
+      {
+       "field": "currency",
+       "want": "EUR",
+       "got": null
+      }
+     ],
+     "invented": [
+      {
+       "field": "trade_term",
+       "got": "CIF"
+      }
+     ],
+     "missing_not_found": [],
+     "missing_extra": [
+      "unit_price",
+      "currency"
+     ],
+     "verdict_ok": true
+    },
+    {
+     "company": "Mekong Eco Mats",
+     "wrong": [
+      {
+       "field": "unit_price",
+       "want": 3.69,
+       "got": 44.28
+      }
+     ],
+     "invented": [],
+     "missing_not_found": [],
+     "missing_extra": [],
+     "verdict_ok": true
+    }
+   ]
+  },
+  "rules": {
+   "companies": 24,
+   "stated_fields": 198,
+   "right_fields": 192,
+   "invented_fields": 2,
+   "missing_terms": 16,
+   "missing_found": 15,
+   "missing_extra": 5,
+   "companies_with_missing": 13,
+   "firm_price_given": 0,
+   "verdict_right": 21,
+   "rules_broken": 10,
+   "rules_right": 10,
+   "grouping_right": 24,
+   "extra_companies": 0,
+   "field_accuracy": 0.9697,
+   "missing_recall": 0.9375,
+   "firm_price_when_missing": 0.0,
+   "problems": [
+    {
+     "company": "Pinewood Leisure GmbH",
+     "wrong": [
+      {
+       "field": "lead_time_days",
+       "want": 30,
+       "got": null
+      }
+     ],
+     "invented": [],
+     "missing_not_found": [],
+     "missing_extra": [
+      "lead_time"
+     ],
+     "verdict_ok": false
+    },
+    {
+     "company": "义乌市千步工艺品厂",
+     "wrong": [
+      {
+       "field": "unit_price",
+       "want": 3.4,
+       "got": 40.8
+      }
+     ],
+     "invented": [],
+     "missing_not_found": [],
+     "missing_extra": [],
+     "verdict_ok": true
+    },
+    {
+     "company": "东莞市展悦橡塑制品厂",
+     "wrong": [
+      {
+       "field": "unit_price",
+       "want": 29.4,
+       "got": 32.34
+      }
+     ],
+     "invented": [],
+     "missing_not_found": [],
+     "missing_extra": [],
+     "verdict_ok": true
+    },
+    {
+     "company": "青岛海舒橡胶有限公司",
+     "wrong": [],
+     "invented": [],
+     "missing_not_found": [],
+     "missing_extra": [
+      "named_place"
+     ],
+     "verdict_ok": true
+    },
+    {
+     "company": "Kaveri Rubber Works",
+     "wrong": [
+      {
+       "field": "warranty_months",
+       "want": 12,
+       "got": null
+      }
+     ],
+     "invented": [],
+     "missing_not_found": [],
+     "missing_extra": [
+      "warranty"
+     ],
+     "verdict_ok": true
+    },
+    {
+     "company": "苏州柔伽新材料有限公司",
+     "wrong": [
+      {
+       "field": "moq",
+       "want": 2000,
+       "got": null
+      }
+     ],
+     "invented": [],
+     "missing_not_found": [],
+     "missing_extra": [
+      "moq"
+     ],
+     "verdict_ok": true
+    },
+    {
+     "company": "Vantaa Fitness Oy",
+     "wrong": [
+      {
+       "field": "moq",
+       "want": 1000,
+       "got": null
+      }
+     ],
+     "invented": [],
+     "missing_not_found": [],
+     "missing_extra": [
+      "moq"
+     ],
+     "verdict_ok": false
+    },
+    {
+     "company": "广州康体达贸易有限公司",
+     "wrong": [],
+     "invented": [
+      {
+       "field": "payment",
+       "got": {
+        "deposit_percent": 100.0,
+        "credit_days": 0,
+        "lc": false
+       }
+      }
+     ],
+     "missing_not_found": [
+      "payment"
+     ],
+     "missing_extra": [],
+     "verdict_ok": false
+    },
+    {
+     "company": "上海伽一实业有限公司",
+     "wrong": [],
+     "invented": [
+      {
+       "field": "trade_term",
+       "got": "CIF"
+      }
+     ],
+     "missing_not_found": [],
+     "missing_extra": [],
+     "verdict_ok": true
+    }
+   ]
+  }
  }
 }
