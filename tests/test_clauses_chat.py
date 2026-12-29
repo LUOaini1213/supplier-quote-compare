@@ -234,3 +234,20 @@ def test_a_roll_can_be_the_thing_itself():
 
 def test_reach_next_to_chinese():
     assert K("我们持有REACH证书")[0] == ["REACH"] and K("已通过REACH认证")[0] == ["REACH"] and K("the goods reach you soon") is None
+
+
+def test_more_voices():
+    assert P("美金价 2.33，到墨尔本港 CIF 哈") == [(2.33, "USD", None)] and P("HK$17.8/個") == [(17.8, "HKD", None)]
+    assert [x[0] for x in P("$11,750 for the lot of 5,000, so $2.35 a chair")] == [2.35]
+    assert Y("付款三七，见提单") == (30, 0) and Y("30% 訂金 + 70% 出貨前") == (30, 0)
+    assert read_days("大概四个礼拜") == 28 and read_days("交貨期 30 日") == 30
+    assert K("FDA 没做过，要做的话另外送检")[1] == ["FDA"] and K("fda cert yes")[0] == ["FDA"] and K("ce certified")[0] == ["CE"] and K("once the goods are ready") is None
+    assert L("delivered to your door in Hamburg, that's DDP, GST and duty on us") == ("DDP", "Hamburg", True)
+    assert L("到汉堡港 CIF 哈，运费保险都含了") == ("CIF", "Hamburg", False)
+
+
+def test_abbreviated_minimum():
+    from sqc.readers import read_by_rules
+    from test_clauses import R
+    text = "Terms: FOB Mundra\nMin. Qty: 10,000 pcs\nWe won't run fewer than 2,500 of the red ones."
+    assert Q(read_by_rules({"id": "1"}, text, R)["quotes"]["moq"][0]) == 10000

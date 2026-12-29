@@ -1,0 +1,170 @@
+#request
+{"id":"R8","product":"insulated lunch bag","product_zh":"保温午餐包","product_keywords":["lunch bag","cooler bag","保温包","午餐包","便当包","饭盒包"],
+ "quantity":5000,"unit":"pcs","destination":{"place":"Melbourne"},"today":"2026-11-20","report_currency":"USD",
+ "volume_m3_per_unit":0.003,"weight_kg_per_unit":0.35,"duty_percent":5,
+ "rules":{"max_lead_days":45,"max_deposit_percent":40,"min_warranty_months":6,"required_certificates":["FDA"]}}
+
+#mail A1
+From: Coco <coco@sunnypack.example>
+Date: 2026-11-10T09:12:00+08:00
+Subject: 保温包 quotation
+
+Hi dear~ 保温包我们有现成的版，5000pcs 可以给到 $2.35/pc，FOB SZ 盐田。MOQ 1k 起哈。大货 25-28 days，打样 5 天。Payment 30% TT，出货前付清 balance。有 FDA report，质保半年没问题的。
+
+#mail B1
+From: 老梁 <liang@dg-baobao.example>
+Date: 2026-11-10T10:12:00+08:00
+Subject: 便当包
+
+兄弟，便当包五千个以上 15 块 5，两千到五千 16 块 8，两千以下就不接了。东莞工厂交货，你们自己来拉。三成定金，剩下的提货付清。大概四个礼拜。包一年质量问题包换。FDA 有的
+
+#mail C1
+From: Derek Olsen <derek@polarcarry.example>
+Date: 2026-11-10T11:12:00+08:00
+Subject: Lunch bags for Melbourne
+
+Morning! Re your lunch bags — we'd be at USD 2.90 landed at your warehouse in Melbourne, that's DDP, GST and duty on us. Smallest run we do is 600 units. Count on five weeks from the day your deposit lands. We ask for 30% up front and the remainder once the goods are ready to go. Twelve months' cover on zips and seams, and the lining is FDA compliant.
+
+#mail D1
+From: Ms. Huong <huong@saigonbags.example>
+Date: 2026-11-10T12:12:00+07:00
+Subject: cooler bag price
+
+Dear Sir, for cooler bag 5000 pcs price is 2.18 only, very good price for you. FOB HCMC (Cat Lai). Our MOQ 3000pcs/color. Leadtime around 35-40 days ARO. TT 30/70. FDA ok. Guarantee 1 year.
+
+#mail E1
+From: 采购对接-小何 <xiaohe@yiyuan-home.example>
+Date: 2026-11-10T13:12:00+08:00
+Subject: 午餐包报价（更新）
+
+您好，午餐包价格帮您申请下来了：
+原价 USD 2.60，现给到 USD 2.42/个（5000 个起这个价）。
+条款：CIF Melbourne；交期：确认样后 30 天；付款：T/T，预付 30%，见提单复印件付 70%；MOQ：2000 个；质保：12 个月；认证：FDA、LFGB。
+
+#mail F1
+From: Rosa Marin <rosa@marintextil.example>
+Date: 2026-11-10T14:12:00+01:00
+Subject: Bolsa termica / lunch bag
+
+Hello! Lunch bag with your logo: 2,15 € the piece, ex works Valencia. We can start from 1.500 pieces. Four to five weeks. Payment 40% with the order, the rest before collection. 2 years guarantee, FDA certificate of the lining attached.
+
+#mail G1
+From: Jimmy <jimmy@topbag.example>
+Date: 2026-11-10T15:12:00+08:00
+Subject: Re: lunch bags
+
+Hi, sorry for slow reply. USD2.28 for 5000, USD2.19 if you go to 10000. FOB. 45 days. 30% deposit. MOQ 1000. FDA yes. 1 yr warranty.
+Jimmy
+
+#mail H1
+From: 婷婷 <tingting@quanzhou-keepwarm.example>
+Date: 2026-11-10T16:12:00+08:00
+Subject: 饭盒包报价
+
+亲，饭盒包单价 2.25 刀，FOB 厦门，起订量是 2000 个哦。交货时间 30 天左右。付款的话 30% 定金，70% 尾款发货前。质量保证 12 个月。
+
+#mail I1
+From: Sam Whitaker <sam@brightcooler.example>
+Date: 2026-11-10T17:12:00+08:00
+Subject: Quote 5,000 lunch bags
+
+Sam here. Numbers for you: $11,750 for the lot of 5,000, so $2.35 a bag. CFR Melbourne. We won't run fewer than 2,500. Six weeks. Deposit is a third... let's call it 30%, balance against copy docs. FDA approved lining; if a zip fails in the first 12 months we replace the bag.
+
+#mail J1
+From: 郑生 <zheng@hk-cooltote.example>
+Date: 2026-11-10T18:12:00+08:00
+Subject: 報價 lunch bag
+
+你好，lunch bag 報價：HK$17.8/個，FOB 香港，最少 3000 個，交貨期 30 日，付款 30% 訂金 + 70% 出貨前，保用一年，FDA 證書齊。
+
+#mail K1
+From: Pooja Shah <pooja@coldkraft.example>
+Date: 2026-11-10T19:12:00+05:30
+Subject: Insulated lunch bags - offer
+
+Dear Buyer,
+Greetings from Coldkraft!
+Rate: USD 2.05/pc
+Terms: FOB Mundra
+Min. Qty: 10,000 pcs
+Delivery: 40 days
+Payment: 30% adv., balance before dispatch
+Warranty: 6 months
+Compliance: FDA
+Thanks & regards, Pooja
+
+#mail L1
+From: 赵工 <zhao@nb-tuoxing.example>
+Date: 2026-11-11T09:12:00+08:00
+Subject: 保温包
+
+保温包这个款 USD 2.3，FOB 宁波。5000 可以做，我们一般 3000 起。付款三七，见提单。交期要看排产，现在大概要 50 天。FDA 没做过，要做的话另外送检。保半年。
+
+#mail M1
+From: Lena Fischer <lena@kuehltasche.example>
+Date: 2026-11-11T10:12:00+01:00
+Subject: Angebot Lunch Bag
+
+Dear all, our price for the lunch bag is EUR 2.48 per piece, DAP Melbourne, minimum 1000 pieces. Payment: 30 days net. Warranty: 24 months. FDA and LFGB certificates available.
+Lena Fischer
+
+#mail N1
+From: Kelvin <kelvin@gzcoolbag.example>
+Date: 2026-11-11T11:12:00+08:00
+Subject: lunch bag offer
+
+Hi friend, lunch bag 5000 pcs can do 2.2 usd/pc fob guangzhou. moq 2000. lead time 30days. payment 30% deposit 70% before ship. fda cert yes. warranty 1 year.
+
+#mail N2
+From: Kelvin <kelvin@gzcoolbag.example>
+Date: 2026-11-13T11:12:00+08:00
+Subject: Re: lunch bag offer
+
+Hi friend, sorry PU foam up again... 2.2 cannot hold, need 2.27 usd/pc from this week. rest same as before ok?
+
+#mail O1
+From: 陆经理 <lu@sz-baowen.example>
+Date: 2026-11-11T12:12:00+08:00
+Subject: 午餐包 5000 个报价
+
+陆经理报价如下：
+【单价】15.9
+【条件】FOB 上海港
+【起订】1000 个
+【交期】签合同后 35 天
+【付款】定金 30%，发货前付 70%
+【质保】1 年
+【证书】FDA 检测报告
+
+#mail P1
+From: Nadeem <nadeem@indusbags.example>
+Date: 2026-11-11T13:12:00+05:00
+Subject: Best price lunch bag
+
+Sir, insulated lunch bag we offer @ USD 26.40 per dozen C&F Melbourne. Min 400 dozens. Shipment within 35 days of L/C. Payment by irrevocable L/C at sight. FDA certified fabric. 12 months warranty.
+
+#mail Q1
+From: 小鱼 <yu@xm-haoyoudo.example>
+Date: 2026-11-11T14:12:00+08:00
+Subject: 便当包～
+
+哈喽～ 便当包 5000 个，美金价 2.33，到墨尔本港 CIF 哈，运费保险都含了。最低 1000 个。40 天出货。付款先付 30%，剩下看提单付。FDA 有，质保一年。对了模具不用钱。
+
+#truth
+A | Coco | mails=A1 | price=2.35 USD | term=FOB Shenzhen | moq=1000 | lead=28 | pay=30/0 | war=6 | cert=FDA | miss= | verdict=comparable | rule=
+B | 老梁 | mails=B1 | price=15.5 CNY | term=EXW Dongguan | moq=2000 | lead=28 | pay=30/0 | war=12 | cert=FDA | miss= | verdict=comparable | rule=
+C | Derek Olsen | mails=C1 | price=2.90 USD | term=DDP Melbourne | moq=600 | lead=35 | pay=30/0 | war=12 | cert=FDA | miss= | verdict=comparable | rule=
+D | Ms. Huong | mails=D1 | price=2.18 - | term=FOB Ho Chi Minh City | moq=3000 | lead=40 | pay=30/0 | war=12 | cert=FDA | miss=currency | verdict=cannot_compare_yet | rule=
+E | 小何 | mails=E1 | price=2.42 USD | term=CIF Melbourne | moq=2000 | lead=30 | pay=30/0 | war=12 | cert=FDA | miss= | verdict=comparable | rule=
+F | Rosa Marin | mails=F1 | price=2.15 EUR | term=EXW Valencia | moq=1500 | lead=35 | pay=40/0 | war=24 | cert=FDA | miss= | verdict=comparable | rule=
+G | Jimmy | mails=G1 | price=2.28 USD | term=FOB - | moq=1000 | lead=45 | pay=30/0 | war=12 | cert=FDA | miss=named_place | verdict=cannot_compare_yet | rule=
+H | 婷婷 | mails=H1 | price=2.25 USD | term=FOB Xiamen | moq=2000 | lead=30 | pay=30/0 | war=12 | cert=- | miss=certificates | verdict=cannot_compare_yet | rule=
+I | Sam Whitaker | mails=I1 | price=2.35 USD | term=CFR Melbourne | moq=2500 | lead=42 | pay=30/0 | war=12 | cert=FDA | miss= | verdict=comparable | rule=
+J | 郑生 | mails=J1 | price=17.8 HKD | term=FOB Hong Kong | moq=3000 | lead=30 | pay=30/0 | war=12 | cert=FDA | miss= | verdict=comparable | rule=
+K | Coldkraft | mails=K1 | price=2.05 USD | term=FOB Mundra | moq=10000 | lead=40 | pay=30/0 | war=6 | cert=FDA | miss= | verdict=does_not_meet | rule=moq
+L | 赵工 | mails=L1 | price=2.3 USD | term=FOB Ningbo | moq=3000 | lead=50 | pay=30/0 | war=6 | cert=- | miss= | verdict=does_not_meet | rule=certificates
+M | Lena Fischer | mails=M1 | price=2.48 EUR | term=DAP Melbourne | moq=1000 | lead=- | pay=0/30 | war=24 | cert=FDA | miss=lead_time | verdict=cannot_compare_yet | rule=
+N | Kelvin | mails=N1,N2 | price=2.27 USD | term=FOB Guangzhou | moq=2000 | lead=30 | pay=30/0 | war=12 | cert=FDA | miss= | verdict=comparable | rule=
+O | 陆经理 | mails=O1 | price=15.9 - | term=FOB Shanghai | moq=1000 | lead=35 | pay=30/0 | war=12 | cert=FDA | miss=currency | verdict=cannot_compare_yet | rule=
+P | Nadeem | mails=P1 | price=2.20 USD | term=CFR Melbourne | moq=4800 | lead=35 | pay=0/0 | war=12 | cert=FDA | miss= | verdict=comparable | rule=
+Q | 小鱼 | mails=Q1 | price=2.33 USD | term=CIF Melbourne | moq=1000 | lead=40 | pay=30/0 | war=12 | cert=FDA | miss= | verdict=comparable | rule=

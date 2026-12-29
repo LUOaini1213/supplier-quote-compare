@@ -1,0 +1,31 @@
+{
+ "id": "R8",
+ "product": "insulated lunch bag",
+ "product_zh": "保温午餐包",
+ "product_keywords": [
+  "lunch bag",
+  "cooler bag",
+  "保温包",
+  "午餐包",
+  "便当包",
+  "饭盒包"
+ ],
+ "quantity": 5000,
+ "unit": "pcs",
+ "destination": {
+  "place": "Melbourne"
+ },
+ "today": "2026-11-20",
+ "report_currency": "USD",
+ "volume_m3_per_unit": 0.003,
+ "weight_kg_per_unit": 0.35,
+ "duty_percent": 5,
+ "rules": {
+  "max_lead_days": 45,
+  "max_deposit_percent": 40,
+  "min_warranty_months": 6,
+  "required_certificates": [
+   "FDA"
+  ]
+ }
+}

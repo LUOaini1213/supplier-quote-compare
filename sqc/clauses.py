@@ -100,7 +100,7 @@ TIME = r"(?:calendar|working|business|natural|个)?\s*(?:days?|weeks?|months?|ye
 DIMS = r'(?:mm|cm|m|"|oz|gsm|watts?|w|v|volts?|lm|k(?=\s*(?:led|lumen))|°c|d|安|级|寸|ml|l|litres?|inch(?:es)?|microns?|度)(?![A-Za-z])'
 TOKEN = re.compile(rf"""
   (?P<m1>(?P<n1>(?:\d+\.\d{{1,4}}|0,\d+|\d+,\d{{1,2}})(?!\d))\s*(?:{_A}))
- |(?P<m2>(?:{_B})\s*[:：]?\s*(?P<n2>{NUM}))
+ |(?P<m2>(?:{_B})\s*(?:价格?|报价)?\s*[:：]?\s*(?P<n2>{NUM}))
  |(?P<m3>(?P<n3>{NUM})\s*(?:{_C})(?!\s*\d*[.,]?\d*\s*(?:\d+[.,]\d+)))
  |(?P<pct>{NUM}\s*(?:%|成|percent))
  |(?P<ratio>\b\d0\s*[/:]\s*\d0\b)
@@ -118,7 +118,7 @@ NOT_UNIT_PRICE = re.compile(r"sample|mould|mold|tooling|courier|setup|set-up|pla
                             r"deposit of|minimum order value|discount of|sea freight|ocean freight|海运费约", I)
 OLD_BEFORE = re.compile(r"(?:不是|并非|而不是|instead of|rather than|\bnot\b|\bfrom\b|\bwas\b|\bwere\b|previously|原价|原来|原先|原为|由|(?<!不)从|超过|above your target of)[^\d]{0,14}$", I)
 TOTAL = re.compile(r"(?:total|amount|sum|in all|合计|总价|总计|总额|共计|一共|=)\s*(?:is|of|约|是|为)?\s*:?\s*$", I)
-SIDE_COST = re.compile(r"^[^\d,;。]{0,8}(?:for (?:a |the |one )?(?:sample|mould|mold|tooling)|sample|mould|样品|模具|刀模)", I)
+SIDE_COST = re.compile(r"^\s*(?:for (?:the |all |a )*(?:lot|whole|order|total|full)|in total|total|altogether|总共|合计)|^[^\d,;。]{0,8}(?:for (?:a |the |one )?(?:sample|mould|mold|tooling)|sample|mould|样品|模具|刀模)", I)
 OLD_AFTER = re.compile(r"^[^\d,;。\n]{0,10}(?:作废|不算数?|取消|报错|写错|打错|算错|is void|(?:is|was) (?:wrong|a typo|a mistake|cancelled|withdrawn)|no longer)", I)
 PRICE_WORD = re.compile(r"price|quote|quotation|offer|rate|cost|单价|报价|价格|价|报|@|\bat\b|\bdo\b|\bis\b|给你|算|:|：", I)
 
@@ -234,7 +234,7 @@ TERM_WORDS = [("DDP", r"\bDDP(?![A-Za-z])|delivered,? duty paid|完税后交货|
 DOOR = re.compile(r"your (?:own )?(?:\w+ )?(?:door|warehouse|address|site|premises|dc|distribution cent\w+|facility)|to (?:the )?door|你们?(?:仓库|公司|指定)|贵司(?:仓库|指定)|您(?:的|们)?仓库|送到门|到门|送货上门|到仓", I)
 NOT_A_PLACE = re.compile(r"^(?:price|prices|terms?|basis|value|and|with|per|usd|eur|cny|rmb|gbp|sgd|hkd|aud|myr|jpy|moq|china|vietnam|india|malaysia|taiwan|thailand|"
                          r"turkey|germany|main|any|port|ports|our|your|the|for|at|to|is|as|or|incoterms?|offer|quotation|unit|each|only|by|sea|air|in|on|from|"
-                         r"minimum|lead|delivery|payment|t/t|warranty|dear|regards|best|sorry|tbc|tbd|tba|cost|shipment|freight|both|all|europe|european|eu|usa?|uk|asia|asian|africa|south|north|east|west|chinese|nearest|own|main)$", I)
+                         r"minimum|lead|delivery|payment|t/t|warranty|dear|regards|best|sorry|tbc|tbd|tba|cost|shipment|freight|both|all|gst|vat|tax|taxes|duty|duties|incl|including|customs|europe|european|eu|usa?|uk|asia|asian|africa|south|north|east|west|chinese|nearest|own|main)$", I)
 
 
 def read_term(text: str) -> tuple[str, int, int] | None:
@@ -279,6 +279,12 @@ def read_place(text: str, term: str, req: dict, tables: dict, whole: str = "") -
                     found = near[0][2]
         if term in DEST_TERMS and not found and DOOR.search(after):
             return {"place": dest["place"], "at_door": True}
+        if term in DEST_TERMS and not found:            # “到您墨尔本仓库，DDP”：目的地写在前面
+            whole_line = next((x for x in re.split(r"[;。\n]|\.\s", t) if read_term(x) and read_term(x)[0] == term), t)
+            if DOOR.search(whole_line) and term in ("DAP", "DPU", "DDP"):
+                return {"place": dest["place"], "at_door": True}
+            if any(n in (dest["place"], dest["port"]) for _, _, n in places_in(whole_line, tables)) and not re.search(r"\d+\s*(?:天|日|周|days?|weeks?)|every|常", whole_line, I):
+                found = next(n for _, _, n in places_in(whole_line, tables) if n in (dest["place"], dest["port"]))
         if not found:
             before = re.split(r"[,;。\n]", t[max(0, s - 14):s])[-1]
             near = places_in(before, tables)
@@ -335,11 +341,11 @@ def read_quantity(text: str, req: dict, packs: dict, price: tuple[float, str] | 
         return 1
     if re.search(r"container|集装箱|货柜|小柜|大柜|高柜|\b(?:fcl|20gp|40gp|40hq|40hc)\b", t, I) and not re.search(rf"{NUM}\s*(?:pcs|pieces|units|个|件|台|把|张|只|支|套)", t, I):
         return None                                   # 只写了一个柜，不知道是多少件
-    m = re.search(r"(?<![A-Za-z])moq(?![A-Za-z])|minimum|\bmin\b\.?|at least|起订量|订货量|起订|最少|最低|至少|起做|起批|起|below|under|less than|smaller than|fewer than", t, I)
+    m = re.search(r"(?<![A-Za-z])moq(?![A-Za-z])|smallest|start from|minimum|\bmin\b\.?|at least|起订量|订货量|起订|最少|最低|至少|起做|起批|起|below|under|less than|smaller than|fewer than", t, I)
     toks = _tokens(t)
     q = [x for x in toks if x["k"] in ("qty", "bare")]
     val = [x for x in toks if x["k"] == "money"]
-    strict = re.search(r"(?<![A-Za-z])moq(?![A-Za-z])|minimum (?:order|qty|quantity|run|lot|value|purchase)|\bmin\.? ?(?:order|qty)|起订|订货量|起做|起批|order of", t, I)
+    strict = re.search(r"(?<![A-Za-z])moq(?![A-Za-z])|minimum (?:order|qty|quantity|run|lot|value|purchase)|\bmin\.? ?(?:order|qty)|起订|订货量|起做|起批|order of|\bmin\.? ?qty|smallest|fewer than", t, I)
     if not q and val and strict and price and price[0] and price[1] == val[0]["cur"]:
         return int(-(-val[0]["v"] // price[0]))       # 起订金额换成件数，向上取整
     if not q:
@@ -425,9 +431,8 @@ FULL_BEFORE = r"100\s*%|\bfull(?:y)? (?:payment|amount|prepa\w+|paid)|payment in
 
 
 def read_payment(text: str) -> dict | None:
-    t = digits(text)
-    t = re.sub(r"3\s*7\s*开", "30%定金,70%", t).replace("·", "")
-    t = re.sub(r"37开", "30%定金,70%", t)
+    t = re.sub(r"(二八|三七|四六|五五)(?:开|分)?", lambda m: {"二八": "20", "三七": "30", "四六": "40", "五五": "50"}[m.group(1)] + "%定金,其余尾款", plain(text))
+    t = digits(t).replace("·", "")
     t = re.sub(r"(?<![\d.])([1-9])\s*[/:比]\s*([1-9])(?![\d.])", lambda m: f"{m.group(1)}0/{m.group(2)}0" if int(m.group(1)) + int(m.group(2)) == 10 else m.group(), t)
     t = re.sub(r"(\d+)\s*成", lambda m: f"{int(m.group(1)) * 10}%", t)
     t = re.sub(r"\bhalf\b|1半|半", "50%", t, flags=I)
@@ -482,12 +487,15 @@ CERT_ALIASES = {
     "SEDEX": r"\bSEDEX\b|\bSMETA\b", "UKCA": r"\bUKCA\b", "PSE": r"\bPSE\b", "KC": r"(?<![A-Za-z])KC(?![A-Za-z])", "CCC": r"\b(?:CCC|3C)\b", "ETL": r"\bETL\b", "SAA": r"\bSAA\b",
     "BIFMA": r"\bBIFMA\b", "EN71": r"\bEN\s*-?71\b", "CPSIA": r"\bCPSIA\b", "SGS": r"\bSGS\b", "TUV": r"\bT[UÜ]V\b", "GS": r"(?<![A-Za-z])GS(?![A-Za-z1])", "CB": r"(?<![A-Za-z])CB(?![A-Za-z])",
     "UN38.3": r"\bUN\s*38\.3\b", "BRC": r"\bBRC(?:GS)?\b", "HACCP": r"\bHACCP\b", "BIS": r"\bBIS\b", "ENERGY STAR": r"\benergy star\b"}
-NO_CERT = re.compile(r"没有|还没|暂无|尚未|未取得|未办|在做|在办|办理中|申请中|正在|需要另外|另外申请|过期|不能提供|无法提供|not possible|not available|no longer|\bnot\b|\bno\b(?!\.?\s*[:#]?\s*[A-Za-z]{0,4}[-\s]?\d)|without|pending|"
+NO_CERT = re.compile(r"没有|还没|没做|没办|没测|没过|未做|未测|送检|暂无|尚未|未取得|未办|在做|在办|办理中|申请中|正在|需要另外|另外申请|过期|不能提供|无法提供|not possible|not available|no longer|\bnot\b|\bno\b(?!\.?\s*[:#]?\s*[A-Za-z]{0,4}[-\s]?\d)|without|pending|"
                      r"in progress|in process|under way|underway|applying|applied for|application|expired|expected|cannot|can't|don't|do not|yet to|haven't|not yet|to be issued|planned", I)
 
 
 ASK_CERT = re.compile(r"if (?:you )?(?:need|require)|do you (?:need|require)|if required|需要[^,;。]{0,20}的话|如需|如果要|如果需要|要不要|是否需要|需不需要|可以办|能办|可以去办|can (?:apply|be arranged|arrange|obtain|get)|"
                       r"to be confirmed|\btbc\b|will confirm|再确认|确认一下|回头", I)
+
+
+ALSO_WORDS = {"CE", "REACH", "UL", "GS", "KC", "CB", "ETL", "PSE", "SAA", "BIS", "BRC", "SGS", "TUV"}      # 小写时可能是普通单词的一部分
 
 
 def cert_pattern(name: str) -> str:
@@ -511,7 +519,9 @@ def read_certificates(text: str, req: dict) -> dict | None:
         for name in names:
             if name not in asked and any(name.upper() == a.split(":")[0].strip().upper() for a in asked):
                 continue                              # 同一个证书只认一次
-            m = re.search(cert_pattern(name), clause, re.A if name.isalpha() and name.isupper() and name != "ROHS" else I)
+            m = re.search(cert_pattern(name), clause, re.A if name.upper() in ALSO_WORDS else I)
+            if not m and name.upper() in ALSO_WORDS:      # 小写的 ce、reach 后面紧跟着 cert、证书这类字才算
+                m = re.search(rf"(?:{cert_pattern(name)})(?=[\s-]*(?:cert|mark|approv|report|test|ok\b|yes\b|认证|证书|报告|有))", clause, I)
             if not m:
                 continue
             canon = name

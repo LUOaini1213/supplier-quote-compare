@@ -60,11 +60,11 @@ SIGNS = {
     "quote": r"\bquot(?:e|ation)|\boffer\b|proforma|报价|询价|enquiry|inquiry|\brfq\b",
     "term": r"\b(?:EXW|FCA|FOB|CFR|CNF|CIF|CIP|CPT|DAP|DDP|DDU)\b|ex[\s-]?works|出厂价|工厂交货|离岸价|到岸价|incoterms?",
     "moq": r"(?<![A-Za-z])moq(?![A-Za-z])|minimum (?:order|quantity|run)|min\.? (?:order|qty)|起订|订货量|起做|最少|起批",
-    "lead": r"lead[\s-]?time|delivery (?:time|\d)|\d+\s*(?:working |calendar )?(?:days|weeks)|交期|交货|出货|\d+\s*天|weeks? (?:for|after|from)",
+    "lead": r"lead[\s-]?time|\d+\s*日|delivery (?:time|\d)|\d+\s*(?:working |calendar )?(?:days|weeks)|交期|交货|出货|\d+\s*天|weeks? (?:for|after|from)",
     "payment": r"\bt/?t\b|deposit|\bl/?c\b|net \d+|advance|payment (?:terms|by|is)|付款|定金|订金|预付|月结|余款|尾款",
     "warranty": r"warrant|guarantee|质保|保修|保用",
 }
-MONEY = re.compile(r"(?:US\$|HK\$|S\$|A\$|[$€£¥￥]|\b(?:USD|EUR|GBP|CNY|RMB|SGD|HKD|AUD|MYR|JPY|INR|RM)\b)\s?\d|\d\s?(?:美元|美金|元|块|USD|EUR|RMB|CNY|GBP|港币|欧元)", I)
+MONEY = re.compile(r"(?:US\$|HK\$|S\$|A\$|[$€£¥￥]|\b(?:USD|EUR|GBP|CNY|RMB|SGD|HKD|AUD|MYR|JPY|INR|RM)\b)\s?\d|\d\s?[€£]|\d\s?(?:美元|美金|元|块|USD|EUR|RMB|CNY|GBP|港币|欧元)", I)
 MARKETING = re.compile(r"unsubscribe|退订|view (?:it )?(?:online|in browser)|manage your preferences|automated message|do not reply|no-?reply", I)
 FOLLOW = re.compile(r"withdraw|disregard|ignore|scrap|cancel|revis|correct|updat|amend|supersed|unchanged|stands?\b|forgot|instead of|mistake|typo|quot|offer|price|"
                     r"作废|撤回|取消|更正|改成|改为|调整|补充|忘了|打错|写错|报价|价格|不变|涨价|降价|供不了|接不了", I)

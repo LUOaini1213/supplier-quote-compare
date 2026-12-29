@@ -1,0 +1,431 @@
+{
+ "note": "模拟数据",
+ "companies": [
+  {
+   "company": "Coco",
+   "mail_ids": [
+    "R8-A1"
+   ],
+   "fields": {
+    "unit_price": 2.35,
+    "moq": 1000,
+    "lead_time_days": 28,
+    "warranty_months": 6,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Shenzhen",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "老梁",
+   "mail_ids": [
+    "R8-B1"
+   ],
+   "fields": {
+    "unit_price": 15.5,
+    "moq": 2000,
+    "lead_time_days": 28,
+    "warranty_months": 12,
+    "currency": "CNY",
+    "trade_term": "EXW",
+    "named_place": "Dongguan",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "Derek Olsen",
+   "mail_ids": [
+    "R8-C1"
+   ],
+   "fields": {
+    "unit_price": 2.9,
+    "moq": 600,
+    "lead_time_days": 35,
+    "warranty_months": 12,
+    "currency": "USD",
+    "trade_term": "DDP",
+    "named_place": "Melbourne",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "Ms. Huong",
+   "mail_ids": [
+    "R8-D1"
+   ],
+   "fields": {
+    "unit_price": 2.18,
+    "moq": 3000,
+    "lead_time_days": 40,
+    "warranty_months": 12,
+    "trade_term": "FOB",
+    "named_place": "Ho Chi Minh City",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [
+    "currency"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "小何",
+   "mail_ids": [
+    "R8-E1"
+   ],
+   "fields": {
+    "unit_price": 2.42,
+    "moq": 2000,
+    "lead_time_days": 30,
+    "warranty_months": 12,
+    "currency": "USD",
+    "trade_term": "CIF",
+    "named_place": "Melbourne",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "Rosa Marin",
+   "mail_ids": [
+    "R8-F1"
+   ],
+   "fields": {
+    "unit_price": 2.15,
+    "moq": 1500,
+    "lead_time_days": 35,
+    "warranty_months": 24,
+    "currency": "EUR",
+    "trade_term": "EXW",
+    "named_place": "Valencia",
+    "payment": {
+     "deposit_percent": 40.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "Jimmy",
+   "mail_ids": [
+    "R8-G1"
+   ],
+   "fields": {
+    "unit_price": 2.28,
+    "moq": 1000,
+    "lead_time_days": 45,
+    "warranty_months": 12,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [
+    "named_place"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "婷婷",
+   "mail_ids": [
+    "R8-H1"
+   ],
+   "fields": {
+    "unit_price": 2.25,
+    "moq": 2000,
+    "lead_time_days": 30,
+    "warranty_months": 12,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Xiamen",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [
+    "certificates"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Sam Whitaker",
+   "mail_ids": [
+    "R8-I1"
+   ],
+   "fields": {
+    "unit_price": 2.35,
+    "moq": 2500,
+    "lead_time_days": 42,
+    "warranty_months": 12,
+    "currency": "USD",
+    "trade_term": "CFR",
+    "named_place": "Melbourne",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "郑生",
+   "mail_ids": [
+    "R8-J1"
+   ],
+   "fields": {
+    "unit_price": 17.8,
+    "moq": 3000,
+    "lead_time_days": 30,
+    "warranty_months": 12,
+    "currency": "HKD",
+    "trade_term": "FOB",
+    "named_place": "Hong Kong",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "Coldkraft",
+   "mail_ids": [
+    "R8-K1"
+   ],
+   "fields": {
+    "unit_price": 2.05,
+    "moq": 10000,
+    "lead_time_days": 40,
+    "warranty_months": 6,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Mundra",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "moq"
+  },
+  {
+   "company": "赵工",
+   "mail_ids": [
+    "R8-L1"
+   ],
+   "fields": {
+    "unit_price": 2.3,
+    "moq": 3000,
+    "lead_time_days": 50,
+    "warranty_months": 6,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Ningbo",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "certificates"
+  },
+  {
+   "company": "Lena Fischer",
+   "mail_ids": [
+    "R8-M1"
+   ],
+   "fields": {
+    "unit_price": 2.48,
+    "moq": 1000,
+    "warranty_months": 24,
+    "currency": "EUR",
+    "trade_term": "DAP",
+    "named_place": "Melbourne",
+    "payment": {
+     "deposit_percent": 0.0,
+     "credit_days": 30
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [
+    "lead_time"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Kelvin",
+   "mail_ids": [
+    "R8-N1",
+    "R8-N2"
+   ],
+   "fields": {
+    "unit_price": 2.27,
+    "moq": 2000,
+    "lead_time_days": 30,
+    "warranty_months": 12,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Guangzhou",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "陆经理",
+   "mail_ids": [
+    "R8-O1"
+   ],
+   "fields": {
+    "unit_price": 15.9,
+    "moq": 1000,
+    "lead_time_days": 35,
+    "warranty_months": 12,
+    "trade_term": "FOB",
+    "named_place": "Shanghai",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [
+    "currency"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Nadeem",
+   "mail_ids": [
+    "R8-P1"
+   ],
+   "fields": {
+    "unit_price": 2.2,
+    "moq": 4800,
+    "lead_time_days": 35,
+    "warranty_months": 12,
+    "currency": "USD",
+    "trade_term": "CFR",
+    "named_place": "Melbourne",
+    "payment": {
+     "deposit_percent": 0.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "小鱼",
+   "mail_ids": [
+    "R8-Q1"
+   ],
+   "fields": {
+    "unit_price": 2.33,
+    "moq": 1000,
+    "lead_time_days": 40,
+    "warranty_months": 12,
+    "currency": "USD",
+    "trade_term": "CIF",
+    "named_place": "Melbourne",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  }
+ ]
+}

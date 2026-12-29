@@ -62,22 +62,22 @@ def sentences(text: str) -> list[str]:
     """按行，再按句号、分号切开。小数点和千分号不切。"""
     out = []
     for line in text.split("\n"):
-        out += [x.strip() for x in re.split(r"(?<=[。；;!！])|(?<=[.?])\s+(?=[A-Z\u4e00-\u9fa5])", line) if x.strip()]
+        out += [x.strip() for x in re.split(r"(?<=[。；;!！])|(?<=[.?])(?<!\b[Mm]in\.)(?<!\b[Nn]o\.)(?<!\bCo\.)\s+(?=[A-Z\u4e00-\u9fa5])", line) if x.strip()]
     return out
 
 
 def small_clauses(s: str) -> list[str]:
-    return [x.strip() for x in re.split(r"[，；。]|,(?!\d{3}\b)|;|\.\s|(?<=\D)\.$", s) if x.strip()]
+    return [x.strip() for x in re.split(r"[，；。]|,(?!\d{3}\b)|;|(?<!\b[Mm]in)(?<!\b[Nn]o)(?<!\bMOQ)\.\s|(?<=\D)\.$", s) if x.strip()]
 
 
 LEAD = re.compile(r"lead[\s-]?time|deliver|production|ready in|ship(?:ment|ped)?\b|from order|after (?:deposit|order|po)|from (?:receipt|po)|交期|交货|出货|货期|能好|可以出|生产|发货|大货|排产", I)
-NOT_LEAD = re.compile(r"warrant|guarantee|质保|保修|保用|valid|有效|credit|net \d|invoice|月结|账期|reply|回复|答复|"
+NOT_LEAD = re.compile(r"warrant|guarantee|质保|保修|保用|valid|有效|credit|\bnet\b|invoice|月结|账期|reply|回复|答复|"
                       r"(?:sample|样品|打样)(?![^,;。]{0,12}(?:approv|confirm|确认|封样|ok))|transit|sailing|by sea|on the water|海运|航程|船期|海上", I)
 MUST_NOT = re.compile(r"warrant|guarantee|质保|保修|保用|valid|有效|(?:sample|样品|打样)(?![^,;。]{0,12}(?:approv|confirm|确认|封样|ok))", I)
-TIME = re.compile(r"\d+(?:\s*(?:-|to|~|至|到)\s*\d+)?\s*(?:working |calendar |business |个)?(?:days?|weeks?|months?|天|工作日|周|星期|个月)", I)
-PAY = re.compile(r"payment|deposit|advance|\bt/?t\b|\bl/?c\b|letter of credit|net \d+|up\s?front|\bdown\b|days credit|付款|定金|订金|预付|月结|款到|先付|尾款|余款|信用证|账期|三七开|\d\s*%[^\n]{0,24}(?:before|on order|with order|发货前|出货前)", I)
-MOQ = re.compile(r"(?<![A-Za-z])moq(?![A-Za-z])|minimum|\bmin\.?\s|at least|起订|订货量|起做|最少|最低|起批|(?<=[张个只台支把件万])起", I)
-WARRANTY = re.compile(r"warrant|guarantee|质保|保修|保用|保[一二两三四五\d]+年", I)
+TIME = re.compile(r"\d+(?:\s*(?:-|to|~|至|到)\s*\d+)?\s*(?:working |calendar |business |个)?(?:days?|weeks?|wks?|months?|天|日(?!期)|工作日|周|星期|礼拜|个月)", I)
+PAY = re.compile(r"payment|deposit|advance|\bt/?t\b|\bl/?c\b|letter of credit|net \d+|up\s?front|\bdown\b|days credit|付款|定金|订金|预付|月结|款到|先付|尾款|余款|信用证|账期|三七|四六|五五开|\d\s*%[^\n]{0,24}(?:before|on order|with order|发货前|出货前)", I)
+MOQ = re.compile(r"(?<![A-Za-z])moq(?![A-Za-z])|minimum|\bmin\.?\s|at least|起订|订货量|起做|最少|最低|起批|smallest|(?:start|begin) (?:from|at)|(?:won't|don't|do not|cannot|can't) (?:run|make|take|accept|go) (?:fewer|less|below|under)|fewer than|就不接|(?<=[张个只台支把件万套条包\d])\s?起(?![来初])", I)
+WARRANTY = re.compile(r"warrant|guarantee|\bcover\b|we (?:will )?replace|质保|保修|保用|质量保证|包换|保固|[保包](?:[一二两三四五六\d]+|半)\s*(?:年|个月)", I)
 VALID = re.compile(r"valid|expir|有效期|有效至|天内有效", I)
 EXTRA = re.compile(r"mould|mold|tooling|plate charge|setup|set-up|surcharge|handling fee|document(?:ation)? fee|模具费|刀模费|开模费|制版费|版费|附加费|手续费", I)
 
@@ -85,7 +85,7 @@ EXTRA = re.compile(r"mould|mold|tooling|plate charge|setup|set-up|surcharge|hand
 # 大模型抄来的话在原文里找到以后，还要看旁边的字：说是起订量，旁边就得有“起订、MOQ、minimum”这类字。
 # 不然它会把“3000 台的话”这种购买数量当成起订量，把账期当成交期。
 SHOWS = {"moq": re.compile(MOQ.pattern + r"|nothing (?:below|under)|less than|below|fewer|smallest|no order under|不少于|低于|少于|(?<!一)起(?![来初])", I),
-         "warranty": re.compile(WARRANTY.pattern + r"|cover|free replacement|包换|三包", I),
+         "warranty": re.compile(WARRANTY.pattern + r"|cover|free replacement|replace|三包", I),
          "valid_until": re.compile(VALID.pattern + r"|until|till|holds?\b|good for|有效|截止|过期|之前", I)}
 CLASH = {"lead_time": NOT_LEAD}
 
@@ -99,7 +99,7 @@ def fits(field: str, quote: str, text: str) -> bool:
 
 
 def _fits_at(field: str, quote: str, t: str, i: int) -> bool:
-    cut = [m.end() for m in re.finditer(r"[;。\n]|,(?!\d{3})|\.\s", t[:i])]
+    cut = [m.end() for m in re.finditer(r"[;。\n]|,(?!\d{3})|(?<!\b[Mm]in)(?<!\b[Nn]o)\.\s", t[:i])]
     a = cut[-1] if cut else 0
     end = re.search(r"[;。\n]|,(?!\d{3})|\.\s", t[i + len(quote):])
     b = i + len(quote) + (end.start() if end else len(t))
@@ -128,11 +128,11 @@ def read_by_rules(mail: dict, text: str, req: dict, loose: bool = True) -> dict:
             q["trade_term"].append(s)
         for x in small_clauses(s):
             d = digits(x)
-            if MOQ.search(x) and re.search(r"\d", d):
-                q["moq"].append(x)
+            if MOQ.search(x) and re.search(r"\d", d):          # 直接写了“起订、MOQ”的排在前面
+                q["moq"].insert(0 if re.search(r"moq|起订|订货量|minimum|min\.? ?(?:order|qty)", x, I) and not any(re.search(r"moq|起订|订货量|minimum", y, I) for y in q["moq"]) else len(q["moq"]), x)
             if TIME.search(d) and LEAD.search(x) and not NOT_LEAD.search(x):
                 q["lead_time"].append(x)
-            if WARRANTY.search(x) and re.search(r"\d|year", d):
+            if WARRANTY.search(x) and re.search(r"\d|year|半年", d):
                 q["warranty"].append(x)
             if VALID.search(x) and re.search(r"\d", d):
                 q["valid_until"].append(x)
