@@ -170,6 +170,8 @@ def test_a_bare_price_is_judged_by_the_words_around_it():
         assert r["landed_cost"] is None and "unit_price" in r["missing"], body
     r, _ = run({"price_lines": ["USD 6.60", "USD 6.35"]}, body="Desk lamp USD 6.60 作废，现在是 USD 6.35." + rest)
     assert r["fields"]["unit_price"]["value"] == 6.35
+    r, _ = run({"price_lines": ["unit price was 6.60 USD", "it's 6.35 USD now"]}, body="Desk lamp unit price was 6.60 USD, oops! it's 6.35 USD now." + rest)
+    assert r["fields"]["unit_price"]["value"] == 6.35
 
 
 def test_short_quotes_are_read_with_their_sentence():

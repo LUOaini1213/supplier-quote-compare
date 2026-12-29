@@ -203,7 +203,7 @@ def read_prices(line: str, req: dict, packs: dict, trusted: bool = False) -> lis
         if q and per and n and q["v"] == n:           # “每箱 20 个”里的 20 不是购买数量
             q = None
         out.append({"amount": m["v"], "currency": m["cur"], "per": n, "missing": miss, "per_word": (per or {}).get("word", ""),
-                    "min_qty": None if not q else 1 if q.get("below") else q["v"], "old": bool(OLD_AFTER.search(t[m["e"]:m["e"] + 24])), "text": t[m["s"]:m["e"]].strip()})
+                    "min_qty": None if not q else 1 if q.get("below") else q["v"], "old": bool(OLD_AFTER.search(t[m["e"]:m["e"] + 24]) or OLD_BEFORE.search(t[max(0, m["s"] - 24):m["s"]])), "text": t[m["s"]:m["e"]].strip()})
     return out
 
 
