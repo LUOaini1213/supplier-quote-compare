@@ -1,0 +1,9 @@
+{
+ "说明": "qwen2.5:3b 照标准表写的 24 封，AI 助手逐封和标准表核对的结果，在程序读这批信之前写好。只列和标准表不一样的地方。",
+ "R10-10": {"left_out_by_the_writer": ["moq"], "note": "漏写了起订量"},
+ "R10-11": {"left_out_by_the_writer": ["trade_term"], "not_scored": ["named_place"], "note": "只写了“Felixstowe交货”，没写交货条件"},
+ "R10-14": {"note": "自己把 37.08 ÷ 12 算成了 2.92，标准答案仍按 3.09"},
+ "R10-16": {"wrote_instead": {"unit_price": 3.48}, "note": "把价格档写错了，信里 2000 件的价是 3.48"},
+ "R10-17": {"left_out_by_the_writer": ["lead_time", "moq", "payment"], "note": "交期漏写；起订量和定金写成了一句看不懂的话"},
+ "R10-21": {"left_out_by_the_writer": ["named_place"], "not_scored": ["trade_term"], "note": "港名译错，认不出；CFR 和 CIF 两种条件都写了"}
+}

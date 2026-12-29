@@ -1,0 +1,32 @@
+{
+ "id": "R10",
+ "product": "bamboo cutting board",
+ "product_zh": "竹砧板",
+ "product_keywords": [
+  "cutting board",
+  "chopping board",
+  "砧板",
+  "菜板",
+  "切菜板",
+  "竹板"
+ ],
+ "quantity": 2000,
+ "unit": "pcs",
+ "destination": {
+  "place": "London",
+  "port": "Felixstowe"
+ },
+ "today": "2026-11-20",
+ "report_currency": "USD",
+ "volume_m3_per_unit": 0.002,
+ "weight_kg_per_unit": 0.8,
+ "duty_percent": 4,
+ "rules": {
+  "max_lead_days": 45,
+  "max_deposit_percent": 40,
+  "min_warranty_months": 12,
+  "required_certificates": [
+   "LFGB"
+  ]
+ }
+}

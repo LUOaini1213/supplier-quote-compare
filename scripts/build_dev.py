@@ -62,10 +62,11 @@ def other_author(req: dict) -> tuple[dict, list[dict], list[dict]]:
     for i, x in enumerate(table, 1):
         mails.append({"id": x["id"], "from": x["person"], "fromEmail": f"sales@maker-{i:02d}.example", "to": "buyer@our-company.example", "subject": "报价" if x["language"] == "Chinese" else "Quotation",
                       "body": raw[x["id"]] + "\n", "fullDate": f"2026-11-{10 + i // 5:02d} {8 + i % 9:02d}:10"})
-        t, gone = x["fields"], {x["drop"], *check.get(x["id"], {}).get("left_out_by_the_writer", [])} - {None}
+        c = check.get(x["id"], {})
+        t, gone = {**x["fields"], **c.get("wrote_instead", {})}, {x["drop"], *c.get("left_out_by_the_writer", [])} - {None}
         f = {k: v for k, v in {"unit_price": t["unit_price"], "currency": t["currency"], "trade_term": t["trade_term"], "named_place": t["named_place"], "moq": t["moq"], "lead_time_days": t["lead_time_days"],
                                "payment": {"deposit_percent": t["deposit_percent"], "credit_days": 0}, "warranty_months": t["warranty_months"], "certificates": t["certificates"]}.items()
-             if {"lead_time_days": "lead_time", "warranty_months": "warranty"}.get(k, k) not in gone}
+             if {"lead_time_days": "lead_time", "warranty_months": "warranty"}.get(k, k) not in gone and k not in c.get("not_scored", [])}
         broken = [k for k, bad in (("payment", "payment" in f and t["deposit_percent"] > rules["max_deposit_percent"]), ("lead_time", "lead_time_days" in f and t["lead_time_days"] > rules["max_lead_days"]),
                                    ("moq", "moq" in f and t["moq"] > req["quantity"]), ("warranty", "warranty_months" in f and t["warranty_months"] < rules["min_warranty_months"])) if bad]
         rows.append({"company": x["company"], "mail_ids": [x["id"]], "fields": f, "missing": sorted(gone), "verdict": "does_not_meet" if broken else "cannot_compare_yet" if gone else "comparable", "rule": broken[0] if broken else None})

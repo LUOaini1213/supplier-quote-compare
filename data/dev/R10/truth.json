@@ -1,0 +1,617 @@
+{
+ "note": "模拟数据",
+ "companies": [
+  {
+   "company": "Brookvale Fitness Supply Ltd",
+   "mail_ids": [
+    "R10-01"
+   ],
+   "fields": {
+    "unit_price": 2.15,
+    "currency": "EUR",
+    "trade_term": "CIF",
+    "named_place": "Felixstowe",
+    "moq": 800,
+    "lead_time_days": 21,
+    "payment": {
+     "deposit_percent": 40,
+     "credit_days": 0
+    },
+    "warranty_months": 12,
+    "certificates": [
+     "LFGB"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "Mattora Sports Co., Ltd",
+   "mail_ids": [
+    "R10-02"
+   ],
+   "fields": {
+    "unit_price": 3.42,
+    "trade_term": "CFR",
+    "named_place": "Felixstowe",
+    "moq": 1500,
+    "lead_time_days": 35,
+    "payment": {
+     "deposit_percent": 30,
+     "credit_days": 0
+    },
+    "warranty_months": 24,
+    "certificates": [
+     "LFGB"
+    ]
+   },
+   "missing": [
+    "currency"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "宁波舒展运动用品有限公司",
+   "mail_ids": [
+    "R10-03"
+   ],
+   "fields": {
+    "unit_price": 3.58,
+    "currency": "EUR",
+    "trade_term": "FOB",
+    "named_place": "Shanghai",
+    "moq": 2000,
+    "lead_time_days": 21,
+    "payment": {
+     "deposit_percent": 20,
+     "credit_days": 0
+    },
+    "warranty_months": 12,
+    "certificates": [
+     "LFGB"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "Zenfold Industries",
+   "mail_ids": [
+    "R10-04"
+   ],
+   "fields": {
+    "unit_price": 3.63,
+    "currency": "EUR",
+    "trade_term": "FOB",
+    "moq": 2000,
+    "lead_time_days": 18,
+    "payment": {
+     "deposit_percent": 50,
+     "credit_days": 0
+    },
+    "warranty_months": 24,
+    "certificates": [
+     "LFGB",
+     "ISO 9001"
+    ]
+   },
+   "missing": [
+    "named_place"
+   ],
+   "verdict": "does_not_meet",
+   "rule": "payment"
+  },
+  {
+   "company": "厦门乐伽体育用品有限公司",
+   "mail_ids": [
+    "R10-05"
+   ],
+   "fields": {
+    "unit_price": 17.1,
+    "currency": "CNY",
+    "trade_term": "FOB",
+    "named_place": "Shanghai",
+    "moq": 5000,
+    "lead_time_days": 25,
+    "payment": {
+     "deposit_percent": 50,
+     "credit_days": 0
+    },
+    "warranty_months": 12,
+    "certificates": [
+     "LFGB"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "payment"
+  },
+  {
+   "company": "Pinewood Leisure GmbH",
+   "mail_ids": [
+    "R10-06"
+   ],
+   "fields": {
+    "unit_price": 2.42,
+    "currency": "USD",
+    "trade_term": "CIF",
+    "named_place": "Felixstowe",
+    "moq": 1500,
+    "lead_time_days": 30,
+    "payment": {
+     "deposit_percent": 20,
+     "credit_days": 0
+    },
+    "warranty_months": 12,
+    "certificates": [
+     "LFGB"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "义乌市千步工艺品厂",
+   "mail_ids": [
+    "R10-07"
+   ],
+   "fields": {
+    "unit_price": 3.4,
+    "currency": "EUR",
+    "trade_term": "FOB",
+    "named_place": "Shenzhen",
+    "lead_time_days": 18,
+    "payment": {
+     "deposit_percent": 20,
+     "credit_days": 0
+    },
+    "warranty_months": 18,
+    "certificates": [
+     "LFGB",
+     "ISO 9001"
+    ]
+   },
+   "missing": [
+    "moq"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Oakline Trading",
+   "mail_ids": [
+    "R10-08"
+   ],
+   "fields": {
+    "unit_price": 4.34,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Shanghai",
+    "moq": 500,
+    "lead_time_days": 18,
+    "payment": {
+     "deposit_percent": 40,
+     "credit_days": 0
+    },
+    "warranty_months": 18,
+    "certificates": [
+     "LFGB"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "东莞市展悦橡塑制品厂",
+   "mail_ids": [
+    "R10-09"
+   ],
+   "fields": {
+    "unit_price": 29.4,
+    "currency": "CNY",
+    "trade_term": "FOB",
+    "named_place": "Ningbo",
+    "moq": 800,
+    "payment": {
+     "deposit_percent": 20,
+     "credit_days": 0
+    },
+    "warranty_months": 24,
+    "certificates": [
+     "LFGB",
+     "ISO 9001"
+    ]
+   },
+   "missing": [
+    "lead_time"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Solstice Mats Ltd",
+   "mail_ids": [
+    "R10-10"
+   ],
+   "fields": {
+    "unit_price": 2.95,
+    "currency": "EUR",
+    "trade_term": "FOB",
+    "named_place": "Ningbo",
+    "lead_time_days": 55,
+    "payment": {
+     "deposit_percent": 30,
+     "credit_days": 0
+    },
+    "warranty_months": 12,
+    "certificates": [
+     "LFGB",
+     "ISO 9001"
+    ]
+   },
+   "missing": [
+    "moq"
+   ],
+   "verdict": "does_not_meet",
+   "rule": "lead_time"
+  },
+  {
+   "company": "青岛海舒橡胶有限公司",
+   "mail_ids": [
+    "R10-11"
+   ],
+   "fields": {
+    "unit_price": 3.53,
+    "currency": "USD",
+    "moq": 1000,
+    "lead_time_days": 30,
+    "payment": {
+     "deposit_percent": 30,
+     "credit_days": 0
+    },
+    "warranty_months": 6,
+    "certificates": [
+     "LFGB"
+    ]
+   },
+   "missing": [
+    "trade_term"
+   ],
+   "verdict": "does_not_meet",
+   "rule": "warranty"
+  },
+  {
+   "company": "Tanaka Sport KK",
+   "mail_ids": [
+    "R10-12"
+   ],
+   "fields": {
+    "unit_price": 3.55,
+    "currency": "USD",
+    "trade_term": "DDP",
+    "named_place": "Felixstowe",
+    "moq": 5000,
+    "lead_time_days": 21,
+    "warranty_months": 12,
+    "certificates": [
+     "LFGB",
+     "ISO 9001"
+    ]
+   },
+   "missing": [
+    "payment"
+   ],
+   "verdict": "does_not_meet",
+   "rule": "moq"
+  },
+  {
+   "company": "Kaveri Rubber Works",
+   "mail_ids": [
+    "R10-13"
+   ],
+   "fields": {
+    "unit_price": 3.92,
+    "currency": "EUR",
+    "trade_term": "DDP",
+    "named_place": "Felixstowe",
+    "moq": 800,
+    "lead_time_days": 35,
+    "payment": {
+     "deposit_percent": 50,
+     "credit_days": 0
+    },
+    "warranty_months": 12,
+    "certificates": [
+     "LFGB"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "payment"
+  },
+  {
+   "company": "苏州柔伽新材料有限公司",
+   "mail_ids": [
+    "R10-14"
+   ],
+   "fields": {
+    "unit_price": 3.09,
+    "currency": "EUR",
+    "trade_term": "CIF",
+    "named_place": "Felixstowe",
+    "moq": 2000,
+    "lead_time_days": 25,
+    "payment": {
+     "deposit_percent": 50,
+     "credit_days": 0
+    },
+    "certificates": [
+     "LFGB"
+    ]
+   },
+   "missing": [
+    "warranty"
+   ],
+   "verdict": "does_not_meet",
+   "rule": "payment"
+  },
+  {
+   "company": "Lotus & Reed Co.",
+   "mail_ids": [
+    "R10-15"
+   ],
+   "fields": {
+    "unit_price": 3.9,
+    "currency": "EUR",
+    "trade_term": "FOB",
+    "named_place": "Qingdao",
+    "moq": 500,
+    "lead_time_days": 25,
+    "payment": {
+     "deposit_percent": 40,
+     "credit_days": 0
+    },
+    "warranty_months": 24,
+    "certificates": [
+     "LFGB",
+     "ISO 9001"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "Vantaa Fitness Oy",
+   "mail_ids": [
+    "R10-16"
+   ],
+   "fields": {
+    "unit_price": 3.48,
+    "currency": "USD",
+    "trade_term": "DDP",
+    "named_place": "Felixstowe",
+    "moq": 1000,
+    "lead_time_days": 18,
+    "payment": {
+     "deposit_percent": 30,
+     "credit_days": 0
+    },
+    "warranty_months": 18,
+    "certificates": [
+     "LFGB"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "广州康体达贸易有限公司",
+   "mail_ids": [
+    "R10-17"
+   ],
+   "fields": {
+    "unit_price": 2.85,
+    "currency": "EUR",
+    "trade_term": "FOB",
+    "named_place": "Shanghai",
+    "warranty_months": 12
+   },
+   "missing": [
+    "certificates",
+    "lead_time",
+    "moq",
+    "payment"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Stretchwell Ltd",
+   "mail_ids": [
+    "R10-18"
+   ],
+   "fields": {
+    "unit_price": 3.62,
+    "currency": "USD",
+    "trade_term": "DDP",
+    "named_place": "Felixstowe",
+    "moq": 500,
+    "lead_time_days": 30,
+    "payment": {
+     "deposit_percent": 30,
+     "credit_days": 0
+    },
+    "warranty_months": 12,
+    "certificates": [
+     "LFGB"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "福州舒博日用品厂",
+   "mail_ids": [
+    "R10-19"
+   ],
+   "fields": {
+    "unit_price": 3.24,
+    "currency": "EUR",
+    "trade_term": "FOB",
+    "moq": 1500,
+    "lead_time_days": 30,
+    "payment": {
+     "deposit_percent": 50,
+     "credit_days": 0
+    },
+    "warranty_months": 6,
+    "certificates": [
+     "LFGB"
+    ]
+   },
+   "missing": [
+    "named_place"
+   ],
+   "verdict": "does_not_meet",
+   "rule": "payment"
+  },
+  {
+   "company": "Highland Mat Company",
+   "mail_ids": [
+    "R10-20"
+   ],
+   "fields": {
+    "unit_price": 3.82,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Ningbo",
+    "moq": 1500,
+    "lead_time_days": 25,
+    "payment": {
+     "deposit_percent": 40,
+     "credit_days": 0
+    },
+    "warranty_months": 12,
+    "certificates": [
+     "LFGB",
+     "ISO 9001"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "上海伽一实业有限公司",
+   "mail_ids": [
+    "R10-21"
+   ],
+   "fields": {
+    "unit_price": 2.63,
+    "currency": "EUR",
+    "moq": 1000,
+    "lead_time_days": 21,
+    "payment": {
+     "deposit_percent": 40,
+     "credit_days": 0
+    },
+    "warranty_months": 12,
+    "certificates": [
+     "LFGB"
+    ]
+   },
+   "missing": [
+    "named_place"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Mekong Eco Mats",
+   "mail_ids": [
+    "R10-22"
+   ],
+   "fields": {
+    "unit_price": 3.69,
+    "trade_term": "CIF",
+    "named_place": "Felixstowe",
+    "moq": 1000,
+    "lead_time_days": 35,
+    "payment": {
+     "deposit_percent": 50,
+     "credit_days": 0
+    },
+    "warranty_months": 18,
+    "certificates": [
+     "LFGB",
+     "ISO 9001"
+    ]
+   },
+   "missing": [
+    "currency"
+   ],
+   "verdict": "does_not_meet",
+   "rule": "payment"
+  },
+  {
+   "company": "温州步云鞋垫厂",
+   "mail_ids": [
+    "R10-23"
+   ],
+   "fields": {
+    "unit_price": 2.44,
+    "currency": "EUR",
+    "trade_term": "FOB",
+    "named_place": "Shenzhen",
+    "moq": 5000,
+    "lead_time_days": 21,
+    "payment": {
+     "deposit_percent": 20,
+     "credit_days": 0
+    },
+    "warranty_months": 24,
+    "certificates": [
+     "LFGB"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "moq"
+  },
+  {
+   "company": "Coral Bay Sports",
+   "mail_ids": [
+    "R10-24"
+   ],
+   "fields": {
+    "unit_price": 2.27,
+    "currency": "EUR",
+    "trade_term": "FOB",
+    "moq": 1500,
+    "lead_time_days": 35,
+    "payment": {
+     "deposit_percent": 30,
+     "credit_days": 0
+    },
+    "warranty_months": 24,
+    "certificates": [
+     "LFGB",
+     "ISO 9001"
+    ]
+   },
+   "missing": [
+    "named_place"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  }
+ ]
+}
