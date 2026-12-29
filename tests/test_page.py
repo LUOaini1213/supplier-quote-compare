@@ -38,11 +38,18 @@ def in_python(tmp_path, name, change):
     return req, run(d, "full", LLM(budget=0.001))
 
 
+def stored(name):
+    """网页里存的那份结果，带上各段费用。"""
+    from scripts.build_all import with_basis
+    res = json.loads((ROOT / "results" / "runs" / f"full_{name}.json").read_text(encoding="utf-8"))
+    return with_basis(res, ROOT / "data" / "dev" / name, "full", LLM(budget=0.001))
+
+
 @pytest.mark.skipif(not NODE, reason="没有 node")
 @pytest.mark.parametrize("name", SETS)
-@pytest.mark.parametrize("change", [{}, {"quantity": 700}, {"quantity": 25000}, {"max_lead_days": 21, "max_deposit_percent": 20, "min_warranty_months": 18}, {"duty_percent": 12.5}])
+@pytest.mark.parametrize("change", [{}, {"quantity": 700}, {"quantity": 25000}, {"max_lead_days": 21, "max_deposit_percent": 20, "min_warranty_months": 18}, {"min_warranty_months": None}, {"duty_percent": 12.5}])
 def test_page_and_python_agree(tmp_path, name, change):
-    base = json.loads((ROOT / "results" / "runs" / f"full_{name}.json").read_text(encoding="utf-8"))
+    base = stored(name)
     tables = json.loads((ROOT / "tables" / "tables.json").read_text(encoding="utf-8"))
     req, want = in_python(tmp_path, name, change)
     got = {c["company"]: c for c in in_page(base, req, tables["fx_to_usd"])}
@@ -58,7 +65,7 @@ def test_page_and_python_agree(tmp_path, name, change):
 
 @pytest.mark.skipif(not NODE, reason="没有 node")
 def test_changing_a_rate_on_the_page():
-    base = json.loads((ROOT / "results" / "runs" / "full_R1.json").read_text(encoding="utf-8"))
+    base = stored("R1")
     tables, req = json.loads((ROOT / "tables" / "tables.json").read_text(encoding="utf-8")), load_request(ROOT / "data" / "dev" / "R1")
     before = {c["company"]: c["cost"] for c in in_page(base, req, tables["fx_to_usd"])}
     dearer = {c["company"]: c["cost"] for c in in_page(base, req, tables["fx_to_usd"], {"main_freight|asia_east>asia_se": {"per_m3": 142}})}

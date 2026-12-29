@@ -204,7 +204,7 @@ function draw() {
 
 function drawRates() {
   const box = $("rates"), used = new Map(), curs = new Set(["USD", req.report_currency || "USD"]); box.replaceChildren();
-  for (const c of set.result.companies) { if (c.fields.currency) curs.add(c.fields.currency.value); for (const x of (c.landed_cost ? c.landed_cost.lines : [])) if (x.rate_key && x.rate_key !== "duty|request") used.set(x.rate_key, x); }
+  for (const c of set.result.companies) { if (c.fields.currency) curs.add(c.fields.currency.value); for (const x of (c.basis ? c.basis.lines : [])) if (x.rate_key && x.rate_key !== "duty|request") used.set(x.rate_key, x); }
   for (const c of curs) if (c !== "USD") { const i = el("input", { type: "number", step: "any", min: "0", value: fx[c], oninput: () => { if (+i.value > 0) { fx[c] = +i.value; draw(); } } }); box.append(el("label", null, `1 ${long(c)}等于多少美元`, i)); }
   const unit = { per_shipment: "每票", per_m3: "每立方米", per_unit: "每件", percent_of_goods: "占货款 %", percent_of_customs_value: "%", percent_of_customs_value_and_duty: "%" };
   for (const [key, x] of [...used].sort((a, b) => a[0] < b[0] ? -1 : 1)) for (const [f, v] of Object.entries(x.rate)) {

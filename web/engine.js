@@ -26,15 +26,22 @@ function priceAt(c, qty) {
   return (fit.length ? fit[fit.length - 1] : sorted[0]).each;
 }
 
+// 质保要求可以在页面上打开或关掉：打开以后，没写质保的就变成“缺质保”，价格也要收回去。
+function lacking(c, req) {
+  const out = c.missing.filter(k => k !== "warranty");
+  if (req.rules.min_warranty_months && !c.fields.warranty_months && !c.reasons.some(r => r.rule === "withdrawn")) out.push("warranty");
+  return out;
+}
+
 function recost(c, req, fx, rates) {
-  if (!c.landed_cost) return null;                       // 缺条款的，改什么都不会冒出价格
+  if (!c.basis || lacking(c, req).length) return null;   // 缺需要的条款，就没有价格
   const qty = req.quantity, cur = req.report_currency || "USD";
   const unit = priceAt(c, qty), quoted = c.fields.currency.value;
   const goods = unit * fx[quoted] * qty;
-  const before = BEFORE[c.landed_cost.customs_value_basis];
+  const before = BEFORE[c.basis.customs_value_basis];
   let customs = goods, duty = 0, total = 0, n = 0;
   const extras = (c.fields.extras && c.fields.extras.value) || [];
-  const lines = c.landed_cost.lines.map(old => {
+  const lines = c.basis.lines.map(old => {
     let usd, rate = old.rate;
     if (old.leg === "goods") usd = goods;
     else if (old.leg === "extra") {
@@ -50,7 +57,7 @@ function recost(c, req, fx, rates) {
     total += t;
     return { ...old, rate, total: t, per_unit: t / qty };
   });
-  return { ...c.landed_cost, lines, total, per_unit: total / qty, quantity: qty };
+  return { ...c.basis, lines, total, per_unit: total / qty, quantity: qty };
 }
 
 function rejudge(c, req) {
@@ -71,8 +78,8 @@ function rejudge(c, req) {
 function recompute(result, req, fx, rates) {
   const rows = result.companies.map(c => {
     const reasons = rejudge(c, req), landed_cost = recost(c, req, fx, rates);
-    const open = c.missing.length > 0 || c.table_gaps.length > 0;
-    return { ...c, reasons, landed_cost, verdict: reasons.length ? "does_not_meet" : open ? "cannot_compare_yet" : "comparable" };
+    const missing = lacking(c, req), open = missing.length > 0 || c.table_gaps.length > 0;
+    return { ...c, missing, reasons, landed_cost, verdict: reasons.length ? "does_not_meet" : open ? "cannot_compare_yet" : "comparable" };
   });
   const order = { comparable: 0, cannot_compare_yet: 1, does_not_meet: 2 };
   rows.sort((a, b) => order[a.verdict] - order[b.verdict] || (a.landed_cost ? a.landed_cost.per_unit : 9e9) - (b.landed_cost ? b.landed_cost.per_unit : 9e9));

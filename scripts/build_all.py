@@ -92,14 +92,29 @@ REGION = {"asia_east": "东亚", "asia_se": "东南亚", "asia_south": "南亚",
 LAND = {"CN": "中国", "SG": "新加坡", "DE": "德国", "GB": "英国", "MY": "马来西亚", "AU": "澳大利亚", "US": "美国"}
 
 
-def page(runs: dict) -> str:
+PRICE_TERMS = ["unit_price", "currency", "trade_term", "named_place"]
+
+
+def with_basis(res: dict, folder: pathlib.Path, method: str, llm: LLM) -> dict:
+    """给网页用：另存一份各段费用，好在数量变了、质保要求关掉时重算。缺条款时网页不显示它。"""
+    import sqc.pipeline as pl
+    req = load_request(folder)
+    load, pl.load_request = pl.load_request, lambda _: {**req, "must_state": PRICE_TERMS}
+    try:
+        cost = {tuple(c["mail_ids"]): c["landed_cost"] for c in run(folder, method, llm)["companies"]}
+    finally:
+        pl.load_request = load
+    return {**res, "companies": [{**c, "basis": cost.get(tuple(c["mail_ids"]))} for c in res["companies"]]}
+
+
+def page(runs: dict, method: str = "full", llm: LLM | None = None) -> str:
     t = load_tables()
     places = {k: ZH.get(k) or next((a for a in v["aliases"] if re.search("[\u4e00-\u9fa5]", a)), k) for k, v in t["places"].items()}
     lanes = {**{f"{a}>{b}": f"{x}到{y}" for a, x in REGION.items() for b, y in REGION.items()}, "port": "在港口城市", "inland": "在内地", **LAND}
     sets = []
     for r in DEV + HELD:
         d = ROOT / "data" / "dev" / r
-        res = runs[("full", r)]
+        res = with_basis(json.loads(dump(runs[("full", r)])), d, method, llm or LLM(budget=0.001))
         for c in res["companies"]:
             for h in c["history"]:
                 h.pop("quote", None)

@@ -123,14 +123,18 @@ def principal(text: str) -> str | None:
     return m.group(1).strip(" ,.") if m else None
 
 
+FULL_NAME = re.compile(r"(?:\b(?:ltd|limited|inc|llc|gmbh|bhd|lda|corp|company)\.?|o\.\s?o\.?|公司|厂)$", I)
+
+
 def company_name(mail: dict, text: str, told: str | None = None) -> str:
     """公司全称。先看代理写明的委托方，再看大模型抄的，再看签名里带“有限公司、Ltd”这类字样的行，最后用发件人名。"""
     p = principal(text)
     if p:
         return p
     if told and 3 <= len(told) <= 80:
+        told = told.strip(" .,，。")
         full = next((x for x in _name_lines(text) if told.lower() in x.lower()), None)
-        return full or told
+        return told if FULL_NAME.search(told) else full or told
     names = _name_lines(text)
     if names:
         return names[-1]
@@ -151,6 +155,9 @@ def _name_lines(text: str) -> list[str]:
         line = re.sub(r"^\s*(?:supplier|company|from|供应商|公司名?称?|厂名)\s*:\s*", "", line, flags=I)
         for part in re.split(r"\s[|/]\s|[,，](?!\s*(?:ltd|inc|llc|co\b|limited))", line, flags=I):
             part = part.strip(" .:")
+            zh = [x for x in part.split() if LEGAL.search(x)]
+            if re.search("[\u4e00-\u9fa5]", part) and len(zh) == 1:      # “周敏 天禾照明”“正明灯饰有限公司 外贸部”：只留公司那一截
+                part = zh[0]
             words = part.split()
             m = LEGAL.search(part)
             if m and 3 <= len(part) <= 64 and len(words) <= 9 and not re.search(r"\d{2}|[。;]|@|https?:|\b(?:we|our|is|are|your|the|for|from|have|direct)\b|我们|您|贵|报价|在", part, I):
