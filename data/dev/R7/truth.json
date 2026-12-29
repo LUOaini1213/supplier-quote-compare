@@ -1,0 +1,618 @@
+{
+ "note": "模拟数据",
+ "companies": [
+  {
+   "company": "Brookvale Fitness Supply Ltd",
+   "mail_ids": [
+    "R7-01"
+   ],
+   "fields": {
+    "unit_price": 3.67,
+    "currency": "USD",
+    "trade_term": "EXW",
+    "named_place": "Dongguan",
+    "moq": 1000,
+    "lead_time_days": 30,
+    "payment": {
+     "deposit_percent": 50,
+     "credit_days": 0
+    },
+    "warranty_months": 24,
+    "certificates": [
+     "REACH"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "payment"
+  },
+  {
+   "company": "Mattora Sports Co., Ltd",
+   "mail_ids": [
+    "R7-02"
+   ],
+   "fields": {
+    "unit_price": 4.43,
+    "trade_term": "FOB",
+    "named_place": "Ningbo",
+    "moq": 1000,
+    "lead_time_days": 18,
+    "payment": {
+     "deposit_percent": 40,
+     "credit_days": 0
+    },
+    "warranty_months": 12,
+    "certificates": [
+     "REACH"
+    ]
+   },
+   "missing": [
+    "currency"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "宁波舒展运动用品有限公司",
+   "mail_ids": [
+    "R7-03"
+   ],
+   "fields": {
+    "unit_price": 26.6,
+    "currency": "CNY",
+    "trade_term": "DAP",
+    "named_place": "Rotterdam",
+    "moq": 2000,
+    "lead_time_days": 30,
+    "payment": {
+     "deposit_percent": 30,
+     "credit_days": 0
+    },
+    "warranty_months": 12,
+    "certificates": [
+     "REACH"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "Zenfold Industries",
+   "mail_ids": [
+    "R7-04"
+   ],
+   "fields": {
+    "unit_price": 5.23,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "moq": 2000,
+    "lead_time_days": 40,
+    "payment": {
+     "deposit_percent": 50,
+     "credit_days": 0
+    },
+    "warranty_months": 6,
+    "certificates": [
+     "REACH"
+    ]
+   },
+   "missing": [
+    "named_place"
+   ],
+   "verdict": "does_not_meet",
+   "rule": "payment"
+  },
+  {
+   "company": "厦门乐伽体育用品有限公司",
+   "mail_ids": [
+    "R7-05"
+   ],
+   "fields": {
+    "unit_price": 3.43,
+    "currency": "USD",
+    "trade_term": "CIF",
+    "named_place": "Rotterdam",
+    "moq": 2000,
+    "payment": {
+     "deposit_percent": 30,
+     "credit_days": 0
+    },
+    "warranty_months": 18,
+    "certificates": [
+     "REACH",
+     "ISO 9001"
+    ]
+   },
+   "missing": [
+    "lead_time"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Pinewood Leisure GmbH",
+   "mail_ids": [
+    "R7-06"
+   ],
+   "fields": {
+    "unit_price": 5.45,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Qingdao",
+    "moq": 2000,
+    "lead_time_days": 35,
+    "payment": {
+     "deposit_percent": 50,
+     "credit_days": 0
+    },
+    "warranty_months": 12,
+    "certificates": [
+     "REACH"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "payment"
+  },
+  {
+   "company": "义乌市千步工艺品厂",
+   "mail_ids": [
+    "R7-07"
+   ],
+   "fields": {
+    "unit_price": 23.7,
+    "currency": "CNY",
+    "trade_term": "DDP",
+    "named_place": "Rotterdam",
+    "lead_time_days": 18,
+    "payment": {
+     "deposit_percent": 40,
+     "credit_days": 0
+    },
+    "warranty_months": 6,
+    "certificates": [
+     "REACH",
+     "ISO 9001"
+    ]
+   },
+   "missing": [
+    "moq"
+   ],
+   "verdict": "does_not_meet",
+   "rule": "warranty"
+  },
+  {
+   "company": "Oakline Trading",
+   "mail_ids": [
+    "R7-08"
+   ],
+   "fields": {
+    "unit_price": 3.48,
+    "currency": "USD",
+    "trade_term": "CFR",
+    "named_place": "Rotterdam",
+    "moq": 500,
+    "lead_time_days": 40,
+    "payment": {
+     "deposit_percent": 40,
+     "credit_days": 0
+    },
+    "warranty_months": 6,
+    "certificates": [
+     "REACH"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "warranty"
+  },
+  {
+   "company": "东莞市展悦橡塑制品厂",
+   "mail_ids": [
+    "R7-09"
+   ],
+   "fields": {
+    "unit_price": 5.22,
+    "currency": "USD",
+    "trade_term": "EXW",
+    "named_place": "Yiwu",
+    "moq": 2000,
+    "payment": {
+     "deposit_percent": 20,
+     "credit_days": 0
+    },
+    "warranty_months": 18,
+    "certificates": [
+     "REACH"
+    ]
+   },
+   "missing": [
+    "lead_time"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Solstice Mats Ltd",
+   "mail_ids": [
+    "R7-10"
+   ],
+   "fields": {
+    "unit_price": 3.03,
+    "currency": "EUR",
+    "trade_term": "FOB",
+    "named_place": "Qingdao",
+    "moq": 500,
+    "lead_time_days": 55,
+    "payment": {
+     "deposit_percent": 40,
+     "credit_days": 0
+    },
+    "warranty_months": 18,
+    "certificates": [
+     "REACH"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "lead_time"
+  },
+  {
+   "company": "青岛海舒橡胶有限公司",
+   "mail_ids": [
+    "R7-11"
+   ],
+   "fields": {
+    "unit_price": 24.8,
+    "currency": "CNY",
+    "trade_term": "FOB",
+    "named_place": "Shanghai",
+    "moq": 800,
+    "lead_time_days": 21,
+    "payment": {
+     "deposit_percent": 20,
+     "credit_days": 0
+    },
+    "warranty_months": 6,
+    "certificates": [
+     "REACH"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "warranty"
+  },
+  {
+   "company": "Tanaka Sport KK",
+   "mail_ids": [
+    "R7-12"
+   ],
+   "fields": {
+    "unit_price": 4.61,
+    "currency": "EUR",
+    "trade_term": "DAP",
+    "named_place": "Rotterdam",
+    "moq": 1500,
+    "lead_time_days": 35,
+    "warranty_months": 24,
+    "certificates": [
+     "REACH"
+    ]
+   },
+   "missing": [
+    "payment"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Kaveri Rubber Works",
+   "mail_ids": [
+    "R7-13"
+   ],
+   "fields": {
+    "unit_price": 3.94,
+    "currency": "EUR",
+    "trade_term": "DDP",
+    "named_place": "Rotterdam",
+    "moq": 1000,
+    "lead_time_days": 30,
+    "payment": {
+     "deposit_percent": 30,
+     "credit_days": 0
+    },
+    "warranty_months": 6,
+    "certificates": [
+     "REACH",
+     "ISO 9001"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "warranty"
+  },
+  {
+   "company": "苏州柔伽新材料有限公司",
+   "mail_ids": [
+    "R7-14"
+   ],
+   "fields": {
+    "unit_price": 21.7,
+    "currency": "CNY",
+    "trade_term": "DDP",
+    "named_place": "Rotterdam",
+    "moq": 500,
+    "lead_time_days": 40,
+    "payment": {
+     "deposit_percent": 20,
+     "credit_days": 0
+    },
+    "certificates": [
+     "REACH"
+    ]
+   },
+   "missing": [
+    "warranty"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Lotus & Reed Co.",
+   "mail_ids": [
+    "R7-15"
+   ],
+   "fields": {
+    "unit_price": 3.6,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Shenzhen",
+    "moq": 1500,
+    "lead_time_days": 30,
+    "payment": {
+     "deposit_percent": 50,
+     "credit_days": 0
+    },
+    "warranty_months": 18,
+    "certificates": [
+     "REACH"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "payment"
+  },
+  {
+   "company": "Vantaa Fitness Oy",
+   "mail_ids": [
+    "R7-16"
+   ],
+   "fields": {
+    "unit_price": 3.88,
+    "currency": "USD",
+    "trade_term": "DAP",
+    "named_place": "Rotterdam",
+    "moq": 1000,
+    "lead_time_days": 21,
+    "payment": {
+     "deposit_percent": 30,
+     "credit_days": 0
+    },
+    "warranty_months": 12,
+    "certificates": [
+     "REACH",
+     "ISO 9001"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "广州康体达贸易有限公司",
+   "mail_ids": [
+    "R7-17"
+   ],
+   "fields": {
+    "unit_price": 4.19,
+    "currency": "EUR",
+    "trade_term": "DDP",
+    "named_place": "Rotterdam",
+    "moq": 1000,
+    "lead_time_days": 30,
+    "payment": {
+     "deposit_percent": 50,
+     "credit_days": 0
+    },
+    "warranty_months": 12
+   },
+   "missing": [
+    "certificates"
+   ],
+   "verdict": "does_not_meet",
+   "rule": "payment"
+  },
+  {
+   "company": "Stretchwell Ltd",
+   "mail_ids": [
+    "R7-18"
+   ],
+   "fields": {
+    "unit_price": 3.24,
+    "currency": "EUR",
+    "trade_term": "EXW",
+    "named_place": "Yiwu",
+    "moq": 5000,
+    "lead_time_days": 18,
+    "payment": {
+     "deposit_percent": 30,
+     "credit_days": 0
+    },
+    "warranty_months": 24,
+    "certificates": [
+     "REACH",
+     "ISO 9001"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "moq"
+  },
+  {
+   "company": "福州舒博日用品厂",
+   "mail_ids": [
+    "R7-19"
+   ],
+   "fields": {
+    "unit_price": 5.18,
+    "currency": "EUR",
+    "trade_term": "FOB",
+    "moq": 1000,
+    "lead_time_days": 55,
+    "payment": {
+     "deposit_percent": 30,
+     "credit_days": 0
+    },
+    "warranty_months": 12,
+    "certificates": [
+     "REACH"
+    ]
+   },
+   "missing": [
+    "named_place"
+   ],
+   "verdict": "does_not_meet",
+   "rule": "lead_time"
+  },
+  {
+   "company": "Highland Mat Company",
+   "mail_ids": [
+    "R7-20"
+   ],
+   "fields": {
+    "unit_price": 5.31,
+    "currency": "USD",
+    "trade_term": "DAP",
+    "named_place": "Rotterdam",
+    "moq": 1000,
+    "lead_time_days": 30,
+    "payment": {
+     "deposit_percent": 50,
+     "credit_days": 0
+    },
+    "warranty_months": 6,
+    "certificates": [
+     "REACH"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "payment"
+  },
+  {
+   "company": "上海伽一实业有限公司",
+   "mail_ids": [
+    "R7-21"
+   ],
+   "fields": {
+    "unit_price": 4.39,
+    "currency": "USD",
+    "trade_term": "DDP",
+    "named_place": "Rotterdam",
+    "moq": 1500,
+    "lead_time_days": 18,
+    "payment": {
+     "deposit_percent": 20,
+     "credit_days": 0
+    },
+    "warranty_months": 6,
+    "certificates": [
+     "REACH"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "warranty"
+  },
+  {
+   "company": "Mekong Eco Mats",
+   "mail_ids": [
+    "R7-22"
+   ],
+   "fields": {
+    "unit_price": 5.41,
+    "trade_term": "FOB",
+    "named_place": "Xiamen",
+    "moq": 1000,
+    "lead_time_days": 40,
+    "payment": {
+     "deposit_percent": 30,
+     "credit_days": 0
+    },
+    "warranty_months": 24,
+    "certificates": [
+     "REACH",
+     "ISO 9001"
+    ]
+   },
+   "missing": [
+    "currency"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "温州步云鞋垫厂",
+   "mail_ids": [
+    "R7-23"
+   ],
+   "fields": {
+    "unit_price": 30.3,
+    "currency": "CNY",
+    "trade_term": "FOB",
+    "named_place": "Xiamen",
+    "moq": 5000,
+    "lead_time_days": 18,
+    "payment": {
+     "deposit_percent": 30,
+     "credit_days": 0
+    },
+    "warranty_months": 18,
+    "certificates": [
+     "REACH"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "moq"
+  },
+  {
+   "company": "Coral Bay Sports",
+   "mail_ids": [
+    "R7-24"
+   ],
+   "fields": {
+    "unit_price": 4.33,
+    "currency": "USD",
+    "trade_term": "CFR",
+    "moq": 2000,
+    "lead_time_days": 30,
+    "payment": {
+     "deposit_percent": 50,
+     "credit_days": 0
+    },
+    "warranty_months": 18,
+    "certificates": [
+     "REACH",
+     "ISO 9001"
+    ]
+   },
+   "missing": [
+    "named_place"
+   ],
+   "verdict": "does_not_meet",
+   "rule": "payment"
+  }
+ ]
+}

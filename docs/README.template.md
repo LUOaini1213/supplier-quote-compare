@@ -1,7 +1,7 @@
 # 供应商报价对比：缺了条款，先问清楚再比价
 
 把几家供应商的报价邮件变成一张能比的表：本机的小模型（qwen3.5:4b）从邮件里抄原话，程序核对、换算、按到手成本排序；条款没写全的，不给价格，直接起草要问的话。
-在自己写的模拟题上，留出来没参与开发的 {{full.held_out.companies}} 家里，写明的条款读对 {{full.held_out.right_fields}} / {{full.held_out.stated_fields}}，缺的条款找出 {{full.held_out.missing_found}} / {{full.held_out.missing_terms}}，缺条款却给了价格的 {{full.held_out.firm_price_given}} 家。
+在自己写的模拟题上，留出来没参与开发的 {{first.full.companies}} 家里，写明的条款读对 {{first.full.right_fields}} / {{first.full.stated_fields}}，缺的条款找出 {{first.full.missing_found}} / {{first.full.missing_terms}}，缺条款却给了价格的 {{first.full.firm_price_given}} 家；不过只用关键词规则，成绩也一样。
 最大的局限：邮件全是编的，而且出题的和写程序的是同一个 AI 助手，成绩会偏高；没有真实的采购员用过。
 
 ![网页截图：能比的按到手成本排好，还不能比的写明缺什么](docs/img/page.png)
@@ -54,14 +54,16 @@
 
 题是自己写的：6 个采购要求，{{total.companies}} 家供应商，{{total.mails}} 封邮件，中文英文大约各一半，配一份标准答案。前 4 个要求用来写规则，后 2 个留着最后看。及格线在写程序之前就定好了（见 `docs/design.md`）。
 
-留出的 2 个要求，{{full.held_out.companies}} 家：
+留出的 2 个要求，{{first.full.companies}} 家，**第一次看的成绩**：
 
 | | 及格线 | 大模型加程序（本方案） | 只用关键词规则 | 同一个大模型一步作答 |
 |---|---:|---:|---:|---:|
-| 写明的条款读对 | 95% 以上 | {{full.held_out.right_fields}} / {{full.held_out.stated_fields}} | {{rules.held_out.right_fields}} / {{rules.held_out.stated_fields}} | {{onestep.held_out.right_fields}} / {{onestep.held_out.stated_fields}} |
-| 缺的条款找出 | 90% 以上 | {{full.held_out.missing_found}} / {{full.held_out.missing_terms}} | {{rules.held_out.missing_found}} / {{rules.held_out.missing_terms}} | {{onestep.held_out.missing_found}} / {{onestep.held_out.missing_terms}} |
-| 缺条款却给了价格 | 不超过 2% | {{full.held_out.firm_price_given}} / {{full.held_out.companies_with_missing}} 家 | {{rules.held_out.firm_price_given}} / {{rules.held_out.companies_with_missing}} 家 | {{onestep.held_out.firm_price_given}} / {{onestep.held_out.companies_with_missing}} 家 |
-| 结论对 | | {{full.held_out.verdict_right}} / {{full.held_out.companies}} 家 | {{rules.held_out.verdict_right}} / {{rules.held_out.companies}} 家 | {{onestep.held_out.verdict_right}} / {{onestep.held_out.companies}} 家 |
+| 写明的条款读对 | 95% 以上 | {{first.full.right_fields}} / {{first.full.stated_fields}}（{{first.full.field_accuracy|pct}}） | {{first.rules.right_fields}} / {{first.rules.stated_fields}}（{{first.rules.field_accuracy|pct}}） | {{onestep.held_out.right_fields}} / {{onestep.held_out.stated_fields}}（{{onestep.held_out.field_accuracy|pct}}） |
+| 缺的条款找出 | 90% 以上 | {{first.full.missing_found}} / {{first.full.missing_terms}} | {{first.rules.missing_found}} / {{first.rules.missing_terms}} | {{onestep.held_out.missing_found}} / {{onestep.held_out.missing_terms}} |
+| 缺条款却给了价格 | 不超过 2% | {{first.full.firm_price_given}} / {{first.full.companies_with_missing}} 家 | {{first.rules.firm_price_given}} / {{first.rules.companies_with_missing}} 家 | {{onestep.held_out.firm_price_given}} / {{onestep.held_out.companies_with_missing}} 家 |
+| 结论对 | | {{first.full.verdict_right}} / {{first.full.companies}} 家 | {{first.rules.verdict_right}} / {{first.rules.companies}} 家 | {{onestep.held_out.verdict_right}} / {{onestep.held_out.companies}} 家 |
+
+看完以后改了一处程序错误（把「CE」认成了 reference 里的 ce），再跑一次，本方案是 {{full.held_out.right_fields}} / {{full.held_out.stated_fields}}。这个数是看过题以后的，只作参考。
 
 用来写规则的 4 个要求，{{full.dev.companies}} 家：
 
@@ -74,7 +76,9 @@
 
 最后选中的公司对不对，6 个要求里：本方案对 {{chosen.all.full}} 个，关键词规则对 {{chosen.all.rules}} 个，直接选标价最低对 {{chosen.all.lowest}} 个。一步作答只在留出的 2 个要求上跑（每家要半分钟以上），对 {{chosen.right.onestep.held_out}} 个。
 
-{{HONEST}}
+**要说清楚的一点：在这套题上，大模型没有比关键词规则强多少。** 题和规则出自同一个写作者，关键词当然认得自己的说法。两种做法真正不同的有两处：一封信里报了两个型号，关键词规则拿了便宜的那个型号的价，结果那次选错了公司；另一封信里，关键词规则把「2.5 吨」里的 2.5 当成了单价。大模型值不值得用，要看别人写的邮件。
+
+同一个大模型一步作答，在留出的题上{{ONESTEP}}
 
 挑信这一步另外试过：把 9 封台灯报价混进 {{mailbox.mails}} 封的模拟邮箱，挑出 {{mailbox.picked}} 封，漏 {{mailbox.lost}} 封，多拿 {{mailbox.extra}} 封。
 
@@ -118,4 +122,4 @@ python -m sqc run data/dev/R2             # 跑一个文件夹；新的邮件要
 
 This tool turns supplier quotation emails into one comparison table. A small local model (qwen3.5:4b) only copies exact phrases from each email. Plain code drops any phrase that is not in the email, converts units and price steps, applies corrections and withdrawals in date order, merges senders that share at least two company details, and adds the freight, insurance, customs and tax that the buyer still has to pay under the quoted delivery term (Incoterms 2020). If a needed term is missing, the tool gives no price. It says what is missing and drafts the question, in Chinese or English. It never sends anything.
 
-All emails and companies are simulated. On the {{full.held_out.companies}} suppliers held back during development, it read {{full.held_out.right_fields}} of {{full.held_out.stated_fields}} stated terms correctly, found {{full.held_out.missing_found}} of {{full.held_out.missing_terms}} missing terms, and gave a price to {{full.held_out.firm_price_given}} of {{full.held_out.companies_with_missing}} suppliers with a missing term. Keyword rules alone read {{rules.held_out.right_fields}} of {{rules.held_out.stated_fields}}. The practice emails were written by the same AI assistant that wrote the code, so these scores are likely too high, and no real buyer has used the tool. Freight and tax figures are assumptions; exchange rates are ECB reference rates of 28 December 2026.
+All emails and companies are simulated. On the {{first.full.companies}} suppliers held back during development (first look), it read {{first.full.right_fields}} of {{first.full.stated_fields}} stated terms correctly, found {{first.full.missing_found}} of {{first.full.missing_terms}} missing terms, and gave a price to {{first.full.firm_price_given}} of {{first.full.companies_with_missing}} suppliers with a missing term. Keyword rules alone also read {{first.rules.right_fields}} of {{first.rules.stated_fields}}, so on these emails the model shows no clear advantage. The practice emails were written by the same AI assistant that wrote the code, so these scores are likely too high, and no real buyer has used the tool. Freight and tax figures are assumptions; exchange rates are ECB reference rates of 28 December 2026.

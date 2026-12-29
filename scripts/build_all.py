@@ -147,10 +147,8 @@ def fill(template: str, facts: dict) -> str:
 
 def readme(scores: dict) -> str:
     facts = {**scores}
-    for name in ("mutation", "timing", "tests"):
-        p = ROOT / "results" / f"{name}.json"
-        if p.exists():
-            facts[name] = json.loads(p.read_text(encoding="utf-8"))
+    facts["mutation"] = json.loads((ROOT / "results" / "mutation.json").read_text(encoding="utf-8"))
+    facts["first"] = json.loads((ROOT / "results" / "held_out_first_look.json").read_text(encoding="utf-8"))
     return fill((ROOT / "docs" / "README.template.md").read_text(encoding="utf-8"), facts)
 
 

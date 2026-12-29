@@ -1,0 +1,28 @@
+{
+ "id": "R7",
+ "product": "TPE yoga mat 6 mm",
+ "product_zh": "TPE 瑜伽垫",
+ "product_keywords": [
+  "yoga mat",
+  "瑜伽垫",
+  "tpe mat"
+ ],
+ "quantity": 3000,
+ "unit": "pcs",
+ "destination": {
+  "place": "Rotterdam"
+ },
+ "today": "2026-11-20",
+ "report_currency": "USD",
+ "volume_m3_per_unit": 0.012,
+ "weight_kg_per_unit": 1.1,
+ "duty_percent": 2.7,
+ "rules": {
+  "max_lead_days": 45,
+  "max_deposit_percent": 40,
+  "min_warranty_months": 12,
+  "required_certificates": [
+   "REACH"
+  ]
+ }
+}

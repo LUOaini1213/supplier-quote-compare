@@ -1,0 +1,561 @@
+[
+ {
+  "id": "R7-01",
+  "company": "Brookvale Fitness Supply Ltd",
+  "person": "Hannah Reid",
+  "language": "English",
+  "mixed": false,
+  "style": "a casual chat message, short sentences, friendly",
+  "kind": "plain",
+  "drop": null,
+  "fields": {
+   "unit_price": 3.67,
+   "currency": "USD",
+   "trade_term": "EXW",
+   "named_place": "Dongguan",
+   "moq": 1000,
+   "lead_time_days": 30,
+   "deposit_percent": 50,
+   "warranty_months": 24,
+   "certificates": [
+    "REACH"
+   ]
+  }
+ },
+ {
+  "id": "R7-02",
+  "company": "Mattora Sports Co., Ltd",
+  "person": "Eric Pan",
+  "language": "English",
+  "mixed": false,
+  "style": "a formal business email with a greeting and a signature",
+  "kind": "corrected",
+  "drop": "currency",
+  "fields": {
+   "unit_price": 4.43,
+   "currency": "EUR",
+   "trade_term": "FOB",
+   "named_place": "Ningbo",
+   "moq": 1000,
+   "lead_time_days": 18,
+   "deposit_percent": 40,
+   "warranty_months": 12,
+   "certificates": [
+    "REACH"
+   ]
+  }
+ },
+ {
+  "id": "R7-03",
+  "company": "宁波舒展运动用品有限公司",
+  "person": "赵敏",
+  "language": "Chinese",
+  "mixed": true,
+  "style": "a quick message typed on a phone, a bit messy, no table",
+  "kind": "plain",
+  "drop": null,
+  "fields": {
+   "unit_price": 26.6,
+   "currency": "CNY",
+   "trade_term": "DAP",
+   "named_place": "Rotterdam",
+   "moq": 2000,
+   "lead_time_days": 30,
+   "deposit_percent": 30,
+   "warranty_months": 12,
+   "certificates": [
+    "REACH"
+   ]
+  }
+ },
+ {
+  "id": "R7-04",
+  "company": "Zenfold Industries",
+  "person": "Priya Nair",
+  "language": "English",
+  "mixed": false,
+  "style": "an email that lists the terms line by line",
+  "kind": "corrected",
+  "drop": "named_place",
+  "fields": {
+   "unit_price": 5.23,
+   "currency": "USD",
+   "trade_term": "FOB",
+   "named_place": "Qingdao",
+   "moq": 2000,
+   "lead_time_days": 40,
+   "deposit_percent": 50,
+   "warranty_months": 6,
+   "certificates": [
+    "REACH"
+   ]
+  }
+ },
+ {
+  "id": "R7-05",
+  "company": "厦门乐伽体育用品有限公司",
+  "person": "林晓",
+  "language": "Chinese",
+  "mixed": false,
+  "style": "a relaxed message that puts all terms into two or three flowing sentences",
+  "kind": "dozen",
+  "drop": null,
+  "fields": {
+   "unit_price": 3.43,
+   "currency": "USD",
+   "trade_term": "CIF",
+   "named_place": "Rotterdam",
+   "moq": 2000,
+   "lead_time_days": 18,
+   "deposit_percent": 30,
+   "warranty_months": 18,
+   "certificates": [
+    "REACH",
+    "ISO 9001"
+   ]
+  }
+ },
+ {
+  "id": "R7-06",
+  "company": "Pinewood Leisure GmbH",
+  "person": "Jonas Keller",
+  "language": "English",
+  "mixed": false,
+  "style": "a casual chat message, short sentences, friendly",
+  "kind": "plain",
+  "drop": null,
+  "fields": {
+   "unit_price": 5.45,
+   "currency": "USD",
+   "trade_term": "FOB",
+   "named_place": "Qingdao",
+   "moq": 2000,
+   "lead_time_days": 35,
+   "deposit_percent": 50,
+   "warranty_months": 12,
+   "certificates": [
+    "REACH"
+   ]
+  }
+ },
+ {
+  "id": "R7-07",
+  "company": "义乌市千步工艺品厂",
+  "person": "小马",
+  "language": "Chinese",
+  "mixed": true,
+  "style": "a formal business email with a greeting and a signature",
+  "kind": "dozen",
+  "drop": "moq",
+  "fields": {
+   "unit_price": 23.7,
+   "currency": "CNY",
+   "trade_term": "DDP",
+   "named_place": "Rotterdam",
+   "moq": 500,
+   "lead_time_days": 18,
+   "deposit_percent": 40,
+   "warranty_months": 6,
+   "certificates": [
+    "REACH",
+    "ISO 9001"
+   ]
+  }
+ },
+ {
+  "id": "R7-08",
+  "company": "Oakline Trading",
+  "person": "Tom Whitby",
+  "language": "English",
+  "mixed": false,
+  "style": "a quick message typed on a phone, a bit messy, no table",
+  "kind": "corrected",
+  "drop": null,
+  "fields": {
+   "unit_price": 3.48,
+   "currency": "USD",
+   "trade_term": "CFR",
+   "named_place": "Rotterdam",
+   "moq": 500,
+   "lead_time_days": 40,
+   "deposit_percent": 40,
+   "warranty_months": 6,
+   "certificates": [
+    "REACH"
+   ]
+  }
+ },
+ {
+  "id": "R7-09",
+  "company": "东莞市展悦橡塑制品厂",
+  "person": "黄先生",
+  "language": "Chinese",
+  "mixed": false,
+  "style": "an email that lists the terms line by line",
+  "kind": "steps",
+  "drop": "lead_time",
+  "fields": {
+   "unit_price": 5.22,
+   "currency": "USD",
+   "trade_term": "EXW",
+   "named_place": "Yiwu",
+   "moq": 2000,
+   "lead_time_days": 18,
+   "deposit_percent": 20,
+   "warranty_months": 18,
+   "certificates": [
+    "REACH"
+   ]
+  }
+ },
+ {
+  "id": "R7-10",
+  "company": "Solstice Mats Ltd",
+  "person": "Grace Oduya",
+  "language": "English",
+  "mixed": false,
+  "style": "a relaxed message that puts all terms into two or three flowing sentences",
+  "kind": "plain",
+  "drop": null,
+  "fields": {
+   "unit_price": 3.03,
+   "currency": "EUR",
+   "trade_term": "FOB",
+   "named_place": "Qingdao",
+   "moq": 500,
+   "lead_time_days": 55,
+   "deposit_percent": 40,
+   "warranty_months": 18,
+   "certificates": [
+    "REACH"
+   ]
+  }
+ },
+ {
+  "id": "R7-11",
+  "company": "青岛海舒橡胶有限公司",
+  "person": "姜工",
+  "language": "Chinese",
+  "mixed": true,
+  "style": "a casual chat message, short sentences, friendly",
+  "kind": "plain",
+  "drop": null,
+  "fields": {
+   "unit_price": 24.8,
+   "currency": "CNY",
+   "trade_term": "FOB",
+   "named_place": "Shanghai",
+   "moq": 800,
+   "lead_time_days": 21,
+   "deposit_percent": 20,
+   "warranty_months": 6,
+   "certificates": [
+    "REACH"
+   ]
+  }
+ },
+ {
+  "id": "R7-12",
+  "company": "Tanaka Sport KK",
+  "person": "Yuki Tanaka",
+  "language": "English",
+  "mixed": false,
+  "style": "a formal business email with a greeting and a signature",
+  "kind": "corrected",
+  "drop": "payment",
+  "fields": {
+   "unit_price": 4.61,
+   "currency": "EUR",
+   "trade_term": "DAP",
+   "named_place": "Rotterdam",
+   "moq": 1500,
+   "lead_time_days": 35,
+   "deposit_percent": 30,
+   "warranty_months": 24,
+   "certificates": [
+    "REACH"
+   ]
+  }
+ },
+ {
+  "id": "R7-13",
+  "company": "Kaveri Rubber Works",
+  "person": "Arvind Iyer",
+  "language": "English",
+  "mixed": false,
+  "style": "a quick message typed on a phone, a bit messy, no table",
+  "kind": "corrected",
+  "drop": null,
+  "fields": {
+   "unit_price": 3.94,
+   "currency": "EUR",
+   "trade_term": "DDP",
+   "named_place": "Rotterdam",
+   "moq": 1000,
+   "lead_time_days": 30,
+   "deposit_percent": 30,
+   "warranty_months": 6,
+   "certificates": [
+    "REACH",
+    "ISO 9001"
+   ]
+  }
+ },
+ {
+  "id": "R7-14",
+  "company": "苏州柔伽新材料有限公司",
+  "person": "顾小姐",
+  "language": "Chinese",
+  "mixed": false,
+  "style": "an email that lists the terms line by line",
+  "kind": "plain",
+  "drop": "warranty",
+  "fields": {
+   "unit_price": 21.7,
+   "currency": "CNY",
+   "trade_term": "DDP",
+   "named_place": "Rotterdam",
+   "moq": 500,
+   "lead_time_days": 40,
+   "deposit_percent": 20,
+   "warranty_months": 24,
+   "certificates": [
+    "REACH"
+   ]
+  }
+ },
+ {
+  "id": "R7-15",
+  "company": "Lotus & Reed Co.",
+  "person": "May Chen",
+  "language": "English",
+  "mixed": false,
+  "style": "a relaxed message that puts all terms into two or three flowing sentences",
+  "kind": "dozen",
+  "drop": null,
+  "fields": {
+   "unit_price": 3.6,
+   "currency": "USD",
+   "trade_term": "FOB",
+   "named_place": "Shenzhen",
+   "moq": 1500,
+   "lead_time_days": 30,
+   "deposit_percent": 50,
+   "warranty_months": 18,
+   "certificates": [
+    "REACH"
+   ]
+  }
+ },
+ {
+  "id": "R7-16",
+  "company": "Vantaa Fitness Oy",
+  "person": "Mikko Laine",
+  "language": "English",
+  "mixed": false,
+  "style": "a casual chat message, short sentences, friendly",
+  "kind": "plain",
+  "drop": null,
+  "fields": {
+   "unit_price": 3.88,
+   "currency": "USD",
+   "trade_term": "DAP",
+   "named_place": "Rotterdam",
+   "moq": 1000,
+   "lead_time_days": 21,
+   "deposit_percent": 30,
+   "warranty_months": 12,
+   "certificates": [
+    "REACH",
+    "ISO 9001"
+   ]
+  }
+ },
+ {
+  "id": "R7-17",
+  "company": "广州康体达贸易有限公司",
+  "person": "阿杰",
+  "language": "Chinese",
+  "mixed": false,
+  "style": "a formal business email with a greeting and a signature",
+  "kind": "corrected",
+  "drop": "certificates",
+  "fields": {
+   "unit_price": 4.19,
+   "currency": "EUR",
+   "trade_term": "DDP",
+   "named_place": "Rotterdam",
+   "moq": 1000,
+   "lead_time_days": 30,
+   "deposit_percent": 50,
+   "warranty_months": 12,
+   "certificates": [
+    "REACH"
+   ]
+  }
+ },
+ {
+  "id": "R7-18",
+  "company": "Stretchwell Ltd",
+  "person": "Nina Patel",
+  "language": "English",
+  "mixed": false,
+  "style": "a quick message typed on a phone, a bit messy, no table",
+  "kind": "plain",
+  "drop": null,
+  "fields": {
+   "unit_price": 3.24,
+   "currency": "EUR",
+   "trade_term": "EXW",
+   "named_place": "Yiwu",
+   "moq": 5000,
+   "lead_time_days": 18,
+   "deposit_percent": 30,
+   "warranty_months": 24,
+   "certificates": [
+    "REACH",
+    "ISO 9001"
+   ]
+  }
+ },
+ {
+  "id": "R7-19",
+  "company": "福州舒博日用品厂",
+  "person": "陈师傅",
+  "language": "Chinese",
+  "mixed": true,
+  "style": "an email that lists the terms line by line",
+  "kind": "plain",
+  "drop": "named_place",
+  "fields": {
+   "unit_price": 5.18,
+   "currency": "EUR",
+   "trade_term": "FOB",
+   "named_place": "Shanghai",
+   "moq": 1000,
+   "lead_time_days": 55,
+   "deposit_percent": 30,
+   "warranty_months": 12,
+   "certificates": [
+    "REACH"
+   ]
+  }
+ },
+ {
+  "id": "R7-20",
+  "company": "Highland Mat Company",
+  "person": "Fergus Boyd",
+  "language": "English",
+  "mixed": false,
+  "style": "a relaxed message that puts all terms into two or three flowing sentences",
+  "kind": "steps",
+  "drop": null,
+  "fields": {
+   "unit_price": 5.31,
+   "currency": "USD",
+   "trade_term": "DAP",
+   "named_place": "Rotterdam",
+   "moq": 1000,
+   "lead_time_days": 30,
+   "deposit_percent": 50,
+   "warranty_months": 6,
+   "certificates": [
+    "REACH"
+   ]
+  }
+ },
+ {
+  "id": "R7-21",
+  "company": "上海伽一实业有限公司",
+  "person": "Selina 沈",
+  "language": "Chinese",
+  "mixed": false,
+  "style": "a casual chat message, short sentences, friendly",
+  "kind": "corrected",
+  "drop": null,
+  "fields": {
+   "unit_price": 4.39,
+   "currency": "USD",
+   "trade_term": "DDP",
+   "named_place": "Rotterdam",
+   "moq": 1500,
+   "lead_time_days": 18,
+   "deposit_percent": 20,
+   "warranty_months": 6,
+   "certificates": [
+    "REACH"
+   ]
+  }
+ },
+ {
+  "id": "R7-22",
+  "company": "Mekong Eco Mats",
+  "person": "Linh Tran",
+  "language": "English",
+  "mixed": false,
+  "style": "a formal business email with a greeting and a signature",
+  "kind": "steps",
+  "drop": "currency",
+  "fields": {
+   "unit_price": 5.41,
+   "currency": "USD",
+   "trade_term": "FOB",
+   "named_place": "Xiamen",
+   "moq": 1000,
+   "lead_time_days": 40,
+   "deposit_percent": 30,
+   "warranty_months": 24,
+   "certificates": [
+    "REACH",
+    "ISO 9001"
+   ]
+  }
+ },
+ {
+  "id": "R7-23",
+  "company": "温州步云鞋垫厂",
+  "person": "老叶",
+  "language": "Chinese",
+  "mixed": true,
+  "style": "a quick message typed on a phone, a bit messy, no table",
+  "kind": "dozen",
+  "drop": null,
+  "fields": {
+   "unit_price": 30.3,
+   "currency": "CNY",
+   "trade_term": "FOB",
+   "named_place": "Xiamen",
+   "moq": 5000,
+   "lead_time_days": 18,
+   "deposit_percent": 30,
+   "warranty_months": 18,
+   "certificates": [
+    "REACH"
+   ]
+  }
+ },
+ {
+  "id": "R7-24",
+  "company": "Coral Bay Sports",
+  "person": "Dina Farouk",
+  "language": "English",
+  "mixed": false,
+  "style": "an email that lists the terms line by line",
+  "kind": "plain",
+  "drop": "named_place",
+  "fields": {
+   "unit_price": 4.33,
+   "currency": "USD",
+   "trade_term": "CFR",
+   "named_place": "Rotterdam",
+   "moq": 2000,
+   "lead_time_days": 30,
+   "deposit_percent": 50,
+   "warranty_months": 18,
+   "certificates": [
+    "REACH",
+    "ISO 9001"
+   ]
+  }
+ }
+]

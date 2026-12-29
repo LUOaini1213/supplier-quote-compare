@@ -44,11 +44,34 @@ def parse(src: str) -> tuple[dict, list[dict], list[dict]]:
     return req, sorted(out, key=lambda m: m["fullDate"], reverse=True), rows
 
 
+R7_REQUEST = {"id": "R7", "product": "TPE yoga mat 6 mm", "product_zh": "TPE 瑜伽垫", "product_keywords": ["yoga mat", "瑜伽垫", "tpe mat"], "quantity": 3000, "unit": "pcs", "destination": {"place": "Rotterdam"},
+              "today": "2026-11-20", "report_currency": "USD", "volume_m3_per_unit": 0.012, "weight_kg_per_unit": 1.1, "duty_percent": 2.7,
+              "rules": {"max_lead_days": 45, "max_deposit_percent": 40, "min_warranty_months": 12, "required_certificates": ["REACH"]}}
+
+
+def second_author() -> tuple[dict, list[dict], list[dict]]:
+    """R7：标准表由程序出，邮件由另一个本机模型写，逐封核对过。"""
+    d = ROOT / "R7"
+    table, raw = json.loads((d / "table.json").read_text(encoding="utf-8")), json.loads((d / "raw.json").read_text(encoding="utf-8"))
+    check, rules, mails, rows = json.loads((ROOT / "source" / "R7_check.json").read_text(encoding="utf-8")), R7_REQUEST["rules"], [], []
+    for i, x in enumerate(table, 1):
+        mails.append({"id": x["id"], "from": x["person"], "fromEmail": f"sales@mat-maker-{i:02d}.example", "to": "buyer@our-company.example", "subject": "报价" if x["language"] == "Chinese" else "Quotation",
+                      "body": raw[x["id"]] + "\n", "fullDate": f"2026-11-{10 + i // 5:02d} {8 + i % 9:02d}:10"})
+        t, gone = x["fields"], {x["drop"], *check.get(x["id"], {}).get("left_out_by_the_writer", [])} - {None}
+        f = {k: v for k, v in {"unit_price": t["unit_price"], "currency": t["currency"], "trade_term": t["trade_term"], "named_place": t["named_place"], "moq": t["moq"], "lead_time_days": t["lead_time_days"],
+                               "payment": {"deposit_percent": t["deposit_percent"], "credit_days": 0}, "warranty_months": t["warranty_months"], "certificates": t["certificates"]}.items()
+             if {"lead_time_days": "lead_time", "warranty_months": "warranty"}.get(k, k) not in gone}
+        broken = [k for k, bad in (("payment", "payment" in f and t["deposit_percent"] > rules["max_deposit_percent"]), ("lead_time", "lead_time_days" in f and t["lead_time_days"] > rules["max_lead_days"]),
+                                   ("moq", "moq" in f and t["moq"] > R7_REQUEST["quantity"]), ("warranty", "warranty_months" in f and t["warranty_months"] < rules["min_warranty_months"])) if bad]
+        rows.append({"company": x["company"], "mail_ids": [x["id"]], "fields": f, "missing": sorted(gone), "verdict": "does_not_meet" if broken else "cannot_compare_yet" if gone else "comparable", "rule": broken[0] if broken else None})
+    return R7_REQUEST, mails, rows
+
+
 if __name__ == "__main__":
-    for p in sorted((ROOT / "source").glob("R*.txt")):
-        req, mails, rows = parse(p.read_text(encoding="utf-8"))
+    sets = [parse(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "source").glob("R*.txt"))]
+    for req, mails, rows in [*sets, second_author()]:
         d = ROOT / req["id"]
         d.mkdir(exist_ok=True)
-        for name, v in (("request", req), ("mails", mails), ("truth", {"note": "模拟数据，AI 助手编写", "companies": rows})):
+        for name, v in (("request", req), ("mails", mails), ("truth", {"note": "模拟数据", "companies": rows})):
             (d / f"{name}.json").write_text(json.dumps(v, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
         print(req["id"], len(mails), "封", len(rows), "家")
