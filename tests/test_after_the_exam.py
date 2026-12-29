@@ -72,7 +72,7 @@ def test_withdrawing_the_later_price_brings_back_the_dated_one(tmp_path):
 
 def test_this_step_is_not_the_number_one(tmp_path):
     """“500-1999 这一档”里的“一”不是一件。"""
-    assert "1" not in digits("这一档") and "3" in digits("三个")
+    assert "1" not in digits("这一档") + digits("那一款") and "3" in digits("三个")
     first = "台灯报价，人民币：\n100-499 台：45.00 元\n500-1999 台：42.00 元\n2000 台以上：40.00 元\nFOB 深圳。最少 100 台起订，交期 35 天，定金 30%，尾款发货前付。质保两年，CE、RoHS 证书都有。"
     c = one(tmp_path, ("Chen", "2026-11-02 09:00", "台灯报价", first), ("Chen", "2026-11-03 09:00", "台灯报价", "更正：500-1999 台这一档应该是 43.50 元。其他不变。"), req={**JREQ, "quantity": 800})
     assert c["fields"]["unit_price"]["value"] == 43.5
@@ -123,6 +123,10 @@ def test_same_words_about_the_bank_are_not_the_same_bank(tmp_path):
     mails = [("Amy", "2026-11-02 09:00", "Desk lamp", say.format(p="6.10", t="1123", b="Hillside Lamps Co., Ltd")), ("Bob", "2026-11-03 09:00", "Desk lamp", say.format(p="6.40", t="7781", b="Hillside Lighting Group Ltd"))]
     got = run_folder(folder(tmp_path, mails), "rules")["companies"]
     assert len(got) == 2 and all(any("只有一样" in w for w in c["warnings"]) for c in got)
+    m = {"id": "m", "from": "A", "email": "a@a.example", "subject": ""}
+    for words in ("Beneficiary: Unchanged, see our records", "Beneficiary: On file with you", "收款人和上次一样", "收款户名：同上"):
+        assert traits(m, words)["beneficiary"] == [], words
+    assert traits(m, "收款户名：宁波湖畔照明有限公司")["beneficiary"] == ["宁波湖畔照明有限公司"]
 
 
 def test_scrapping_the_improved_offer_goes_back_to_the_first_not_to_the_scrapped_one(tmp_path):

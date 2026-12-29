@@ -1,6 +1,6 @@
 {
- "total": 30,
- "caught": 30,
+ "total": 83,
+ "caught": 83,
  "list": [
   {
    "broken": "FOB 的海运算成卖家付",
@@ -42,7 +42,7 @@
    "broken": "缺条款也照样算价格",
    "file": "sqc/judge.py",
    "caught": true,
-   "by": "tests/test_judge.py::test_one_gap_means_no_price[change1-named_place]"
+   "by": "tests/test_after_the_exam.py::test_a_certificate_nobody_mentioned_is_a_question_not_a_failure"
   },
   {
    "broken": "起订量刚好相等也判不符合",
@@ -60,7 +60,7 @@
    "broken": "在办的证书当成已有",
    "file": "sqc/clauses.py",
    "caught": true,
-   "by": "tests/test_clauses.py::test_certificates"
+   "by": "tests/test_after_the_exam.py::test_certificates_still_in_the_lab[FDA: testing is still going on at the lab-held0-lacking0]"
   },
   {
    "broken": "CIF 后面写装货港也放行",
@@ -102,7 +102,7 @@
    "broken": "阶梯价总取最便宜的一档",
    "file": "sqc/timeline.py",
    "caught": true,
-   "by": "tests/test_atlas_like.py::test_the_agent_is_not_the_supplier"
+   "by": "tests/test_after_the_exam.py::test_this_step_is_not_the_number_one"
   },
   {
    "broken": "大模型说是起订量就信",
@@ -126,7 +126,7 @@
    "broken": "改价以后把其他条款清空",
    "file": "sqc/timeline.py",
    "caught": true,
-   "by": "tests/test_timeline.py::test_a_correction_keeps_the_other_terms"
+   "by": "tests/test_after_the_exam.py::test_price_steps_that_stop_below_our_quantity_give_no_price"
   },
   {
    "broken": "退回原报价时退到最近一份",
@@ -138,7 +138,7 @@
    "broken": "一样特征相同就合并公司",
    "file": "sqc/companies.py",
    "caught": true,
-   "by": "tests/test_companies.py::test_one_trait_does_not_merge_but_is_reported"
+   "by": "tests/test_after_the_exam.py::test_same_words_about_the_bank_are_not_the_same_bank"
   },
   {
    "broken": "地址不看门牌号",
@@ -168,7 +168,7 @@
    "broken": "追问漏掉最后一项",
    "file": "sqc/ask.py",
    "caught": true,
-   "by": "tests/test_judge.py::test_follow_up_asks_exactly_what_is_missing"
+   "by": "tests/test_after_the_exam.py::test_price_steps_that_stop_below_our_quantity_give_no_price"
   },
   {
    "broken": "网页里定金上限不起作用",
@@ -181,6 +181,324 @@
    "file": "web/engine.js",
    "caught": true,
    "by": "tests/test_page.py::test_page_and_python_agree[change0-R1]"
+  },
+  {
+   "broken": "FCA 在内陆交货时漏掉到港口的运费",
+   "file": "sqc/cost.py",
+   "caught": true,
+   "by": "tests/test_gaps_found_by_the_examiner.py::test_fca_at_an_inland_factory_adds_the_road_to_the_port"
+  },
+  {
+   "broken": "DAP 只送到港口时，港口到仓库没人付",
+   "file": "sqc/cost.py",
+   "caught": true,
+   "by": "tests/test_cost.py::test_delivered_to_the_port_only"
+  },
+  {
+   "broken": "CIP 送到门口还再加一次到仓库",
+   "file": "sqc/cost.py",
+   "caught": true,
+   "by": "tests/test_gaps_found_by_the_examiner.py::test_carriage_paid_to_the_door_has_no_port_and_road_cost"
+  },
+  {
+   "broken": "CFR 漏掉保险",
+   "file": "sqc/cost.py",
+   "caught": true,
+   "by": "tests/test_cost.py::test_each_term_by_hand[CFR-Hamburg-1267.93]"
+  },
+  {
+   "broken": "DDP 让买家再付一次关税",
+   "file": "sqc/cost.py",
+   "caught": true,
+   "by": "tests/test_cost.py::test_each_term_by_hand[DDP-Hamburg-1000.0]"
+  },
+  {
+   "broken": "换成报告币种时乘反了",
+   "file": "sqc/cost.py",
+   "caught": true,
+   "by": "tests/test_cost.py::test_currency_is_converted_once"
+  },
+  {
+   "broken": "美国也按到岸价算关税",
+   "file": "sqc/cost.py",
+   "caught": true,
+   "by": "tests/test_gaps_found_by_the_examiner.py::test_the_customs_value_follows_the_country"
+  },
+  {
+   "broken": "本地供货工厂交货不算送货",
+   "file": "sqc/cost.py",
+   "caught": true,
+   "by": "tests/test_gaps_found_by_the_examiner.py::test_a_local_supplier_at_factory_gate_still_needs_a_truck"
+  },
+  {
+   "broken": "交期刚好等于上限也判不符合",
+   "file": "sqc/judge.py",
+   "caught": true,
+   "by": "tests/test_judge.py::test_exact_limits_pass"
+  },
+  {
+   "broken": "定金刚好等于上限也判不符合",
+   "file": "sqc/judge.py",
+   "caught": true,
+   "by": "tests/test_atlas_like.py::test_specs_are_checked_on_the_offer_that_is_still_valid"
+  },
+  {
+   "broken": "账期刚好够也判不符合",
+   "file": "sqc/judge.py",
+   "caught": true,
+   "by": "tests/test_gaps_found_by_the_examiner.py::test_exactly_the_credit_days_we_ask_for_is_enough"
+  },
+  {
+   "broken": "质保刚好够也判不符合",
+   "file": "sqc/judge.py",
+   "caught": true,
+   "by": "tests/test_judge.py::test_exact_limits_pass"
+  },
+  {
+   "broken": "既不符合又缺条款时，只说缺",
+   "file": "sqc/judge.py",
+   "caught": true,
+   "by": "tests/test_gaps_found_by_the_examiner.py::test_the_follow_up_uses_the_suppliers_language_and_only_goes_to_open_offers"
+  },
+  {
+   "broken": "证书说得含糊就当没事",
+   "file": "sqc/judge.py",
+   "caught": true,
+   "by": "tests/test_after_the_exam.py::test_a_certificate_nobody_mentioned_is_a_question_not_a_failure"
+  },
+  {
+   "broken": "到手成本上限写反",
+   "file": "sqc/judge.py",
+   "caught": true,
+   "by": "tests/test_gaps_found_by_the_examiner.py::test_price_limit_works_in_the_right_direction"
+  },
+  {
+   "broken": "费用表缺一格也当可以比",
+   "file": "sqc/judge.py",
+   "caught": true,
+   "by": "tests/test_gaps_found_by_the_examiner.py::test_a_hole_in_our_own_table_is_not_comparable"
+  },
+  {
+   "broken": "三七开读成七成定金",
+   "file": "sqc/clauses.py",
+   "caught": true,
+   "by": "tests/test_clauses_chat.py::test_more_voices"
+  },
+  {
+   "broken": "一周当 5 天",
+   "file": "sqc/clauses.py",
+   "caught": true,
+   "by": "tests/test_clauses.py::test_lead_time"
+  },
+  {
+   "broken": "一个月当 28 天",
+   "file": "sqc/clauses.py",
+   "caught": true,
+   "by": "tests/test_clauses.py::test_lead_time"
+  },
+  {
+   "broken": "质保一年当 10 个月",
+   "file": "sqc/clauses.py",
+   "caught": true,
+   "by": "tests/test_clauses.py::test_warranty"
+  },
+  {
+   "broken": "去年的价当成这次的价",
+   "file": "sqc/clauses.py",
+   "caught": true,
+   "by": "tests/test_clauses.py::test_traps_that_would_hide_a_gap"
+  },
+  {
+   "broken": "一万当一千",
+   "file": "sqc/numbers.py",
+   "caught": true,
+   "by": "tests/test_clauses.py::test_minimum_order"
+  },
+  {
+   "broken": "小数逗号当千分号",
+   "file": "sqc/numbers.py",
+   "caught": true,
+   "by": "tests/test_clauses.py::test_price"
+  },
+  {
+   "broken": "改价信没写币种时不沿用上一封",
+   "file": "sqc/timeline.py",
+   "caught": true,
+   "by": "tests/test_timeline.py::test_a_correction_keeps_the_other_terms"
+  },
+  {
+   "broken": "按日期退回时不看日期",
+   "file": "sqc/timeline.py",
+   "caught": true,
+   "by": "tests/test_gaps_found_by_the_examiner.py::test_going_back_to_the_offer_of_a_given_day"
+  },
+  {
+   "broken": "改了价，旧的有效期还算数",
+   "file": "sqc/timeline.py",
+   "caught": true,
+   "by": "tests/test_timeline.py::test_the_old_expiry_date_does_not_follow_a_new_price"
+  },
+  {
+   "broken": "再降 5% 变成再涨 5%",
+   "file": "sqc/timeline.py",
+   "caught": true,
+   "by": "tests/test_timeline.py::test_percent_change"
+  },
+  {
+   "broken": "电话只比最后 4 位",
+   "file": "sqc/companies.py",
+   "caught": true,
+   "by": "tests/test_after_the_exam.py::test_company_details_inside_a_sentence"
+  },
+  {
+   "broken": "许可证号的横线和空格也要一样",
+   "file": "sqc/companies.py",
+   "caught": true,
+   "by": "tests/test_after_the_exam.py::test_company_details_inside_a_sentence"
+  },
+  {
+   "broken": "代理写的信算代理自己的",
+   "file": "sqc/companies.py",
+   "caught": true,
+   "by": "tests/test_companies.py::test_agent_writes_for_two_principals"
+  },
+  {
+   "broken": "自己公司的信也当报价",
+   "file": "sqc/mailbox.py",
+   "caught": true,
+   "by": "tests/test_atlas_like.py::test_only_the_right_mails_are_read"
+  },
+  {
+   "broken": "大邮箱里别的产品的报价也收",
+   "file": "sqc/pipeline.py",
+   "caught": true,
+   "by": "tests/test_gaps_found_by_the_examiner.py::test_a_big_mailbox_leaves_out_a_quotation_that_names_no_product"
+  },
+  {
+   "broken": "短词可以从别的单词中间抠出来",
+   "file": "sqc/readers.py",
+   "caught": true,
+   "by": "tests/test_judge.py::test_a_quote_must_be_whole_words_and_whole_numbers"
+  },
+  {
+   "broken": "大模型漏抄的不再补找",
+   "file": "sqc/readers.py",
+   "caught": true,
+   "by": "tests/test_judge.py::test_the_order_quantity_is_not_the_minimum_order"
+  },
+  {
+   "broken": "选了最贵的一家",
+   "file": "sqc/pipeline.py",
+   "caught": true,
+   "by": "tests/test_atlas_like.py::test_the_agent_is_not_the_supplier"
+  },
+  {
+   "broken": "中文来信用英文追问",
+   "file": "sqc/ask.py",
+   "caught": true,
+   "by": "tests/test_gaps_found_by_the_examiner.py::test_the_follow_up_uses_the_suppliers_language_and_only_goes_to_open_offers"
+  },
+  {
+   "broken": "不符合的公司也去追问",
+   "file": "sqc/ask.py",
+   "caught": true,
+   "by": "tests/test_gaps_found_by_the_examiner.py::test_the_follow_up_uses_the_suppliers_language_and_only_goes_to_open_offers"
+  },
+  {
+   "broken": "网页里数量变了不换阶梯价",
+   "file": "web/engine.js",
+   "caught": true,
+   "by": "tests/test_page.py::test_page_and_python_agree[change0-R3]"
+  },
+  {
+   "broken": "网页里要求质保后还显示价格",
+   "file": "web/engine.js",
+   "caught": true,
+   "by": "tests/test_page.py::test_page_and_python_agree[change0-R2]"
+  },
+  {
+   "broken": "网页里起订量不起作用",
+   "file": "web/engine.js",
+   "caught": true,
+   "by": "tests/test_page.py::test_page_and_python_agree[change0-R1]"
+  },
+  {
+   "broken": "阶梯价没写到的数量，拿最后一档顶替",
+   "file": "sqc/timeline.py",
+   "caught": true,
+   "by": "tests/test_after_the_exam.py::test_price_steps_that_stop_below_our_quantity_give_no_price"
+  },
+  {
+   "broken": "最低一档的起点比要买的多，也照用",
+   "file": "sqc/judge.py",
+   "caught": true,
+   "by": "tests/test_after_the_exam.py::test_steps_that_start_above_our_quantity_give_no_price"
+  },
+  {
+   "broken": "补报更高一档时盖掉原来的一档",
+   "file": "sqc/timeline.py",
+   "caught": true,
+   "by": "tests/test_after_the_exam.py::test_price_steps_that_stop_below_our_quantity_give_no_price"
+  },
+  {
+   "broken": "没提到的证书算成没有",
+   "file": "sqc/judge.py",
+   "caught": true,
+   "by": "tests/test_after_the_exam.py::test_a_certificate_nobody_mentioned_is_a_question_not_a_failure"
+  },
+  {
+   "broken": "后半句说还没证书，前半句照样算有",
+   "file": "sqc/clauses.py",
+   "caught": true,
+   "by": "tests/test_after_the_exam.py::test_certificates_still_in_the_lab[About FDA, the sample is in the lab, we do not have the certificate yet-held1-lacking1]"
+  },
+  {
+   "broken": "“这一档”的一当成 1 件",
+   "file": "sqc/numbers.py",
+   "caught": true,
+   "by": "tests/test_after_the_exam.py::test_this_step_is_not_the_number_one"
+  },
+  {
+   "broken": "“比热镀锌便宜”当成热镀锌",
+   "file": "sqc/judge.py",
+   "caught": true,
+   "by": "tests/test_after_the_exam.py::test_a_comparison_with_the_wanted_finish_is_not_the_wanted_finish"
+  },
+  {
+   "broken": "退回原报价时先看撤回的那个日期",
+   "file": "sqc/timeline.py",
+   "caught": true,
+   "by": "tests/test_after_the_exam.py::test_withdrawing_the_later_price_brings_back_the_dated_one"
+  },
+  {
+   "broken": "“收款人不变”当成户名",
+   "file": "sqc/companies.py",
+   "caught": true,
+   "by": "tests/test_after_the_exam.py::test_same_words_about_the_bank_are_not_the_same_bank"
+  },
+  {
+   "broken": "从 1 件起的那一档丢掉",
+   "file": "sqc/clauses.py",
+   "caught": true,
+   "by": "tests/test_after_the_exam.py::test_a_first_step_that_starts_at_one_piece"
+  },
+  {
+   "broken": "许可证号后面的电话也连进去",
+   "file": "sqc/companies.py",
+   "caught": true,
+   "by": "tests/test_after_the_exam.py::test_company_details_inside_a_sentence"
+  },
+  {
+   "broken": "证书只抄了一句时不补另一句",
+   "file": "sqc/readers.py",
+   "caught": true,
+   "by": "tests/test_after_the_exam.py::test_the_second_certificate_sentence_is_not_lost"
+  },
+  {
+   "broken": "网页里超过最高一档也给价",
+   "file": "web/engine.js",
+   "caught": true,
+   "by": "tests/test_page.py::test_page_and_python_agree[change0-R3]"
   }
  ]
 }

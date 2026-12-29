@@ -1,0 +1,3523 @@
+{
+ "method": "onestep",
+ "mails": [
+  {
+   "mail_id": "q046",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 6.5
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "EXW",
+     "evidence": []
+    },
+    "port": {
+     "value": "Ningbo",
+     "evidence": []
+    },
+    "moq": {
+     "value": 5000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 40,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 12,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001",
+       "BSCI"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q039",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 0.857
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Shanghai",
+     "evidence": []
+    },
+    "moq": {
+     "value": 20000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 28,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO9001",
+       "BSCI"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q037",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 0.864
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "EUR",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Izmir",
+     "evidence": []
+    },
+    "moq": {
+     "value": 3000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 40,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 20.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001",
+       "BSCI"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q024",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 0.942
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Ningbo",
+     "evidence": []
+    },
+    "moq": {
+     "value": 2000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 20,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001",
+       "BSCI"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q023",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 6.78
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Tianjin Xingang Port",
+     "evidence": []
+    },
+    "moq": {
+     "value": 3000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 25,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q021",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 6.47
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "RMB",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Tianjin",
+     "evidence": []
+    },
+    "moq": {
+     "value": 3000,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 12,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q017",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 6.78
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Tianjin Xingang Port",
+     "evidence": []
+    },
+    "moq": {
+     "value": 3000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 25,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q015",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 0.942
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Ningbo",
+     "evidence": []
+    },
+    "moq": {
+     "value": 2000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 20,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001",
+       "BSCI"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q014",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 1.01
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Hamburg",
+     "evidence": []
+    },
+    "moq": {
+     "value": 3000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 38,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 12,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q011",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": []
+    },
+    "moq": {
+     "value": 2000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 38,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q049",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 8.01
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": []
+    },
+    "moq": {
+     "value": 500,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 28,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q044",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 44.23
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Shenzhen Shekou",
+     "evidence": []
+    },
+    "moq": {
+     "value": 2000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 40,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 50.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q029",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 7.53
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": []
+    },
+    "moq": {
+     "value": 500,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 28,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q027",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 7.14
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Guangzhou",
+     "evidence": []
+    },
+    "moq": {
+     "value": 500,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 25,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 20.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO9001",
+       "SGS salt spray test report"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q026",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 7.26
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Guangzhou (Nansha)",
+     "evidence": []
+    },
+    "moq": {
+     "value": 1000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 40,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 0.0,
+      "credit_days": 30
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001",
+       "SGS report"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q020",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "currency": {
+     "value": "CNY",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "EXW",
+     "evidence": []
+    },
+    "port": {
+     "value": "Guangzhou",
+     "evidence": []
+    },
+    "moq": {
+     "value": 500,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 40,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 20.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q019",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 44.93
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "EXW",
+     "evidence": []
+    },
+    "port": {
+     "value": "Zhongshan",
+     "evidence": []
+    },
+    "moq": {
+     "value": 1000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 28,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 36,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 20.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001",
+       "SGS Salt Spray Report"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q009",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 62.94
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "HKD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "CIF",
+     "evidence": []
+    },
+    "port": {
+     "value": "Los Angeles",
+     "evidence": []
+    },
+    "moq": {
+     "value": 500,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 18,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q004",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "currency": {
+     "value": "CNY",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "EXW",
+     "evidence": []
+    },
+    "port": {
+     "value": "Guangzhou",
+     "evidence": []
+    },
+    "moq": {
+     "value": 500,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 40,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 20.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q002",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 6.32
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Ningbo",
+     "evidence": []
+    },
+    "moq": {
+     "value": 2000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 50,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 20.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q051",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 90.23
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Ningbo",
+     "evidence": []
+    },
+    "moq": {
+     "value": 200,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 25,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 60,
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS",
+       "ISO9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q036",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 90.23
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Ningbo",
+     "evidence": []
+    },
+    "moq": {
+     "value": 200,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 25,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 60,
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS",
+       "ISO9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q033",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 14.01
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Shanghai",
+     "evidence": []
+    },
+    "moq": {
+     "value": 500,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 20,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 60,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "ISO9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q032",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 14.35
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": []
+    },
+    "moq": {
+     "value": 200,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 30,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q031",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 13.81
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB Shenzhen",
+     "evidence": []
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": []
+    },
+    "moq": {
+     "value": 300,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 20,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 36,
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q028",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 13.4
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": []
+    },
+    "moq": {
+     "value": 500,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 28,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 36,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q018",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 14.35
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": []
+    },
+    "moq": {
+     "value": 200,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 30,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q012",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 90.23
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Ningbo",
+     "evidence": []
+    },
+    "moq": {
+     "value": 200,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 25,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 60,
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS",
+       "ISO9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q008",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 14.24
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "China main port",
+     "evidence": []
+    },
+    "moq": {
+     "value": 300,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 35,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 60,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS",
+       "ISO9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q006",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 15.4
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "CIF",
+     "evidence": []
+    },
+    "port": {
+     "value": "Rotterdam",
+     "evidence": []
+    },
+    "moq": {
+     "value": 1000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 35,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 36,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 20.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS",
+       "ENEC"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q003",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 105.78
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "EXW",
+     "evidence": []
+    },
+    "port": {
+     "value": "Jiangmen",
+     "evidence": []
+    },
+    "moq": {
+     "value": 200,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 25,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS",
+       "ENEC"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q050",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 1.87
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": []
+    },
+    "moq": {
+     "value": 30000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 28,
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC",
+       "ISO9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q043",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 0.253
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Qingdao",
+     "evidence": []
+    },
+    "moq": {
+     "value": 3000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 20,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q040",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 0.269
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "EXW",
+     "evidence": []
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": []
+    },
+    "moq": {
+     "value": 3000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 21,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 50.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q038",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 1.87
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": []
+    },
+    "moq": {
+     "value": 30000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 28,
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC",
+       "ISO9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q025",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 0.345
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Shenzhen_Yantian",
+     "evidence": []
+    },
+    "moq": {
+     "value": 5000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 21,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 12,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 0.0,
+      "credit_days": 30
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q022",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": []
+    },
+    "moq": {
+     "value": 1000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 21,
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q013",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Yantian",
+     "evidence": []
+    },
+    "moq": {
+     "value": 5000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 21,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 12,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 0.0,
+      "credit_days": 30
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q007",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 2.28
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "EXW",
+     "evidence": []
+    },
+    "port": {
+     "value": "Yiwu",
+     "evidence": []
+    },
+    "moq": {
+     "value": 3000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 20,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 20.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC",
+       "ISO9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q005",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 0.283
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "GBP",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "DDP",
+     "evidence": []
+    },
+    "port": {
+     "value": "Felixstowe",
+     "evidence": []
+    },
+    "moq": {
+     "value": 10000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 20,
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC",
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q001",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 0.29
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Ningbo",
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 28,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 12,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 50.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC",
+       "ISO9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q048",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 15.85
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": []
+    },
+    "moq": {
+     "value": 1000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 21,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "RCM"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q047",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 18.93
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "HKD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "CIF",
+     "evidence": []
+    },
+    "port": {
+     "value": "Sydney",
+     "evidence": []
+    },
+    "moq": {
+     "value": 1000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 40,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "RCM",
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q045",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 2.52
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Ningbo",
+     "evidence": []
+    },
+    "moq": {
+     "value": 2000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 35,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "RCM",
+       "ISO9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q042",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 2.11
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": []
+    },
+    "moq": {
+     "value": 3000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 21,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "FCC"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q041",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": []
+    },
+    "moq": {
+     "value": 1000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 28,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 36,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 20.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "RCM",
+       "ISO9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q035",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 2.52
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "port": {
+     "value": "Ningbo",
+     "evidence": []
+    },
+    "moq": {
+     "value": 2000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 35,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "RCM",
+       "ISO9001"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q034",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 20.26
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "HKD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "CIF",
+     "evidence": []
+    },
+    "port": {
+     "value": "Sydney",
+     "evidence": []
+    },
+    "moq": {
+     "value": 1000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 40,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "RCM"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q030",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 1.91
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": []
+    },
+    "moq": {
+     "value": 2000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 18,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "RCM"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q016",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 13.67
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "EXW",
+     "evidence": []
+    },
+    "port": {
+     "value": "Huizhou",
+     "evidence": []
+    },
+    "moq": {
+     "value": 2000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 25,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 36,
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "RCM"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  },
+  {
+   "mail_id": "q010",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 2.02
+      }
+     ],
+     "evidence": []
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": []
+    },
+    "trade_term": {
+     "value": "Net 30",
+     "evidence": []
+    },
+    "moq": {
+     "value": 1000,
+     "evidence": []
+    },
+    "lead_time": {
+     "value": 21,
+     "evidence": []
+    },
+    "warranty": {
+     "value": 36,
+     "evidence": []
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 0.0,
+      "credit_days": 30
+     },
+     "evidence": []
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "RCM",
+       "CE"
+      ],
+      "not_held": []
+     },
+     "evidence": []
+    }
+   }
+  }
+ ],
+ "requests": [
+  {
+   "request_id": "R1",
+   "chosen": null,
+   "runner_up": null,
+   "suppliers": [
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q011"
+     ],
+     "binding_mail_id": "q011",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "quote_valid"
+     ],
+     "missing": [
+      "price",
+      "lead_time",
+      "payment_terms"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q014"
+     ],
+     "binding_mail_id": "q014",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [
+      "payment_terms",
+      "lead_time"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q015",
+      "q024"
+     ],
+     "binding_mail_id": "q024",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [
+      "payment_terms",
+      "lead_time"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q017",
+      "q023"
+     ],
+     "binding_mail_id": "q023",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "payment_terms"
+     ],
+     "missing": [
+      "payment_terms",
+      "certification"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q021"
+     ],
+     "binding_mail_id": "q021",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "lead_time"
+     ],
+     "missing": [
+      "lead_time",
+      "payment_terms"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q037"
+     ],
+     "binding_mail_id": "q037",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [
+      "payment_terms",
+      "certification"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q039"
+     ],
+     "binding_mail_id": "q039",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "payment_terms"
+     ],
+     "missing": [
+      "payment_terms",
+      "certification"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q046"
+     ],
+     "binding_mail_id": "q046",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "lead_time"
+     ],
+     "missing": [
+      "payment_terms",
+      "lead_time"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    }
+   ]
+  },
+  {
+   "request_id": "R2",
+   "chosen": {
+    "company": "公司和价格都是编的]",
+    "mail_ids": [
+     "q026"
+    ]
+   },
+   "runner_up": {
+    "company": "公司和价格都是编的]",
+    "mail_ids": [
+     "q029"
+    ]
+   },
+   "suppliers": [
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q002"
+     ],
+     "binding_mail_id": "q002",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "lead_time"
+     ],
+     "missing": [
+      "payment_terms",
+      "lead_time"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q004",
+      "q020"
+     ],
+     "binding_mail_id": "q020",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "quote_valid"
+     ],
+     "missing": [
+      "price",
+      "lead_time",
+      "payment_terms",
+      "warranty",
+      "certification"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q009"
+     ],
+     "binding_mail_id": "q009",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "lead_time"
+     ],
+     "missing": [
+      "payment_terms",
+      "lead_time"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q019"
+     ],
+     "binding_mail_id": "q019",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "lead_time"
+     ],
+     "missing": [
+      "payment_terms",
+      "trade_term",
+      "port"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q026"
+     ],
+     "binding_mail_id": "q026",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 8.57,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q027"
+     ],
+     "binding_mail_id": "q027",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "warranty"
+     ],
+     "missing": [
+      "payment_terms",
+      "warranty"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q029"
+     ],
+     "binding_mail_id": "q029",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 8.73,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q044"
+     ],
+     "binding_mail_id": "q044",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "warranty"
+     ],
+     "missing": [
+      "payment_terms",
+      "warranty"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q049"
+     ],
+     "binding_mail_id": "q049",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [
+      "payment_terms"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    }
+   ]
+  },
+  {
+   "request_id": "R3",
+   "chosen": {
+    "company": "公司和价格都是编的]",
+    "mail_ids": [
+     "q006"
+    ]
+   },
+   "runner_up": null,
+   "suppliers": [
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q003"
+     ],
+     "binding_mail_id": "q003",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "warranty"
+     ],
+     "missing": [
+      "payment_terms",
+      "warranty"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q006"
+     ],
+     "binding_mail_id": "q006",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 17.04,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q008"
+     ],
+     "binding_mail_id": "q008",
+     "verdict": "cannot_compare",
+     "reasons": [],
+     "missing": [
+      "payment_terms",
+      "port"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q012",
+      "q036",
+      "q051"
+     ],
+     "binding_mail_id": "q051",
+     "verdict": "not_eligible",
+     "reasons": [
+      "withdrawn"
+     ],
+     "missing": [
+      "payment_terms",
+      "lead_time"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q018"
+     ],
+     "binding_mail_id": "q018",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "payment_terms"
+     ],
+     "missing": [
+      "payment_terms",
+      "trade_term"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q028"
+     ],
+     "binding_mail_id": "q028",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "warranty"
+     ],
+     "missing": [
+      "payment_terms",
+      "warranty",
+      "certification"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q031"
+     ],
+     "binding_mail_id": "q031",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "payment_terms"
+     ],
+     "missing": [
+      "payment_terms",
+      "lead_time"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q032"
+     ],
+     "binding_mail_id": "q032",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "payment_terms"
+     ],
+     "missing": [
+      "payment_terms",
+      "port"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q033"
+     ],
+     "binding_mail_id": "q033",
+     "verdict": "not_eligible",
+     "reasons": [
+      "withdrawn"
+     ],
+     "missing": [
+      "payment_terms",
+      "warranty",
+      "certification"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    }
+   ]
+  },
+  {
+   "request_id": "R4",
+   "chosen": null,
+   "runner_up": null,
+   "suppliers": [
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q001"
+     ],
+     "binding_mail_id": "q001",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "moq"
+     ],
+     "missing": [
+      "moq",
+      "payment_terms",
+      "lead_time"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q005"
+     ],
+     "binding_mail_id": "q005",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "lead_time"
+     ],
+     "missing": [
+      "payment_terms",
+      "lead_time"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q007"
+     ],
+     "binding_mail_id": "q007",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "lead_time"
+     ],
+     "missing": [
+      "payment_terms",
+      "lead_time"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q013"
+     ],
+     "binding_mail_id": "q013",
+     "verdict": "cannot_compare",
+     "reasons": [],
+     "missing": [
+      "price",
+      "trade_term",
+      "port",
+      "moq",
+      "lead_time",
+      "payment_terms",
+      "certification"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q022"
+     ],
+     "binding_mail_id": "q022",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "quote_valid"
+     ],
+     "missing": [
+      "price",
+      "payment_terms",
+      "lead_time"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q025"
+     ],
+     "binding_mail_id": "q025",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "payment_terms"
+     ],
+     "missing": [
+      "payment_terms",
+      "certification"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q038",
+      "q050"
+     ],
+     "binding_mail_id": "q050",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "lead_time"
+     ],
+     "missing": [
+      "payment_terms",
+      "lead_time"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q040"
+     ],
+     "binding_mail_id": "q040",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "quote_valid"
+     ],
+     "missing": [
+      "payment_terms",
+      "trade_term",
+      "port",
+      "lead_time",
+      "certification"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q043"
+     ],
+     "binding_mail_id": "q043",
+     "verdict": "not_eligible",
+     "reasons": [
+      "withdrawn"
+     ],
+     "missing": [
+      "payment_terms",
+      "certification"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    }
+   ]
+  },
+  {
+   "request_id": "R5",
+   "chosen": {
+    "company": "公司和价格都是编的]",
+    "mail_ids": [
+     "q034"
+    ]
+   },
+   "runner_up": null,
+   "suppliers": [
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q010"
+     ],
+     "binding_mail_id": "q010",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [
+      "trade_term",
+      "port",
+      "lead_time",
+      "payment_terms",
+      "warranty",
+      "certification"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q016"
+     ],
+     "binding_mail_id": "q016",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "lead_time"
+     ],
+     "missing": [
+      "payment_terms",
+      "lead_time"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q030"
+     ],
+     "binding_mail_id": "q030",
+     "verdict": "not_eligible",
+     "reasons": [
+      "withdrawn"
+     ],
+     "missing": [
+      "port",
+      "payment_terms",
+      "certification"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q034"
+     ],
+     "binding_mail_id": "q034",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 0.1757,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q035",
+      "q045"
+     ],
+     "binding_mail_id": "q045",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [
+      "payment_terms",
+      "lead_time"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q041"
+     ],
+     "binding_mail_id": "q041",
+     "verdict": "cannot_compare",
+     "reasons": [
+      "quote_valid"
+     ],
+     "missing": [
+      "price"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q042"
+     ],
+     "binding_mail_id": "q042",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [
+      "payment_terms",
+      "price"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q047"
+     ],
+     "binding_mail_id": "q047",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [
+      "payment_terms",
+      "lead_time"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q048"
+     ],
+     "binding_mail_id": "q048",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [
+      "payment_terms",
+      "trade_term"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    }
+   ]
+  }
+ ]
+}
