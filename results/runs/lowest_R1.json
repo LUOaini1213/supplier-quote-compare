@@ -1,0 +1,41 @@
+{
+ "request_id": "R1",
+ "method": "lowest",
+ "report_currency": "USD",
+ "mailbox": {
+  "total": 12,
+  "picked": [
+   "R1-A1",
+   "R1-B1",
+   "R1-C1",
+   "R1-H1",
+   "R1-D1",
+   "R1-E1",
+   "R1-F1",
+   "R1-G1",
+   "R1-G2",
+   "R1-J1",
+   "R1-I1",
+   "R1-H2"
+  ],
+  "left_out_but_like_a_quote": [],
+  "why": {
+   "R1-A1": "像报价：lead、moq、payment、price、quote、term",
+   "R1-B1": "像报价：lead、moq、payment、price、quote、term",
+   "R1-C1": "像报价：lead、moq、payment、price、quote、term",
+   "R1-H1": "像报价：lead、moq、payment、price、quote、term",
+   "R1-D1": "像报价：lead、moq、price、term",
+   "R1-E1": "像报价：lead、moq、payment、price、quote、term",
+   "R1-F1": "像报价：lead、moq、payment、price、quote、term",
+   "R1-G1": "像报价：lead、moq、payment、price、quote、term",
+   "R1-G2": "像报价：price、quote",
+   "R1-J1": "像报价：lead、moq、payment、price、term",
+   "R1-I1": "像报价：lead、moq、payment、price、quote、term",
+   "R1-H2": "一小叠信，有数字就读"
+  }
+ },
+ "chosen_company": "Alpine Seat Industries",
+ "chosen_mail_id": "R1-H1",
+ "listed_price_usd": 7.6,
+ "companies": []
+}

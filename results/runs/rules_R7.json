@@ -1,0 +1,3389 @@
+{
+ "request_id": "R7",
+ "method": "rules",
+ "report_currency": "USD",
+ "mailbox": {
+  "total": 24,
+  "picked": [
+   "R7-01",
+   "R7-02",
+   "R7-03",
+   "R7-04",
+   "R7-09",
+   "R7-05",
+   "R7-06",
+   "R7-07",
+   "R7-08",
+   "R7-10",
+   "R7-11",
+   "R7-12",
+   "R7-13",
+   "R7-14",
+   "R7-18",
+   "R7-19",
+   "R7-15",
+   "R7-16",
+   "R7-17",
+   "R7-20",
+   "R7-21",
+   "R7-22",
+   "R7-23",
+   "R7-24"
+  ],
+  "left_out_but_like_a_quote": [],
+  "why": {
+   "R7-01": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R7-02": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R7-03": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R7-04": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R7-09": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R7-05": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R7-06": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R7-07": "像报价：lead、payment、price、quote、term、warranty",
+   "R7-08": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R7-10": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R7-11": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R7-12": "像报价：lead、moq、price、quote、term、warranty",
+   "R7-13": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R7-14": "像报价：lead、moq、payment、price、quote、term",
+   "R7-18": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R7-19": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R7-15": "像报价：lead、payment、price、quote、term、warranty",
+   "R7-16": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R7-17": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R7-20": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R7-21": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R7-22": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R7-23": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R7-24": "像报价：lead、moq、payment、price、quote、term、warranty"
+  },
+  "other_products": {}
+ },
+ "chosen_company": "Mikko Laine",
+ "chosen_mail_id": "R7-16",
+ "chosen_sender": "sales@maker-16.example",
+ "chosen_landed_cost": 4.0148,
+ "runner_up": "宁波舒展运动用品有限公司",
+ "runner_up_landed_cost": 4.1177,
+ "still_open": [
+  "Linh Tran",
+  "Mattora Sports Co., Ltd",
+  "Yuki Tanaka",
+  "东莞市展悦橡塑制品厂",
+  "林晓",
+  "苏州柔伽新材料有限公司"
+ ],
+ "companies": [
+  {
+   "company": "Mikko Laine",
+   "other_names": [],
+   "senders": [
+    "sales@maker-16.example"
+   ],
+   "mail_ids": [
+    "R7-16"
+   ],
+   "binding_mail_id": "R7-16",
+   "binding_sender": "sales@maker-16.example",
+   "merged_because": [],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 3.88,
+     "quote": "The unit price is $3.88.",
+     "mail_id": "R7-16"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "The unit price is $3.88.",
+     "mail_id": "R7-16",
+     "how": "只写了 $，按美元算"
+    },
+    "trade_term": {
+     "value": "DAP",
+     "quote": "Delivery is DAP Rotterdam.",
+     "mail_id": "R7-16"
+    },
+    "named_place": {
+     "value": "Rotterdam",
+     "at_door": true,
+     "quote": "Delivery is DAP Rotterdam.",
+     "mail_id": "R7-16"
+    },
+    "moq": {
+     "value": 1000,
+     "quote": "Minimum order is 1000 mats",
+     "mail_id": "R7-16"
+    },
+    "lead_time_days": {
+     "value": 21,
+     "quote": "Lead time is 3 weeks",
+     "mail_id": "R7-16"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "We require a 30% deposit, with the remaining balance before shipment.",
+     "mail_id": "R7-16"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "We offer a 12-month warranty",
+     "mail_id": "R7-16"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH",
+       "ISO 9001"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "We hold REACH and ISO 9001 certificates.",
+     "mail_id": "R7-16"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 4.0148,
+    "total": 12044.28,
+    "quantity": 3000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "3.88 USD × 1（1 USD 换多少美元） × 3,000 件",
+      "total": 11640.0,
+      "per_unit": 3.88
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.03
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 11,640.00 × 2.7%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 2.7
+      },
+      "total": 314.28,
+      "per_unit": 0.10476
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "0",
+      "rate_key": "import_tax|default",
+      "rate": {
+       "percent_of_customs_value_and_duty": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船",
+     "海运",
+     "货运保险",
+     "目的港卸货",
+     "目的港到仓库"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R7-16",
+     "date": "2026-11-13",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "宁波舒展运动用品有限公司",
+   "other_names": [],
+   "senders": [
+    "sales@maker-03.example"
+   ],
+   "mail_ids": [
+    "R7-03"
+   ],
+   "binding_mail_id": "R7-03",
+   "binding_sender": "sales@maker-03.example",
+   "merged_because": [],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 26.6,
+     "quote": "Regarding your request for 3000 TPE yoga mats (6mm), our unit price is 26.60 RMB per mat.",
+     "mail_id": "R7-03"
+    },
+    "currency": {
+     "value": "CNY",
+     "quote": "Regarding your request for 3000 TPE yoga mats (6mm), our unit price is 26.60 RMB per mat.",
+     "mail_id": "R7-03"
+    },
+    "trade_term": {
+     "value": "DAP",
+     "quote": "Delivery term is DAP Rotterdam – we’ll handle the logistics!",
+     "mail_id": "R7-03"
+    },
+    "named_place": {
+     "value": "Rotterdam",
+     "at_door": true,
+     "quote": "Delivery term is DAP Rotterdam – we’ll handle the logistics!",
+     "mail_id": "R7-03"
+    },
+    "moq": {
+     "value": 2000,
+     "quote": "Minimum order is 2000 mats",
+     "mail_id": "R7-03"
+    },
+    "lead_time_days": {
+     "value": 30,
+     "quote": "Lead time is approximately 30 days after deposit",
+     "mail_id": "R7-03"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "Payment terms: 30% deposit upfront, balance due before shipment. 💰",
+     "mail_id": "R7-03"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "We offer a solid 12-month warranty & we hold all necessary certificates",
+     "mail_id": "R7-03"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "We offer a solid 12-month warranty & we hold all necessary certificates, including REACH. ✅",
+     "mail_id": "R7-03"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 4.1177,
+    "total": 12353.03,
+    "quantity": 3000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "26.6 CNY × 0.149632（1 CNY 换多少美元） × 3,000 件",
+      "total": 11940.6336,
+      "per_unit": 3.980211
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.03
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 11,940.63 × 2.7%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 2.7
+      },
+      "total": 322.3971,
+      "per_unit": 0.107466
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "0",
+      "rate_key": "import_tax|default",
+      "rate": {
+       "percent_of_customs_value_and_duty": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船",
+     "海运",
+     "货运保险",
+     "目的港卸货",
+     "目的港到仓库"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R7-03",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Linh Tran",
+   "other_names": [],
+   "senders": [
+    "sales@maker-22.example"
+   ],
+   "mail_ids": [
+    "R7-22"
+   ],
+   "binding_mail_id": "R7-22",
+   "binding_sender": "sales@maker-22.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "currency"
+   ],
+   "not_stated": [
+    "currency"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 5.41,
+     "quote": "*   Unit Price: 5.84 for 1000 to 2999 mats, 5.41 from 3000 mats, 5.14 from 6000 mats",
+     "mail_id": "R7-22"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 1000.0,
+       "each": 5.84,
+       "currency": null
+      },
+      {
+       "from": 3000.0,
+       "each": 5.41,
+       "currency": null
+      },
+      {
+       "from": 6000.0,
+       "each": 5.14,
+       "currency": null
+      }
+     ],
+     "quote": "*   Unit Price: 5.84 for 1000 to 2999 mats, 5.41 from 3000 mats, 5.14 from 6000 mats",
+     "mail_id": "R7-22"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "*   Delivery Term: FOB Xiamen",
+     "mail_id": "R7-22"
+    },
+    "named_place": {
+     "value": "Xiamen",
+     "at_door": false,
+     "quote": "*   Delivery Term: FOB Xiamen",
+     "mail_id": "R7-22"
+    },
+    "moq": {
+     "value": 1000,
+     "quote": "*   Minimum Order: 1000 mats",
+     "mail_id": "R7-22"
+    },
+    "lead_time_days": {
+     "value": 40,
+     "quote": "*   Lead Time: 40 days after deposit",
+     "mail_id": "R7-22"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "*   Payment Terms: 30% deposit, the remaining balance prior to shipment",
+     "mail_id": "R7-22"
+    },
+    "warranty_months": {
+     "value": 24,
+     "quote": "*   Warranty: 24 months",
+     "mail_id": "R7-22"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH",
+       "ISO 9001"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "*   Certificates Held: REACH and ISO 9001",
+     "mail_id": "R7-22"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R7-22",
+     "date": "2026-11-14",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "en",
+    "subject": "Your quotation: 1 point to confirm (TPE yoga mat 6 mm, 3,000 pcs)",
+    "body": "Hello Linh Tran,\n\nThank you for your quotation of 2026-11-14. Before we can compare it with the other offers, please confirm:\n\n1. Which currency is your unit price of 5.41 in?\n\nPlease reply to this email. We will hold your offer out of the comparison until then.\n"
+   }
+  },
+  {
+   "company": "Mattora Sports Co., Ltd",
+   "other_names": [],
+   "senders": [
+    "sales@maker-02.example"
+   ],
+   "mail_ids": [
+    "R7-02"
+   ],
+   "binding_mail_id": "R7-02",
+   "binding_sender": "sales@maker-02.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "currency"
+   ],
+   "not_stated": [
+    "currency"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 4.43,
+     "quote": "We sincerely apologize, this was a mistake and the correct unit price is 4.43.",
+     "mail_id": "R7-02"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "Our standard delivery term is FOB Ningbo.",
+     "mail_id": "R7-02"
+    },
+    "named_place": {
+     "value": "Ningbo",
+     "at_door": false,
+     "quote": "Our standard delivery term is FOB Ningbo.",
+     "mail_id": "R7-02"
+    },
+    "moq": {
+     "value": 1000,
+     "quote": "A minimum order quantity of 1000 mats applies",
+     "mail_id": "R7-02"
+    },
+    "lead_time_days": {
+     "value": 18,
+     "quote": "The lead time for this order is 18 days after the deposit is received",
+     "mail_id": "R7-02"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 40.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "Payment terms are as follows: a 40% deposit is required upfront, with the remaining balance due prior to shipment.",
+     "mail_id": "R7-02"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "All our yoga mats are covered by a 12-month warranty",
+     "mail_id": "R7-02"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "We hold relevant certifications, including REACH.",
+     "mail_id": "R7-02"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R7-02",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "en",
+    "subject": "Your quotation: 1 point to confirm (TPE yoga mat 6 mm, 3,000 pcs)",
+    "body": "Hello Eric Pan,\n\nThank you for your quotation of 2026-11-10. Before we can compare it with the other offers, please confirm:\n\n1. Which currency is your unit price of 4.43 in?\n\nPlease reply to this email. We will hold your offer out of the comparison until then.\n"
+   }
+  },
+  {
+   "company": "Yuki Tanaka",
+   "other_names": [],
+   "senders": [
+    "sales@maker-12.example"
+   ],
+   "mail_ids": [
+    "R7-12"
+   ],
+   "binding_mail_id": "R7-12",
+   "binding_sender": "sales@maker-12.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "payment"
+   ],
+   "not_stated": [
+    "payment"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 4.61,
+     "quote": "We have identified a slight error in this initial figure and the correct unit price is 4.61 euros.",
+     "mail_id": "R7-12"
+    },
+    "currency": {
+     "value": "EUR",
+     "quote": "We have identified a slight error in this initial figure and the correct unit price is 4.61 euros.",
+     "mail_id": "R7-12"
+    },
+    "trade_term": {
+     "value": "DAP",
+     "quote": "Delivery terms will be DAP Rotterdam.",
+     "mail_id": "R7-12"
+    },
+    "named_place": {
+     "value": "Rotterdam",
+     "at_door": true,
+     "quote": "Delivery terms will be DAP Rotterdam.",
+     "mail_id": "R7-12"
+    },
+    "moq": {
+     "value": 1500,
+     "quote": "subject to a minimum order quantity of 1500 mats",
+     "mail_id": "R7-12"
+    },
+    "lead_time_days": {
+     "value": 35,
+     "quote": "The anticipated lead time for this order is 5 weeks",
+     "mail_id": "R7-12"
+    },
+    "warranty_months": {
+     "value": 24,
+     "quote": "All our mats are covered by a 24-month warranty",
+     "mail_id": "R7-12"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "We hold all relevant certificates, including REACH certification.",
+     "mail_id": "R7-12"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R7-12",
+     "date": "2026-11-12",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "en",
+    "subject": "Your quotation: 1 point to confirm (TPE yoga mat 6 mm, 3,000 pcs)",
+    "body": "Hello Yuki Tanaka,\n\nThank you for your quotation of 2026-11-12. Before we can compare it with the other offers, please confirm:\n\n1. What are your payment terms: how much deposit, and when is the balance due?\n\nPlease reply to this email. We will hold your offer out of the comparison until then.\n"
+   }
+  },
+  {
+   "company": "东莞市展悦橡塑制品厂",
+   "other_names": [],
+   "senders": [
+    "sales@maker-09.example"
+   ],
+   "mail_ids": [
+    "R7-09"
+   ],
+   "binding_mail_id": "R7-09",
+   "binding_sender": "sales@maker-09.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "lead_time"
+   ],
+   "not_stated": [
+    "lead_time"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 5.22,
+     "quote": "3000个及以上，单价为5.22美元；",
+     "mail_id": "R7-09"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "3000个及以上，单价为5.22美元；",
+     "mail_id": "R7-09"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 1000.0,
+       "each": 5.64,
+       "currency": "USD"
+      },
+      {
+       "from": 3000.0,
+       "each": 5.22,
+       "currency": "USD"
+      },
+      {
+       "from": 6000.0,
+       "each": 4.96,
+       "currency": "USD"
+      }
+     ],
+     "quote": "3000个及以上，单价为5.22美元；",
+     "mail_id": "R7-09"
+    },
+    "trade_term": {
+     "value": "EXW",
+     "quote": "*   **交货方式：** EXW 义乌",
+     "mail_id": "R7-09"
+    },
+    "named_place": {
+     "value": "Yiwu",
+     "at_door": false,
+     "quote": "*   **交货方式：** EXW 义乌",
+     "mail_id": "R7-09"
+    },
+    "moq": {
+     "value": 2000,
+     "quote": "*   **起订量：** 2000个",
+     "mail_id": "R7-09"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 20.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "*   **付款方式：** 预付20%定金，余款在发货前支付。",
+     "mail_id": "R7-09"
+    },
+    "warranty_months": {
+     "value": 18,
+     "quote": "*   **保修期：** 18个月",
+     "mail_id": "R7-09"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "*   **认证：** 拥有REACH认证",
+     "mail_id": "R7-09"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R7-09",
+     "date": "2026-11-11",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "zh",
+    "subject": "报价还差 1 项，请补充（TPE 瑜伽垫，3,000 件）",
+    "body": "您好，黄先生：\n\n谢谢您 2026-11-11 的报价。我们要把几家放在一起比，还差下面 1 项：\n\n1. 从下单到能交货要多少天？我们需要在 45 天以内。\n\n麻烦直接回复这封邮件。收到之前，这份报价先不参加比较。\n"
+   }
+  },
+  {
+   "company": "林晓",
+   "other_names": [],
+   "senders": [
+    "sales@maker-05.example"
+   ],
+   "mail_ids": [
+    "R7-05"
+   ],
+   "binding_mail_id": "R7-05",
+   "binding_sender": "sales@maker-05.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "lead_time"
+   ],
+   "not_stated": [
+    "lead_time"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 3.43,
+     "quote": "针对您需要的3000块瑜伽垫（TPE材质，6毫米厚度），我们这边报价为每打41.16美元，总共计1544.4美元。",
+     "mail_id": "R7-05",
+     "how": "41.16 ÷ 12 件"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "针对您需要的3000块瑜伽垫（TPE材质，6毫米厚度），我们这边报价为每打41.16美元，总共计1544.4美元。",
+     "mail_id": "R7-05"
+    },
+    "trade_term": {
+     "value": "CIF",
+     "quote": "我们的默认交货方式为CIF Rotterdam，满2000块起订，付款方式为30%的定金，剩余款项在发货前支付，并且我们提供18个月的质保，同时我们持有REACH和ISO 9001两大认证。",
+     "mail_id": "R7-05"
+    },
+    "named_place": {
+     "value": "Rotterdam",
+     "at_door": false,
+     "quote": "我们的默认交货方式为CIF Rotterdam，满2000块起订，付款方式为30%的定金，剩余款项在发货前支付，并且我们提供18个月的质保，同时我们持有REACH和ISO 9001两大认证。",
+     "mail_id": "R7-05"
+    },
+    "moq": {
+     "value": 2000,
+     "quote": "满2000块起订",
+     "mail_id": "R7-05"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "我们的默认交货方式为CIF Rotterdam，满2000块起订，付款方式为30%的定金，剩余款项在发货前支付，并且我们提供18个月的质保，同时我们持有REACH和ISO 9001两大认证。",
+     "mail_id": "R7-05"
+    },
+    "warranty_months": {
+     "value": 18,
+     "quote": "并且我们提供18个月的质保",
+     "mail_id": "R7-05"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH",
+       "ISO 9001"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "我们的默认交货方式为CIF Rotterdam，满2000块起订，付款方式为30%的定金，剩余款项在发货前支付，并且我们提供18个月的质保，同时我们持有REACH和ISO 9001两大认证。",
+     "mail_id": "R7-05"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R7-05",
+     "date": "2026-11-11",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "zh",
+    "subject": "报价还差 1 项，请补充（TPE 瑜伽垫，3,000 件）",
+    "body": "您好，林晓：\n\n谢谢您 2026-11-11 的报价。我们要把几家放在一起比，还差下面 1 项：\n\n1. 从下单到能交货要多少天？我们需要在 45 天以内。\n\n麻烦直接回复这封邮件。收到之前，这份报价先不参加比较。\n"
+   }
+  },
+  {
+   "company": "苏州柔伽新材料有限公司",
+   "other_names": [],
+   "senders": [
+    "sales@maker-14.example"
+   ],
+   "mail_ids": [
+    "R7-14"
+   ],
+   "binding_mail_id": "R7-14",
+   "binding_sender": "sales@maker-14.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "warranty"
+   ],
+   "not_stated": [
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 21.7,
+     "quote": "单价：21.70 RMB/个",
+     "mail_id": "R7-14"
+    },
+    "currency": {
+     "value": "CNY",
+     "quote": "单价：21.70 RMB/个",
+     "mail_id": "R7-14"
+    },
+    "trade_term": {
+     "value": "DDP",
+     "quote": "交货方式：DDP 鹿特丹",
+     "mail_id": "R7-14"
+    },
+    "named_place": {
+     "value": "Rotterdam",
+     "at_door": true,
+     "quote": "交货方式：DDP 鹿特丹",
+     "mail_id": "R7-14"
+    },
+    "moq": {
+     "value": 500,
+     "quote": "最低订货量：500个",
+     "mail_id": "R7-14"
+    },
+    "lead_time_days": {
+     "value": 40,
+     "quote": "生产周期：签订合同后40天",
+     "mail_id": "R7-14"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 20.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "付款方式：预付20% 定金，剩余款项提货前支付",
+     "mail_id": "R7-14"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "资质认证：已通过REACH认证",
+     "mail_id": "R7-14"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R7-14",
+     "date": "2026-11-12",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "zh",
+    "subject": "报价还差 1 项，请补充（TPE 瑜伽垫，3,000 件）",
+    "body": "您好，顾小姐：\n\n谢谢您 2026-11-12 的报价。我们要把几家放在一起比，还差下面 1 项：\n\n1. 质保多长时间？我们要求至少 12 个月。\n\n麻烦直接回复这封邮件。收到之前，这份报价先不参加比较。\n"
+   }
+  },
+  {
+   "company": "Tom Whitby - Oakline Trading",
+   "other_names": [],
+   "senders": [
+    "sales@maker-08.example"
+   ],
+   "mail_ids": [
+    "R7-08"
+   ],
+   "binding_mail_id": "R7-08",
+   "binding_sender": "sales@maker-08.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "warranty",
+     "text": "质保 6 个月，少于要求的 12 个月",
+     "mail_id": "R7-08",
+     "quote": "Mats come with a 6 month warranty & we hold all the necessary certificates"
+    }
+   ],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 3.48,
+     "quote": "Unit price was 3.83 USD - sorry about that, a bit of a mix-up, it’s actually 3.48 USD now!",
+     "mail_id": "R7-08"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "Unit price was 3.83 USD - sorry about that, a bit of a mix-up, it’s actually 3.48 USD now!",
+     "mail_id": "R7-08"
+    },
+    "trade_term": {
+     "value": "CFR",
+     "quote": "CFR Rotterdam delivery, min order 500 mats, 40 days lead time after deposit. 40% deposit upfront, rest due before shipment.",
+     "mail_id": "R7-08"
+    },
+    "named_place": {
+     "value": "Rotterdam",
+     "at_door": false,
+     "quote": "CFR Rotterdam delivery, min order 500 mats, 40 days lead time after deposit. 40% deposit upfront, rest due before shipment.",
+     "mail_id": "R7-08"
+    },
+    "moq": {
+     "value": 500,
+     "quote": "min order 500 mats",
+     "mail_id": "R7-08"
+    },
+    "lead_time_days": {
+     "value": 40,
+     "quote": "40 days lead time after deposit",
+     "mail_id": "R7-08"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 40.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "CFR Rotterdam delivery, min order 500 mats, 40 days lead time after deposit. 40% deposit upfront, rest due before shipment.",
+     "mail_id": "R7-08"
+    },
+    "warranty_months": {
+     "value": 6,
+     "quote": "Mats come with a 6 month warranty & we hold all the necessary certificates",
+     "mail_id": "R7-08"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "Mats come with a 6 month warranty & we hold all the necessary certificates, including REACH.",
+     "mail_id": "R7-08"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 3.9747,
+    "total": 11924.05,
+    "quantity": 3000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "3.48 USD × 1（1 USD 换多少美元） × 3,000 件",
+      "total": 10440.0,
+      "per_unit": 3.48
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 10,440.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 31.32,
+      "per_unit": 0.01044
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 36 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 648.0,
+      "per_unit": 0.216
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.03
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 10,471.32 × 2.7%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 2.7
+      },
+      "total": 282.7256,
+      "per_unit": 0.094242
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "0",
+      "rate_key": "import_tax|default",
+      "rate": {
+       "percent_of_customs_value_and_duty": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 36 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 432.0,
+      "per_unit": 0.144
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船",
+     "海运"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R7-08",
+     "date": "2026-11-11",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Arvind - Kaveri Rubber Works",
+   "other_names": [],
+   "senders": [
+    "sales@maker-13.example"
+   ],
+   "mail_ids": [
+    "R7-13"
+   ],
+   "binding_mail_id": "R7-13",
+   "binding_sender": "sales@maker-13.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "warranty",
+     "text": "质保 6 个月，少于要求的 12 个月",
+     "mail_id": "R7-13",
+     "quote": "We offer a 6 month warranty & have REACH & ISO 9001 certificates"
+    }
+   ],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 3.94,
+     "quote": "That was a mistake, it’s actually 3.94 euros now.",
+     "mail_id": "R7-13"
+    },
+    "currency": {
+     "value": "EUR",
+     "quote": "That was a mistake, it’s actually 3.94 euros now.",
+     "mail_id": "R7-13"
+    },
+    "trade_term": {
+     "value": "DDP",
+     "quote": "DDP Rotterdam delivery, min order 1000 mats, 30 days lead time after deposit, 30% deposit needed + balance before shipment.",
+     "mail_id": "R7-13"
+    },
+    "named_place": {
+     "value": "Rotterdam",
+     "at_door": true,
+     "quote": "DDP Rotterdam delivery, min order 1000 mats, 30 days lead time after deposit, 30% deposit needed + balance before shipment.",
+     "mail_id": "R7-13"
+    },
+    "moq": {
+     "value": 1000,
+     "quote": "min order 1000 mats",
+     "mail_id": "R7-13"
+    },
+    "lead_time_days": {
+     "value": 30,
+     "quote": "30 days lead time after deposit",
+     "mail_id": "R7-13"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "DDP Rotterdam delivery, min order 1000 mats, 30 days lead time after deposit, 30% deposit needed + balance before shipment.",
+     "mail_id": "R7-13"
+    },
+    "warranty_months": {
+     "value": 6,
+     "quote": "We offer a 6 month warranty & have REACH & ISO 9001 certificates",
+     "mail_id": "R7-13"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH",
+       "ISO 9001"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "We offer a 6 month warranty & have REACH & ISO 9001 certificates.",
+     "mail_id": "R7-13"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 4.2067,
+    "total": 12620.21,
+    "quantity": 3000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "3.94 EUR × 1.0677（1 EUR 换多少美元） × 3,000 件",
+      "total": 12620.214,
+      "per_unit": 4.206738
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船",
+     "海运",
+     "货运保险",
+     "目的港卸货",
+     "进口报关",
+     "关税",
+     "进口环节税",
+     "目的港到仓库"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R7-13",
+     "date": "2026-11-12",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Selina 沈",
+   "other_names": [],
+   "senders": [
+    "sales@maker-21.example"
+   ],
+   "mail_ids": [
+    "R7-21"
+   ],
+   "binding_mail_id": "R7-21",
+   "binding_sender": "sales@maker-21.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "warranty",
+     "text": "质保 6 个月，少于要求的 12 个月",
+     "mail_id": "R7-21",
+     "quote": "我们提供6个月的质保"
+    }
+   ],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 4.39,
+     "quote": "关于3000块瑜伽垫（TPE，6mm）的报价：原价是4.83美元/块，不过好像有点错误，现在应该是4.39美元/块啦！",
+     "mail_id": "R7-21"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "关于3000块瑜伽垫（TPE，6mm）的报价：原价是4.83美元/块，不过好像有点错误，现在应该是4.39美元/块啦！",
+     "mail_id": "R7-21"
+    },
+    "trade_term": {
+     "value": "DDP",
+     "quote": "DDP Rotterdam 运输，最低起订1500块。",
+     "mail_id": "R7-21"
+    },
+    "named_place": {
+     "value": "Rotterdam",
+     "at_door": true,
+     "quote": "DDP Rotterdam 运输，最低起订1500块。",
+     "mail_id": "R7-21"
+    },
+    "moq": {
+     "value": 1500,
+     "quote": "最低起订1500块",
+     "mail_id": "R7-21"
+    },
+    "lead_time_days": {
+     "value": 18,
+     "quote": "生产周期18天",
+     "mail_id": "R7-21"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 20.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "付款方式是20%定金，剩余款项在发货前支付。",
+     "mail_id": "R7-21"
+    },
+    "warranty_months": {
+     "value": 6,
+     "quote": "我们提供6个月的质保",
+     "mail_id": "R7-21"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "我们提供6个月的质保，并且持有REACH证书。",
+     "mail_id": "R7-21"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 4.39,
+    "total": 13170.0,
+    "quantity": 3000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "4.39 USD × 1（1 USD 换多少美元） × 3,000 件",
+      "total": 13170.0,
+      "per_unit": 4.39
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船",
+     "海运",
+     "货运保险",
+     "目的港卸货",
+     "进口报关",
+     "关税",
+     "进口环节税",
+     "目的港到仓库"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R7-21",
+     "date": "2026-11-14",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Grace Oduya",
+   "other_names": [],
+   "senders": [
+    "sales@maker-10.example"
+   ],
+   "mail_ids": [
+    "R7-10"
+   ],
+   "binding_mail_id": "R7-10",
+   "binding_sender": "sales@maker-10.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "lead_time",
+     "text": "交期 55 天，超过上限 45 天",
+     "mail_id": "R7-10",
+     "quote": "with a lead time of 55 days following deposit payment – we typically require a 40% deposit upfront with the remaining balance due before shipment"
+    }
+   ],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 3.03,
+     "quote": "Regarding your request for 3000 TPE yoga mats (6mm), the unit price would be 3.03 euros each.",
+     "mail_id": "R7-10"
+    },
+    "currency": {
+     "value": "EUR",
+     "quote": "Regarding your request for 3000 TPE yoga mats (6mm), the unit price would be 3.03 euros each.",
+     "mail_id": "R7-10"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "We can arrange delivery under FOB Qingdao terms and the minimum order is 500 mats, with a lead time of 55 days following deposit payment – we typically require a 40% deposit upfront with the remaining balance due before shipment.",
+     "mail_id": "R7-10"
+    },
+    "named_place": {
+     "value": "Qingdao",
+     "at_door": false,
+     "quote": "We can arrange delivery under FOB Qingdao terms and the minimum order is 500 mats, with a lead time of 55 days following deposit payment – we typically require a 40% deposit upfront with the remaining balance due before shipment.",
+     "mail_id": "R7-10"
+    },
+    "moq": {
+     "value": 500,
+     "quote": "We can arrange delivery under FOB Qingdao terms and the minimum order is 500 mats",
+     "mail_id": "R7-10"
+    },
+    "lead_time_days": {
+     "value": 55,
+     "quote": "with a lead time of 55 days following deposit payment – we typically require a 40% deposit upfront with the remaining balance due before shipment",
+     "mail_id": "R7-10"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 40.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "We can arrange delivery under FOB Qingdao terms and the minimum order is 500 mats, with a lead time of 55 days following deposit payment – we typically require a 40% deposit upfront with the remaining balance due before shipment.",
+     "mail_id": "R7-10"
+    },
+    "warranty_months": {
+     "value": 18,
+     "quote": "We also offer a 18-month warranty and hold all necessary REACH certificates for your peace of mind",
+     "mail_id": "R7-10"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "We also offer a 18-month warranty and hold all necessary REACH certificates for your peace of mind.",
+     "mail_id": "R7-10"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 4.8932,
+    "total": 14679.68,
+    "quantity": 3000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "3.03 EUR × 1.0677（1 EUR 换多少美元） × 3,000 件",
+      "total": 9705.393,
+      "per_unit": 3.235131
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 95 × 36 立方米",
+      "rate_key": "main_freight|asia_east>europe",
+      "rate": {
+       "per_m3": 95
+      },
+      "total": 3420.0,
+      "per_unit": 1.14
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 9,705.39 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 29.1162,
+      "per_unit": 0.009705
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 36 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 648.0,
+      "per_unit": 0.216
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.03
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 13,154.51 × 2.7%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 2.7
+      },
+      "total": 355.1717,
+      "per_unit": 0.118391
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "0",
+      "rate_key": "import_tax|default",
+      "rate": {
+       "percent_of_customs_value_and_duty": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 36 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 432.0,
+      "per_unit": 0.144
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R7-10",
+     "date": "2026-11-12",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "May Chen",
+   "other_names": [],
+   "senders": [
+    "sales@maker-15.example"
+   ],
+   "mail_ids": [
+    "R7-15"
+   ],
+   "binding_mail_id": "R7-15",
+   "binding_sender": "sales@maker-15.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "payment",
+     "text": "要先付 50%，超过上限 40%",
+     "mail_id": "R7-15",
+     "quote": "We’ll arrange delivery FOB Shenzhen, with a lead time of 30 days following your deposit, and we’ll require a 50% deposit upfront with the remaining balance due before shipment."
+    }
+   ],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 3.6,
+     "quote": "The price is $43.20 per dozen, and to fulfill your order of that size, the minimum we can offer is 1500 mats.",
+     "mail_id": "R7-15",
+     "how": "43.2 ÷ 12 件"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "The price is $43.20 per dozen, and to fulfill your order of that size, the minimum we can offer is 1500 mats.",
+     "mail_id": "R7-15",
+     "how": "只写了 $，按美元算"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "We’ll arrange delivery FOB Shenzhen, with a lead time of 30 days following your deposit, and we’ll require a 50% deposit upfront with the remaining balance due before shipment.",
+     "mail_id": "R7-15"
+    },
+    "named_place": {
+     "value": "Shenzhen",
+     "at_door": false,
+     "quote": "We’ll arrange delivery FOB Shenzhen, with a lead time of 30 days following your deposit, and we’ll require a 50% deposit upfront with the remaining balance due before shipment.",
+     "mail_id": "R7-15"
+    },
+    "moq": {
+     "value": 1500,
+     "quote": "the minimum we can offer is 1500 mats",
+     "mail_id": "R7-15"
+    },
+    "lead_time_days": {
+     "value": 30,
+     "quote": "with a lead time of 30 days following your deposit",
+     "mail_id": "R7-15"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 50.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "We’ll arrange delivery FOB Shenzhen, with a lead time of 30 days following your deposit, and we’ll require a 50% deposit upfront with the remaining balance due before shipment.",
+     "mail_id": "R7-15"
+    },
+    "warranty_months": {
+     "value": 18,
+     "quote": "all our mats come with an 18-month warranty and we hold the necessary REACH certificates",
+     "mail_id": "R7-15"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "Rest assured, all our mats come with an 18-month warranty and we hold the necessary REACH certificates.",
+     "mail_id": "R7-15"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 5.2691,
+    "total": 15807.21,
+    "quantity": 3000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "3.6 USD × 1（1 USD 换多少美元） × 3,000 件",
+      "total": 10800.0,
+      "per_unit": 3.6
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 95 × 36 立方米",
+      "rate_key": "main_freight|asia_east>europe",
+      "rate": {
+       "per_m3": 95
+      },
+      "total": 3420.0,
+      "per_unit": 1.14
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 10,800.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 32.4,
+      "per_unit": 0.0108
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 36 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 648.0,
+      "per_unit": 0.216
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.03
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 14,252.40 × 2.7%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 2.7
+      },
+      "total": 384.8148,
+      "per_unit": 0.128272
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "0",
+      "rate_key": "import_tax|default",
+      "rate": {
+       "percent_of_customs_value_and_duty": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 36 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 432.0,
+      "per_unit": 0.144
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R7-15",
+     "date": "2026-11-13",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "姜工",
+   "other_names": [],
+   "senders": [
+    "sales@maker-11.example"
+   ],
+   "mail_ids": [
+    "R7-11"
+   ],
+   "binding_mail_id": "R7-11",
+   "binding_sender": "sales@maker-11.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "warranty",
+     "text": "质保 6 个月，少于要求的 12 个月",
+     "mail_id": "R7-11",
+     "quote": "*   产品保修期是6个月"
+    }
+   ],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 24.8,
+     "quote": "*   单价是24.80 RMB/块。",
+     "mail_id": "R7-11"
+    },
+    "currency": {
+     "value": "CNY",
+     "quote": "*   单价是24.80 RMB/块。",
+     "mail_id": "R7-11"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "*   运送方式是FOB Shanghai。",
+     "mail_id": "R7-11"
+    },
+    "named_place": {
+     "value": "Shanghai",
+     "at_door": false,
+     "quote": "*   运送方式是FOB Shanghai。",
+     "mail_id": "R7-11"
+    },
+    "moq": {
+     "value": 800,
+     "quote": "*   最低起订量是800块",
+     "mail_id": "R7-11"
+    },
+    "lead_time_days": {
+     "value": 21,
+     "quote": "*   交货周期大约3周",
+     "mail_id": "R7-11"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 20.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "*   付款方式是20%的定金，剩余款项在发货前支付。",
+     "mail_id": "R7-11"
+    },
+    "warranty_months": {
+     "value": 6,
+     "quote": "*   产品保修期是6个月",
+     "mail_id": "R7-11"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "*   我们持有REACH证书。",
+     "mail_id": "R7-11"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 5.3833,
+    "total": 16149.84,
+    "quantity": 3000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "24.8 CNY × 0.149632（1 CNY 换多少美元） × 3,000 件",
+      "total": 11132.6208,
+      "per_unit": 3.710874
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 95 × 36 立方米",
+      "rate_key": "main_freight|asia_east>europe",
+      "rate": {
+       "per_m3": 95
+      },
+      "total": 3420.0,
+      "per_unit": 1.14
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 11,132.62 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 33.3979,
+      "per_unit": 0.011133
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 36 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 648.0,
+      "per_unit": 0.216
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.03
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 14,586.02 × 2.7%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 2.7
+      },
+      "total": 393.8225,
+      "per_unit": 0.131274
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "0",
+      "rate_key": "import_tax|default",
+      "rate": {
+       "percent_of_customs_value_and_duty": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 36 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 432.0,
+      "per_unit": 0.144
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R7-11",
+     "date": "2026-11-12",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Stretchwell Ltd",
+   "other_names": [],
+   "senders": [
+    "sales@maker-18.example"
+   ],
+   "mail_ids": [
+    "R7-18"
+   ],
+   "binding_mail_id": "R7-18",
+   "binding_sender": "sales@maker-18.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "moq",
+     "text": "起订量 5,000 件，大于要买的 3,000 件",
+     "mail_id": "R7-18",
+     "quote": "Minimum order is 5000 mats"
+    }
+   ],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 3.24,
+     "quote": "Quick quote: Unit price is €3.24 per mat.",
+     "mail_id": "R7-18"
+    },
+    "currency": {
+     "value": "EUR",
+     "quote": "Quick quote: Unit price is €3.24 per mat.",
+     "mail_id": "R7-18"
+    },
+    "trade_term": {
+     "value": "EXW",
+     "quote": "Delivery EXW Yiwu.",
+     "mail_id": "R7-18"
+    },
+    "named_place": {
+     "value": "Yiwu",
+     "at_door": false,
+     "quote": "Delivery EXW Yiwu.",
+     "mail_id": "R7-18"
+    },
+    "moq": {
+     "value": 5000,
+     "quote": "Minimum order is 5000 mats",
+     "mail_id": "R7-18"
+    },
+    "lead_time_days": {
+     "value": 18,
+     "quote": "Lead time is 18 days after deposit",
+     "mail_id": "R7-18"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "We require a 30% deposit, balance before shipment. 24 month warranty.",
+     "mail_id": "R7-18"
+    },
+    "warranty_months": {
+     "value": 24,
+     "quote": "24 month warranty",
+     "mail_id": "R7-18"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH",
+       "ISO 9001"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "We hold REACH & ISO 9001 certificates.",
+     "mail_id": "R7-18"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 5.4405,
+    "total": 16321.51,
+    "quantity": 3000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "3.24 EUR × 1.0677（1 EUR 换多少美元） × 3,000 件",
+      "total": 10378.044,
+      "per_unit": 3.459348
+     },
+     {
+      "leg": "origin_inland",
+      "name": "工厂到装货港",
+      "formula": "每立方米 14 × 36 立方米",
+      "rate_key": "origin_inland|inland",
+      "rate": {
+       "per_m3": 14
+      },
+      "total": 504.0,
+      "per_unit": 0.168
+     },
+     {
+      "leg": "export_clearance",
+      "name": "出口报关",
+      "formula": "每票 60",
+      "rate_key": "export_clearance|default",
+      "rate": {
+       "per_shipment": 60
+      },
+      "total": 60.0,
+      "per_unit": 0.02
+     },
+     {
+      "leg": "origin_loading",
+      "name": "装船",
+      "formula": "每立方米 10 × 36 立方米",
+      "rate_key": "origin_loading|default",
+      "rate": {
+       "per_m3": 10
+      },
+      "total": 360.0,
+      "per_unit": 0.12
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 95 × 36 立方米",
+      "rate_key": "main_freight|asia_east>europe",
+      "rate": {
+       "per_m3": 95
+      },
+      "total": 3420.0,
+      "per_unit": 1.14
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 10,378.04 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 31.1341,
+      "per_unit": 0.010378
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 36 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 648.0,
+      "per_unit": 0.216
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.03
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 14,753.18 × 2.7%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 2.7
+      },
+      "total": 398.3358,
+      "per_unit": 0.132779
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "0",
+      "rate_key": "import_tax|default",
+      "rate": {
+       "percent_of_customs_value_and_duty": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 36 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 432.0,
+      "per_unit": 0.144
+     }
+    ],
+    "seller_pays": [],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R7-18",
+     "date": "2026-11-13",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Fergus Boyd",
+   "other_names": [],
+   "senders": [
+    "sales@maker-20.example"
+   ],
+   "mail_ids": [
+    "R7-20"
+   ],
+   "binding_mail_id": "R7-20",
+   "binding_sender": "sales@maker-20.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "payment",
+     "text": "要先付 50%，超过上限 40%",
+     "mail_id": "R7-20",
+     "quote": "Our standard delivery term is DAP Rotterdam, and you can expect a lead time of 30 days after your deposit is received, with payment structured as a 50% deposit and the remaining balance prior to shipment."
+    },
+    {
+     "rule": "warranty",
+     "text": "质保 6 个月，少于要求的 12 个月",
+     "mail_id": "R7-20",
+     "quote": "all our mats carry a 6-month warranty and we hold all relevant REACH certificates"
+    }
+   ],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 5.31,
+     "quote": "Following up on your request for 3000 TPE yoga mats (6mm), we’re happy to offer a quotation at $5.31 per mat for your order, with a minimum order of 1000 mats.",
+     "mail_id": "R7-20"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "Following up on your request for 3000 TPE yoga mats (6mm), we’re happy to offer a quotation at $5.31 per mat for your order, with a minimum order of 1000 mats.",
+     "mail_id": "R7-20",
+     "how": "只写了 $，按美元算"
+    },
+    "trade_term": {
+     "value": "DAP",
+     "quote": "Our standard delivery term is DAP Rotterdam, and you can expect a lead time of 30 days after your deposit is received, with payment structured as a 50% deposit and the remaining balance prior to shipment.",
+     "mail_id": "R7-20"
+    },
+    "named_place": {
+     "value": "Rotterdam",
+     "at_door": true,
+     "quote": "Our standard delivery term is DAP Rotterdam, and you can expect a lead time of 30 days after your deposit is received, with payment structured as a 50% deposit and the remaining balance prior to shipment.",
+     "mail_id": "R7-20"
+    },
+    "moq": {
+     "value": 1000,
+     "quote": "with a minimum order of 1000 mats",
+     "mail_id": "R7-20"
+    },
+    "lead_time_days": {
+     "value": 30,
+     "quote": "and you can expect a lead time of 30 days after your deposit is received",
+     "mail_id": "R7-20"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 50.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "Our standard delivery term is DAP Rotterdam, and you can expect a lead time of 30 days after your deposit is received, with payment structured as a 50% deposit and the remaining balance prior to shipment.",
+     "mail_id": "R7-20"
+    },
+    "warranty_months": {
+     "value": 6,
+     "quote": "all our mats carry a 6-month warranty and we hold all relevant REACH certificates",
+     "mail_id": "R7-20"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "Rest assured, all our mats carry a 6-month warranty and we hold all relevant REACH certificates.",
+     "mail_id": "R7-20"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 5.4834,
+    "total": 16450.11,
+    "quantity": 3000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "5.31 USD × 1（1 USD 换多少美元） × 3,000 件",
+      "total": 15930.0,
+      "per_unit": 5.31
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.03
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 15,930.00 × 2.7%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 2.7
+      },
+      "total": 430.11,
+      "per_unit": 0.14337
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "0",
+      "rate_key": "import_tax|default",
+      "rate": {
+       "percent_of_customs_value_and_duty": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船",
+     "海运",
+     "货运保险",
+     "目的港卸货",
+     "目的港到仓库"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R7-20",
+     "date": "2026-11-14",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Hannah Reid",
+   "other_names": [],
+   "senders": [
+    "sales@maker-01.example"
+   ],
+   "mail_ids": [
+    "R7-01"
+   ],
+   "binding_mail_id": "R7-01",
+   "binding_sender": "sales@maker-01.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "payment",
+     "text": "要先付 50%，超过上限 40%",
+     "mail_id": "R7-01",
+     "quote": "We require a 50% deposit, then the rest before shipment."
+    }
+   ],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 3.67,
+     "quote": "The unit price is $3.67.",
+     "mail_id": "R7-01"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "The unit price is $3.67.",
+     "mail_id": "R7-01",
+     "how": "只写了 $，按美元算"
+    },
+    "trade_term": {
+     "value": "EXW",
+     "quote": "Delivery is EXW Dongguan.",
+     "mail_id": "R7-01"
+    },
+    "named_place": {
+     "value": "Dongguan",
+     "at_door": false,
+     "quote": "Delivery is EXW Dongguan.",
+     "mail_id": "R7-01"
+    },
+    "moq": {
+     "value": 1000,
+     "quote": "Minimum order is 1000 mats",
+     "mail_id": "R7-01"
+    },
+    "lead_time_days": {
+     "value": 30,
+     "quote": "Lead time is 30 days after deposit",
+     "mail_id": "R7-01"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 50.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "We require a 50% deposit, then the rest before shipment.",
+     "mail_id": "R7-01"
+    },
+    "warranty_months": {
+     "value": 24,
+     "quote": "Great 24-month warranty too!",
+     "mail_id": "R7-01"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "And we hold all the necessary REACH certificates. 😊",
+     "mail_id": "R7-01"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 5.6575,
+    "total": 16972.48,
+    "quantity": 3000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "3.67 USD × 1（1 USD 换多少美元） × 3,000 件",
+      "total": 11010.0,
+      "per_unit": 3.67
+     },
+     {
+      "leg": "origin_inland",
+      "name": "工厂到装货港",
+      "formula": "每立方米 14 × 36 立方米",
+      "rate_key": "origin_inland|inland",
+      "rate": {
+       "per_m3": 14
+      },
+      "total": 504.0,
+      "per_unit": 0.168
+     },
+     {
+      "leg": "export_clearance",
+      "name": "出口报关",
+      "formula": "每票 60",
+      "rate_key": "export_clearance|default",
+      "rate": {
+       "per_shipment": 60
+      },
+      "total": 60.0,
+      "per_unit": 0.02
+     },
+     {
+      "leg": "origin_loading",
+      "name": "装船",
+      "formula": "每立方米 10 × 36 立方米",
+      "rate_key": "origin_loading|default",
+      "rate": {
+       "per_m3": 10
+      },
+      "total": 360.0,
+      "per_unit": 0.12
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 95 × 36 立方米",
+      "rate_key": "main_freight|asia_east>europe",
+      "rate": {
+       "per_m3": 95
+      },
+      "total": 3420.0,
+      "per_unit": 1.14
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 11,010.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 33.03,
+      "per_unit": 0.01101
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 36 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 648.0,
+      "per_unit": 0.216
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.03
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 15,387.03 × 2.7%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 2.7
+      },
+      "total": 415.4498,
+      "per_unit": 0.138483
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "0",
+      "rate_key": "import_tax|default",
+      "rate": {
+       "percent_of_customs_value_and_duty": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 36 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 432.0,
+      "per_unit": 0.144
+     }
+    ],
+    "seller_pays": [],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R7-01",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "老叶",
+   "other_names": [],
+   "senders": [
+    "sales@maker-23.example"
+   ],
+   "mail_ids": [
+    "R7-23"
+   ],
+   "binding_mail_id": "R7-23",
+   "binding_sender": "sales@maker-23.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "moq",
+     "text": "起订量 5,000 件，大于要买的 3,000 件",
+     "mail_id": "R7-23",
+     "quote": "Minimum order is 5000 mats – gotta cover our costs ya know?"
+    }
+   ],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 30.3,
+     "quote": "Price is 363.60 RMB per DOZEN.",
+     "mail_id": "R7-23",
+     "how": "363.6 ÷ 12 件"
+    },
+    "currency": {
+     "value": "CNY",
+     "quote": "Price is 363.60 RMB per DOZEN.",
+     "mail_id": "R7-23"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB Xiamen delivery, obviously.",
+     "mail_id": "R7-23"
+    },
+    "named_place": {
+     "value": "Xiamen",
+     "at_door": false,
+     "quote": "FOB Xiamen delivery, obviously.",
+     "mail_id": "R7-23"
+    },
+    "moq": {
+     "value": 5000,
+     "quote": "Minimum order is 5000 mats – gotta cover our costs ya know?",
+     "mail_id": "R7-23"
+    },
+    "lead_time_days": {
+     "value": 18,
+     "quote": "Lead time is 18 days after deposit",
+     "mail_id": "R7-23"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "Payment terms: 30% deposit upfront, the balance due before shipment.",
+     "mail_id": "R7-23"
+    },
+    "warranty_months": {
+     "value": 18,
+     "quote": "We offer a solid 18 months warranty",
+     "mail_id": "R7-23"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "We offer a solid 18 months warranty, and we’re REACH certified.",
+     "mail_id": "R7-23"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 6.231,
+    "total": 18693.04,
+    "quantity": 3000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "30.3 CNY × 0.149632（1 CNY 换多少美元） × 3,000 件",
+      "total": 13601.5488,
+      "per_unit": 4.53385
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 95 × 36 立方米",
+      "rate_key": "main_freight|asia_east>europe",
+      "rate": {
+       "per_m3": 95
+      },
+      "total": 3420.0,
+      "per_unit": 1.14
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 13,601.55 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 40.8046,
+      "per_unit": 0.013602
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 36 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 648.0,
+      "per_unit": 0.216
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.03
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 17,062.35 × 2.7%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 2.7
+      },
+      "total": 460.6835,
+      "per_unit": 0.153561
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "0",
+      "rate_key": "import_tax|default",
+      "rate": {
+       "percent_of_customs_value_and_duty": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 36 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 432.0,
+      "per_unit": 0.144
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R7-23",
+     "date": "2026-11-14",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Jonas Keller",
+   "other_names": [],
+   "senders": [
+    "sales@maker-06.example"
+   ],
+   "mail_ids": [
+    "R7-06"
+   ],
+   "binding_mail_id": "R7-06",
+   "binding_sender": "sales@maker-06.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "payment",
+     "text": "要先付 50%，超过上限 40%",
+     "mail_id": "R7-06",
+     "quote": "We require a 50% deposit, with the rest due before shipment."
+    }
+   ],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 5.45,
+     "quote": "The unit price is $5.45.",
+     "mail_id": "R7-06"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "The unit price is $5.45.",
+     "mail_id": "R7-06",
+     "how": "只写了 $，按美元算"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "Delivery is FOB Qingdao.",
+     "mail_id": "R7-06"
+    },
+    "named_place": {
+     "value": "Qingdao",
+     "at_door": false,
+     "quote": "Delivery is FOB Qingdao.",
+     "mail_id": "R7-06"
+    },
+    "moq": {
+     "value": 2000,
+     "quote": "Minimum order is 2000 mats",
+     "mail_id": "R7-06"
+    },
+    "lead_time_days": {
+     "value": 35,
+     "quote": "Lead time is 5 weeks",
+     "mail_id": "R7-06"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 50.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "We require a 50% deposit, with the rest due before shipment.",
+     "mail_id": "R7-06"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "Great warranty of 12 months",
+     "mail_id": "R7-06"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "Great warranty of 12 months, and we have REACH certificates.",
+     "mail_id": "R7-06"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 7.1747,
+    "total": 21524.16,
+    "quantity": 3000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "5.45 USD × 1（1 USD 换多少美元） × 3,000 件",
+      "total": 16350.0,
+      "per_unit": 5.45
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 95 × 36 立方米",
+      "rate_key": "main_freight|asia_east>europe",
+      "rate": {
+       "per_m3": 95
+      },
+      "total": 3420.0,
+      "per_unit": 1.14
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 16,350.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 49.05,
+      "per_unit": 0.01635
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 36 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 648.0,
+      "per_unit": 0.216
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.03
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 19,819.05 × 2.7%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 2.7
+      },
+      "total": 535.1144,
+      "per_unit": 0.178371
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "0",
+      "rate_key": "import_tax|default",
+      "rate": {
+       "percent_of_customs_value_and_duty": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 36 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 432.0,
+      "per_unit": 0.144
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R7-06",
+     "date": "2026-11-11",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Dina Farouk",
+   "other_names": [],
+   "senders": [
+    "sales@maker-24.example"
+   ],
+   "mail_ids": [
+    "R7-24"
+   ],
+   "binding_mail_id": "R7-24",
+   "binding_sender": "sales@maker-24.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "payment",
+     "text": "要先付 50%，超过上限 40%",
+     "mail_id": "R7-24",
+     "quote": "*   **Payment Terms:** 50% deposit, the remaining balance prior to shipment"
+    }
+   ],
+   "missing": [
+    "named_place"
+   ],
+   "not_stated": [
+    "named_place"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 4.33,
+     "quote": "*   **Unit Price:** $4.33 USD per mat",
+     "mail_id": "R7-24"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "*   **Unit Price:** $4.33 USD per mat",
+     "mail_id": "R7-24",
+     "how": "只写了 $，按美元算"
+    },
+    "trade_term": {
+     "value": "CFR",
+     "quote": "*   **Delivery Term:** CFR",
+     "mail_id": "R7-24"
+    },
+    "moq": {
+     "value": 2000,
+     "quote": "*   **Minimum Order:** 2000 mats",
+     "mail_id": "R7-24"
+    },
+    "lead_time_days": {
+     "value": 30,
+     "quote": "*   **Lead Time:** 30 days after deposit payment",
+     "mail_id": "R7-24"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 50.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "*   **Payment Terms:** 50% deposit, the remaining balance prior to shipment",
+     "mail_id": "R7-24"
+    },
+    "warranty_months": {
+     "value": 18,
+     "quote": "*   **Warranty:** 18 months",
+     "mail_id": "R7-24"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH",
+       "ISO 9001"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "*   **Certifications:** REACH and ISO 9001",
+     "mail_id": "R7-24"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R7-24",
+     "date": "2026-11-14",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Zenfold Industries",
+   "other_names": [],
+   "senders": [
+    "sales@maker-04.example"
+   ],
+   "mail_ids": [
+    "R7-04"
+   ],
+   "binding_mail_id": "R7-04",
+   "binding_sender": "sales@maker-04.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "payment",
+     "text": "要先付 50%，超过上限 40%",
+     "mail_id": "R7-04",
+     "quote": "*   Payment Terms: 50% deposit, the remaining balance due prior to shipment."
+    },
+    {
+     "rule": "warranty",
+     "text": "质保 6 个月，少于要求的 12 个月",
+     "mail_id": "R7-04",
+     "quote": "*   Warranty: 6 months"
+    }
+   ],
+   "missing": [
+    "named_place"
+   ],
+   "not_stated": [
+    "named_place"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 5.23,
+     "quote": "The correct unit price is $5.23 US dollars.",
+     "mail_id": "R7-04"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "The correct unit price is $5.23 US dollars.",
+     "mail_id": "R7-04",
+     "how": "只写了 $，按美元算"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "*   Delivery Term: FOB",
+     "mail_id": "R7-04"
+    },
+    "moq": {
+     "value": 2000,
+     "quote": "*   Minimum Order Quantity: 2000 mats",
+     "mail_id": "R7-04"
+    },
+    "lead_time_days": {
+     "value": 40,
+     "quote": "*   Lead Time: 40 days after deposit payment",
+     "mail_id": "R7-04"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 50.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "*   Payment Terms: 50% deposit, the remaining balance due prior to shipment.",
+     "mail_id": "R7-04"
+    },
+    "warranty_months": {
+     "value": 6,
+     "quote": "*   Warranty: 6 months",
+     "mail_id": "R7-04"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "*   Certificates Held: REACH",
+     "mail_id": "R7-04"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R7-04",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "义乌市千步工艺品厂",
+   "other_names": [],
+   "senders": [
+    "sales@maker-07.example"
+   ],
+   "mail_ids": [
+    "R7-07"
+   ],
+   "binding_mail_id": "R7-07",
+   "binding_sender": "sales@maker-07.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "warranty",
+     "text": "质保 6 个月，少于要求的 12 个月",
+     "mail_id": "R7-07",
+     "quote": "我们提供6个月的保修期"
+    }
+   ],
+   "missing": [
+    "moq"
+   ],
+   "not_stated": [
+    "moq"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 23.7,
+     "quote": "每十二卷瑜伽垫的价格为284.40 RMB。",
+     "mail_id": "R7-07",
+     "how": "284.4 ÷ 12 件"
+    },
+    "currency": {
+     "value": "CNY",
+     "quote": "每十二卷瑜伽垫的价格为284.40 RMB。",
+     "mail_id": "R7-07"
+    },
+    "trade_term": {
+     "value": "DDP",
+     "quote": "交货方式为DDP Rotterdam，包含所有关税和运输费用。",
+     "mail_id": "R7-07"
+    },
+    "named_place": {
+     "value": "Rotterdam",
+     "at_door": true,
+     "quote": "交货方式为DDP Rotterdam，包含所有关税和运输费用。",
+     "mail_id": "R7-07"
+    },
+    "lead_time_days": {
+     "value": 18,
+     "quote": "预制期为订单确认后18天",
+     "mail_id": "R7-07"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 40.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "付款方式如下： 订单金额的40%作为预付款，剩余款项在货物准备完毕前支付。",
+     "mail_id": "R7-07"
+    },
+    "warranty_months": {
+     "value": 6,
+     "quote": "我们提供6个月的保修期",
+     "mail_id": "R7-07"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH",
+       "ISO 9001"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "请您放心，我们已持有REACH和ISO 9001证书，保证产品符合国际标准。",
+     "mail_id": "R7-07"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R7-07",
+     "date": "2026-11-11",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "广州康体达贸易有限公司",
+   "other_names": [],
+   "senders": [
+    "sales@maker-17.example"
+   ],
+   "mail_ids": [
+    "R7-17"
+   ],
+   "binding_mail_id": "R7-17",
+   "binding_sender": "sales@maker-17.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "payment",
+     "text": "要先付 50%，超过上限 40%",
+     "mail_id": "R7-17",
+     "quote": "付款方式为，先支付50%的定金，剩余款项在发货前支付。"
+    }
+   ],
+   "missing": [
+    "certificates"
+   ],
+   "not_stated": [
+    "certificates"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 4.19,
+     "quote": "不过，我们发现这处数字是错误的，实际单价应为4.19欧元。",
+     "mail_id": "R7-17"
+    },
+    "currency": {
+     "value": "EUR",
+     "quote": "不过，我们发现这处数字是错误的，实际单价应为4.19欧元。",
+     "mail_id": "R7-17"
+    },
+    "trade_term": {
+     "value": "DDP",
+     "quote": "交货方式为DDP Rotterdam。",
+     "mail_id": "R7-17"
+    },
+    "named_place": {
+     "value": "Rotterdam",
+     "at_door": true,
+     "quote": "交货方式为DDP Rotterdam。",
+     "mail_id": "R7-17"
+    },
+    "moq": {
+     "value": 1000,
+     "quote": "最低起订量为1000块",
+     "mail_id": "R7-17"
+    },
+    "lead_time_days": {
+     "value": 30,
+     "quote": "生产周期为收到定金后30天",
+     "mail_id": "R7-17"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 50.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "付款方式为，先支付50%的定金，剩余款项在发货前支付。",
+     "mail_id": "R7-17"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "产品提供12个月的保修",
+     "mail_id": "R7-17"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R7-17",
+     "date": "2026-11-13",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "福州舒博日用品厂",
+   "other_names": [],
+   "senders": [
+    "sales@maker-19.example"
+   ],
+   "mail_ids": [
+    "R7-19"
+   ],
+   "binding_mail_id": "R7-19",
+   "binding_sender": "sales@maker-19.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "lead_time",
+     "text": "交期 55 天，超过上限 45 天",
+     "mail_id": "R7-19",
+     "quote": "**Lead Time (生产周期):** 约55天"
+    }
+   ],
+   "missing": [
+    "named_place"
+   ],
+   "not_stated": [
+    "named_place"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 5.18,
+     "quote": "1.  **Unit Price (单价):** 5.18欧元/个",
+     "mail_id": "R7-19"
+    },
+    "currency": {
+     "value": "EUR",
+     "quote": "1.  **Unit Price (单价):** 5.18欧元/个",
+     "mail_id": "R7-19"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "3.  **Delivery Term (交货方式):** FOB",
+     "mail_id": "R7-19"
+    },
+    "moq": {
+     "value": 1000,
+     "quote": "**Minimum Order (最低订货量):** 1000个",
+     "mail_id": "R7-19"
+    },
+    "lead_time_days": {
+     "value": 55,
+     "quote": "**Lead Time (生产周期):** 约55天",
+     "mail_id": "R7-19"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "5.  **Payment Terms (付款方式):** 30% 作为定金，剩余款项在货物准备好前支付。",
+     "mail_id": "R7-19"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "**Warranty (保修期):** 12个月",
+     "mail_id": "R7-19"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "REACH"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "7.  **Certificates (证书):** 我们持有REACH证书。",
+     "mail_id": "R7-19"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R7-19",
+     "date": "2026-11-13",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  }
+ ],
+ "dropped_quotes": 0
+}

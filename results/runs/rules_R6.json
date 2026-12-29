@@ -1,0 +1,1263 @@
+{
+ "request_id": "R6",
+ "method": "rules",
+ "report_currency": "USD",
+ "mailbox": {
+  "total": 10,
+  "picked": [
+   "R6-G1",
+   "R6-A1",
+   "R6-B1",
+   "R6-C1",
+   "R6-D1",
+   "R6-E1",
+   "R6-H1",
+   "R6-F1",
+   "R6-I1",
+   "R6-G2"
+  ],
+  "left_out_but_like_a_quote": [],
+  "why": {
+   "R6-G1": "像报价：lead、moq、payment、price、quote、term",
+   "R6-A1": "像报价：lead、moq、payment、price、quote、term",
+   "R6-B1": "像报价：moq、payment、price、quote、term",
+   "R6-C1": "像报价：lead、moq、payment、price、term",
+   "R6-D1": "像报价：lead、moq、payment、price、quote、term",
+   "R6-E1": "像报价：lead、moq、payment、price、term",
+   "R6-H1": "像报价：lead、moq、payment、price、quote、term",
+   "R6-F1": "像报价：moq、price",
+   "R6-I1": "像报价：lead、moq、term",
+   "R6-G2": "一小叠信，有数字就读"
+  },
+  "other_products": {}
+ },
+ "chosen_company": "Harbourside Packaging Pty Ltd",
+ "chosen_mail_id": "R6-C1",
+ "chosen_sender": "megan@harboursidepack.example",
+ "chosen_landed_cost": 0.273,
+ "runner_up": "东莞市纸禾包装有限公司",
+ "runner_up_landed_cost": 0.3274,
+ "still_open": [
+  "Arjun Mehta",
+  "Hannah",
+  "阿芳"
+ ],
+ "companies": [
+  {
+   "company": "Harbourside Packaging Pty Ltd",
+   "other_names": [],
+   "senders": [
+    "megan@harboursidepack.example"
+   ],
+   "mail_ids": [
+    "R6-C1"
+   ],
+   "binding_mail_id": "R6-C1",
+   "binding_sender": "megan@harboursidepack.example",
+   "merged_because": [],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 0.42,
+     "quote": "AUD 0.42 per box, DDP Sydney, GST included.",
+     "mail_id": "R6-C1"
+    },
+    "currency": {
+     "value": "AUD",
+     "quote": "AUD 0.42 per box, DDP Sydney, GST included.",
+     "mail_id": "R6-C1"
+    },
+    "trade_term": {
+     "value": "DDP",
+     "quote": "AUD 0.42 per box, DDP Sydney, GST included.",
+     "mail_id": "R6-C1"
+    },
+    "named_place": {
+     "value": "Sydney",
+     "at_door": true,
+     "quote": "AUD 0.42 per box, DDP Sydney, GST included.",
+     "mail_id": "R6-C1"
+    },
+    "moq": {
+     "value": 5000,
+     "quote": "Minimum run 5,000 boxes",
+     "mail_id": "R6-C1"
+    },
+    "lead_time_days": {
+     "value": 14,
+     "quote": "ready in 10 working days",
+     "mail_id": "R6-C1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 0.0,
+      "credit_days": 14,
+      "lc": false
+     },
+     "quote": "Payment is 14 days from invoice, no deposit needed.",
+     "mail_id": "R6-C1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "All our board is FSC Mix.",
+     "mail_id": "R6-C1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 0.273,
+    "total": 5460.71,
+    "quantity": 20000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "0.42 AUD × 0.650085（1 AUD 换多少美元） × 20,000 件",
+      "total": 5460.714,
+      "per_unit": 0.273036
+     }
+    ],
+    "seller_pays": [],
+    "customs_value_basis": "FOB",
+    "notes": [
+     "供应商和仓库在同一个国家，按本地供货算，不加进口的几段；请确认货已经清过关"
+    ]
+   },
+   "history": [
+    {
+     "mail_id": "R6-C1",
+     "date": "2026-11-11",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [
+    "供应商和仓库在同一个国家，按本地供货算，不加进口的几段；请确认货已经清过关"
+   ],
+   "follow_up": null
+  },
+  {
+   "company": "东莞市纸禾包装有限公司",
+   "other_names": [],
+   "senders": [
+    "li@dongguan-zhihe.example"
+   ],
+   "mail_ids": [
+    "R6-A1"
+   ],
+   "binding_mail_id": "R6-A1",
+   "binding_sender": "li@dongguan-zhihe.example",
+   "merged_because": [],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 1.15,
+     "quote": "20000 个：1.15 元",
+     "mail_id": "R6-A1"
+    },
+    "currency": {
+     "value": "CNY",
+     "quote": "20000 个：1.15 元",
+     "mail_id": "R6-A1"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 5000.0,
+       "each": 1.45,
+       "currency": "CNY"
+      },
+      {
+       "from": 10000.0,
+       "each": 1.28,
+       "currency": "CNY"
+      },
+      {
+       "from": 20000.0,
+       "each": 1.15,
+       "currency": "CNY"
+      },
+      {
+       "from": 50000.0,
+       "each": 1.02,
+       "currency": "CNY"
+      }
+     ],
+     "quote": "20000 个：1.15 元",
+     "mail_id": "R6-A1"
+    },
+    "trade_term": {
+     "value": "EXW",
+     "quote": "以上为 EXW 价，工厂在东莞厚街，不含税。",
+     "mail_id": "R6-A1"
+    },
+    "named_place": {
+     "value": "Dongguan",
+     "at_door": false,
+     "quote": "以上为 EXW 价，工厂在东莞厚街，不含税。",
+     "mail_id": "R6-A1"
+    },
+    "moq": {
+     "value": 5000,
+     "quote": "起订 5000 个",
+     "mail_id": "R6-A1"
+    },
+    "lead_time_days": {
+     "value": 15,
+     "quote": "交期 12-15 天",
+     "mail_id": "R6-A1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 50.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "起订 5000 个，交期 12-15 天，定金 50%，出货前付清。",
+     "mail_id": "R6-A1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "纸张有 FSC 认证。",
+     "mail_id": "R6-A1"
+    },
+    "extras": {
+     "value": [
+      {
+       "amount": 800.0,
+       "currency": "CNY",
+       "per_unit": false
+      }
+     ],
+     "quote": "首次做需要刀模费 800 元。",
+     "mail_id": "R6-A1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 0.3274,
+    "total": 6547.82,
+    "quantity": 20000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "1.15 CNY × 0.149632（1 CNY 换多少美元） × 20,000 件",
+      "total": 3441.536,
+      "per_unit": 0.172077
+     },
+     {
+      "leg": "extra",
+      "name": "一次性费用",
+      "formula": "800 CNY × 0.149632",
+      "total": 119.7056,
+      "per_unit": 0.005985
+     },
+     {
+      "leg": "origin_inland",
+      "name": "工厂到装货港",
+      "formula": "每立方米 14 × 16 立方米",
+      "rate_key": "origin_inland|inland",
+      "rate": {
+       "per_m3": 14
+      },
+      "total": 224.0,
+      "per_unit": 0.0112
+     },
+     {
+      "leg": "export_clearance",
+      "name": "出口报关",
+      "formula": "每票 60",
+      "rate_key": "export_clearance|default",
+      "rate": {
+       "per_shipment": 60
+      },
+      "total": 60.0,
+      "per_unit": 0.003
+     },
+     {
+      "leg": "origin_loading",
+      "name": "装船",
+      "formula": "每立方米 10 × 16 立方米",
+      "rate_key": "origin_loading|default",
+      "rate": {
+       "per_m3": 10
+      },
+      "total": 160.0,
+      "per_unit": 0.008
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 85 × 16 立方米",
+      "rate_key": "main_freight|asia_east>oceania",
+      "rate": {
+       "per_m3": 85
+      },
+      "total": 1360.0,
+      "per_unit": 0.068
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 3,441.54 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 10.3246,
+      "per_unit": 0.000516
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 16 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 288.0,
+      "per_unit": 0.0144
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.0045
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 3,885.54 × 5%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 5
+      },
+      "total": 194.2768,
+      "per_unit": 0.009714
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 4,079.81 × 10%",
+      "rate_key": "import_tax|AU",
+      "rate": {
+       "percent_of_customs_value_and_duty": 10
+      },
+      "total": 407.9813,
+      "per_unit": 0.020399
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 16 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 192.0,
+      "per_unit": 0.0096
+     }
+    ],
+    "seller_pays": [],
+    "customs_value_basis": "FOB",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R6-A1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Packright Packaging (HK) Ltd",
+   "other_names": [],
+   "senders": [
+    "raymond@packright.example"
+   ],
+   "mail_ids": [
+    "R6-B1"
+   ],
+   "binding_mail_id": "R6-B1",
+   "binding_sender": "raymond@packright.example",
+   "merged_because": [],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 0.215,
+     "quote": "Mailer box, one colour print: USD 215.00 per 1,000 pcs, FOB Shenzhen.",
+     "mail_id": "R6-B1",
+     "how": "215 ÷ 1000 件"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "Mailer box, one colour print: USD 215.00 per 1,000 pcs, FOB Shenzhen.",
+     "mail_id": "R6-B1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "Mailer box, one colour print: USD 215.00 per 1,000 pcs, FOB Shenzhen.",
+     "mail_id": "R6-B1"
+    },
+    "named_place": {
+     "value": "Shenzhen",
+     "at_door": false,
+     "quote": "Mailer box, one colour print: USD 215.00 per 1,000 pcs, FOB Shenzhen.",
+     "mail_id": "R6-B1"
+    },
+    "moq": {
+     "value": 10000,
+     "quote": "MOQ 10,000 pcs",
+     "mail_id": "R6-B1"
+    },
+    "lead_time_days": {
+     "value": 21,
+     "quote": "production three weeks",
+     "mail_id": "R6-B1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "MOQ 10,000 pcs, production three weeks, payment 30% deposit / 70% before shipment.",
+     "mail_id": "R6-B1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "FSC certified board.",
+     "mail_id": "R6-B1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 0.3455,
+    "total": 6909.4,
+    "quantity": 20000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "0.215 USD × 1（1 USD 换多少美元） × 20,000 件",
+      "total": 4300.0,
+      "per_unit": 0.215
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 85 × 16 立方米",
+      "rate_key": "main_freight|asia_east>oceania",
+      "rate": {
+       "per_m3": 85
+      },
+      "total": 1360.0,
+      "per_unit": 0.068
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 4,300.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 12.9,
+      "per_unit": 0.000645
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 16 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 288.0,
+      "per_unit": 0.0144
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.0045
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 4,300.00 × 5%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 5
+      },
+      "total": 215.0,
+      "per_unit": 0.01075
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 4,515.00 × 10%",
+      "rate_key": "import_tax|AU",
+      "rate": {
+       "percent_of_customs_value_and_duty": 10
+      },
+      "total": 451.5,
+      "per_unit": 0.022575
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 16 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 192.0,
+      "per_unit": 0.0096
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "FOB",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R6-B1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Arjun Mehta",
+   "other_names": [],
+   "senders": [
+    "arjun@westernboard.example"
+   ],
+   "mail_ids": [
+    "R6-E1"
+   ],
+   "binding_mail_id": "R6-E1",
+   "binding_sender": "arjun@westernboard.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "pack_size"
+   ],
+   "not_stated": [
+    "unit_price",
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "_missing_unit": {
+     "value": "pack_size",
+     "per_word": "bundle",
+     "quote": "USD 4.60 per bundle CFR Sydney.",
+     "mail_id": "R6-E1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "USD 4.60 per bundle CFR Sydney.",
+     "mail_id": "R6-E1"
+    },
+    "trade_term": {
+     "value": "CFR",
+     "quote": "USD 4.60 per bundle CFR Sydney.",
+     "mail_id": "R6-E1"
+    },
+    "named_place": {
+     "value": "Sydney",
+     "at_door": false,
+     "quote": "USD 4.60 per bundle CFR Sydney.",
+     "mail_id": "R6-E1"
+    },
+    "moq": {
+     "value": 10000,
+     "quote": "MOQ 10,000 boxes",
+     "mail_id": "R6-E1"
+    },
+    "lead_time_days": {
+     "value": 24,
+     "quote": "Lead time 24 days",
+     "mail_id": "R6-E1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 40.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "Lead time 24 days. 40% advance, 60% against documents.",
+     "mail_id": "R6-E1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "FSC certificate available and valid to 2028.",
+     "mail_id": "R6-E1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R6-E1",
+     "date": "2026-11-11",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "en",
+    "subject": "Your quotation: 1 point to confirm (corrugated mailer box, printed one colour, 20,000 pcs)",
+    "body": "Hello Arjun Mehta,\n\nThank you for your quotation of 2026-11-11. Before we can compare it with the other offers, please confirm:\n\n1. Your price is per bundle. How many pieces are in one bundle?\n\nPlease reply to this email. We will hold your offer out of the comparison until then.\n"
+   }
+  },
+  {
+   "company": "Hannah",
+   "other_names": [],
+   "senders": [
+    "hannah@boxly.example"
+   ],
+   "mail_ids": [
+    "R6-I1"
+   ],
+   "binding_mail_id": "R6-I1",
+   "binding_sender": "hannah@boxly.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "currency"
+   ],
+   "not_stated": [
+    "currency",
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 0.23,
+     "quote": "For 20k mailer boxes we can do 0.23/box, CIF Sydney.",
+     "mail_id": "R6-I1"
+    },
+    "trade_term": {
+     "value": "CIF",
+     "quote": "For 20k mailer boxes we can do 0.23/box, CIF Sydney.",
+     "mail_id": "R6-I1"
+    },
+    "named_place": {
+     "value": "Sydney",
+     "at_door": false,
+     "quote": "For 20k mailer boxes we can do 0.23/box, CIF Sydney.",
+     "mail_id": "R6-I1"
+    },
+    "moq": {
+     "value": 5000,
+     "quote": "MOQ is 5k boxes",
+     "mail_id": "R6-I1"
+    },
+    "lead_time_days": {
+     "value": 21,
+     "quote": "3 weeks",
+     "mail_id": "R6-I1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 50.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "MOQ is 5k boxes. 3 weeks. 50% upfront, 50% before it ships.",
+     "mail_id": "R6-I1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "FSC paper yes.",
+     "mail_id": "R6-I1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R6-I1",
+     "date": "2026-11-13",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "en",
+    "subject": "Your quotation: 1 point to confirm (corrugated mailer box, printed one colour, 20,000 pcs)",
+    "body": "Hello Hannah,\n\nThank you for your quotation of 2026-11-13. Before we can compare it with the other offers, please confirm:\n\n1. Which currency is your unit price of 0.23 in?\n\nPlease reply to this email. We will hold your offer out of the comparison until then.\n"
+   }
+  },
+  {
+   "company": "阿芳",
+   "other_names": [],
+   "senders": [
+    "fang@yiwu-hezi.example"
+   ],
+   "mail_ids": [
+    "R6-F1"
+   ],
+   "binding_mail_id": "R6-F1",
+   "binding_sender": "fang@yiwu-hezi.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "lead_time",
+    "payment"
+   ],
+   "not_stated": [
+    "lead_time",
+    "payment",
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 1.2,
+     "quote": "亲，飞机盒两万个的话 1.2 元一个，义乌工厂自提，1 万个起做。",
+     "mail_id": "R6-F1"
+    },
+    "currency": {
+     "value": "CNY",
+     "quote": "亲，飞机盒两万个的话 1.2 元一个，义乌工厂自提，1 万个起做。",
+     "mail_id": "R6-F1"
+    },
+    "trade_term": {
+     "value": "EXW",
+     "quote": "亲，飞机盒两万个的话 1.2 元一个，义乌工厂自提，1 万个起做。",
+     "mail_id": "R6-F1"
+    },
+    "named_place": {
+     "value": "Yiwu",
+     "at_door": false,
+     "quote": "亲，飞机盒两万个的话 1.2 元一个，义乌工厂自提，1 万个起做。",
+     "mail_id": "R6-F1"
+    },
+    "moq": {
+     "value": 10000,
+     "quote": "1 万个起做",
+     "mail_id": "R6-F1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "FSC 的纸我们有证的。",
+     "mail_id": "R6-F1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R6-F1",
+     "date": "2026-11-12",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "zh",
+    "subject": "报价还差 2 项，请补充（飞机盒，20,000 件）",
+    "body": "您好，阿芳：\n\n谢谢您 2026-11-12 的报价。我们要把几家放在一起比，还差下面 2 项：\n\n1. 从下单到能交货要多少天？我们需要在 25 天以内。\n2. 付款方式是什么？定金多少，尾款什么时候付？\n\n麻烦直接回复这封邮件。收到之前，这份报价先不参加比较。\n"
+   }
+  },
+  {
+   "company": "佛山南海志祥纸箱厂",
+   "other_names": [],
+   "senders": [
+    "tang@foshan-zhixiang.example"
+   ],
+   "mail_ids": [
+    "R6-H1"
+   ],
+   "binding_mail_id": "R6-H1",
+   "binding_sender": "tang@foshan-zhixiang.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "moq",
+     "text": "起订量 30,000 件，大于要买的 20,000 件",
+     "mail_id": "R6-H1",
+     "quote": "3 万个起订"
+    }
+   ],
+   "missing": [],
+   "not_stated": [
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 0.16,
+     "quote": "飞机盒 FOB 广州 0.16 美金一个，我们机器大，3 万个起订。",
+     "mail_id": "R6-H1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "飞机盒 FOB 广州 0.16 美金一个，我们机器大，3 万个起订。",
+     "mail_id": "R6-H1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "飞机盒 FOB 广州 0.16 美金一个，我们机器大，3 万个起订。",
+     "mail_id": "R6-H1"
+    },
+    "named_place": {
+     "value": "Guangzhou",
+     "at_door": false,
+     "quote": "飞机盒 FOB 广州 0.16 美金一个，我们机器大，3 万个起订。",
+     "mail_id": "R6-H1"
+    },
+    "moq": {
+     "value": 30000,
+     "quote": "3 万个起订",
+     "mail_id": "R6-H1"
+    },
+    "lead_time_days": {
+     "value": 14,
+     "quote": "两周交货",
+     "mail_id": "R6-H1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 40.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "两周交货，定金四成，其余出货前付。",
+     "mail_id": "R6-H1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "FSC 有。",
+     "mail_id": "R6-H1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 0.2818,
+    "total": 5635.6,
+    "quantity": 20000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "0.16 USD × 1（1 USD 换多少美元） × 20,000 件",
+      "total": 3200.0,
+      "per_unit": 0.16
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 85 × 16 立方米",
+      "rate_key": "main_freight|asia_east>oceania",
+      "rate": {
+       "per_m3": 85
+      },
+      "total": 1360.0,
+      "per_unit": 0.068
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 3,200.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 9.6,
+      "per_unit": 0.00048
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 16 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 288.0,
+      "per_unit": 0.0144
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.0045
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 3,200.00 × 5%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 5
+      },
+      "total": 160.0,
+      "per_unit": 0.008
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 3,360.00 × 10%",
+      "rate_key": "import_tax|AU",
+      "rate": {
+       "percent_of_customs_value_and_duty": 10
+      },
+      "total": 336.0,
+      "per_unit": 0.0168
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 16 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 192.0,
+      "per_unit": 0.0096
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "FOB",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R6-H1",
+     "date": "2026-11-12",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "丁经理",
+   "other_names": [],
+   "senders": [
+    "ding@wenzhou-caiyin.example"
+   ],
+   "mail_ids": [
+    "R6-D1"
+   ],
+   "binding_mail_id": "R6-D1",
+   "binding_sender": "ding@wenzhou-caiyin.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "certificates",
+     "text": "要 FSC，对方没有 FSC",
+     "mail_id": "R6-D1",
+     "quote": "FSC 认证目前没有，如果一定要，需要另外申请，大概三个月。"
+    }
+   ],
+   "missing": [],
+   "not_stated": [
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 0.17,
+     "quote": "您好，飞机盒 20000 个，0.17 美元/个，FOB 宁波，起订 10000 个，18 天交货，30% 定金 70% 发货前。",
+     "mail_id": "R6-D1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "您好，飞机盒 20000 个，0.17 美元/个，FOB 宁波，起订 10000 个，18 天交货，30% 定金 70% 发货前。",
+     "mail_id": "R6-D1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "您好，飞机盒 20000 个，0.17 美元/个，FOB 宁波，起订 10000 个，18 天交货，30% 定金 70% 发货前。",
+     "mail_id": "R6-D1"
+    },
+    "named_place": {
+     "value": "Ningbo",
+     "at_door": false,
+     "quote": "您好，飞机盒 20000 个，0.17 美元/个，FOB 宁波，起订 10000 个，18 天交货，30% 定金 70% 发货前。",
+     "mail_id": "R6-D1"
+    },
+    "moq": {
+     "value": 10000,
+     "quote": "起订 10000 个",
+     "mail_id": "R6-D1"
+    },
+    "lead_time_days": {
+     "value": 18,
+     "quote": "18 天交货",
+     "mail_id": "R6-D1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "您好，飞机盒 20000 个，0.17 美元/个，FOB 宁波，起订 10000 个，18 天交货，30% 定金 70% 发货前。",
+     "mail_id": "R6-D1"
+    },
+    "certificates": {
+     "value": {
+      "held": [],
+      "lacking": [
+       "FSC"
+      ],
+      "vague": []
+     },
+     "quote": "FSC 认证目前没有，如果一定要，需要另外申请，大概三个月。",
+     "mail_id": "R6-D1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 0.2934,
+    "total": 5867.2,
+    "quantity": 20000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "0.17 USD × 1（1 USD 换多少美元） × 20,000 件",
+      "total": 3400.0,
+      "per_unit": 0.17
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 85 × 16 立方米",
+      "rate_key": "main_freight|asia_east>oceania",
+      "rate": {
+       "per_m3": 85
+      },
+      "total": 1360.0,
+      "per_unit": 0.068
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 3,400.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 10.2,
+      "per_unit": 0.00051
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 16 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 288.0,
+      "per_unit": 0.0144
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.0045
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 3,400.00 × 5%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 5
+      },
+      "total": 170.0,
+      "per_unit": 0.0085
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 3,570.00 × 10%",
+      "rate_key": "import_tax|AU",
+      "rate": {
+       "percent_of_customs_value_and_duty": 10
+      },
+      "total": 357.0,
+      "per_unit": 0.01785
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 16 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 192.0,
+      "per_unit": 0.0096
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "FOB",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R6-D1",
+     "date": "2026-11-11",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Orchid Print & Pack Sdn Bhd",
+   "other_names": [
+    "Daniel Ho"
+   ],
+   "senders": [
+    "daniel@orchidprint.example"
+   ],
+   "mail_ids": [
+    "R6-G1",
+    "R6-G2"
+   ],
+   "binding_mail_id": "R6-G1",
+   "binding_sender": "daniel@orchidprint.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "withdrawn",
+     "text": "供应商撤回了报价",
+     "mail_id": "R6-G2",
+     "quote": "Please disregard our offer of 10 November."
+    }
+   ],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {},
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R6-G1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    },
+    {
+     "mail_id": "R6-G2",
+     "date": "2026-11-18",
+     "what": "撤回报价",
+     "quote": "Please disregard our offer of 10 November."
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  }
+ ],
+ "dropped_quotes": 0
+}

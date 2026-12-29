@@ -1,0 +1,613 @@
+{
+ "request_id": "R5",
+ "method": "onestep",
+ "report_currency": "USD",
+ "mailbox": {
+  "total": 11,
+  "picked": [
+   "R5-A1",
+   "R5-B1",
+   "R5-C1",
+   "R5-D1",
+   "R5-F1",
+   "R5-G1",
+   "R5-E1",
+   "R5-E2",
+   "R5-H1",
+   "R5-I1",
+   "R5-H2"
+  ],
+  "left_out_but_like_a_quote": [],
+  "why": {
+   "R5-A1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R5-B1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R5-C1": "像报价：lead、payment、price、term、warranty",
+   "R5-D1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R5-F1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R5-G1": "像报价：lead、moq、price、quote、term、warranty",
+   "R5-E1": "像报价：lead、payment、price、term",
+   "R5-E2": "一小叠信，有数字就读",
+   "R5-H1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R5-I1": "像报价：lead、moq、payment、price、term、warranty",
+   "R5-H2": "像报价：price"
+  }
+ },
+ "chosen_company": "台州力升机械有限公司",
+ "chosen_landed_cost": 30.45,
+ "chosen_mail_id": "R5-I1",
+ "runner_up": null,
+ "companies": [
+  {
+   "company": "Forkmate Machinery Co., Ltd",
+   "other_names": [],
+   "senders": [
+    "grace@forkmate.example"
+   ],
+   "mail_ids": [
+    "R5-A1"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [
+    "payment",
+    "trade_term"
+   ],
+   "fields": {
+    "unit_price": {
+     "value": 165.0
+    },
+    "currency": {
+     "value": "USD"
+    },
+    "trade_term": {
+     "value": "FOB"
+    },
+    "named_place": {
+     "value": "Shanghai"
+    },
+    "moq": {
+     "value": 20
+    },
+    "lead_time_days": {
+     "value": 25
+    },
+    "warranty_months": {
+     "value": 18
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0
+     }
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "lacking": [],
+      "vague": []
+     }
+    }
+   },
+   "landed_cost": null
+  },
+  {
+   "company": "台州力升机械有限公司",
+   "other_names": [],
+   "senders": [
+    "sun@taizhou-lift.example"
+   ],
+   "mail_ids": [
+    "R5-B1"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [
+    "payment",
+    "payment"
+   ],
+   "fields": {
+    "unit_price": {
+     "value": 980
+    },
+    "currency": {
+     "value": "CNY"
+    },
+    "trade_term": {
+     "value": "FOB"
+    },
+    "named_place": {
+     "value": "上海港"
+    },
+    "moq": {
+     "value": 10
+    },
+    "lead_time_days": {
+     "value": 20
+    },
+    "warranty_months": {
+     "value": 12
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0
+     }
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "lacking": [],
+      "vague": []
+     }
+    }
+   },
+   "landed_cost": null
+  },
+  {
+   "company": "Harbour Lift Equipment Pte Ltd",
+   "other_names": [],
+   "senders": [
+    "weijie@harbourlift.example"
+   ],
+   "mail_ids": [
+    "R5-C1"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [
+    "lead_time",
+    "payment"
+   ],
+   "fields": {
+    "unit_price": {
+     "value": 268
+    },
+    "currency": {
+     "value": "SGD"
+    },
+    "trade_term": {
+     "value": "DDP"
+    },
+    "moq": {
+     "value": 5
+    },
+    "lead_time_days": {
+     "value": 4
+    },
+    "warranty_months": {
+     "value": 12
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 0.0,
+      "credit_days": 30
+     }
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "lacking": [],
+      "vague": []
+     }
+    }
+   },
+   "landed_cost": null
+  },
+  {
+   "company": "冯小姐",
+   "other_names": [],
+   "senders": [
+    "feng@nuoli-type.example"
+   ],
+   "mail_ids": [
+    "R5-D1"
+   ],
+   "verdict": "cannot_compare_yet",
+   "reasons": [
+    {
+     "rule": "payment",
+     "text": "",
+     "quote": ""
+    }
+   ],
+   "missing": [
+    "payment",
+    "named_place"
+   ],
+   "fields": {
+    "unit_price": {
+     "value": 175
+    },
+    "currency": {
+     "value": "USD"
+    },
+    "trade_term": {
+     "value": "CIF"
+    },
+    "named_place": {
+     "value": "Singapore"
+    },
+    "moq": {
+     "value": 15
+    },
+    "lead_time_days": {
+     "value": 28
+    },
+    "warranty_months": {
+     "value": 12
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0
+     }
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "lacking": [],
+      "vague": []
+     }
+    }
+   },
+   "landed_cost": null
+  },
+  {
+   "company": "East Coast MHE Pte Ltd",
+   "other_names": [],
+   "senders": [
+    "siti@eastcoastmhe.example"
+   ],
+   "mail_ids": [
+    "R5-F1"
+   ],
+   "verdict": "cannot_compare_yet",
+   "reasons": [
+    {
+     "rule": "payment",
+     "text": "",
+     "quote": ""
+    }
+   ],
+   "missing": [
+    "payment",
+    "named_place"
+   ],
+   "fields": {
+    "unit_price": {
+     "value": 240
+    },
+    "currency": {
+     "value": "SGD"
+    },
+    "trade_term": {
+     "value": "DAP"
+    },
+    "named_place": {
+     "value": "warehouse"
+    },
+    "moq": {
+     "value": 5
+    },
+    "lead_time_days": {
+     "value": 14
+    },
+    "warranty_months": {
+     "value": 12
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0
+     }
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "lacking": [],
+      "vague": []
+     }
+    }
+   },
+   "landed_cost": null
+  },
+  {
+   "company": "Hubwagenwerk GmbH",
+   "other_names": [],
+   "senders": [
+    "lehmann@hubwagenwerk.example"
+   ],
+   "mail_ids": [
+    "R5-G1"
+   ],
+   "verdict": "cannot_compare_yet",
+   "reasons": [
+    {
+     "rule": "payment",
+     "text": "",
+     "quote": ""
+    }
+   ],
+   "missing": [
+    "payment",
+    "trade_term"
+   ],
+   "fields": {
+    "unit_price": {
+     "value": 210.0
+    },
+    "currency": {
+     "value": "EUR"
+    },
+    "trade_term": {
+     "value": "EXW"
+    },
+    "named_place": {
+     "value": "Stuttgart"
+    },
+    "moq": {
+     "value": 10
+    },
+    "lead_time_days": {
+     "value": 56
+    },
+    "warranty_months": {
+     "value": 24
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0
+     }
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "lacking": [],
+      "vague": []
+     }
+    }
+   },
+   "landed_cost": null
+  },
+  {
+   "company": "老何",
+   "other_names": [],
+   "senders": [
+    "he@hengli-hydraulic.example"
+   ],
+   "mail_ids": [
+    "R5-E1",
+    "R5-E2"
+   ],
+   "verdict": "cannot_compare_yet",
+   "reasons": [
+    {
+     "rule": "lead_time",
+     "text": "",
+     "quote": ""
+    }
+   ],
+   "missing": [
+    "payment",
+    "lead_time"
+   ],
+   "fields": {
+    "unit_price": {
+     "value": 158
+    },
+    "currency": {
+     "value": "CNY"
+    },
+    "trade_term": {
+     "value": "FOB"
+    },
+    "named_place": {
+     "value": "Ningbo"
+    },
+    "moq": {
+     "value": 30
+    },
+    "lead_time_days": {
+     "value": 25
+    },
+    "warranty_months": {
+     "value": 24
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0
+     }
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "lacking": [],
+      "vague": []
+     }
+    }
+   },
+   "landed_cost": null
+  },
+  {
+   "company": "Cindy Zhao",
+   "other_names": [],
+   "senders": [
+    "cindy@greatwall-handling.example"
+   ],
+   "mail_ids": [
+    "R5-H1"
+   ],
+   "verdict": "cannot_compare_yet",
+   "reasons": [
+    {
+     "rule": "payment",
+     "text": "",
+     "quote": ""
+    }
+   ],
+   "missing": [
+    "payment",
+    "trade_term"
+   ],
+   "fields": {
+    "unit_price": {
+     "value": 185.0
+    },
+    "currency": {
+     "value": "USD"
+    },
+    "trade_term": {
+     "value": "FOB"
+    },
+    "named_place": {
+     "value": "Qingdao"
+    },
+    "moq": {
+     "value": 30
+    },
+    "lead_time_days": {
+     "value": 30
+    },
+    "warranty_months": {
+     "value": 12
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0
+     }
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "lacking": [],
+      "vague": []
+     }
+    }
+   },
+   "landed_cost": null
+  },
+  {
+   "company": "台州力升机械有限公司",
+   "other_names": [],
+   "senders": [
+    "lisa@lisheng-global.example"
+   ],
+   "mail_ids": [
+    "R5-I1"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "fields": {
+    "unit_price": {
+     "value": 148
+    },
+    "currency": {
+     "value": "USD"
+    },
+    "trade_term": {
+     "value": "FOB"
+    },
+    "named_place": {
+     "value": "Ningbo"
+    },
+    "moq": {
+     "value": 10
+    },
+    "lead_time_days": {
+     "value": 20
+    },
+    "warranty_months": {
+     "value": 12
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0
+     }
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "lacking": [],
+      "vague": []
+     }
+    }
+   },
+   "landed_cost": {
+    "per_unit": 30.45,
+    "currency": "USD",
+    "lines": []
+   }
+  },
+  {
+   "company": "Peter Song",
+   "other_names": [],
+   "senders": [
+    "peter@greatwall-handling.example"
+   ],
+   "mail_ids": [
+    "R5-H2"
+   ],
+   "verdict": "cannot_compare_yet",
+   "reasons": [
+    {
+     "rule": "moq",
+     "text": "",
+     "quote": ""
+    }
+   ],
+   "missing": [
+    "moq",
+    "lead_time",
+    "payment",
+    "warranty"
+   ],
+   "fields": {
+    "unit_price": {
+     "value": 158
+    },
+    "currency": {
+     "value": "USD"
+    },
+    "trade_term": {
+     "value": "FOB"
+    },
+    "named_place": {
+     "value": "Singapore"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "lacking": [],
+      "vague": []
+     }
+    }
+   },
+   "landed_cost": null
+  }
+ ]
+}

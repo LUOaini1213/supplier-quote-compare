@@ -1,0 +1,1323 @@
+{
+ "request_id": "R5",
+ "method": "full",
+ "report_currency": "USD",
+ "mailbox": {
+  "total": 11,
+  "picked": [
+   "R5-A1",
+   "R5-B1",
+   "R5-C1",
+   "R5-D1",
+   "R5-F1",
+   "R5-G1",
+   "R5-E1",
+   "R5-E2",
+   "R5-H1",
+   "R5-I1",
+   "R5-H2"
+  ],
+  "left_out_but_like_a_quote": [],
+  "why": {
+   "R5-A1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R5-B1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R5-C1": "像报价：lead、payment、price、term、warranty",
+   "R5-D1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R5-F1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R5-G1": "像报价：lead、moq、price、quote、term、warranty",
+   "R5-E1": "像报价：lead、payment、price、term",
+   "R5-E2": "一小叠信，有数字就读",
+   "R5-H1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R5-I1": "像报价：lead、moq、payment、price、term、warranty",
+   "R5-H2": "像报价：price"
+  },
+  "other_products": {}
+ },
+ "chosen_company": "台州力升机械有限公司",
+ "chosen_mail_id": "R5-I1",
+ "chosen_sender": "lisa@lisheng-global.example",
+ "chosen_landed_cost": 182.249,
+ "runner_up": "恒力液压",
+ "runner_up_landed_cost": 193.1817,
+ "still_open": [
+  "East Coast MHE Pte Ltd",
+  "湖州顺力搬运设备"
+ ],
+ "companies": [
+  {
+   "company": "台州力升机械有限公司",
+   "other_names": [
+    "Lisheng Global"
+   ],
+   "senders": [
+    "sun@taizhou-lift.example",
+    "lisa@lisheng-global.example"
+   ],
+   "mail_ids": [
+    "R5-B1",
+    "R5-I1"
+   ],
+   "binding_mail_id": "R5-I1",
+   "binding_sender": "lisa@lisheng-global.example",
+   "merged_because": [
+    "出口许可证",
+    "收款户名"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 148.0,
+     "quote": "USD 148 per unit",
+     "mail_id": "R5-I1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "USD 148 per unit",
+     "mail_id": "R5-I1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB Ningbo",
+     "mail_id": "R5-I1"
+    },
+    "named_place": {
+     "value": "Ningbo",
+     "at_door": false,
+     "quote": "FOB Ningbo",
+     "mail_id": "R5-I1"
+    },
+    "moq": {
+     "value": 10,
+     "quote": "10 units",
+     "mail_id": "R5-I1"
+    },
+    "lead_time_days": {
+     "value": 20,
+     "quote": "20 days production",
+     "mail_id": "R5-I1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% deposit, 70% before shipment",
+     "mail_id": "R5-I1"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "12 months warranty",
+     "mail_id": "R5-I1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "CE certificate",
+     "mail_id": "R5-I1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 182.249,
+    "total": 10934.94,
+    "quantity": 60,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "148 USD × 1（1 USD 换多少美元） × 60 件",
+      "total": 8880.0,
+      "per_unit": 148.0
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 42 × 15 立方米",
+      "rate_key": "main_freight|asia_east>asia_se",
+      "rate": {
+       "per_m3": 42
+      },
+      "total": 630.0,
+      "per_unit": 10.5
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 8,880.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 26.64,
+      "per_unit": 0.444
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 15 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 270.0,
+      "per_unit": 4.5
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 1.5
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "0",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 9,536.64 × 9%",
+      "rate_key": "import_tax|SG",
+      "rate": {
+       "percent_of_customs_value_and_duty": 9
+      },
+      "total": 858.2976,
+      "per_unit": 14.30496
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 15 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 180.0,
+      "per_unit": 3.0
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R5-B1",
+     "date": "2026-11-11",
+     "what": "第一次报价"
+    },
+    {
+     "mail_id": "R5-I1",
+     "date": "2026-11-16",
+     "what": "同一家公司换了发件人报价，用这一份"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Greatwall Handling",
+   "other_names": [],
+   "senders": [
+    "cindy@greatwall-handling.example",
+    "peter@greatwall-handling.example"
+   ],
+   "mail_ids": [
+    "R5-H1",
+    "R5-H2"
+   ],
+   "binding_mail_id": "R5-H2",
+   "binding_sender": "peter@greatwall-handling.example",
+   "merged_because": [
+    "同一个网址后缀"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 158.0,
+     "quote": "USD 158",
+     "mail_id": "R5-H2"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "USD 158",
+     "mail_id": "R5-H2"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB Qingdao",
+     "mail_id": "R5-H1"
+    },
+    "named_place": {
+     "value": "Qingdao",
+     "at_door": false,
+     "quote": "FOB Qingdao",
+     "mail_id": "R5-H1"
+    },
+    "moq": {
+     "value": 30,
+     "quote": "30 units",
+     "mail_id": "R5-H1"
+    },
+    "lead_time_days": {
+     "value": 30,
+     "quote": "30 days",
+     "mail_id": "R5-H1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "deposit 30% and 70% against B/L copy",
+     "mail_id": "R5-H1"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "one-year guarantee",
+     "mail_id": "R5-H1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "CE",
+     "mail_id": "R5-H1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 193.1817,
+    "total": 11590.9,
+    "quantity": 60,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "158 USD × 1（1 USD 换多少美元） × 60 件",
+      "total": 9480.0,
+      "per_unit": 158.0
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 42 × 15 立方米",
+      "rate_key": "main_freight|asia_east>asia_se",
+      "rate": {
+       "per_m3": 42
+      },
+      "total": 630.0,
+      "per_unit": 10.5
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 9,480.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 28.44,
+      "per_unit": 0.474
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 15 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 270.0,
+      "per_unit": 4.5
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 1.5
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "0",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 10,138.44 × 9%",
+      "rate_key": "import_tax|SG",
+      "rate": {
+       "percent_of_customs_value_and_duty": 9
+      },
+      "total": 912.4596,
+      "per_unit": 15.20766
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 15 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 180.0,
+      "per_unit": 3.0
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R5-H1",
+     "date": "2026-11-13",
+     "what": "第一次报价"
+    },
+    {
+     "mail_id": "R5-H2",
+     "date": "2026-11-17",
+     "what": "改了：单价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "恒力液压",
+   "other_names": [
+    "老何"
+   ],
+   "senders": [
+    "he@hengli-hydraulic.example"
+   ],
+   "mail_ids": [
+    "R5-E1",
+    "R5-E2"
+   ],
+   "binding_mail_id": "R5-E1",
+   "binding_sender": "he@hengli-hydraulic.example",
+   "merged_because": [],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 158.0,
+     "quote": "158 美金一台",
+     "mail_id": "R5-E1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "158 美金一台",
+     "mail_id": "R5-E1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB 宁波",
+     "mail_id": "R5-E1"
+    },
+    "named_place": {
+     "value": "Ningbo",
+     "at_door": false,
+     "quote": "FOB 宁波",
+     "mail_id": "R5-E1"
+    },
+    "moq": {
+     "value": 30,
+     "quote": "30 台",
+     "mail_id": "R5-E1"
+    },
+    "lead_time_days": {
+     "value": 25,
+     "quote": "25 天",
+     "mail_id": "R5-E1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "定金 30%，发货前付尾款",
+     "mail_id": "R5-E1"
+    },
+    "warranty_months": {
+     "value": 24,
+     "quote": "保两年",
+     "mail_id": "R5-E1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "CE 证书我们有的，要的话发你扫描件",
+     "mail_id": "R5-E2"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 193.1817,
+    "total": 11590.9,
+    "quantity": 60,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "158 USD × 1（1 USD 换多少美元） × 60 件",
+      "total": 9480.0,
+      "per_unit": 158.0
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 42 × 15 立方米",
+      "rate_key": "main_freight|asia_east>asia_se",
+      "rate": {
+       "per_m3": 42
+      },
+      "total": 630.0,
+      "per_unit": 10.5
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 9,480.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 28.44,
+      "per_unit": 0.474
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 15 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 270.0,
+      "per_unit": 4.5
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 1.5
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "0",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 10,138.44 × 9%",
+      "rate_key": "import_tax|SG",
+      "rate": {
+       "percent_of_customs_value_and_duty": 9
+      },
+      "total": 912.4596,
+      "per_unit": 15.20766
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 15 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 180.0,
+      "per_unit": 3.0
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R5-E1",
+     "date": "2026-11-12",
+     "what": "第一次报价"
+    },
+    {
+     "mail_id": "R5-E2",
+     "date": "2026-11-13",
+     "what": "改了：证书"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Forkmate Machinery Co., Ltd",
+   "other_names": [],
+   "senders": [
+    "grace@forkmate.example"
+   ],
+   "mail_ids": [
+    "R5-A1"
+   ],
+   "binding_mail_id": "R5-A1",
+   "binding_sender": "grace@forkmate.example",
+   "merged_because": [],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 165.0,
+     "quote": "US$ 165.00 / unit, FOB Shanghai",
+     "mail_id": "R5-A1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "US$ 165.00 / unit, FOB Shanghai",
+     "mail_id": "R5-A1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB Shanghai",
+     "mail_id": "R5-A1"
+    },
+    "named_place": {
+     "value": "Shanghai",
+     "at_door": false,
+     "quote": "FOB Shanghai",
+     "mail_id": "R5-A1"
+    },
+    "moq": {
+     "value": 20,
+     "quote": "20 units",
+     "mail_id": "R5-A1"
+    },
+    "lead_time_days": {
+     "value": 25,
+     "quote": "25 days after deposit",
+     "mail_id": "R5-A1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "T/T, 30% deposit, 70% before dispatch",
+     "mail_id": "R5-A1"
+    },
+    "warranty_months": {
+     "value": 18,
+     "quote": "18 months",
+     "mail_id": "R5-A1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "CE",
+     "mail_id": "R5-A1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 200.8346,
+    "total": 12050.07,
+    "quantity": 60,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "165 USD × 1（1 USD 换多少美元） × 60 件",
+      "total": 9900.0,
+      "per_unit": 165.0
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 42 × 15 立方米",
+      "rate_key": "main_freight|asia_east>asia_se",
+      "rate": {
+       "per_m3": 42
+      },
+      "total": 630.0,
+      "per_unit": 10.5
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 9,900.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 29.7,
+      "per_unit": 0.495
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 15 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 270.0,
+      "per_unit": 4.5
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 1.5
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "0",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 10,559.70 × 9%",
+      "rate_key": "import_tax|SG",
+      "rate": {
+       "percent_of_customs_value_and_duty": 9
+      },
+      "total": 950.373,
+      "per_unit": 15.83955
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 15 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 180.0,
+      "per_unit": 3.0
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R5-A1",
+     "date": "2026-11-11",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Harbour Lift Equipment Pte Ltd",
+   "other_names": [],
+   "senders": [
+    "weijie@harbourlift.example"
+   ],
+   "mail_ids": [
+    "R5-C1"
+   ],
+   "binding_mail_id": "R5-C1",
+   "binding_sender": "weijie@harbourlift.example",
+   "merged_because": [],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 268.0,
+     "quote": "S$268 each",
+     "mail_id": "R5-C1"
+    },
+    "currency": {
+     "value": "SGD",
+     "quote": "S$268 each",
+     "mail_id": "R5-C1"
+    },
+    "trade_term": {
+     "value": "DDP",
+     "quote": "DDP, delivered to your door in Singapore",
+     "mail_id": "R5-C1"
+    },
+    "named_place": {
+     "value": "Singapore",
+     "at_door": true,
+     "quote": "DDP, delivered to your door in Singapore",
+     "mail_id": "R5-C1"
+    },
+    "moq": {
+     "value": 5,
+     "quote": "Minimum 5 units",
+     "mail_id": "R5-C1"
+    },
+    "lead_time_days": {
+     "value": 6,
+     "quote": "delivery within 4 working days",
+     "mail_id": "R5-C1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 0.0,
+      "credit_days": 30,
+      "lc": false
+     },
+     "quote": "Account customers get 30 days credit, no deposit",
+     "mail_id": "R5-C1"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "1 year warranty",
+     "mail_id": "R5-C1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "CE marked",
+     "mail_id": "R5-C1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 205.9773,
+    "total": 12358.64,
+    "quantity": 60,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "268 SGD × 0.768572（1 SGD 换多少美元） × 60 件",
+      "total": 12358.6378,
+      "per_unit": 205.977297
+     }
+    ],
+    "seller_pays": [],
+    "customs_value_basis": "CIF",
+    "notes": [
+     "供应商和仓库在同一个国家，按本地供货算，不加进口的几段；请确认货已经清过关"
+    ]
+   },
+   "history": [
+    {
+     "mail_id": "R5-C1",
+     "date": "2026-11-11",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [
+    "供应商和仓库在同一个国家，按本地供货算，不加进口的几段；请确认货已经清过关"
+   ],
+   "follow_up": null
+  },
+  {
+   "company": "East Coast MHE Pte Ltd",
+   "other_names": [],
+   "senders": [
+    "siti@eastcoastmhe.example"
+   ],
+   "mail_ids": [
+    "R5-F1"
+   ],
+   "binding_mail_id": "R5-F1",
+   "binding_sender": "siti@eastcoastmhe.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "currency"
+   ],
+   "not_stated": [
+    "currency"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 240.0,
+     "quote": "$240 each",
+     "mail_id": "R5-F1"
+    },
+    "_currency_note": {
+     "value": "只写了 $，供应商所在地的本国货币也写成 $",
+     "quote": "$240 each",
+     "mail_id": "R5-F1"
+    },
+    "trade_term": {
+     "value": "DAP",
+     "quote": "DAP your warehouse in Singapore",
+     "mail_id": "R5-F1"
+    },
+    "named_place": {
+     "value": "Singapore",
+     "at_door": true,
+     "quote": "DAP your warehouse in Singapore",
+     "mail_id": "R5-F1"
+    },
+    "moq": {
+     "value": 5,
+     "quote": "5 units",
+     "mail_id": "R5-F1"
+    },
+    "lead_time_days": {
+     "value": 14,
+     "quote": "14 days",
+     "mail_id": "R5-F1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% deposit and the rest on delivery",
+     "mail_id": "R5-F1"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "12 months warranty",
+     "mail_id": "R5-F1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "CE certified",
+     "mail_id": "R5-F1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R5-F1",
+     "date": "2026-11-12",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "en",
+    "subject": "Your quotation: 1 point to confirm (hydraulic hand pallet truck 2.5 t, 60 pcs)",
+    "body": "Hello Siti Rahman,\n\nThank you for your quotation of 2026-11-12. Before we can compare it with the other offers, please confirm:\n\n1. Your unit price of 240 shows only \"$\". Is that US dollars or your local dollar?\n\nPlease reply to this email. We will hold your offer out of the comparison until then.\n"
+   }
+  },
+  {
+   "company": "湖州顺力搬运设备",
+   "other_names": [],
+   "senders": [
+    "feng@nuoli-type.example"
+   ],
+   "mail_ids": [
+    "R5-D1"
+   ],
+   "binding_mail_id": "R5-D1",
+   "binding_sender": "feng@nuoli-type.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "named_place"
+   ],
+   "not_stated": [
+    "named_place"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 175.0,
+     "quote": "175 美元/台",
+     "mail_id": "R5-D1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "175 美元/台",
+     "mail_id": "R5-D1"
+    },
+    "trade_term": {
+     "value": "CIF",
+     "quote": "CIF",
+     "mail_id": "R5-D1"
+    },
+    "moq": {
+     "value": 15,
+     "quote": "15 台",
+     "mail_id": "R5-D1"
+    },
+    "lead_time_days": {
+     "value": 28,
+     "quote": "28 天",
+     "mail_id": "R5-D1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% 预付，70% 发货前付",
+     "mail_id": "R5-D1"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "12 个月",
+     "mail_id": "R5-D1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "CE 认证",
+     "mail_id": "R5-D1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R5-D1",
+     "date": "2026-11-12",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "zh",
+    "subject": "报价还差 1 项，请补充（手动液压搬运车，60 件）",
+    "body": "您好，冯小姐：\n\n谢谢您 2026-11-12 的报价。我们要把几家放在一起比，还差下面 1 项：\n\n1. CIF 是送到哪个港口或地点？\n\n麻烦直接回复这封邮件。收到之前，这份报价先不参加比较。\n"
+   }
+  },
+  {
+   "company": "Hubwagenwerk GmbH",
+   "other_names": [],
+   "senders": [
+    "lehmann@hubwagenwerk.example"
+   ],
+   "mail_ids": [
+    "R5-G1"
+   ],
+   "binding_mail_id": "R5-G1",
+   "binding_sender": "lehmann@hubwagenwerk.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "lead_time",
+     "text": "交期 56 天，超过上限 30 天",
+     "mail_id": "R5-G1",
+     "quote": "delivery time 8 weeks"
+    }
+   ],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 210.0,
+     "quote": "EUR 210,00 each",
+     "mail_id": "R5-G1"
+    },
+    "currency": {
+     "value": "EUR",
+     "quote": "EUR 210,00 each",
+     "mail_id": "R5-G1"
+    },
+    "trade_term": {
+     "value": "EXW",
+     "quote": "EXW Stuttgart",
+     "mail_id": "R5-G1"
+    },
+    "named_place": {
+     "value": "Stuttgart",
+     "at_door": false,
+     "quote": "EXW Stuttgart",
+     "mail_id": "R5-G1"
+    },
+    "moq": {
+     "value": 10,
+     "quote": "minimum quantity 10 pieces",
+     "mail_id": "R5-G1"
+    },
+    "lead_time_days": {
+     "value": 56,
+     "quote": "delivery time 8 weeks",
+     "mail_id": "R5-G1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% with order, 70% before pick-up",
+     "mail_id": "R5-G1"
+    },
+    "warranty_months": {
+     "value": 24,
+     "quote": "24 months",
+     "mail_id": "R5-G1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "CE",
+     "mail_id": "R5-G1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 284.9222,
+    "total": 17095.33,
+    "quantity": 60,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "210 EUR × 1.0677（1 EUR 换多少美元） × 60 件",
+      "total": 13453.02,
+      "per_unit": 224.217
+     },
+     {
+      "leg": "origin_inland",
+      "name": "工厂到装货港",
+      "formula": "每立方米 14 × 15 立方米",
+      "rate_key": "origin_inland|inland",
+      "rate": {
+       "per_m3": 14
+      },
+      "total": 210.0,
+      "per_unit": 3.5
+     },
+     {
+      "leg": "export_clearance",
+      "name": "出口报关",
+      "formula": "每票 60",
+      "rate_key": "export_clearance|default",
+      "rate": {
+       "per_shipment": 60
+      },
+      "total": 60.0,
+      "per_unit": 1.0
+     },
+     {
+      "leg": "origin_loading",
+      "name": "装船",
+      "formula": "每立方米 10 × 15 立方米",
+      "rate_key": "origin_loading|default",
+      "rate": {
+       "per_m3": 10
+      },
+      "total": 150.0,
+      "per_unit": 2.5
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 85 × 15 立方米",
+      "rate_key": "main_freight|europe>asia_se",
+      "rate": {
+       "per_m3": 85
+      },
+      "total": 1275.0,
+      "per_unit": 21.25
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 13,453.02 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 40.3591,
+      "per_unit": 0.672652
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 15 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 270.0,
+      "per_unit": 4.5
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 1.5
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "0",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 15,188.38 × 9%",
+      "rate_key": "import_tax|SG",
+      "rate": {
+       "percent_of_customs_value_and_duty": 9
+      },
+      "total": 1366.9541,
+      "per_unit": 22.782568
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 15 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 180.0,
+      "per_unit": 3.0
+     }
+    ],
+    "seller_pays": [],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R5-G1",
+     "date": "2026-11-12",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  }
+ ],
+ "dropped_quotes": 0
+}

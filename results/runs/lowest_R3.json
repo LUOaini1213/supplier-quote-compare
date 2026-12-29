@@ -1,0 +1,37 @@
+{
+ "request_id": "R3",
+ "method": "lowest",
+ "report_currency": "USD",
+ "mailbox": {
+  "total": 10,
+  "picked": [
+   "R3-A1",
+   "R3-B1",
+   "R3-C1",
+   "R3-D1",
+   "R3-F1",
+   "R3-E1",
+   "R3-G1",
+   "R3-H1",
+   "R3-I1",
+   "R3-H2"
+  ],
+  "left_out_but_like_a_quote": [],
+  "why": {
+   "R3-A1": "像报价：lead、moq、payment、price、quote、term",
+   "R3-B1": "像报价：lead、moq、payment、price、quote、term",
+   "R3-C1": "像报价：lead、moq、payment、price、quote、term",
+   "R3-D1": "像报价：lead、moq、payment、price、quote、term",
+   "R3-F1": "像报价：lead、moq、payment、price、quote、term",
+   "R3-E1": "像报价：price、quote、term",
+   "R3-G1": "像报价：lead、moq、payment、price、quote、term",
+   "R3-H1": "像报价：lead、moq、payment、price、quote、term",
+   "R3-I1": "像报价：lead、moq、payment、price、term",
+   "R3-H2": "像报价：lead、price、quote、term"
+  }
+ },
+ "chosen_company": "Padma Bags Ltd",
+ "chosen_mail_id": "R3-G1",
+ "listed_price_usd": 0.98,
+ "companies": []
+}

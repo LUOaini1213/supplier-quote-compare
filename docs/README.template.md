@@ -1,8 +1,8 @@
 # 供应商报价对比：缺了条款，先问清楚再比价
 
 把几家供应商的报价邮件变成一张能比的表：本机的小模型（qwen3.5:4b）从邮件里抄原话，程序核对、换算、按到手成本排序；条款没写全的，不给价格，直接起草要问的话。
-在自己写的模拟题上，留出来没参与开发的 {{first.full.companies}} 家里，写明的条款读对 {{first.full.right_fields}} / {{first.full.stated_fields}}，缺的条款找出 {{first.full.missing_found}} / {{first.full.missing_terms}}，缺条款却给了价格的 {{first.full.firm_price_given}} 家；不过只用关键词规则，成绩也一样。
-最大的局限：邮件全是编的，而且出题的和写程序的是同一个 AI 助手，成绩会偏高；没有真实的采购员用过。
+用 {{sum.full.companies}} 家模拟供应商的邮件考它，每批都算第一次看的成绩：写明的条款读对 {{sum.full.field_accuracy|pct}}，缺的条款找出 {{sum.full.missing_found}} / {{sum.full.missing_terms}}，{{sum.full.companies_with_missing}} 家缺条款的里面有 {{sum.full.firm_price_given}} 家被错给了价格；只用关键词规则是 {{sum.rules.field_accuracy|pct}}、{{sum.rules.missing_found}} / {{sum.rules.missing_terms}} 和 {{sum.rules.firm_price_given}} 家。
+最大的局限：邮件全是编的，一部分出自写程序的同一个 AI 助手，另一部分是别的小模型写的，还没有真实的采购员用过。
 
 ![网页截图：能比的按到手成本排好，还不能比的写明缺什么](docs/img/page.png)
 
@@ -68,6 +68,9 @@
 | 设了圈套的 {{first.decoys.full.companies}} 家 | AI 助手，每封缺一项，又故意写上看着像的话 | 写明的条款读对 | 95% 以上 | {{first.decoys.full.right_fields}} / {{first.decoys.full.stated_fields}}（{{first.decoys.full.field_accuracy|pct}}） | {{first.decoys.rules.right_fields}} / {{first.decoys.rules.stated_fields}}（{{first.decoys.rules.field_accuracy|pct}}） |
 | | | 缺的条款找出 | 90% 以上 | {{first.decoys.full.missing_found}} / {{first.decoys.full.missing_terms}} | {{first.decoys.rules.missing_found}} / {{first.decoys.rules.missing_terms}} |
 | | | 缺条款却给了价格 | 不超过 2% | {{first.decoys.full.firm_price_given}} / {{first.decoys.full.companies_with_missing}} 家 | {{first.decoys.rules.firm_price_given}} / {{first.decoys.rules.companies_with_missing}} 家 |
+| 最后一批，再换人写的 {{first.third_author.full.companies}} 家 | 又一个本机模型 qwen2.5:3b，前面几批都改完以后才写 | 写明的条款读对 | 95% 以上 | {{first.third_author.full.right_fields}} / {{first.third_author.full.stated_fields}}（{{first.third_author.full.field_accuracy|pct}}） | {{first.third_author.rules.right_fields}} / {{first.third_author.rules.stated_fields}}（{{first.third_author.rules.field_accuracy|pct}}） |
+| | | 缺的条款找出 | 90% 以上 | {{first.third_author.full.missing_found}} / {{first.third_author.full.missing_terms}} | {{first.third_author.rules.missing_found}} / {{first.third_author.rules.missing_terms}} |
+| | | 缺条款却给了价格 | 不超过 2% | {{first.third_author.full.firm_price_given}} / {{first.third_author.full.companies_with_missing}} 家 | {{first.third_author.rules.firm_price_given}} / {{first.third_author.rules.companies_with_missing}} 家 |
 
 {{HONEST}}
 
@@ -119,4 +122,4 @@ python -m sqc run data/dev/R2             # 跑一个文件夹；新的邮件要
 
 This tool turns supplier quotation emails into one comparison table. A small local model (qwen3.5:4b) only copies exact phrases from each email. Plain code drops any phrase that is not in the email, converts units and price steps, applies corrections and withdrawals in date order, merges senders that share at least two company details, and adds the freight, insurance, customs and tax that the buyer still has to pay under the quoted delivery term (Incoterms 2020). If a needed term is missing, the tool gives no price. It says what is missing and drafts the question, in Chinese or English. It never sends anything.
 
-All emails and companies are simulated. On the {{first.full.companies}} suppliers held back during development (first look), it read {{first.full.right_fields}} of {{first.full.stated_fields}} stated terms correctly, found {{first.full.missing_found}} of {{first.full.missing_terms}} missing terms, and gave a price to {{first.full.firm_price_given}} of {{first.full.companies_with_missing}} suppliers with a missing term. Keyword rules alone also read {{first.rules.right_fields}} of {{first.rules.stated_fields}}, so on these emails the model shows no clear advantage. The practice emails were written by the same AI assistant that wrote the code, so these scores are likely too high, and no real buyer has used the tool. Freight and tax figures are assumptions; exchange rates are ECB reference rates of 28 December 2026.
+All emails and companies are simulated. Over {{sum.full.companies}} suppliers in several batches, each scored on the first look before any fix, it read {{sum.full.right_fields}} of {{sum.full.stated_fields}} stated terms correctly ({{sum.full.field_accuracy|pct}}), found {{sum.full.missing_found}} of {{sum.full.missing_terms}} missing terms, and wrongly gave a price to {{sum.full.firm_price_given}} of {{sum.full.companies_with_missing}} suppliers with a missing term. Keyword rules alone reached {{sum.rules.right_fields}} of {{sum.rules.stated_fields}} ({{sum.rules.field_accuracy|pct}}), {{sum.rules.missing_found}} of {{sum.rules.missing_terms}} and {{sum.rules.firm_price_given}}. Some emails were written by the same AI assistant that wrote the code, others by two different small models; no real buyer has used the tool. Freight and tax figures are assumptions; exchange rates are ECB reference rates of 28 December 2026.

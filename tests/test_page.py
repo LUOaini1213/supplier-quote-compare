@@ -1,4 +1,5 @@
 """网页：和 Python 算得一样；离线能用；标明是模拟数据。"""
+import functools
 import json
 import pathlib
 import re
@@ -11,7 +12,7 @@ from sqc.llm import LLM
 from sqc.pipeline import load_request, run
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SETS = ["R1", "R2", "R3", "R4", "R5", "R6", "R7", "R8", "R9"]
+SETS = ["R1", "R2", "R3", "R4", "R5", "R6", "R7", "R8", "R9", "R10"]
 NODE = shutil.which("node")
 SCRIPT = """
 const { recompute } = require(process.argv[1]);
@@ -38,6 +39,7 @@ def in_python(tmp_path, name, change):
     return req, run(d, "full", LLM(budget=0.001))
 
 
+@functools.lru_cache
 def stored(name):
     """网页里存的那份结果，带上各段费用。"""
     from scripts.build_all import with_basis

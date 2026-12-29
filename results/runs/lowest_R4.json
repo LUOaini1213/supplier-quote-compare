@@ -1,0 +1,37 @@
+{
+ "request_id": "R4",
+ "method": "lowest",
+ "report_currency": "USD",
+ "mailbox": {
+  "total": 10,
+  "picked": [
+   "R4-F1",
+   "R4-A1",
+   "R4-B1",
+   "R4-C1",
+   "R4-E1",
+   "R4-D1",
+   "R4-G1",
+   "R4-H1",
+   "R4-I1",
+   "R4-F2"
+  ],
+  "left_out_but_like_a_quote": [],
+  "why": {
+   "R4-F1": "像报价：lead、moq、payment、price、quote、term",
+   "R4-A1": "像报价：lead、moq、payment、price、quote、term",
+   "R4-B1": "像报价：lead、payment、price、quote、term",
+   "R4-C1": "像报价：lead、moq、payment、price、term",
+   "R4-E1": "像报价：lead、price、term",
+   "R4-D1": "像报价：lead、payment、price、term",
+   "R4-G1": "像报价：lead、moq、price、quote、term",
+   "R4-H1": "像报价：lead、payment、price、quote、term",
+   "R4-I1": "像报价：lead、moq、price、quote、term",
+   "R4-F2": "像报价：lead、moq、payment、price、quote、term"
+  }
+ },
+ "chosen_company": "潘经理",
+ "chosen_mail_id": "R4-H1",
+ "listed_price_usd": 0.108,
+ "companies": []
+}

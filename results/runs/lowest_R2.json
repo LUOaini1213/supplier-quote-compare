@@ -1,0 +1,35 @@
+{
+ "request_id": "R2",
+ "method": "lowest",
+ "report_currency": "USD",
+ "mailbox": {
+  "total": 9,
+  "picked": [
+   "R2-I1",
+   "R2-A1",
+   "R2-B1",
+   "R2-C1",
+   "R2-D1",
+   "R2-E1",
+   "R2-F1",
+   "R2-G1",
+   "R2-H1"
+  ],
+  "left_out_but_like_a_quote": [],
+  "why": {
+   "R2-I1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R2-A1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R2-B1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R2-C1": "像报价：lead、moq、payment、price、term",
+   "R2-D1": "像报价：lead、moq、payment、price、term、warranty",
+   "R2-E1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R2-F1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R2-G1": "像报价：lead、payment、price、quote、term、warranty",
+   "R2-H1": "像报价：lead、moq、payment、price、quote、term、warranty"
+  }
+ },
+ "chosen_company": "Kelvin Works Ltd",
+ "chosen_mail_id": "R2-F1",
+ "listed_price_usd": 5.2,
+ "companies": []
+}

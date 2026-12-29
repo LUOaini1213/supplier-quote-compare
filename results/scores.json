@@ -1,0 +1,892 @@
+{
+ "full": {
+  "dev": {
+   "companies": 36,
+   "stated_fields": 258,
+   "right_fields": 258,
+   "invented_fields": 0,
+   "missing_terms": 13,
+   "missing_found": 13,
+   "missing_extra": 0,
+   "companies_with_missing": 11,
+   "firm_price_given": 0,
+   "verdict_right": 36,
+   "rules_broken": 11,
+   "rules_right": 11,
+   "grouping_right": 36,
+   "extra_companies": 0,
+   "field_accuracy": 1.0,
+   "missing_recall": 1.0,
+   "firm_price_when_missing": 0.0,
+   "costs_right": 15,
+   "costs_total": 15,
+   "problems": []
+  },
+  "held_out": {
+   "companies": 17,
+   "stated_fields": 129,
+   "right_fields": 129,
+   "invented_fields": 0,
+   "missing_terms": 6,
+   "missing_found": 6,
+   "missing_extra": 0,
+   "companies_with_missing": 5,
+   "firm_price_given": 0,
+   "verdict_right": 17,
+   "rules_broken": 4,
+   "rules_right": 4,
+   "grouping_right": 17,
+   "extra_companies": 0,
+   "field_accuracy": 1.0,
+   "missing_recall": 1.0,
+   "firm_price_when_missing": 0.0,
+   "costs_right": 8,
+   "costs_total": 8,
+   "problems": []
+  },
+  "second_author": {
+   "companies": 24,
+   "stated_fields": 205,
+   "right_fields": 205,
+   "invented_fields": 0,
+   "missing_terms": 11,
+   "missing_found": 11,
+   "missing_extra": 0,
+   "companies_with_missing": 11,
+   "firm_price_given": 0,
+   "verdict_right": 24,
+   "rules_broken": 16,
+   "rules_right": 16,
+   "grouping_right": 24,
+   "extra_companies": 0,
+   "field_accuracy": 1.0,
+   "missing_recall": 1.0,
+   "firm_price_when_missing": 0.0,
+   "costs_right": 2,
+   "costs_total": 2,
+   "problems": []
+  },
+  "voices": {
+   "companies": 17,
+   "stated_fields": 147,
+   "right_fields": 147,
+   "invented_fields": 0,
+   "missing_terms": 5,
+   "missing_found": 5,
+   "missing_extra": 0,
+   "companies_with_missing": 5,
+   "firm_price_given": 0,
+   "verdict_right": 17,
+   "rules_broken": 2,
+   "rules_right": 2,
+   "grouping_right": 17,
+   "extra_companies": 0,
+   "field_accuracy": 1.0,
+   "missing_recall": 1.0,
+   "firm_price_when_missing": 0.0,
+   "costs_right": 10,
+   "costs_total": 10,
+   "problems": []
+  },
+  "decoys": {
+   "companies": 14,
+   "stated_fields": 110,
+   "right_fields": 110,
+   "invented_fields": 0,
+   "missing_terms": 16,
+   "missing_found": 16,
+   "missing_extra": 0,
+   "companies_with_missing": 13,
+   "firm_price_given": 0,
+   "verdict_right": 14,
+   "rules_broken": 1,
+   "rules_right": 1,
+   "grouping_right": 14,
+   "extra_companies": 0,
+   "field_accuracy": 1.0,
+   "missing_recall": 1.0,
+   "firm_price_when_missing": 0.0,
+   "costs_right": 0,
+   "costs_total": 0,
+   "problems": []
+  },
+  "all": {
+   "companies": 108,
+   "stated_fields": 849,
+   "right_fields": 849,
+   "invented_fields": 0,
+   "missing_terms": 51,
+   "missing_found": 51,
+   "missing_extra": 0,
+   "companies_with_missing": 45,
+   "firm_price_given": 0,
+   "verdict_right": 108,
+   "rules_broken": 34,
+   "rules_right": 34,
+   "grouping_right": 108,
+   "extra_companies": 0,
+   "field_accuracy": 1.0,
+   "missing_recall": 1.0,
+   "firm_price_when_missing": 0.0,
+   "costs_right": 35,
+   "costs_total": 35,
+   "problems": []
+  }
+ },
+ "rules": {
+  "dev": {
+   "companies": 36,
+   "stated_fields": 258,
+   "right_fields": 256,
+   "invented_fields": 0,
+   "missing_terms": 13,
+   "missing_found": 13,
+   "missing_extra": 0,
+   "companies_with_missing": 11,
+   "firm_price_given": 0,
+   "verdict_right": 36,
+   "rules_broken": 11,
+   "rules_right": 11,
+   "grouping_right": 36,
+   "extra_companies": 0,
+   "field_accuracy": 0.9922,
+   "missing_recall": 1.0,
+   "firm_price_when_missing": 0.0,
+   "costs_right": 14,
+   "costs_total": 15,
+   "problems": [
+    {
+     "set": "R1",
+     "company": "永康市岭南休闲用品厂",
+     "wrong": [
+      {
+       "field": "lead_time_days",
+       "want": 35,
+       "got": 30
+      }
+     ],
+     "invented": [],
+     "missing": [],
+     "missing_found": [],
+     "missing_extra": [],
+     "verdict": "comparable",
+     "verdict_got": "comparable"
+    },
+    {
+     "set": "R2",
+     "company": "Kelvin Works Ltd",
+     "wrong": [
+      {
+       "field": "unit_price",
+       "want": 6.6,
+       "got": 5.2
+      }
+     ],
+     "invented": [],
+     "missing": [],
+     "missing_found": [],
+     "missing_extra": [],
+     "verdict": "comparable",
+     "verdict_got": "comparable"
+    }
+   ]
+  },
+  "held_out": {
+   "companies": 17,
+   "stated_fields": 129,
+   "right_fields": 127,
+   "invented_fields": 0,
+   "missing_terms": 6,
+   "missing_found": 6,
+   "missing_extra": 1,
+   "companies_with_missing": 5,
+   "firm_price_given": 0,
+   "verdict_right": 16,
+   "rules_broken": 4,
+   "rules_right": 4,
+   "grouping_right": 17,
+   "extra_companies": 0,
+   "field_accuracy": 0.9845,
+   "missing_recall": 1.0,
+   "firm_price_when_missing": 0.0,
+   "costs_right": 7,
+   "costs_total": 8,
+   "problems": [
+    {
+     "set": "R5",
+     "company": "Forkmate Machinery Co., Ltd.",
+     "wrong": [
+      {
+       "field": "unit_price",
+       "want": 165.0,
+       "got": 2.5
+      },
+      {
+       "field": "currency",
+       "want": "USD",
+       "got": null
+      }
+     ],
+     "invented": [],
+     "missing": [],
+     "missing_found": [],
+     "missing_extra": [
+      "currency"
+     ],
+     "verdict": "comparable",
+     "verdict_got": "cannot_compare_yet"
+    }
+   ]
+  },
+  "second_author": {
+   "companies": 24,
+   "stated_fields": 205,
+   "right_fields": 205,
+   "invented_fields": 0,
+   "missing_terms": 11,
+   "missing_found": 11,
+   "missing_extra": 0,
+   "companies_with_missing": 11,
+   "firm_price_given": 0,
+   "verdict_right": 24,
+   "rules_broken": 16,
+   "rules_right": 16,
+   "grouping_right": 24,
+   "extra_companies": 0,
+   "field_accuracy": 1.0,
+   "missing_recall": 1.0,
+   "firm_price_when_missing": 0.0,
+   "costs_right": 2,
+   "costs_total": 2,
+   "problems": []
+  },
+  "voices": {
+   "companies": 17,
+   "stated_fields": 147,
+   "right_fields": 147,
+   "invented_fields": 0,
+   "missing_terms": 5,
+   "missing_found": 5,
+   "missing_extra": 0,
+   "companies_with_missing": 5,
+   "firm_price_given": 0,
+   "verdict_right": 17,
+   "rules_broken": 2,
+   "rules_right": 2,
+   "grouping_right": 17,
+   "extra_companies": 0,
+   "field_accuracy": 1.0,
+   "missing_recall": 1.0,
+   "firm_price_when_missing": 0.0,
+   "costs_right": 10,
+   "costs_total": 10,
+   "problems": []
+  },
+  "decoys": {
+   "companies": 14,
+   "stated_fields": 110,
+   "right_fields": 110,
+   "invented_fields": 0,
+   "missing_terms": 16,
+   "missing_found": 16,
+   "missing_extra": 0,
+   "companies_with_missing": 13,
+   "firm_price_given": 0,
+   "verdict_right": 14,
+   "rules_broken": 1,
+   "rules_right": 1,
+   "grouping_right": 14,
+   "extra_companies": 0,
+   "field_accuracy": 1.0,
+   "missing_recall": 1.0,
+   "firm_price_when_missing": 0.0,
+   "costs_right": 0,
+   "costs_total": 0,
+   "problems": []
+  },
+  "all": {
+   "companies": 108,
+   "stated_fields": 849,
+   "right_fields": 845,
+   "invented_fields": 0,
+   "missing_terms": 51,
+   "missing_found": 51,
+   "missing_extra": 1,
+   "companies_with_missing": 45,
+   "firm_price_given": 0,
+   "verdict_right": 107,
+   "rules_broken": 34,
+   "rules_right": 34,
+   "grouping_right": 108,
+   "extra_companies": 0,
+   "field_accuracy": 0.9953,
+   "missing_recall": 1.0,
+   "firm_price_when_missing": 0.0,
+   "costs_right": 33,
+   "costs_total": 35,
+   "problems": [
+    {
+     "set": "R1",
+     "company": "永康市岭南休闲用品厂",
+     "wrong": [
+      {
+       "field": "lead_time_days",
+       "want": 35,
+       "got": 30
+      }
+     ],
+     "invented": [],
+     "missing": [],
+     "missing_found": [],
+     "missing_extra": [],
+     "verdict": "comparable",
+     "verdict_got": "comparable"
+    },
+    {
+     "set": "R2",
+     "company": "Kelvin Works Ltd",
+     "wrong": [
+      {
+       "field": "unit_price",
+       "want": 6.6,
+       "got": 5.2
+      }
+     ],
+     "invented": [],
+     "missing": [],
+     "missing_found": [],
+     "missing_extra": [],
+     "verdict": "comparable",
+     "verdict_got": "comparable"
+    },
+    {
+     "set": "R5",
+     "company": "Forkmate Machinery Co., Ltd.",
+     "wrong": [
+      {
+       "field": "unit_price",
+       "want": 165.0,
+       "got": 2.5
+      },
+      {
+       "field": "currency",
+       "want": "USD",
+       "got": null
+      }
+     ],
+     "invented": [],
+     "missing": [],
+     "missing_found": [],
+     "missing_extra": [
+      "currency"
+     ],
+     "verdict": "comparable",
+     "verdict_got": "cannot_compare_yet"
+    }
+   ]
+  }
+ },
+ "onestep": {
+  "held_out": {
+   "companies": 17,
+   "stated_fields": 129,
+   "right_fields": 116,
+   "invented_fields": 4,
+   "missing_terms": 6,
+   "missing_found": 3,
+   "missing_extra": 46,
+   "companies_with_missing": 5,
+   "firm_price_given": 0,
+   "verdict_right": 9,
+   "rules_broken": 4,
+   "rules_right": 1,
+   "grouping_right": 15,
+   "extra_companies": 0,
+   "field_accuracy": 0.8992,
+   "missing_recall": 0.5,
+   "firm_price_when_missing": 0.0,
+   "costs_right": 0,
+   "costs_total": 8,
+   "problems": [
+    {
+     "set": "R5",
+     "company": "Forkmate Machinery Co., Ltd.",
+     "wrong": [],
+     "invented": [],
+     "missing": [],
+     "missing_found": [],
+     "missing_extra": [
+      "payment",
+      "trade_term"
+     ],
+     "verdict": "comparable",
+     "verdict_got": "comparable"
+    },
+    {
+     "set": "R5",
+     "company": "Harbour Lift Equipment Pte Ltd",
+     "wrong": [
+      {
+       "field": "named_place",
+       "want": "Singapore",
+       "got": null
+      },
+      {
+       "field": "lead_time_days",
+       "want": 6,
+       "got": 4
+      }
+     ],
+     "invented": [],
+     "missing": [],
+     "missing_found": [],
+     "missing_extra": [
+      "lead_time",
+      "payment"
+     ],
+     "verdict": "comparable",
+     "verdict_got": "comparable"
+    },
+    {
+     "set": "R5",
+     "company": "湖州顺力搬运设备",
+     "wrong": [],
+     "invented": [
+      {
+       "field": "named_place",
+       "got": "Singapore"
+      }
+     ],
+     "missing": [
+      "named_place"
+     ],
+     "missing_found": [
+      "named_place"
+     ],
+     "missing_extra": [
+      "payment"
+     ],
+     "verdict": "cannot_compare_yet",
+     "verdict_got": "cannot_compare_yet"
+    },
+    {
+     "set": "R5",
+     "company": "恒力液压",
+     "wrong": [
+      {
+       "field": "currency",
+       "want": "USD",
+       "got": "CNY"
+      }
+     ],
+     "invented": [],
+     "missing": [],
+     "missing_found": [],
+     "missing_extra": [
+      "payment",
+      "lead_time"
+     ],
+     "verdict": "comparable",
+     "verdict_got": "cannot_compare_yet"
+    },
+    {
+     "set": "R5",
+     "company": "East Coast MHE Pte Ltd",
+     "wrong": [
+      {
+       "field": "named_place",
+       "want": "Singapore",
+       "got": "warehouse"
+      }
+     ],
+     "invented": [
+      {
+       "field": "currency",
+       "got": "SGD"
+      }
+     ],
+     "missing": [
+      "currency"
+     ],
+     "missing_found": [],
+     "missing_extra": [
+      "payment",
+      "named_place"
+     ],
+     "verdict": "cannot_compare_yet",
+     "verdict_got": "cannot_compare_yet"
+    },
+    {
+     "set": "R5",
+     "company": "Hubwagenwerk GmbH",
+     "wrong": [],
+     "invented": [],
+     "missing": [],
+     "missing_found": [],
+     "missing_extra": [
+      "payment",
+      "trade_term"
+     ],
+     "verdict": "does_not_meet",
+     "verdict_got": "cannot_compare_yet"
+    },
+    {
+     "set": "R5",
+     "company": "Greatwall Handling",
+     "wrong": [
+      {
+       "field": "named_place",
+       "want": "Qingdao",
+       "got": "Singapore"
+      },
+      {
+       "field": "moq",
+       "want": 30,
+       "got": null
+      },
+      {
+       "field": "lead_time_days",
+       "want": 30,
+       "got": null
+      },
+      {
+       "field": "payment",
+       "want": {
+        "deposit_percent": 30.0,
+        "credit_days": 0
+       },
+       "got": null
+      },
+      {
+       "field": "warranty_months",
+       "want": 12,
+       "got": null
+      }
+     ],
+     "invented": [],
+     "missing": [],
+     "missing_found": [],
+     "missing_extra": [
+      "moq",
+      "lead_time",
+      "payment",
+      "warranty"
+     ],
+     "verdict": "comparable",
+     "verdict_got": "cannot_compare_yet"
+    },
+    {
+     "set": "R6",
+     "company": "东莞市纸禾包装有限公司",
+     "wrong": [
+      {
+       "field": "lead_time_days",
+       "want": 15,
+       "got": 12
+      }
+     ],
+     "invented": [],
+     "missing": [],
+     "missing_found": [],
+     "missing_extra": [
+      "payment",
+      "lead_time"
+     ],
+     "verdict": "comparable",
+     "verdict_got": "cannot_compare_yet"
+    },
+    {
+     "set": "R6",
+     "company": "Packright Packaging (HK) Ltd",
+     "wrong": [
+      {
+       "field": "unit_price",
+       "want": 0.215,
+       "got": 215.0
+      }
+     ],
+     "invented": [],
+     "missing": [],
+     "missing_found": [],
+     "missing_extra": [
+      "payment",
+      "certificates"
+     ],
+     "verdict": "comparable",
+     "verdict_got": "cannot_compare_yet"
+    },
+    {
+     "set": "R6",
+     "company": "Harbourside Packaging Pty Ltd",
+     "wrong": [
+      {
+       "field": "lead_time_days",
+       "want": 14,
+       "got": 10
+      }
+     ],
+     "invented": [],
+     "missing": [],
+     "missing_found": [],
+     "missing_extra": [
+      "payment",
+      "certificates"
+     ],
+     "verdict": "comparable",
+     "verdict_got": "cannot_compare_yet"
+    },
+    {
+     "set": "R6",
+     "company": "温州彩印",
+     "wrong": [
+      {
+       "field": "unit_price",
+       "want": 0.17,
+       "got": null
+      }
+     ],
+     "invented": [
+      {
+       "field": "certificates",
+       "got": {
+        "held": [
+         "FSC"
+        ],
+        "lacking": [],
+        "vague": []
+       }
+      }
+     ],
+     "missing": [],
+     "missing_found": [],
+     "missing_extra": [
+      "unit_price",
+      "payment",
+      "certificates"
+     ],
+     "verdict": "does_not_meet",
+     "verdict_got": "cannot_compare_yet"
+    },
+    {
+     "set": "R6",
+     "company": "Western Board Converters",
+     "wrong": [],
+     "invented": [],
+     "missing": [
+      "pack_size"
+     ],
+     "missing_found": [],
+     "missing_extra": [
+      "unit_price",
+      "payment",
+      "certificates"
+     ],
+     "verdict": "cannot_compare_yet",
+     "verdict_got": "cannot_compare_yet"
+    },
+    {
+     "set": "R6",
+     "company": "阿芳",
+     "wrong": [],
+     "invented": [],
+     "missing": [
+      "lead_time",
+      "payment"
+     ],
+     "missing_found": [
+      "lead_time",
+      "payment"
+     ],
+     "missing_extra": [
+      "trade_term"
+     ],
+     "verdict": "cannot_compare_yet",
+     "verdict_got": "cannot_compare_yet"
+    },
+    {
+     "set": "R6",
+     "company": "Orchid Print & Pack Sdn Bhd",
+     "wrong": [],
+     "invented": [],
+     "missing": [],
+     "missing_found": [],
+     "missing_extra": [
+      "unit_price",
+      "currency",
+      "trade_term",
+      "named_place",
+      "moq",
+      "lead_time",
+      "payment",
+      "certificates"
+     ],
+     "verdict": "does_not_meet",
+     "verdict_got": "does_not_meet"
+    },
+    {
+     "set": "R6",
+     "company": "佛山南海志祥纸箱厂",
+     "wrong": [],
+     "invented": [],
+     "missing": [],
+     "missing_found": [],
+     "missing_extra": [
+      "payment",
+      "payment",
+      "payment",
+      "payment",
+      "payment",
+      "payment",
+      "payment",
+      "payment"
+     ],
+     "verdict": "does_not_meet",
+     "verdict_got": "cannot_compare_yet"
+    },
+    {
+     "set": "R6",
+     "company": "Boxly",
+     "wrong": [],
+     "invented": [
+      {
+       "field": "currency",
+       "got": "AUD"
+      }
+     ],
+     "missing": [
+      "currency"
+     ],
+     "missing_found": [],
+     "missing_extra": [
+      "payment",
+      "certificates"
+     ],
+     "verdict": "cannot_compare_yet",
+     "verdict_got": "cannot_compare_yet"
+    }
+   ]
+  }
+ },
+ "chosen": {
+  "sets": {
+   "R1": {
+    "should_be": "浩森户外",
+    "cost": 9.4604,
+    "full": true,
+    "rules": true,
+    "lowest": false,
+    "full_company": "浩森户外",
+    "rules_company": "浩森户外",
+    "lowest_company": "Alpine Seat Industries"
+   },
+   "R2": {
+    "should_be": "深圳市广雅照明有限公司",
+    "cost": 8.773,
+    "full": true,
+    "rules": false,
+    "lowest": false,
+    "full_company": "深圳市广雅照明有限公司",
+    "rules_company": "Kelvin Works Ltd",
+    "lowest_company": "Kelvin Works Ltd"
+   },
+   "R3": {
+    "should_be": "Anadolu Bag & Textile",
+    "cost": 1.4599,
+    "full": true,
+    "rules": true,
+    "lowest": false,
+    "full_company": "Anadolu Bag & Textile",
+    "rules_company": "Anadolu Bag & Textile",
+    "lowest_company": "Padma Bags Ltd"
+   },
+   "R4": {
+    "should_be": "河北永年冀中紧固件厂",
+    "cost": 0.112,
+    "full": true,
+    "rules": true,
+    "lowest": false,
+    "full_company": "河北永年冀中紧固件厂",
+    "rules_company": "河北永年冀中紧固件厂",
+    "lowest_company": "潘经理"
+   },
+   "R5": {
+    "should_be": "台州力升机械有限公司",
+    "cost": 182.249,
+    "full": true,
+    "rules": true,
+    "onestep": true,
+    "lowest": false,
+    "full_company": "台州力升机械有限公司",
+    "rules_company": "台州力升机械有限公司",
+    "onestep_company": "台州力升机械有限公司",
+    "lowest_company": "Forkmate Machinery Co., Ltd"
+   },
+   "R6": {
+    "should_be": "Harbourside Packaging Pty Ltd",
+    "cost": 0.273,
+    "full": true,
+    "rules": true,
+    "onestep": false,
+    "lowest": false,
+    "full_company": "Harbourside Packaging Pty Ltd",
+    "rules_company": "Harbourside Packaging Pty Ltd",
+    "onestep_company": null,
+    "lowest_company": "佛山南海志祥纸箱厂"
+   },
+   "R7": {
+    "should_be": "Vantaa Fitness Oy",
+    "cost": 4.0148,
+    "full": true,
+    "rules": true,
+    "lowest": false,
+    "full_company": "Mikko Laine",
+    "rules_company": "Mikko Laine",
+    "lowest_company": "Grace Oduya"
+   },
+   "R8": {
+    "should_be": "Nadeem",
+    "cost": 2.6556,
+    "full": true,
+    "rules": true,
+    "lowest": false,
+    "full_company": "Nadeem",
+    "rules_company": "Nadeem",
+    "lowest_company": "Pooja Shah"
+   },
+   "R9": {
+    "should_be": null,
+    "cost": null,
+    "full": true,
+    "rules": true,
+    "lowest": false,
+    "full_company": null,
+    "rules_company": null,
+    "lowest_company": "Raj"
+   }
+  },
+  "n": 9,
+  "right": {
+   "full": 9,
+   "rules": 8,
+   "onestep": 1,
+   "lowest": 0
+  }
+ },
+ "mailbox": {
+  "mails": 300,
+  "quotations": 9,
+  "picked": 10,
+  "lost": 0,
+  "extra": 1
+ },
+ "quotes": {
+  "mails": 118,
+  "dropped": 10,
+  "filled": 9
+ },
+ "total": {
+  "sets": 9,
+  "companies": 108,
+  "mails": 118
+ }
+}

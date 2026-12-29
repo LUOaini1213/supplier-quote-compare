@@ -1,0 +1,37 @@
+{
+ "request_id": "R6",
+ "method": "lowest",
+ "report_currency": "USD",
+ "mailbox": {
+  "total": 10,
+  "picked": [
+   "R6-G1",
+   "R6-A1",
+   "R6-B1",
+   "R6-C1",
+   "R6-D1",
+   "R6-E1",
+   "R6-H1",
+   "R6-F1",
+   "R6-I1",
+   "R6-G2"
+  ],
+  "left_out_but_like_a_quote": [],
+  "why": {
+   "R6-G1": "像报价：lead、moq、payment、price、quote、term",
+   "R6-A1": "像报价：lead、moq、payment、price、quote、term",
+   "R6-B1": "像报价：moq、payment、price、quote、term",
+   "R6-C1": "像报价：lead、moq、payment、price、term",
+   "R6-D1": "像报价：lead、moq、payment、price、quote、term",
+   "R6-E1": "像报价：lead、moq、payment、price、term",
+   "R6-H1": "像报价：lead、moq、payment、price、quote、term",
+   "R6-F1": "像报价：moq、price",
+   "R6-I1": "像报价：lead、moq、term",
+   "R6-G2": "一小叠信，有数字就读"
+  }
+ },
+ "chosen_company": "佛山南海志祥纸箱厂",
+ "chosen_mail_id": "R6-H1",
+ "listed_price_usd": 0.16,
+ "companies": []
+}

@@ -21,11 +21,11 @@ from sqc.llm import CACHE, LLM, SAVED        # noqa: E402
 from sqc.mailbox import load_mails, pick     # noqa: E402
 from sqc.pipeline import load_request, read_all, run   # noqa: E402
 
-GROUPS = {"dev": ["R1", "R2", "R3", "R4"], "held_out": ["R5", "R6"], "second_author": ["R7"], "voices": ["R8"], "decoys": ["R9"]}
+GROUPS = {"dev": ["R1", "R2", "R3", "R4"], "held_out": ["R5", "R6"], "second_author": ["R7"], "voices": ["R8"], "decoys": ["R9"], "third_author": ["R10"]}
 ALL = [r for g in GROUPS.values() for r in g]
 METHODS = ["full", "rules", "onestep", "lowest"]
 ONLY = {"onestep": GROUPS["held_out"]}      # 一步作答每家要十几秒到半分钟，只在留出的题上跑
-TITLES = {"R1": "折叠椅", "R2": "可调光 LED 台灯", "R3": "帆布购物袋", "R4": "M12×80 螺栓", "R5": "手动液压搬运车", "R6": "飞机盒（纸盒）", "R7": "TPE 瑜伽垫", "R8": "保温午餐包", "R9": "陶瓷马克杯"}
+TITLES = {"R1": "折叠椅", "R2": "可调光 LED 台灯", "R3": "帆布购物袋", "R4": "M12×80 螺栓", "R5": "手动液压搬运车", "R6": "飞机盒（纸盒）", "R7": "TPE 瑜伽垫", "R8": "保温午餐包", "R9": "陶瓷马克杯", "R10": "竹砧板"}
 
 
 def dump(v) -> str:
@@ -95,7 +95,8 @@ def costs_by_truth(r: str) -> list[dict]:
 
 
 def best_by_truth(r: str) -> dict:
-    return min(costs_by_truth(r), key=lambda x: x["per_unit"])
+    """该选哪一家。一家都不能比的时候，正确答案是谁都不选。"""
+    return min(costs_by_truth(r), key=lambda x: x["per_unit"], default={"company": None, "per_unit": None, "mail_ids": [None]})
 
 
 def costs_right(res: dict, r: str) -> tuple[int, int]:
@@ -147,7 +148,7 @@ def page(runs: dict, method: str = "full", llm: LLM | None = None) -> str:
     places = {k: ZH.get(k) or next((a for a in v["aliases"] if re.search("[\u4e00-\u9fa5]", a)), k) for k, v in t["places"].items()}
     lanes = {**{f"{a}>{b}": f"{x}到{y}" for a, x in REGION.items() for b, y in REGION.items()}, "port": "在港口城市", "inland": "在内地", **LAND}
     sets = []
-    for r in ALL:
+    for r in sorted(ALL, key=lambda r: r != "R2"):    # 台灯这一组最能说明问题，放第一个
         d = ROOT / "data" / "dev" / r
         res = with_basis(json.loads(dump(runs[("full", r)])), d, method, llm or LLM(budget=0.001))
         for c in res["companies"]:
@@ -180,6 +181,13 @@ def readme(scores: dict) -> str:
     facts = {**scores}
     facts["mutation"] = json.loads((ROOT / "results" / "mutation.json").read_text(encoding="utf-8"))
     facts["first"] = json.loads((ROOT / "results" / "first_looks.json").read_text(encoding="utf-8"))
+    groups = [g for g in facts["first"].values() if isinstance(g, dict)]
+    keys = ("companies", "stated_fields", "right_fields", "missing_terms", "missing_found", "companies_with_missing", "firm_price_given", "verdict_right")
+    facts["sum"] = {m: {k: sum(g[m][k] for g in groups) for k in keys} for m in ("full", "rules")}
+    for m in facts["sum"].values():
+        m["field_accuracy"] = m["right_fields"] / m["stated_fields"]
+        m["missing_recall"] = m["missing_found"] / m["missing_terms"]
+        m["firm_price_when_missing"] = m["firm_price_given"] / m["companies_with_missing"]
     return fill((ROOT / "docs" / "README.template.md").read_text(encoding="utf-8"), facts)
 
 

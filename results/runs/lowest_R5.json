@@ -1,0 +1,39 @@
+{
+ "request_id": "R5",
+ "method": "lowest",
+ "report_currency": "USD",
+ "mailbox": {
+  "total": 11,
+  "picked": [
+   "R5-A1",
+   "R5-B1",
+   "R5-C1",
+   "R5-D1",
+   "R5-F1",
+   "R5-G1",
+   "R5-E1",
+   "R5-E2",
+   "R5-H1",
+   "R5-I1",
+   "R5-H2"
+  ],
+  "left_out_but_like_a_quote": [],
+  "why": {
+   "R5-A1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R5-B1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R5-C1": "像报价：lead、payment、price、term、warranty",
+   "R5-D1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R5-F1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R5-G1": "像报价：lead、moq、price、quote、term、warranty",
+   "R5-E1": "像报价：lead、payment、price、term",
+   "R5-E2": "一小叠信，有数字就读",
+   "R5-H1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R5-I1": "像报价：lead、moq、payment、price、term、warranty",
+   "R5-H2": "像报价：price"
+  }
+ },
+ "chosen_company": "Forkmate Machinery Co., Ltd",
+ "chosen_mail_id": "R5-A1",
+ "listed_price_usd": 2.5,
+ "companies": []
+}

@@ -1,0 +1,3137 @@
+{
+"00088704a75d0f31d5a044c7": {
+"model": "qwen3.5:4b",
+"seconds": 7.8,
+"prompt_tokens": 955,
+"answer_tokens": 149,
+"answer": {
+"unit_price": 980,
+"currency": "CNY",
+"trade_term": "FOB",
+"named_place": "上海港",
+"moq": 10,
+"lead_time_days": 20,
+"deposit_percent": 30,
+"credit_days": null,
+"warranty_months": 12,
+"certificates": [
+"CE"
+],
+"missing": [
+"payment",
+"payment"
+],
+"verdict": "comparable",
+"reason": "none",
+"landed_cost_per_unit": null
+}
+},
+"010fa735ca925de2ca906899": {
+"model": "qwen3.5:4b",
+"seconds": 36.3,
+"prompt_tokens": 545,
+"answer_tokens": 161,
+"answer": {
+"product": "折叠椅",
+"price_lines": [
+"1200 把的话给你 52.8 元一把"
+],
+"trade_term": "工厂交货",
+"moq": "最少 300 把起做",
+"lead_time": "交期 30 天左右，旺季可能会慢几天，我尽量给你压在 35 天以内",
+"payment": "定金三成，剩下的提货前付清",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "永康市岭南休闲用品厂",
+"status": ""
+}
+},
+"0415f9fc19db1b107e6b2255": {
+"model": "qwen3.5:4b",
+"seconds": 7.7,
+"prompt_tokens": 503,
+"answer_tokens": 137,
+"answer": {
+"product": "Mug",
+"price_lines": [
+"USD 1.19 per piece"
+],
+"trade_term": "FOB or CIF",
+"moq": "2000 pieces",
+"lead_time": "5 weeks after deposit",
+"payment": "30% deposit and 70% before shipment",
+"warranty": "12 months warranty",
+"certificates": "FDA ok",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"05c3ad84bb02c5064c41c70c": {
+"model": "qwen3.5:4b",
+"seconds": 9.7,
+"prompt_tokens": 660,
+"answer_tokens": 195,
+"answer": {
+"product": "TPE yoga mats (6mm)",
+"price_lines": [
+"5.84 for 1000 to 2999 mats",
+"5.41 from 3000 mats",
+"5.14 from 6000 mats"
+],
+"trade_term": "FOB Xiamen",
+"moq": "1000 mats",
+"lead_time": "40 days after deposit",
+"payment": "30% deposit, the remaining balance prior to shipment",
+"warranty": "24 months",
+"certificates": "REACH and ISO 9001",
+"valid_until": "",
+"extra_costs": [],
+"company": "Mekong Eco Mats",
+"status": ""
+}
+},
+"071252a39c4bf25fb4b8d643": {
+"model": "qwen3.5:4b",
+"seconds": 29.8,
+"prompt_tokens": 510,
+"answer_tokens": 144,
+"answer": {
+"product": "台灯",
+"price_lines": [
+"41 块一台"
+],
+"trade_term": "EXW",
+"moq": "3000 台",
+"lead_time": "25 天能好",
+"payment": "定金 30%，尾款出货前给",
+"warranty": "保修一年",
+"certificates": "CE 有，RoHS 还在做，估计明年二月拿到",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"08966d81e9be6a3485e50572": {
+"model": "qwen3.5:4b",
+"seconds": 7.7,
+"prompt_tokens": 592,
+"answer_tokens": 153,
+"answer": {
+"product": "TPE yoga mats (6mm)",
+"price_lines": [
+"$4.33 USD per mat"
+],
+"trade_term": "CFR",
+"moq": "2000 mats",
+"lead_time": "30 days after deposit payment",
+"payment": "50% deposit, the remaining balance prior to shipment",
+"warranty": "18 months",
+"certificates": "REACH and ISO 9001",
+"valid_until": "",
+"extra_costs": [],
+"company": "Coral Bay Sports",
+"status": ""
+}
+},
+"098612d9fd2971d51891402b": {
+"model": "qwen3.5:4b",
+"seconds": 7.3,
+"prompt_tokens": 560,
+"answer_tokens": 151,
+"answer": {
+"product": "TPE yoga mats (6mm)",
+"price_lines": [
+"3.48 USD"
+],
+"trade_term": "CFR Rotterdam",
+"moq": "500 mats",
+"lead_time": "40 days lead time after deposit",
+"payment": "40% deposit upfront, rest due before shipment",
+"warranty": "6 month warranty",
+"certificates": "we hold all the necessary certificates, including REACH",
+"valid_until": "",
+"extra_costs": [],
+"company": "Oakline Trading",
+"status": ""
+}
+},
+"0e70cc71bb793e4423e00c7f": {
+"model": "qwen3.5:4b",
+"seconds": 7.7,
+"prompt_tokens": 501,
+"answer_tokens": 134,
+"answer": {
+"product": "马克杯",
+"price_lines": [
+"0.98 美元/个"
+],
+"trade_term": "FOB",
+"moq": "2000 个",
+"lead_time": "40 天",
+"payment": "定金 30%，尾款发货前付清",
+"warranty": "质保一年",
+"certificates": "FDA 有",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"0fba1f117a52e27684f51f3a": {
+"model": "qwen3.5:4b",
+"seconds": 8.5,
+"prompt_tokens": 867,
+"answer_tokens": 159,
+"answer": {
+"unit_price": 1.2,
+"currency": "CNY",
+"trade_term": "EXW",
+"named_place": "Yiwu",
+"moq": 10000,
+"lead_time_days": null,
+"deposit_percent": null,
+"credit_days": null,
+"warranty_months": null,
+"certificates": [
+"FSC"
+],
+"missing": [
+"lead_time",
+"payment",
+"trade_term"
+],
+"verdict": "cannot_compare_yet",
+"reason": "lead_time",
+"landed_cost_per_unit": null
+}
+},
+"12eb4b1641423613ce3c5df3": {
+"model": "qwen3.5:4b",
+"seconds": 10.1,
+"prompt_tokens": 601,
+"answer_tokens": 217,
+"answer": {
+"product": "飞机盒单色印刷",
+"price_lines": [
+"5000 个：1.45 元",
+"10000 个：1.28 元",
+"20000 个：1.15 元",
+"50000 个：1.02 元"
+],
+"trade_term": "EXW",
+"moq": "5000 个",
+"lead_time": "12-15 天",
+"payment": "定金 50%，出货前付清",
+"warranty": "",
+"certificates": "纸张有 FSC 认证",
+"valid_until": "",
+"extra_costs": [
+"首次做需要刀模费 800 元"
+],
+"company": "东莞市纸禾包装有限公司",
+"status": ""
+}
+},
+"14665458caee4d8ce177c6eb": {
+"model": "qwen3.5:4b",
+"seconds": 7.4,
+"prompt_tokens": 516,
+"answer_tokens": 160,
+"answer": {
+"product": "保温包",
+"price_lines": [
+"5000pcs 可以给到 $2.35/pc"
+],
+"trade_term": "FOB SZ 盐田",
+"moq": "MOQ 1k 起",
+"lead_time": "大货 25-28 days，打样 5 天",
+"payment": "Payment 30% TT，出货前付清 balance",
+"warranty": "质保半年没问题",
+"certificates": "有 FDA report",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"159bb8abd0568c2e6ea2326e": {
+"model": "qwen3.5:4b",
+"seconds": 6.8,
+"prompt_tokens": 516,
+"answer_tokens": 137,
+"answer": {
+"product": "Insulated lunch bags",
+"price_lines": [
+"USD 2.05/pc"
+],
+"trade_term": "FOB Mundra",
+"moq": "10,000 pcs",
+"lead_time": "40 days",
+"payment": "30% adv., balance before dispatch",
+"warranty": "6 months",
+"certificates": "FDA",
+"valid_until": "",
+"extra_costs": [],
+"company": "Coldkraft",
+"status": ""
+}
+},
+"16a614384c4630fb72b2cc67": {
+"model": "qwen3.5:4b",
+"seconds": 30.7,
+"prompt_tokens": 516,
+"answer_tokens": 129,
+"answer": {
+"product": "camping chairs",
+"price_lines": [
+"8.10 a chair"
+],
+"trade_term": "FOB Shenzhen",
+"moq": "600",
+"lead_time": "40 days from order",
+"payment": "30% down and the rest before loading",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "Sunnycamp",
+"status": ""
+}
+},
+"1a424a16f44b5df68776bf32": {
+"model": "qwen3.5:4b",
+"seconds": 7.4,
+"prompt_tokens": 518,
+"answer_tokens": 149,
+"answer": {
+"product": "手动液压搬运车 2.5T",
+"price_lines": [
+"175 美元/台"
+],
+"trade_term": "CIF",
+"moq": "15 台",
+"lead_time": "28 天",
+"payment": "30% 预付，70% 发货前付",
+"warranty": "12 个月",
+"certificates": "CE 认证",
+"valid_until": "",
+"extra_costs": [],
+"company": "湖州顺力搬运设备",
+"status": ""
+}
+},
+"1ebfed979b7af1f779f52204": {
+"model": "qwen3.5:4b",
+"seconds": 8.3,
+"prompt_tokens": 601,
+"answer_tokens": 157,
+"answer": {
+"product": "hand pallet truck 2.5 t",
+"price_lines": [
+"US$ 165.00 / unit, FOB Shanghai"
+],
+"trade_term": "FOB Shanghai",
+"moq": "20 units",
+"lead_time": "25 days after deposit",
+"payment": "T/T, 30% deposit, 70% before dispatch",
+"warranty": "18 months",
+"certificates": "CE",
+"valid_until": "",
+"extra_costs": [],
+"company": "Forkmate Machinery Co., Ltd.",
+"status": ""
+}
+},
+"20e145c66c8446d519d5a3a4": {
+"model": "qwen3.5:4b",
+"seconds": 7.8,
+"prompt_tokens": 497,
+"answer_tokens": 135,
+"answer": {
+"product": "mugs",
+"price_lines": [
+"EUR 1.32 each"
+],
+"trade_term": "FOB Leixoes",
+"moq": "4,000 mugs",
+"lead_time": "30 days",
+"payment": "40% deposit, balance before shipment",
+"warranty": "12 months guarantee",
+"certificates": "FDA certificate",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"24331f2f65e783646a4cc592": {
+"model": "qwen3.5:4b",
+"seconds": 7.7,
+"prompt_tokens": 630,
+"answer_tokens": 163,
+"answer": {
+"product": "TPE yoga mats (6mm)",
+"price_lines": [
+"Unit Price: $5.75 US dollars",
+"The correct unit price is $5.23 US dollars"
+],
+"trade_term": "FOB",
+"moq": "2000 mats",
+"lead_time": "40 days after deposit payment",
+"payment": "50% deposit, the remaining balance due prior to shipment",
+"warranty": "6 months",
+"certificates": "REACH",
+"valid_until": "",
+"extra_costs": [],
+"company": "Zenfold Industries",
+"status": ""
+}
+},
+"25810b3334e6cbd9dfe0f41e": {
+"model": "qwen3.5:4b",
+"seconds": 8.3,
+"prompt_tokens": 894,
+"answer_tokens": 153,
+"answer": {
+"unit_price": 0.23,
+"currency": "AUD",
+"trade_term": "CIF",
+"named_place": "Sydney",
+"moq": 5000,
+"lead_time_days": 21,
+"deposit_percent": 50,
+"credit_days": null,
+"warranty_months": null,
+"certificates": [
+"FSC"
+],
+"missing": [
+"payment",
+"certificates"
+],
+"verdict": "cannot_compare_yet",
+"reason": "payment",
+"landed_cost_per_unit": null
+}
+},
+"2a14b75521f871251f3f8901": {
+"model": "qwen3.5:4b",
+"seconds": 22.1,
+"prompt_tokens": 471,
+"answer_tokens": 103,
+"answer": {
+"product": "折叠椅",
+"price_lines": [
+"8.06 美元一张"
+],
+"trade_term": "",
+"moq": "",
+"lead_time": "",
+"payment": "",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": "更正"
+}
+},
+"2aca0f5432710408af3e93a0": {
+"model": "qwen3.5:4b",
+"seconds": 19.5,
+"prompt_tokens": 538,
+"answer_tokens": 143,
+"answer": {
+"product": "TPE yoga mats (6mm)",
+"price_lines": [
+"$3.67"
+],
+"trade_term": "EXW Dongguan",
+"moq": "1000 mats",
+"lead_time": "30 days after deposit",
+"payment": "50% deposit, then the rest before shipment",
+"warranty": "24-month warranty",
+"certificates": "all the necessary REACH certificates",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"2adc2ccb0f4d97eea6ce84fd": {
+"model": "qwen3.5:4b",
+"seconds": 33.8,
+"prompt_tokens": 556,
+"answer_tokens": 140,
+"answer": {
+"product": "露营折叠椅",
+"price_lines": [
+"7.85 美元/张（FOB）"
+],
+"trade_term": "FOB",
+"moq": "800 张",
+"lead_time": "35 天",
+"payment": "30% 定金，70% 见提单副本付款",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "远途户外用品有限公司",
+"status": ""
+}
+},
+"32f6d9a1918224f352f23809": {
+"model": "qwen3.5:4b",
+"seconds": 8.2,
+"prompt_tokens": 548,
+"answer_tokens": 160,
+"answer": {
+"product": "M12*80 8.8 级",
+"price_lines": [
+"USD 98/千支"
+],
+"trade_term": "FOB 宁波",
+"moq": "30000 支",
+"lead_time": "28 天",
+"payment": "30% 定金、70% 发货前",
+"warranty": "",
+"certificates": "随货附 EN10204 3.1 证书",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": "之前的作废"
+}
+},
+"33d25450cd0e7876d85741ee": {
+"model": "qwen3.5:4b",
+"seconds": 7.5,
+"prompt_tokens": 531,
+"answer_tokens": 157,
+"answer": {
+"product": "lunch bags",
+"price_lines": [
+"USD 2.90 landed at your warehouse in Melbourne"
+],
+"trade_term": "DDP",
+"moq": "600 units",
+"lead_time": "five weeks from the day your deposit lands",
+"payment": "30% up front and the remainder once the goods are ready to go",
+"warranty": "Twelve months' cover on zips and seams",
+"certificates": "the lining is FDA compliant",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"345530fe9cb5d67f0002497a": {
+"model": "qwen3.5:4b",
+"seconds": 8.2,
+"prompt_tokens": 878,
+"answer_tokens": 155,
+"answer": {
+"unit_price": 158,
+"currency": "USD",
+"trade_term": "FOB",
+"named_place": "Singapore",
+"moq": null,
+"lead_time_days": null,
+"deposit_percent": null,
+"credit_days": null,
+"warranty_months": null,
+"certificates": [
+"CE"
+],
+"missing": [
+"moq",
+"lead_time",
+"payment",
+"warranty"
+],
+"verdict": "cannot_compare_yet",
+"reason": "moq",
+"landed_cost_per_unit": null
+}
+},
+"35a3f7d914be63892e2fb60c": {
+"model": "qwen3.5:4b",
+"seconds": 30.4,
+"prompt_tokens": 540,
+"answer_tokens": 147,
+"answer": {
+"product": "沙滩椅/折叠椅",
+"price_lines": [
+"USD 8.60/张"
+],
+"trade_term": "CIF 新加坡",
+"moq": "500 张",
+"lead_time": "38 天",
+"payment": "T/T 30% 定金，发货前付 70%",
+"warranty": "",
+"certificates": "",
+"valid_until": "30 天内",
+"extra_costs": [],
+"company": "浩森户外",
+"status": ""
+}
+},
+"36bf22b1efc95c13dd38c0cf": {
+"model": "qwen3.5:4b",
+"seconds": 30.5,
+"prompt_tokens": 553,
+"answer_tokens": 146,
+"answer": {
+"product": "desk lamp",
+"price_lines": [
+"EUR 7,40 per piece"
+],
+"trade_term": "DAP Hamburg",
+"moq": "500 pieces",
+"lead_time": "5 weeks",
+"payment": "net 30 days from invoice",
+"warranty": "24 months",
+"certificates": "CE and RoHS declarations are included with each delivery.",
+"valid_until": "",
+"extra_costs": [],
+"company": "Nordlicht Supply Sp. z o.o.",
+"status": ""
+}
+},
+"3aaa984a8005ec8ab2b26d45": {
+"model": "qwen3.5:4b",
+"seconds": 29.9,
+"prompt_tokens": 492,
+"answer_tokens": 136,
+"answer": {
+"product": "帆布袋",
+"price_lines": [
+"USD 1.08/只"
+],
+"trade_term": "FOB 宁波",
+"moq": "3000 只",
+"lead_time": "28 天",
+"payment": "30% 定金，70% 发货前付清",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "和美纺织品有限公司",
+"status": ""
+}
+},
+"3d3d8a875ff80c2d22c28ae7": {
+"model": "qwen3.5:4b",
+"seconds": 27.5,
+"prompt_tokens": 513,
+"answer_tokens": 139,
+"answer": {
+"product": "chairs",
+"price_lines": [
+"USD 15.80 per set of 2 chairs"
+],
+"trade_term": "FOB Qingdao",
+"moq": "300 sets",
+"lead_time": "60 days",
+"payment": "30% T/T deposit, balance against B/L copy",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "Twin Pine Export Desk",
+"status": ""
+}
+},
+"3dabb5f4f641191f2713416c": {
+"model": "qwen3.5:4b",
+"seconds": 28.1,
+"prompt_tokens": 492,
+"answer_tokens": 131,
+"answer": {
+"product": "M12*80",
+"price_lines": [
+"0.71 一支"
+],
+"trade_term": "FOB",
+"moq": "3 万支",
+"lead_time": "二十天出货",
+"payment": "订金三成，尾款发货前",
+"warranty": "",
+"certificates": "3.1 证书可以给",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"3e789251affcebb7d400bc77": {
+"model": "qwen3.5:4b",
+"seconds": 7.7,
+"prompt_tokens": 491,
+"answer_tokens": 134,
+"answer": {
+"product": "mugs",
+"price_lines": [
+"USD 1.22/pc CIF"
+],
+"trade_term": "CIF Rotterdam",
+"moq": "1000 pcs",
+"lead_time": "33 days",
+"payment": "30% deposit, balance on copy documents",
+"warranty": "12 months warranty",
+"certificates": "FDA yes",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"3f52dee7e4a929256b364936": {
+"model": "qwen3.5:4b",
+"seconds": 8.3,
+"prompt_tokens": 556,
+"answer_tokens": 175,
+"answer": {
+"product": "3000 TPE yoga mats (6mm)",
+"price_lines": [
+"unit price was 4.33 euros",
+"it's actually 3.94 euros now"
+],
+"trade_term": "DDP Rotterdam",
+"moq": "1000 mats",
+"lead_time": "30 days lead time after deposit",
+"payment": "30% deposit needed + balance before shipment",
+"warranty": "6 month warranty",
+"certificates": "REACH & ISO 9001 certificates",
+"valid_until": "",
+"extra_costs": [],
+"company": "Kaveri Rubber Works",
+"status": ""
+}
+},
+"422e352104468591e17cc540": {
+"model": "qwen3.5:4b",
+"seconds": 28.0,
+"prompt_tokens": 520,
+"answer_tokens": 126,
+"answer": {
+"product": "plain canvas totes",
+"price_lines": [
+"GBP 1.10 a bag"
+],
+"trade_term": "DDP to your London address",
+"moq": "1,000 bags",
+"lead_time": "",
+"payment": "",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "Mercer & Cole Promotions Ltd",
+"status": ""
+}
+},
+"4314783e6b9d81a797968148": {
+"model": "qwen3.5:4b",
+"seconds": 7.8,
+"prompt_tokens": 924,
+"answer_tokens": 154,
+"answer": {
+"unit_price": 158,
+"currency": "CNY",
+"trade_term": "FOB",
+"named_place": "Ningbo",
+"moq": 30,
+"lead_time_days": 25,
+"deposit_percent": 30,
+"credit_days": null,
+"warranty_months": 24,
+"certificates": [
+"CE"
+],
+"missing": [
+"payment",
+"lead_time"
+],
+"verdict": "cannot_compare_yet",
+"reason": "lead_time",
+"landed_cost_per_unit": null
+}
+},
+"442173411726bcc011ae8b4b": {
+"model": "qwen3.5:4b",
+"seconds": 7.5,
+"prompt_tokens": 506,
+"answer_tokens": 131,
+"answer": {
+"product": "mailer boxes",
+"price_lines": [
+"0.23/box"
+],
+"trade_term": "CIF Sydney",
+"moq": "5k boxes",
+"lead_time": "3 weeks",
+"payment": "50% upfront, 50% before it ships",
+"warranty": "",
+"certificates": "FSC paper yes",
+"valid_until": "",
+"extra_costs": [],
+"company": "Boxly",
+"status": ""
+}
+},
+"453db70b080b5b3744379194": {
+"model": "qwen3.5:4b",
+"seconds": 7.1,
+"prompt_tokens": 500,
+"answer_tokens": 142,
+"answer": {
+"product": "饭盒包",
+"price_lines": [
+"饭盒包单价 2.25 刀"
+],
+"trade_term": "FOB 厦门",
+"moq": "2000 个",
+"lead_time": "30 天左右",
+"payment": "30% 定金，70% 尾款发货前",
+"warranty": "12 个月",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"4686c905e5e132303b847a41": {
+"model": "qwen3.5:4b",
+"seconds": 7.3,
+"prompt_tokens": 534,
+"answer_tokens": 140,
+"answer": {
+"product": "hand pallet trucks",
+"price_lines": [
+"USD 148 per unit"
+],
+"trade_term": "FOB Ningbo",
+"moq": "10 units",
+"lead_time": "20 days production",
+"payment": "30% deposit, 70% before shipment",
+"warranty": "12 months warranty",
+"certificates": "CE certificate",
+"valid_until": "",
+"extra_costs": [],
+"company": "Lisheng Global",
+"status": ""
+}
+},
+"46bae3329a3d58168631fa46": {
+"model": "qwen3.5:4b",
+"seconds": 29.5,
+"prompt_tokens": 526,
+"answer_tokens": 144,
+"answer": {
+"product": "10 安帆布袋单色印刷",
+"price_lines": [
+"每百只 780 元"
+],
+"trade_term": "",
+"moq": "5000 只",
+"lead_time": "20 天",
+"payment": "30% 定金，70% 发货前",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "苍南县金乡镇兴旺制袋厂",
+"status": ""
+}
+},
+"483373e60820de2e36b43cf0": {
+"model": "qwen3.5:4b",
+"seconds": 7.0,
+"prompt_tokens": 500,
+"answer_tokens": 136,
+"answer": {
+"product": "lunch bag",
+"price_lines": [
+"2.2 usd/pc"
+],
+"trade_term": "fob guangzhou",
+"moq": "2000",
+"lead_time": "30days",
+"payment": "30% deposit 70% before ship",
+"warranty": "1 year",
+"certificates": "fda cert yes",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"493e04fea6117ddfbb5c1b12": {
+"model": "qwen3.5:4b",
+"seconds": 7.9,
+"prompt_tokens": 540,
+"answer_tokens": 159,
+"answer": {
+"product": "午餐包",
+"price_lines": [
+"USD 2.42/个（5000 个起这个价）"
+],
+"trade_term": "CIF Melbourne",
+"moq": "2000 个",
+"lead_time": "确认样后 30 天",
+"payment": "T/T，预付 30%，见提单复印件付 70%",
+"warranty": "12 个月",
+"certificates": "FDA、LFGB",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"4a5243f364ad3a8eacec7762": {
+"model": "qwen3.5:4b",
+"seconds": 7.4,
+"prompt_tokens": 613,
+"answer_tokens": 153,
+"answer": {
+"product": "TPE yoga mats (6mm)",
+"price_lines": [
+"26.60 RMB per mat"
+],
+"trade_term": "DAP Rotterdam",
+"moq": "2000 mats",
+"lead_time": "30 days after deposit",
+"payment": "30% deposit upfront, balance due before shipment",
+"warranty": "12-month warranty",
+"certificates": "all necessary certificates, including REACH",
+"valid_until": "",
+"extra_costs": [],
+"company": "宁波舒展运动用品有限公司",
+"status": ""
+}
+},
+"4c8b064e0f23dbed7528462d": {
+"model": "qwen3.5:4b",
+"seconds": 30.1,
+"prompt_tokens": 566,
+"answer_tokens": 143,
+"answer": {
+"product": "folding camping chair",
+"price_lines": [
+"USD 7.90/pc FOB Ho Chi Minh City"
+],
+"trade_term": "FOB Ho Chi Minh City",
+"moq": "2,000 pcs per colour",
+"lead_time": "40 days",
+"payment": "30% deposit, balance before shipment",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "Viet Trail Co., Ltd",
+"status": ""
+}
+},
+"4ee108ec722b679227ed0f44": {
+"model": "qwen3.5:4b",
+"seconds": 8.0,
+"prompt_tokens": 519,
+"answer_tokens": 150,
+"answer": {
+"product": "mailers",
+"price_lines": [
+"USD 4.60 per bundle CFR Sydney"
+],
+"trade_term": "CFR Sydney",
+"moq": "10,000 boxes",
+"lead_time": "24 days",
+"payment": "40% advance, 60% against documents",
+"warranty": "",
+"certificates": "FSC certificate available and valid to 2028",
+"valid_until": "",
+"extra_costs": [],
+"company": "Western Board Converters",
+"status": ""
+}
+},
+"562d3e97120a7ab7d6e35c48": {
+"model": "qwen3.5:4b",
+"seconds": 4.8,
+"prompt_tokens": 473,
+"answer_tokens": 71,
+"answer": {
+"product": "lunch bag",
+"price_lines": [
+"2.27 usd/pc"
+],
+"trade_term": "",
+"moq": "",
+"lead_time": "",
+"payment": "",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"5d5e5b3c12827d28df6bf582": {
+"model": "qwen3.5:4b",
+"seconds": 8.2,
+"prompt_tokens": 578,
+"answer_tokens": 165,
+"answer": {
+"product": "TPE 瑜伽垫",
+"price_lines": [
+"单价为4.61欧元。不过，我们发现这处数字是错误的，实际单价应为4.19欧元。"
+],
+"trade_term": "DDP Rotterdam",
+"moq": "1000块",
+"lead_time": "收到定金后30天",
+"payment": "先支付50%的定金，剩余款项在发货前支付",
+"warranty": "12个月的保修",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "广州康体达贸易有限公司",
+"status": ""
+}
+},
+"5e6da1183af9821e800bf66c": {
+"model": "qwen3.5:4b",
+"seconds": 6.9,
+"prompt_tokens": 541,
+"answer_tokens": 143,
+"answer": {
+"product": "TPE瑜伽垫",
+"price_lines": [
+"每打41.16美元"
+],
+"trade_term": "CIF Rotterdam",
+"moq": "2000块",
+"lead_time": "",
+"payment": "30%的定金，剩余款项在发货前支付",
+"warranty": "18个月的质保",
+"certificates": "REACH和ISO 9001两大认证",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"5f5c46dc754c1c5c8dbda039": {
+"model": "qwen3.5:4b",
+"seconds": 8.3,
+"prompt_tokens": 912,
+"answer_tokens": 155,
+"answer": {
+"unit_price": 215.0,
+"currency": "USD",
+"trade_term": "FOB",
+"named_place": "Shenzhen",
+"moq": 10000,
+"lead_time_days": 21,
+"deposit_percent": 30,
+"credit_days": null,
+"warranty_months": null,
+"certificates": [
+"FSC"
+],
+"missing": [
+"payment",
+"certificates"
+],
+"verdict": "cannot_compare_yet",
+"reason": "payment",
+"landed_cost_per_unit": null
+}
+},
+"5fc6c6f9cdf6d91e753e1639": {
+"model": "qwen3.5:4b",
+"seconds": 6.2,
+"prompt_tokens": 480,
+"answer_tokens": 87,
+"answer": {
+"product": "",
+"price_lines": [],
+"trade_term": "",
+"moq": "",
+"lead_time": "",
+"payment": "",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": "withdrawn"
+}
+},
+"616854706a04b230de6dc9ae": {
+"model": "qwen3.5:4b",
+"seconds": 7.2,
+"prompt_tokens": 498,
+"answer_tokens": 147,
+"answer": {
+"product": "便当包",
+"price_lines": [
+"五千个以上 15 块 5",
+"两千到五千 16 块 8"
+],
+"trade_term": "东莞工厂交货",
+"moq": "五千个",
+"lead_time": "大概四个礼拜",
+"payment": "三成定金，剩下的提货付清",
+"warranty": "包一年质量问题包换",
+"certificates": "FDA 有的",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"61c76f7ae6b76db4209926cb": {
+"model": "qwen3.5:4b",
+"seconds": 8.0,
+"prompt_tokens": 521,
+"answer_tokens": 153,
+"answer": {
+"product": "飞机盒",
+"price_lines": [
+"0.17 美元/个"
+],
+"trade_term": "FOB 宁波",
+"moq": "10000 个",
+"lead_time": "18 天交货",
+"payment": "30% 定金 70% 发货前",
+"warranty": "",
+"certificates": "FSC 认证目前没有，如果一定要，需要另外申请，大概三个月",
+"valid_until": "",
+"extra_costs": [],
+"company": "温州彩印",
+"status": ""
+}
+},
+"63a2434f7e0e35926cf26044": {
+"model": "qwen3.5:4b",
+"seconds": 7.4,
+"prompt_tokens": 922,
+"answer_tokens": 141,
+"answer": {
+"unit_price": 148,
+"currency": "USD",
+"trade_term": "FOB",
+"named_place": "Ningbo",
+"moq": 10,
+"lead_time_days": 20,
+"deposit_percent": 30,
+"credit_days": null,
+"warranty_months": 12,
+"certificates": [
+"CE"
+],
+"missing": [],
+"verdict": "comparable",
+"reason": "none",
+"landed_cost_per_unit": 30.45
+}
+},
+"681c79f9c098a56bf99a4579": {
+"model": "qwen3.5:4b",
+"seconds": 7.7,
+"prompt_tokens": 578,
+"answer_tokens": 151,
+"answer": {
+"product": "TPE yoga mats (6mm)",
+"price_lines": [
+"$5.31 per mat"
+],
+"trade_term": "DAP Rotterdam",
+"moq": "1000 mats",
+"lead_time": "30 days after your deposit is received",
+"payment": "50% deposit and the remaining balance prior to shipment",
+"warranty": "6-month warranty",
+"certificates": "all relevant REACH certificates",
+"valid_until": "",
+"extra_costs": [],
+"company": "Highland Mat Company",
+"status": ""
+}
+},
+"682186dc179aeddff0cbe4b0": {
+"model": "qwen3.5:4b",
+"seconds": 7.7,
+"prompt_tokens": 493,
+"answer_tokens": 132,
+"answer": {
+"product": "飞机盒",
+"price_lines": [
+"0.16 美金一个"
+],
+"trade_term": "FOB 广州",
+"moq": "3 万个",
+"lead_time": "两周",
+"payment": "定金四成，其余出货前付",
+"warranty": "",
+"certificates": "FSC 有",
+"valid_until": "",
+"extra_costs": [],
+"company": "佛山南海志祥纸箱厂",
+"status": ""
+}
+},
+"68b7260f5eba3f3871444e00": {
+"model": "qwen3.5:4b",
+"seconds": 7.3,
+"prompt_tokens": 501,
+"answer_tokens": 140,
+"answer": {
+"product": "mailer boxes",
+"price_lines": [
+"USD 0.19 per box"
+],
+"trade_term": "FOB Port Klang",
+"moq": "10,000",
+"lead_time": "20 days",
+"payment": "30% deposit and balance before shipment",
+"warranty": "",
+"certificates": "FSC",
+"valid_until": "",
+"extra_costs": [],
+"company": "Orchid Print & Pack Sdn Bhd",
+"status": ""
+}
+},
+"69c1c18863ec3b72ee7b305a": {
+"model": "qwen3.5:4b",
+"seconds": 7.4,
+"prompt_tokens": 497,
+"answer_tokens": 152,
+"answer": {
+"product": "insulated lunch bag",
+"price_lines": [
+"@ USD 26.40 per dozen C&F Melbourne"
+],
+"trade_term": "C&F Melbourne",
+"moq": "Min 400 dozens",
+"lead_time": "Shipment within 35 days of L/C",
+"payment": "Payment by irrevocable L/C at sight",
+"warranty": "12 months warranty",
+"certificates": "FDA certified fabric",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"6c8e519ebbdd5fbfbc8d2677": {
+"model": "qwen3.5:4b",
+"seconds": 33.0,
+"prompt_tokens": 596,
+"answer_tokens": 150,
+"answer": {
+"product": "Model K3",
+"price_lines": [
+"USD 6.60/pc"
+],
+"trade_term": "FOB Shenzhen",
+"moq": "1,000 pcs",
+"lead_time": "38 days",
+"payment": "30% deposit, 70% before shipment",
+"warranty": "12 months",
+"certificates": "CE and RoHS approved",
+"valid_until": "",
+"extra_costs": [
+"USD 900"
+],
+"company": "Kelvin Works Ltd",
+"status": ""
+}
+},
+"6f02084d77a60a9ea2b1435b": {
+"model": "qwen3.5:4b",
+"seconds": 8.4,
+"prompt_tokens": 643,
+"answer_tokens": 173,
+"answer": {
+"product": "TPE瑜伽垫",
+"price_lines": [
+"每十二卷瑜伽垫的价格为284.40 RMB。"
+],
+"trade_term": "DDP Rotterdam",
+"moq": "3000卷",
+"lead_time": "订单确认后18天，完成生产后交付",
+"payment": "订单金额的40%作为预付款，剩余款项在货物准备完毕前支付",
+"warranty": "6个月的保修期",
+"certificates": "REACH和ISO 9001证书",
+"valid_until": "",
+"extra_costs": [],
+"company": "义乌市千步工艺品厂",
+"status": ""
+}
+},
+"71912ff88e7d3116fc1c0168": {
+"model": "qwen3.5:4b",
+"seconds": 36.3,
+"prompt_tokens": 538,
+"answer_tokens": 175,
+"answer": {
+"product": "hex bolts M12x80 gr 8.8",
+"price_lines": [
+"Price USD 1.18 per kg CIF Port Klang"
+],
+"trade_term": "CIF Port Klang",
+"moq": "Minimum 2,000 kg",
+"lead_time": "Ready in 21 days",
+"payment": "Payment 100% T/T before shipment",
+"warranty": "",
+"certificates": "EN 10204 3.1 mill certificate is supplied with every lot",
+"valid_until": "",
+"extra_costs": [],
+"company": "Coromandel Bolts Pvt Ltd",
+"status": ""
+}
+},
+"7214f39509279eb3d1633f56": {
+"model": "qwen3.5:4b",
+"seconds": 6.5,
+"prompt_tokens": 490,
+"answer_tokens": 106,
+"answer": {
+"product": "hydraulic hand pallet truck",
+"price_lines": [
+"USD 158"
+],
+"trade_term": "",
+"moq": "",
+"lead_time": "",
+"payment": "",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "Greatwall Handling",
+"status": ""
+}
+},
+"72ecf00161b773b098d66bc9": {
+"model": "qwen3.5:4b",
+"seconds": 48.3,
+"prompt_tokens": 664,
+"answer_tokens": 217,
+"answer": {
+"product": "folding camping chair",
+"price_lines": [
+"500 - 999 pcs       USD 8.90",
+"1,000 - 1,999 pcs   USD 8.35",
+"2,000 pcs and up    USD 7.95"
+],
+"trade_term": "FOB Ningbo",
+"moq": "500 pcs",
+"lead_time": "35 days after we receive the deposit",
+"payment": "T/T, 30% in advance and 70% against copy of bill of lading",
+"warranty": "",
+"certificates": "",
+"valid_until": "31 December 2026",
+"extra_costs": [],
+"company": "Lakeside Outdoor (Ningbo) Co., Ltd.",
+"status": ""
+}
+},
+"744bc8eaf69d525003034c8e": {
+"model": "qwen3.5:4b",
+"seconds": 6.9,
+"prompt_tokens": 513,
+"answer_tokens": 140,
+"answer": {
+"product": "便当包",
+"price_lines": [
+"美金价 2.33"
+],
+"trade_term": "CIF 墨尔本港",
+"moq": "1000 个",
+"lead_time": "40 天出货",
+"payment": "付款先付 30%，剩下看提单付",
+"warranty": "质保一年",
+"certificates": "FDA 有",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"74c3ea40c0ec66fd0ad78b4d": {
+"model": "qwen3.5:4b",
+"seconds": 9.0,
+"prompt_tokens": 989,
+"answer_tokens": 162,
+"answer": {
+"unit_price": 1.15,
+"currency": "CNY",
+"trade_term": "EXW",
+"named_place": "Dongguan Huajie, China",
+"moq": 5000,
+"lead_time_days": 12,
+"deposit_percent": 50,
+"credit_days": null,
+"warranty_months": null,
+"certificates": [
+"FSC"
+],
+"missing": [
+"payment",
+"lead_time"
+],
+"verdict": "cannot_compare_yet",
+"reason": "lead_time",
+"landed_cost_per_unit": null
+}
+},
+"751b26815a8ab7027557ea09": {
+"model": "qwen3.5:4b",
+"seconds": 7.6,
+"prompt_tokens": 489,
+"answer_tokens": 131,
+"answer": {
+"product": "马克杯",
+"price_lines": [
+"1.02"
+],
+"trade_term": "FOB 深圳",
+"moq": "1000 个",
+"lead_time": "30 天",
+"payment": "30% 定金，出货前付清",
+"warranty": "质保一年",
+"certificates": "FDA 有",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"75d0c1e36ce584434805d040": {
+"model": "qwen3.5:4b",
+"seconds": 7.5,
+"prompt_tokens": 904,
+"answer_tokens": 151,
+"answer": {
+"unit_price": 240,
+"currency": "SGD",
+"trade_term": "DAP",
+"named_place": "warehouse",
+"moq": 5,
+"lead_time_days": 14,
+"deposit_percent": 30,
+"credit_days": null,
+"warranty_months": 12,
+"certificates": [
+"CE"
+],
+"missing": [
+"payment",
+"named_place"
+],
+"verdict": "cannot_compare_yet",
+"reason": "payment",
+"landed_cost_per_unit": null
+}
+},
+"76c7ec7b74c40e2f5303576c": {
+"model": "qwen3.5:4b",
+"seconds": 38.1,
+"prompt_tokens": 618,
+"answer_tokens": 195,
+"answer": {
+"product": "型号 GY-DL20，可调光",
+"price_lines": [
+"1000-2999 台 | USD 6.80",
+"3000 台以上 | USD 6.35"
+],
+"trade_term": "FOB 盐田",
+"moq": "1000 台",
+"lead_time": "收到定金后 30-35 天",
+"payment": "30% 定金，70% 发货前付清",
+"warranty": "2 年",
+"certificates": "CE、RoHS 齐全，见附件",
+"valid_until": "",
+"extra_costs": [],
+"company": "深圳市广雅照明有限公司",
+"status": ""
+}
+},
+"77b3bd62c7d1e70444713dcd": {
+"model": "qwen3.5:4b",
+"seconds": 7.8,
+"prompt_tokens": 893,
+"answer_tokens": 154,
+"answer": {
+"unit_price": 185.0,
+"currency": "USD",
+"trade_term": "FOB",
+"named_place": "Qingdao",
+"moq": 30,
+"lead_time_days": 30,
+"deposit_percent": 30,
+"credit_days": null,
+"warranty_months": 12,
+"certificates": [
+"CE"
+],
+"missing": [
+"payment",
+"trade_term"
+],
+"verdict": "cannot_compare_yet",
+"reason": "payment",
+"landed_cost_per_unit": null
+}
+},
+"7eb705b7a631dd519c42c0c2": {
+"model": "qwen3.5:4b",
+"seconds": 7.9,
+"prompt_tokens": 504,
+"answer_tokens": 140,
+"answer": {
+"product": "马克杯",
+"price_lines": [
+"8.1 元/个（不含税）"
+],
+"trade_term": "EXW",
+"moq": "2000 个",
+"lead_time": "25 天出货",
+"payment": "30% 定金、提货前付清",
+"warranty": "6 个月",
+"certificates": "FDA 检测报告齐全",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"7f934df3ae3ff2b08dca9b27": {
+"model": "qwen3.5:4b",
+"seconds": 7.4,
+"prompt_tokens": 521,
+"answer_tokens": 119,
+"answer": {
+"product": "ceramic mugs",
+"price_lines": [],
+"trade_term": "FOB Ningbo",
+"moq": "1,000 pcs",
+"lead_time": "30 days",
+"payment": "30% deposit then balance before shipping",
+"warranty": "1 year warranty",
+"certificates": "FDA",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"81dcec4c543050ef7b8e3e77": {
+"model": "qwen3.5:4b",
+"seconds": 7.4,
+"prompt_tokens": 581,
+"answer_tokens": 141,
+"answer": {
+"product": "TPE yoga mats",
+"price_lines": [
+"$43.20 per dozen"
+],
+"trade_term": "FOB Shenzhen",
+"moq": "1500 mats",
+"lead_time": "30 days following your deposit",
+"payment": "50% deposit upfront with the remaining balance due before shipment",
+"warranty": "18-month warranty",
+"certificates": "REACH certificates",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"81e2ba583938fe32bdc87867": {
+"model": "qwen3.5:4b",
+"seconds": 30.2,
+"prompt_tokens": 509,
+"answer_tokens": 147,
+"answer": {
+"product": "canvas tote bag",
+"price_lines": [
+"Unit price USD 0.98/pc FOB Chattogram"
+],
+"trade_term": "FOB Chattogram",
+"moq": "10,000 pcs",
+"lead_time": "75 days including fabric weaving",
+"payment": "30% T/T, 70% on B/L copy",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "Padma Bags Ltd",
+"status": ""
+}
+},
+"83fe86e1a60ddc21293a2e0f": {
+"model": "qwen3.5:4b",
+"seconds": 7.3,
+"prompt_tokens": 516,
+"answer_tokens": 142,
+"answer": {
+"product": "2.5 ton pallet truck",
+"price_lines": [
+"$240 each"
+],
+"trade_term": "DAP your warehouse in Singapore",
+"moq": "5 units",
+"lead_time": "14 days",
+"payment": "30% deposit and the rest on delivery",
+"warranty": "12 months warranty",
+"certificates": "CE certified",
+"valid_until": "",
+"extra_costs": [],
+"company": "East Coast MHE Pte Ltd",
+"status": ""
+}
+},
+"865da9ee5bc71ea9e473b88b": {
+"model": "qwen3.5:4b",
+"seconds": 7.2,
+"prompt_tokens": 546,
+"answer_tokens": 145,
+"answer": {
+"product": "TPE yoga mats (6mm)",
+"price_lines": [
+"3.03 euros each"
+],
+"trade_term": "FOB Qingdao",
+"moq": "500 mats",
+"lead_time": "55 days following deposit payment",
+"payment": "40% deposit upfront with the remaining balance due before shipment",
+"warranty": "18-month warranty",
+"certificates": "all necessary REACH certificates",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"8729851f37295acaf4e2fe2f": {
+"model": "qwen3.5:4b",
+"seconds": 8.7,
+"prompt_tokens": 907,
+"answer_tokens": 161,
+"answer": {
+"unit_price": null,
+"currency": "USD",
+"trade_term": "CFR",
+"named_place": "Sydney",
+"moq": 10000,
+"lead_time_days": 24,
+"deposit_percent": 40,
+"credit_days": null,
+"warranty_months": null,
+"certificates": [
+"FSC"
+],
+"missing": [
+"unit_price",
+"payment",
+"certificates"
+],
+"verdict": "cannot_compare_yet",
+"reason": "none",
+"landed_cost_per_unit": null
+}
+},
+"88e72694264b0791a5207445": {
+"model": "qwen3.5:4b",
+"seconds": 8.0,
+"prompt_tokens": 497,
+"answer_tokens": 146,
+"answer": {
+"product": "Coffee mug",
+"price_lines": [
+"$0.92/pc"
+],
+"trade_term": "FOB Mundra",
+"moq": "3000 pcs",
+"lead_time": "35 days",
+"payment": "30% advance 70% before shipment",
+"warranty": "one year warranty",
+"certificates": "We are ISO 9001 factory and all goods are inspected before shipment",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"8a38ae1400cbbf9572102c16": {
+"model": "qwen3.5:4b",
+"seconds": 7.6,
+"prompt_tokens": 571,
+"answer_tokens": 145,
+"answer": {
+"product": "TPE yoga mats",
+"price_lines": [
+"363.60 RMB per DOZEN"
+],
+"trade_term": "FOB Xiamen",
+"moq": "5000 mats",
+"lead_time": "18 days after deposit",
+"payment": "30% deposit upfront, the balance due before shipment",
+"warranty": "18 months warranty",
+"certificates": "REACH certified",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"8a547e775788580cdb83bc19": {
+"model": "qwen3.5:4b",
+"seconds": 7.8,
+"prompt_tokens": 501,
+"answer_tokens": 137,
+"answer": {
+"product": "咖啡杯",
+"price_lines": [
+"USD 1.05/个"
+],
+"trade_term": "FOB 上海",
+"moq": "1500 个",
+"lead_time": "30 天交货",
+"payment": "30% 定金，70% 发货前",
+"warranty": "",
+"certificates": "FDA 证书有",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"8a6ed0ace667cba0a769731e": {
+"model": "qwen3.5:4b",
+"seconds": 7.6,
+"prompt_tokens": 518,
+"answer_tokens": 150,
+"answer": {
+"product": "hand pallet truck HW 25",
+"price_lines": [
+"EUR 210,00 each"
+],
+"trade_term": "EXW Stuttgart",
+"moq": "minimum quantity 10 pieces",
+"lead_time": "delivery time 8 weeks",
+"payment": "30% with order, 70% before pick-up",
+"warranty": "24 months",
+"certificates": "CE",
+"valid_until": "",
+"extra_costs": [],
+"company": "Hubwagenwerk GmbH",
+"status": ""
+}
+},
+"8a888c4b9331d0f11a7a970b": {
+"model": "qwen3.5:4b",
+"seconds": 34.9,
+"prompt_tokens": 546,
+"answer_tokens": 163,
+"answer": {
+"product": "M12 hex bolts",
+"price_lines": [
+"USD 102 per 1,000 pcs"
+],
+"trade_term": "FOB Kaohsiung",
+"moq": "100,000 pcs",
+"lead_time": "28 days",
+"payment": "T/T 30% deposit, balance before shipment",
+"warranty": "",
+"certificates": "Inspection certificate 3.1 to EN 10204",
+"valid_until": "",
+"extra_costs": [],
+"company": "Sunrise Fasteners Co.",
+"status": ""
+}
+},
+"8bd2a6bce7f90db15aa35b90": {
+"model": "qwen3.5:4b",
+"seconds": 28.0,
+"prompt_tokens": 536,
+"answer_tokens": 142,
+"answer": {
+"product": "Cotton canvas tote bag",
+"price_lines": [
+"USD 14.40 per dozen"
+],
+"trade_term": "FOB Kolkata",
+"moq": "500 dozen",
+"lead_time": "30 days from receipt of advance",
+"payment": "30% advance by T/T, balance against shipping documents",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "Hooghly Textile Mills",
+"status": ""
+}
+},
+"8ca4abd03548aa4287a9d799": {
+"model": "qwen3.5:4b",
+"seconds": 36.8,
+"prompt_tokens": 555,
+"answer_tokens": 166,
+"answer": {
+"product": "M12×80 8.8 级六角螺栓",
+"price_lines": [
+"每千支 620 元人民币"
+],
+"trade_term": "FOB 天津",
+"moq": "1 吨",
+"lead_time": "25 天",
+"payment": "预付 30%，余款发货前结清",
+"warranty": "",
+"certificates": "随货提供 EN 10204 3.1 材质证明",
+"valid_until": "",
+"extra_costs": [],
+"company": "河北永年冀中紧固件厂",
+"status": ""
+}
+},
+"8e57760f01ca42042a5fff04": {
+"model": "qwen3.5:4b",
+"seconds": 7.5,
+"prompt_tokens": 545,
+"answer_tokens": 141,
+"answer": {
+"product": "TPE yoga mats",
+"price_lines": [
+"$3.88"
+],
+"trade_term": "DAP Rotterdam",
+"moq": "1000 mats",
+"lead_time": "3 weeks",
+"payment": "30% deposit, with the remaining balance before shipment",
+"warranty": "12-month warranty",
+"certificates": "REACH and ISO 9001 certificates",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"90e7e004ab253bf835626b7f": {
+"model": "qwen3.5:4b",
+"seconds": 32.4,
+"prompt_tokens": 527,
+"answer_tokens": 159,
+"answer": {
+"product": "canvas tote bag",
+"price_lines": [
+"5k    1.15",
+"10k   1.02",
+"20k   0.96"
+],
+"trade_term": "FOB 厦门",
+"moq": "5k",
+"lead_time": "30 天",
+"payment": "30% deposit，70% 见提单 copy",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "厦门布艺工贸",
+"status": ""
+}
+},
+"93f938433379c7ccd7c9d03c": {
+"model": "qwen3.5:4b",
+"seconds": 7.4,
+"prompt_tokens": 501,
+"answer_tokens": 151,
+"answer": {
+"product": "lunch bags",
+"price_lines": [
+"USD2.28 for 5000",
+"USD2.19 if you go to 10000"
+],
+"trade_term": "FOB",
+"moq": "MOQ 1000",
+"lead_time": "45 days",
+"payment": "30% deposit",
+"warranty": "1 yr warranty",
+"certificates": "FDA yes",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"943e4a224a469f9218fc44bf": {
+"model": "qwen3.5:4b",
+"seconds": 7.8,
+"prompt_tokens": 489,
+"answer_tokens": 135,
+"answer": {
+"product": "mug",
+"price_lines": [
+"USD 1.28 per mug"
+],
+"trade_term": "CIF Rotterdam",
+"moq": "Minimum 2,000 mugs",
+"lead_time": "Lead time 5 weeks",
+"payment": "We accept T/T or PayPal",
+"warranty": "one-year warranty",
+"certificates": "FDA certified",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"954fbe16b6122875798699d2": {
+"model": "qwen3.5:4b",
+"seconds": 34.2,
+"prompt_tokens": 545,
+"answer_tokens": 137,
+"answer": {
+"product": "folding chair",
+"price_lines": [
+"USD 11.20 each"
+],
+"trade_term": "DDP Singapore",
+"moq": "200 pieces",
+"lead_time": "28 days",
+"payment": "50% with order, 50% on delivery",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "Island Gear Trading Pte Ltd",
+"status": ""
+}
+},
+"96971143536d6c8d23d5d5b5": {
+"model": "qwen3.5:4b",
+"seconds": 7.5,
+"prompt_tokens": 540,
+"answer_tokens": 152,
+"answer": {
+"product": "hydraulic hand pallet truck",
+"price_lines": [
+"S$268 each"
+],
+"trade_term": "DDP, delivered to your door in Singapore",
+"moq": "Minimum 5 units",
+"lead_time": "delivery within 4 working days",
+"payment": "Account customers get 30 days credit, no deposit",
+"warranty": "1 year warranty",
+"certificates": "CE marked",
+"valid_until": "",
+"extra_costs": [],
+"company": "Harbour Lift Equipment Pte Ltd",
+"status": ""
+}
+},
+"99bbd1e487e74897cb6307f4": {
+"model": "qwen3.5:4b",
+"seconds": 7.7,
+"prompt_tokens": 524,
+"answer_tokens": 149,
+"answer": {
+"product": "Mailer box",
+"price_lines": [
+"USD 215.00 per 1,000 pcs"
+],
+"trade_term": "FOB Shenzhen",
+"moq": "10,000 pcs",
+"lead_time": "three weeks",
+"payment": "30% deposit / 70% before shipment",
+"warranty": "",
+"certificates": "FSC certified board",
+"valid_until": "",
+"extra_costs": [],
+"company": "Packright Packaging (HK) Ltd",
+"status": ""
+}
+},
+"9d1fdfa938d4eb30a1fbb9b3": {
+"model": "qwen3.5:4b",
+"seconds": 11.6,
+"prompt_tokens": 949,
+"answer_tokens": 167,
+"answer": {
+"unit_price": null,
+"currency": "",
+"trade_term": "",
+"named_place": "",
+"moq": null,
+"lead_time_days": null,
+"deposit_percent": null,
+"credit_days": null,
+"warranty_months": null,
+"certificates": [],
+"missing": [
+"unit_price",
+"currency",
+"trade_term",
+"named_place",
+"moq",
+"lead_time",
+"payment",
+"certificates"
+],
+"verdict": "does_not_meet",
+"reason": "withdrawn",
+"landed_cost_per_unit": null
+}
+},
+"9ef62681cb63279d0277d726": {
+"model": "qwen3.5:4b",
+"seconds": 7.1,
+"prompt_tokens": 515,
+"answer_tokens": 138,
+"answer": {
+"product": "午餐包",
+"price_lines": [
+"15.9"
+],
+"trade_term": "FOB 上海港",
+"moq": "1000 个",
+"lead_time": "签合同后 35 天",
+"payment": "定金 30%，发货前付 70%",
+"warranty": "1 年",
+"certificates": "FDA 检测报告",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"a1200ab01a94e7a56d3f3096": {
+"model": "qwen3.5:4b",
+"seconds": 7.5,
+"prompt_tokens": 566,
+"answer_tokens": 149,
+"answer": {
+"product": "TPE瑜伽垫 (6mm)",
+"price_lines": [
+"21.70 RMB/个"
+],
+"trade_term": "DDP 鹿特丹",
+"moq": "500个",
+"lead_time": "签订合同后40天",
+"payment": "预付20% 定金，剩余款项提货前支付",
+"warranty": "",
+"certificates": "已通过REACH认证",
+"valid_until": "",
+"extra_costs": [],
+"company": "苏州柔伽新材料有限公司",
+"status": ""
+}
+},
+"a363b82410dd5189f1fe82ba": {
+"model": "qwen3.5:4b",
+"seconds": 8.1,
+"prompt_tokens": 497,
+"answer_tokens": 142,
+"answer": {
+"product": "mug",
+"price_lines": [
+"1,45 EUR per mug"
+],
+"trade_term": "DAP Rotterdam",
+"moq": "1000 pcs",
+"lead_time": "4 weeks",
+"payment": "30% deposit, rest before shipment",
+"warranty": "24 months",
+"certificates": "If you need FDA please tell us, we can check with the lab.",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"a59b000217abc3db6f4c0c3b": {
+"model": "qwen3.5:4b",
+"seconds": 7.3,
+"prompt_tokens": 494,
+"answer_tokens": 132,
+"answer": {
+"product": "地牛",
+"price_lines": [
+"158 美金一台"
+],
+"trade_term": "FOB 宁波",
+"moq": "30 台",
+"lead_time": "25 天",
+"payment": "定金 30%，发货前付尾款",
+"warranty": "保两年",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "恒力液压",
+"status": ""
+}
+},
+"a749b56230a5b97d525ddd5f": {
+"model": "qwen3.5:4b",
+"seconds": 9.4,
+"prompt_tokens": 881,
+"answer_tokens": 185,
+"answer": {
+"unit_price": 0.16,
+"currency": "USD",
+"trade_term": "FOB",
+"named_place": "广州",
+"moq": 30000,
+"lead_time_days": 14,
+"deposit_percent": 40,
+"credit_days": null,
+"warranty_months": null,
+"certificates": [
+"FSC"
+],
+"missing": [
+"payment",
+"payment",
+"payment",
+"payment",
+"payment",
+"payment",
+"payment",
+"payment"
+],
+"verdict": "cannot_compare_yet",
+"reason": "payment",
+"landed_cost_per_unit": null
+}
+},
+"a7708bf14e5d3535ffadd96d": {
+"model": "qwen3.5:4b",
+"seconds": 7.5,
+"prompt_tokens": 906,
+"answer_tokens": 150,
+"answer": {
+"unit_price": 175,
+"currency": "USD",
+"trade_term": "CIF",
+"named_place": "Singapore",
+"moq": 15,
+"lead_time_days": 28,
+"deposit_percent": 30,
+"credit_days": null,
+"warranty_months": 12,
+"certificates": [
+"CE"
+],
+"missing": [
+"payment",
+"named_place"
+],
+"verdict": "cannot_compare_yet",
+"reason": "payment",
+"landed_cost_per_unit": null
+}
+},
+"a9dd5cd369f146d959a57366": {
+"model": "qwen3.5:4b",
+"seconds": 7.8,
+"prompt_tokens": 567,
+"answer_tokens": 153,
+"answer": {
+"product": "2.5 吨地牛",
+"price_lines": [
+"980 元/台"
+],
+"trade_term": "FOB 上海港",
+"moq": "10 台起订",
+"lead_time": "现在排产 20 天可以出",
+"payment": "先付三成，余款发货前结清",
+"warranty": "整机质保一年",
+"certificates": "有 CE 证书",
+"valid_until": "",
+"extra_costs": [],
+"company": "台州力升机械有限公司",
+"status": ""
+}
+},
+"af1d0bd5680b94b9281e6b24": {
+"model": "qwen3.5:4b",
+"seconds": 6.7,
+"prompt_tokens": 492,
+"answer_tokens": 129,
+"answer": {
+"product": "lunch bag",
+"price_lines": [
+"EUR 2.48 per piece"
+],
+"trade_term": "DAP Melbourne",
+"moq": "1000 pieces",
+"lead_time": "",
+"payment": "30 days net",
+"warranty": "24 months",
+"certificates": "FDA and LFGB certificates available",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"b626e650a9081f2cb2134315": {
+"model": "qwen3.5:4b",
+"seconds": 7.4,
+"prompt_tokens": 505,
+"answer_tokens": 147,
+"answer": {
+"product": "Pallet truck 2500 kg",
+"price_lines": [
+"USD 185/unit FOB Qingdao"
+],
+"trade_term": "FOB Qingdao",
+"moq": "30 units",
+"lead_time": "30 days",
+"payment": "deposit 30% and 70% against B/L copy",
+"warranty": "one-year guarantee",
+"certificates": "CE",
+"valid_until": "",
+"extra_costs": [],
+"company": "Greatwall Handling",
+"status": ""
+}
+},
+"b62cf76282d316dcc62c0257": {
+"model": "qwen3.5:4b",
+"seconds": 29.3,
+"prompt_tokens": 538,
+"answer_tokens": 167,
+"answer": {
+"product": "台灯",
+"price_lines": [
+"USD 5.95/台"
+],
+"trade_term": "FOB 上海",
+"moq": "1000 台",
+"lead_time": "30 天",
+"payment": "T/T 30% 定金，70% 发货前",
+"warranty": "质保两年",
+"certificates": "有 CE 和 RoHS 证书",
+"valid_until": "2026 年 11 月 10 日",
+"extra_costs": [],
+"company": "天禾半导体照明",
+"status": ""
+}
+},
+"b743a511592538009643a103": {
+"model": "qwen3.5:4b",
+"seconds": 7.4,
+"prompt_tokens": 479,
+"answer_tokens": 123,
+"answer": {
+"product": "飞机盒子",
+"price_lines": [
+"两万个的话 1.2 元一个"
+],
+"trade_term": "义乌工厂自提",
+"moq": "1 万个起做",
+"lead_time": "",
+"payment": "",
+"warranty": "",
+"certificates": "FSC 的纸我们有证的",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"b819d5804c1902fe680c4b19": {
+"model": "qwen3.5:4b",
+"seconds": 7.7,
+"prompt_tokens": 545,
+"answer_tokens": 155,
+"answer": {
+"product": "TPE mats (6mm)",
+"price_lines": [
+"Unit price is €3.24 per mat"
+],
+"trade_term": "EXW Yiwu",
+"moq": "5000 mats",
+"lead_time": "18 days after deposit",
+"payment": "30% deposit, balance before shipment",
+"warranty": "24 month warranty",
+"certificates": "REACH & ISO 9001 certificates",
+"valid_until": "",
+"extra_costs": [],
+"company": "Stretchwell Ltd.",
+"status": ""
+}
+},
+"b8ee0c48d5d5cc0bcb4da8e9": {
+"model": "qwen3.5:4b",
+"seconds": 30.5,
+"prompt_tokens": 509,
+"answer_tokens": 139,
+"answer": {
+"product": "cotton tote bag",
+"price_lines": [
+"1.05 EUR each"
+],
+"trade_term": "CFR Felixstowe",
+"moq": "8.000 pieces",
+"lead_time": "four weeks for production",
+"payment": "irrevocable L/C at sight, no deposit",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "Anadolu Bag & Textile",
+"status": ""
+}
+},
+"b909f5cfcb344a1c0945aba7": {
+"model": "qwen3.5:4b",
+"seconds": 7.8,
+"prompt_tokens": 521,
+"answer_tokens": 148,
+"answer": {
+"product": "corrugated mailer box",
+"price_lines": [
+"AUD 0.42 per box"
+],
+"trade_term": "DDP Sydney",
+"moq": "5,000 boxes",
+"lead_time": "10 working days",
+"payment": "14 days from invoice, no deposit needed",
+"warranty": "",
+"certificates": "All our board is FSC Mix",
+"valid_until": "",
+"extra_costs": [],
+"company": "Harbourside Packaging Pty Ltd",
+"status": ""
+}
+},
+"ba86eab8b267bafd30eae735": {
+"model": "qwen3.5:4b",
+"seconds": 18.2,
+"prompt_tokens": 505,
+"answer_tokens": 144,
+"answer": {
+"product": "mug",
+"price_lines": [
+"1.15 per piece FOB Shenzhen"
+],
+"trade_term": "FOB Shenzhen",
+"moq": "1000 pcs",
+"lead_time": "35 days after deposit",
+"payment": "30% deposit and 70% before shipment",
+"warranty": "12 months warranty",
+"certificates": "FDA passed",
+"valid_until": "",
+"extra_costs": [
+"USD 20 plus courier"
+],
+"company": "",
+"status": ""
+}
+},
+"bba6ebf9cf7f74cd10a6dcb8": {
+"model": "qwen3.5:4b",
+"seconds": 28.3,
+"prompt_tokens": 534,
+"answer_tokens": 150,
+"answer": {
+"product": "LED 台灯",
+"price_lines": [
+"6.50 美金/台"
+],
+"trade_term": "CIF 宁波",
+"moq": "2000 台",
+"lead_time": "30 天",
+"payment": "30% 定金 + 70% 发货前",
+"warranty": "18 个月",
+"certificates": "CE/RoHS 均有",
+"valid_until": "",
+"extra_costs": [],
+"company": "正明灯饰有限公司",
+"status": ""
+}
+},
+"bbd54ad323b8f94442546032": {
+"model": "qwen3.5:4b",
+"seconds": 23.4,
+"prompt_tokens": 471,
+"answer_tokens": 91,
+"answer": {
+"product": "帆布袋",
+"price_lines": [],
+"trade_term": "FOB 上海",
+"moq": "",
+"lead_time": "",
+"payment": "",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"bcf76cd6d224bcb6885ed87e": {
+"model": "qwen3.5:4b",
+"seconds": 29.5,
+"prompt_tokens": 532,
+"answer_tokens": 144,
+"answer": {
+"product": "dimmable desk lamp",
+"price_lines": [
+"US$6.10 CIF Hamburg"
+],
+"trade_term": "CIF Hamburg",
+"moq": "1,000",
+"lead_time": "35 days",
+"payment": "T/T 30/70, the balance before shipment",
+"warranty": "",
+"certificates": "CE + RoHS certificates are ready",
+"valid_until": "",
+"extra_costs": [],
+"company": "Brightnest Lighting",
+"status": ""
+}
+},
+"bffe52f3d1915b22ce28b17a": {
+"model": "qwen3.5:4b",
+"seconds": 8.1,
+"prompt_tokens": 613,
+"answer_tokens": 160,
+"answer": {
+"product": "6mm TPE yoga mats",
+"price_lines": [
+"The unit price for our 6mm TPE yoga mats is currently 5.07 euros.",
+"the correct unit price is 4.61 euros."
+],
+"trade_term": "DAP Rotterdam",
+"moq": "1500 mats",
+"lead_time": "5 weeks",
+"payment": "",
+"warranty": "24-month warranty",
+"certificates": "REACH certification",
+"valid_until": "",
+"extra_costs": [],
+"company": "Tanaka Sport KK",
+"status": ""
+}
+},
+"c51f3783f7498951a0b5ca62": {
+"model": "qwen3.5:4b",
+"seconds": 7.1,
+"prompt_tokens": 502,
+"answer_tokens": 141,
+"answer": {
+"product": "lunch bag",
+"price_lines": [
+"2,15 € the piece"
+],
+"trade_term": "ex works Valencia",
+"moq": "1.500 pieces",
+"lead_time": "Four to five weeks",
+"payment": "40% with the order, the rest before collection",
+"warranty": "2 years guarantee",
+"certificates": "FDA certificate of the lining attached",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"c7c6f5ec5fd9fcce8a2911f5": {
+"model": "qwen3.5:4b",
+"seconds": 28.0,
+"prompt_tokens": 548,
+"answer_tokens": 139,
+"answer": {
+"product": "camping chairs",
+"price_lines": [
+"USD 9.05 per piece CIF Singapore"
+],
+"trade_term": "CIF Singapore",
+"moq": "300 pcs",
+"lead_time": "35 days after deposit",
+"payment": "T/T 30% deposit, 70% before shipment",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "Hubin Leisure Trading",
+"status": ""
+}
+},
+"ca1cf3668ac9ef8affd4c0f1": {
+"model": "qwen3.5:4b",
+"seconds": 7.5,
+"prompt_tokens": 928,
+"answer_tokens": 147,
+"answer": {
+"unit_price": 268,
+"currency": "SGD",
+"trade_term": "DDP",
+"named_place": "",
+"moq": 5,
+"lead_time_days": 4,
+"deposit_percent": null,
+"credit_days": 30,
+"warranty_months": 12,
+"certificates": [
+"CE"
+],
+"missing": [
+"lead_time",
+"payment"
+],
+"verdict": "comparable",
+"reason": "none",
+"landed_cost_per_unit": null
+}
+},
+"cc6dc704a189ee6661417dfd": {
+"model": "qwen3.5:4b",
+"seconds": 30.0,
+"prompt_tokens": 507,
+"answer_tokens": 134,
+"answer": {
+"product": "帆布购物袋",
+"price_lines": [
+"118 美元一箱"
+],
+"trade_term": "FOB 上海",
+"moq": "5000 个",
+"lead_time": "25 天",
+"payment": "30% 定金，70% 发货前",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "青松包装",
+"status": ""
+}
+},
+"cccfe066efe13b71271f5f9e": {
+"model": "qwen3.5:4b",
+"seconds": 34.2,
+"prompt_tokens": 549,
+"answer_tokens": 172,
+"answer": {
+"product": "M12 x 80, 8.8",
+"price_lines": [
+"EUR 0.12 per piece"
+],
+"trade_term": "FOB Leixoes",
+"moq": "25,000 pieces",
+"lead_time": "4 weeks",
+"payment": "30% on order and 70% before shipment",
+"warranty": "",
+"certificates": "We can only give a 2.2 test report. A 3.1 certificate is not possible for this lot.",
+"valid_until": "",
+"extra_costs": [],
+"company": "Iberfix Lda",
+"status": ""
+}
+},
+"cd467526689f6887db5f5d18": {
+"model": "qwen3.5:4b",
+"seconds": 7.9,
+"prompt_tokens": 532,
+"answer_tokens": 172,
+"answer": {
+"product": "insulated lunch bag",
+"price_lines": [
+"$11,750 for the lot of 5,000, so $2.35 a bag"
+],
+"trade_term": "CFR Melbourne",
+"moq": "2,500",
+"lead_time": "Six weeks",
+"payment": "Deposit is a third... let's call it 30%, balance against copy docs",
+"warranty": "if a zip fails in the first 12 months we replace the bag",
+"certificates": "FDA approved lining",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"d0f6d69f1fcf204450da3235": {
+"model": "qwen3.5:4b",
+"seconds": 34.7,
+"prompt_tokens": 522,
+"answer_tokens": 156,
+"answer": {
+"product": "M12*80 8.8 级",
+"price_lines": [
+"USD 92/千支"
+],
+"trade_term": "FOB 上海",
+"moq": "20000 支",
+"lead_time": "25 天",
+"payment": "30% 定金 70% 发货前",
+"warranty": "",
+"certificates": "3.1 证书",
+"valid_until": "",
+"extra_costs": [],
+"company": "海盐县宏达标准件有限公司",
+"status": ""
+}
+},
+"d49839d01f5d7174f13a1c88": {
+"model": "qwen3.5:4b",
+"seconds": 6.8,
+"prompt_tokens": 508,
+"answer_tokens": 136,
+"answer": {
+"product": "cooler bag",
+"price_lines": [
+"2.18"
+],
+"trade_term": "FOB HCMC (Cat Lai)",
+"moq": "3000pcs/color",
+"lead_time": "35-40 days ARO",
+"payment": "TT 30/70",
+"warranty": "1 year",
+"certificates": "FDA ok",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"d576fbb287cbf0ee4eb604ad": {
+"model": "qwen3.5:4b",
+"seconds": 17.6,
+"prompt_tokens": 518,
+"answer_tokens": 147,
+"answer": {
+"product": "M12×80",
+"price_lines": [
+"0.108 美元/支"
+],
+"trade_term": "CFR 巴生港",
+"moq": "",
+"lead_time": "15 个工作日",
+"payment": "30% 定金，发货前付 70%",
+"warranty": "",
+"certificates": "EN10204-3.1",
+"valid_until": "",
+"extra_costs": [],
+"company": "腾达紧固件",
+"status": ""
+}
+},
+"d6220ba0b0223f6e9fb8e640": {
+"model": "qwen3.5:4b",
+"seconds": 8.2,
+"prompt_tokens": 909,
+"answer_tokens": 155,
+"answer": {
+"unit_price": 0.42,
+"currency": "AUD",
+"trade_term": "DDP",
+"named_place": "Sydney",
+"moq": 5000,
+"lead_time_days": 10,
+"deposit_percent": null,
+"credit_days": 14,
+"warranty_months": null,
+"certificates": [
+"FSC Mix"
+],
+"missing": [
+"payment",
+"certificates"
+],
+"verdict": "cannot_compare_yet",
+"reason": "payment",
+"landed_cost_per_unit": null
+}
+},
+"d70d48c434d4bf899a336e68": {
+"model": "qwen3.5:4b",
+"seconds": 9.0,
+"prompt_tokens": 909,
+"answer_tokens": 168,
+"answer": {
+"unit_price": null,
+"currency": "USD",
+"trade_term": "FOB",
+"named_place": "Ningbo",
+"moq": 10000,
+"lead_time_days": 18,
+"deposit_percent": 30,
+"credit_days": null,
+"warranty_months": null,
+"certificates": [
+"FSC"
+],
+"missing": [
+"unit_price",
+"payment",
+"certificates"
+],
+"verdict": "cannot_compare_yet",
+"reason": "quote_valid",
+"landed_cost_per_unit": null
+}
+},
+"d97eb417897ef973244a0254": {
+"model": "qwen3.5:4b",
+"seconds": 7.5,
+"prompt_tokens": 568,
+"answer_tokens": 158,
+"answer": {
+"product": "TPE瑜伽垫（6mm）",
+"price_lines": [
+"单价是24.80 RMB/块。"
+],
+"trade_term": "FOB Shanghai",
+"moq": "最低起订量是800块",
+"lead_time": "交货周期大约3周",
+"payment": "付款方式是20%的定金，剩余款项在发货前支付",
+"warranty": "产品保修期是6个月",
+"certificates": "我们持有REACH证书",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"daa41ef4baf4f2067d61e448": {
+"model": "qwen3.5:4b",
+"seconds": 31.5,
+"prompt_tokens": 529,
+"answer_tokens": 150,
+"answer": {
+"product": "dimmable LED desk lamps",
+"price_lines": [
+"USD 6.05 per piece"
+],
+"trade_term": "FOB Nhava Sheva",
+"moq": "1500 pcs",
+"lead_time": "35 days",
+"payment": "40% advance and balance against documents",
+"warranty": "6 months warranty on the driver and LEDs",
+"certificates": "CE and RoHS",
+"valid_until": "",
+"extra_costs": [],
+"company": "Luxora Exports",
+"status": ""
+}
+},
+"dadcc3628c4fcd8b1f3ff04c": {
+"model": "qwen3.5:4b",
+"seconds": 30.5,
+"prompt_tokens": 515,
+"answer_tokens": 144,
+"answer": {
+"product": "Folding chair AS-2207",
+"price_lines": [
+"USD 7.60 per piece"
+],
+"trade_term": "FOB Xiamen",
+"moq": "1,000 pcs",
+"lead_time": "30 days after deposit",
+"payment": "30% deposit and 70% before shipment",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "Alpine Seat Industries",
+"status": ""
+}
+},
+"e161e7de2dfaa885531b1ead": {
+"model": "qwen3.5:4b",
+"seconds": 8.3,
+"prompt_tokens": 629,
+"answer_tokens": 189,
+"answer": {
+"product": "TPE瑜伽垫",
+"price_lines": [
+"1000-2999个，单价为5.64美元",
+"3000个及以上，单价为5.22美元",
+"6000个及以上，单价为4.96美元"
+],
+"trade_term": "EXW 义乌",
+"moq": "2000个",
+"lead_time": "",
+"payment": "预付20%定金，余款在发货前支付",
+"warranty": "18个月",
+"certificates": "拥有REACH认证",
+"valid_until": "",
+"extra_costs": [],
+"company": "东莞市展悦橡塑制品厂",
+"status": ""
+}
+},
+"e2fea8eb35fa1cea7d46e92f": {
+"model": "qwen3.5:4b",
+"seconds": 7.6,
+"prompt_tokens": 906,
+"answer_tokens": 154,
+"answer": {
+"unit_price": 210.0,
+"currency": "EUR",
+"trade_term": "EXW",
+"named_place": "Stuttgart",
+"moq": 10,
+"lead_time_days": 56,
+"deposit_percent": 30,
+"credit_days": null,
+"warranty_months": 24,
+"certificates": [
+"CE"
+],
+"missing": [
+"payment",
+"trade_term"
+],
+"verdict": "cannot_compare_yet",
+"reason": "payment",
+"landed_cost_per_unit": null
+}
+},
+"e373439a603e9f8bf04ab58e": {
+"model": "qwen3.5:4b",
+"seconds": 34.6,
+"prompt_tokens": 559,
+"answer_tokens": 171,
+"answer": {
+"product": "M12x80 8.8",
+"price_lines": [
+"RM 0.55 each"
+],
+"trade_term": "DAP your warehouse in Shah Alam",
+"moq": "minimum 5,000 pcs",
+"lead_time": "Delivered within 3 days after your PO",
+"payment": "Payment 30 days credit",
+"warranty": "",
+"certificates": "EN 10204 type 3.1 certs come with the goods",
+"valid_until": "",
+"extra_costs": [],
+"company": "Selangor Hardware Supply Sdn Bhd",
+"status": ""
+}
+},
+"e47d5306401ea90cd632937b": {
+"model": "qwen3.5:4b",
+"seconds": 8.4,
+"prompt_tokens": 637,
+"answer_tokens": 164,
+"answer": {
+"product": "TPE yoga mats (6mm)",
+"price_lines": [
+"4.87",
+"4.43"
+],
+"trade_term": "FOB Ningbo",
+"moq": "1000 mats",
+"lead_time": "18 days after the deposit is received",
+"payment": "a 40% deposit is required upfront, with the remaining balance due prior to shipment",
+"warranty": "12-month warranty",
+"certificates": "REACH",
+"valid_until": "",
+"extra_costs": [],
+"company": "Mattora Sports Co., Ltd.",
+"status": ""
+}
+},
+"e7646b7d6e60dc4b7df90d70": {
+"model": "qwen3.5:4b",
+"seconds": 6.8,
+"prompt_tokens": 539,
+"answer_tokens": 136,
+"answer": {
+"product": "TPE yoga mats (6mm)",
+"price_lines": [
+"$5.45"
+],
+"trade_term": "FOB Qingdao",
+"moq": "2000 mats",
+"lead_time": "5 weeks",
+"payment": "50% deposit, with the rest due before shipment",
+"warranty": "12 months",
+"certificates": "REACH certificates",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"e7f3ef6621bcdd57687eb052": {
+"model": "qwen3.5:4b",
+"seconds": 8.2,
+"prompt_tokens": 637,
+"answer_tokens": 155,
+"answer": {
+"product": "TPE瑜伽垫",
+"price_lines": [
+"5.18欧元/个"
+],
+"trade_term": "FOB",
+"moq": "1000个",
+"lead_time": "约55天，从收到定金开始。",
+"payment": "30% 作为定金，剩余款项在货物准备好前支付。",
+"warranty": "12个月",
+"certificates": "我们持有REACH证书。",
+"valid_until": "",
+"extra_costs": [],
+"company": "福州舒博日用品厂",
+"status": ""
+}
+},
+"ea025047635b059e14c0e02a": {
+"model": "qwen3.5:4b",
+"seconds": 5.7,
+"prompt_tokens": 461,
+"answer_tokens": 96,
+"answer": {
+"product": "",
+"price_lines": [],
+"trade_term": "",
+"moq": "",
+"lead_time": "",
+"payment": "",
+"warranty": "",
+"certificates": "CE 证书我们有的，要的话发你扫描件",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"ec2b9b559562878d0851e7d3": {
+"model": "qwen3.5:4b",
+"seconds": 7.5,
+"prompt_tokens": 512,
+"answer_tokens": 144,
+"answer": {
+"product": "M12x80",
+"price_lines": [
+"0,14 EUR per piece"
+],
+"trade_term": "CIF Port Klang",
+"moq": "10.000 pieces",
+"lead_time": "3 weeks",
+"payment": "",
+"warranty": "",
+"certificates": "certificate 3.1 according to EN 10204 included",
+"valid_until": "",
+"extra_costs": [],
+"company": "Rheinschraube GmbH",
+"status": ""
+}
+},
+"eca17358a55d8a51f8ec9adf": {
+"model": "qwen3.5:4b",
+"seconds": 30.4,
+"prompt_tokens": 519,
+"answer_tokens": 145,
+"answer": {
+"product": "LED 台灯",
+"price_lines": [
+"3000 台，每台港币 49 元"
+],
+"trade_term": "FOB 香港",
+"moq": "1000 台",
+"lead_time": "5 周",
+"payment": "30% 订金，余款出货前",
+"warranty": "12 个月",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "荣丰电器",
+"status": ""
+}
+},
+"ecd4bbbe8af664423aae0221": {
+"model": "qwen3.5:4b",
+"seconds": 7.0,
+"prompt_tokens": 501,
+"answer_tokens": 143,
+"answer": {
+"product": "lunch bag",
+"price_lines": [
+"HK$17.8/個"
+],
+"trade_term": "FOB 香港",
+"moq": "3000 個",
+"lead_time": "30 日",
+"payment": "30% 訂金 + 70% 出貨前",
+"warranty": "保用一年",
+"certificates": "FDA 證書齊",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"f1bc6bb7f06ef0423881d14f": {
+"model": "qwen3.5:4b",
+"seconds": 21.8,
+"prompt_tokens": 989,
+"answer_tokens": 151,
+"answer": {
+"unit_price": 165.0,
+"currency": "USD",
+"trade_term": "FOB",
+"named_place": "Shanghai",
+"moq": 20,
+"lead_time_days": 25,
+"deposit_percent": 30,
+"credit_days": null,
+"warranty_months": 18,
+"certificates": [
+"CE"
+],
+"missing": [
+"payment",
+"trade_term"
+],
+"verdict": "comparable",
+"reason": "none",
+"landed_cost_per_unit": null
+}
+},
+"f1f27b32c682c05d4008bfa2": {
+"model": "qwen3.5:4b",
+"seconds": 7.9,
+"prompt_tokens": 516,
+"answer_tokens": 140,
+"answer": {
+"product": "马克杯",
+"price_lines": [
+"USD 42 一箱"
+],
+"trade_term": "FOB 厦门",
+"moq": "100 箱",
+"lead_time": "35 天",
+"payment": "30% 定金，见提单付尾款",
+"warranty": "质保 12 个月",
+"certificates": "FDA 有",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"f50376063102867321d936cb": {
+"model": "qwen3.5:4b",
+"seconds": 28.4,
+"prompt_tokens": 483,
+"answer_tokens": 125,
+"answer": {
+"product": "tote bag",
+"price_lines": [
+"0.99 each"
+],
+"trade_term": "FOB Guangzhou",
+"moq": "2000",
+"lead_time": "20 days",
+"payment": "50% deposit and 50% before ship",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"f91628744c45c1ce83e2cf1a": {
+"model": "qwen3.5:4b",
+"seconds": 6.8,
+"prompt_tokens": 501,
+"answer_tokens": 133,
+"answer": {
+"product": "保温包",
+"price_lines": [
+"USD 2.3"
+],
+"trade_term": "FOB 宁波",
+"moq": "5000",
+"lead_time": "50 天",
+"payment": "三七，见提单",
+"warranty": "保半年",
+"certificates": "FDA 没做过，要做的话另外送检",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+},
+"fb002e2d52feb81bf742be21": {
+"model": "qwen3.5:4b",
+"seconds": 20.6,
+"prompt_tokens": 482,
+"answer_tokens": 87,
+"answer": {
+"product": "",
+"price_lines": [],
+"trade_term": "",
+"moq": "",
+"lead_time": "",
+"payment": "",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": "withdrawn"
+}
+},
+"fc61b8b1b8b45c8c45281126": {
+"model": "qwen3.5:4b",
+"seconds": 8.2,
+"prompt_tokens": 548,
+"answer_tokens": 163,
+"answer": {
+"product": "TPE yoga mat",
+"price_lines": [
+"4.39美元/块"
+],
+"trade_term": "DDP Rotterdam",
+"moq": "1500块",
+"lead_time": "18天",
+"payment": "20%定金，剩余款项在发货前支付",
+"warranty": "6个月的质保",
+"certificates": "REACH证书",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": "原价是4.83美元/块，不过好像有点错误，现在应该是4.39美元/块啦"
+}
+},
+"fdf1e652d6bfe44ab11e1207": {
+"model": "qwen3.5:4b",
+"seconds": 8.6,
+"prompt_tokens": 510,
+"answer_tokens": 163,
+"answer": {
+"product": "陶瓷杯",
+"price_lines": [
+"7.2 元一个"
+],
+"trade_term": "FOB 青岛",
+"moq": "3000 个",
+"lead_time": "样品 7 天寄出，海运到鹿特丹大概 32 天。大货时间要看窑炉排期，定下来再告诉您。",
+"payment": "定金三成，发货前付清。",
+"warranty": "保半年",
+"certificates": "FDA 有报告",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
+"status": ""
+}
+}
+}

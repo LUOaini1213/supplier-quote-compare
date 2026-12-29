@@ -1,0 +1,45 @@
+{
+ "request_id": "R9",
+ "method": "lowest",
+ "report_currency": "USD",
+ "mailbox": {
+  "total": 14,
+  "picked": [
+   "R9-A1",
+   "R9-B1",
+   "R9-C1",
+   "R9-D1",
+   "R9-E1",
+   "R9-F1",
+   "R9-G1",
+   "R9-H1",
+   "R9-I1",
+   "R9-J1",
+   "R9-K1",
+   "R9-L1",
+   "R9-M1",
+   "R9-N1"
+  ],
+  "left_out_but_like_a_quote": [],
+  "why": {
+   "R9-A1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R9-B1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R9-C1": "像报价：lead、payment、price、quote、term、warranty",
+   "R9-D1": "像报价：lead、moq、payment、price、term",
+   "R9-E1": "像报价：lead、payment、price、term、warranty",
+   "R9-F1": "像报价：lead、moq、payment、price、quote、term",
+   "R9-G1": "像报价：lead、payment、price、term、warranty",
+   "R9-H1": "像报价：lead、moq、payment、price、term、warranty",
+   "R9-I1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R9-J1": "像报价：lead、payment、term、warranty",
+   "R9-K1": "像报价：lead、payment、price、quote、term、warranty",
+   "R9-L1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R9-M1": "像报价：lead、moq、payment、price、term、warranty",
+   "R9-N1": "像报价：lead、moq、payment、price、quote、term、warranty"
+  }
+ },
+ "chosen_company": "Raj",
+ "chosen_mail_id": "R9-N1",
+ "listed_price_usd": 0.92,
+ "companies": []
+}

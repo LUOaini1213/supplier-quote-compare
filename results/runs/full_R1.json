@@ -1,0 +1,1225 @@
+{
+ "request_id": "R1",
+ "method": "full",
+ "report_currency": "USD",
+ "mailbox": {
+  "total": 12,
+  "picked": [
+   "R1-A1",
+   "R1-B1",
+   "R1-C1",
+   "R1-H1",
+   "R1-D1",
+   "R1-E1",
+   "R1-F1",
+   "R1-G1",
+   "R1-G2",
+   "R1-J1",
+   "R1-I1",
+   "R1-H2"
+  ],
+  "left_out_but_like_a_quote": [],
+  "why": {
+   "R1-A1": "像报价：lead、moq、payment、price、quote、term",
+   "R1-B1": "像报价：lead、moq、payment、price、quote、term",
+   "R1-C1": "像报价：lead、moq、payment、price、quote、term",
+   "R1-H1": "像报价：lead、moq、payment、price、quote、term",
+   "R1-D1": "像报价：lead、moq、price、term",
+   "R1-E1": "像报价：lead、moq、payment、price、quote、term",
+   "R1-F1": "像报价：lead、moq、payment、price、quote、term",
+   "R1-G1": "像报价：lead、moq、payment、price、quote、term",
+   "R1-G2": "像报价：price、quote",
+   "R1-J1": "像报价：lead、moq、payment、price、term",
+   "R1-I1": "像报价：lead、moq、payment、price、quote、term",
+   "R1-H2": "一小叠信，有数字就读"
+  },
+  "other_products": {}
+ },
+ "chosen_company": "浩森户外",
+ "chosen_mail_id": "R1-G2",
+ "chosen_sender": "wang@haosen.example",
+ "chosen_landed_cost": 9.4604,
+ "runner_up": "Hubin Leisure Trading",
+ "runner_up_landed_cost": 10.5395,
+ "still_open": [
+  "Sunnycamp",
+  "远途户外用品有限公司"
+ ],
+ "companies": [
+  {
+   "company": "浩森户外",
+   "other_names": [
+    "王经理"
+   ],
+   "senders": [
+    "wang@haosen.example"
+   ],
+   "mail_ids": [
+    "R1-G1",
+    "R1-G2"
+   ],
+   "binding_mail_id": "R1-G2",
+   "binding_sender": "wang@haosen.example",
+   "merged_because": [],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [
+    "warranty",
+    "certificates"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 8.06,
+     "quote": "8.06 美元一张",
+     "mail_id": "R1-G2"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "8.06 美元一张",
+     "mail_id": "R1-G2"
+    },
+    "trade_term": {
+     "value": "CIF",
+     "quote": "CIF 新加坡",
+     "mail_id": "R1-G1"
+    },
+    "named_place": {
+     "value": "Singapore",
+     "at_door": false,
+     "quote": "CIF 新加坡",
+     "mail_id": "R1-G1"
+    },
+    "moq": {
+     "value": 500,
+     "quote": "500 张",
+     "mail_id": "R1-G1"
+    },
+    "lead_time_days": {
+     "value": 38,
+     "quote": "38 天",
+     "mail_id": "R1-G1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "T/T 30% 定金，发货前付 70%",
+     "mail_id": "R1-G1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 9.4604,
+    "total": 11352.48,
+    "quantity": 1200,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "8.06 USD × 1（1 USD 换多少美元） × 1,200 件",
+      "total": 9672.0,
+      "per_unit": 8.06
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 24 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 432.0,
+      "per_unit": 0.36
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.075
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "0",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 9,672.00 × 9%",
+      "rate_key": "import_tax|SG",
+      "rate": {
+       "percent_of_customs_value_and_duty": 9
+      },
+      "total": 870.48,
+      "per_unit": 0.7254
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 24 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 288.0,
+      "per_unit": 0.24
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船",
+     "海运",
+     "货运保险"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R1-G1",
+     "date": "2026-11-12",
+     "what": "第一次报价"
+    },
+    {
+     "mail_id": "R1-G2",
+     "date": "2026-11-13",
+     "what": "改了：单价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Hubin Leisure Trading",
+   "other_names": [
+    "Lakeside Outdoor (Ningbo) Co., Ltd"
+   ],
+   "senders": [
+    "amy.lin@lakeside-outdoor.example",
+    "jason@hubin-leisure.example"
+   ],
+   "mail_ids": [
+    "R1-A1",
+    "R1-I1"
+   ],
+   "binding_mail_id": "R1-I1",
+   "binding_sender": "jason@hubin-leisure.example",
+   "merged_because": [
+    "地址",
+    "电话"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [
+    "warranty",
+    "certificates"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 9.05,
+     "quote": "USD 9.05 per piece CIF Singapore",
+     "mail_id": "R1-I1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "USD 9.05 per piece CIF Singapore",
+     "mail_id": "R1-I1"
+    },
+    "trade_term": {
+     "value": "CIF",
+     "quote": "CIF Singapore",
+     "mail_id": "R1-I1"
+    },
+    "named_place": {
+     "value": "Singapore",
+     "at_door": false,
+     "quote": "CIF Singapore",
+     "mail_id": "R1-I1"
+    },
+    "moq": {
+     "value": 300,
+     "quote": "300 pcs",
+     "mail_id": "R1-I1"
+    },
+    "lead_time_days": {
+     "value": 35,
+     "quote": "35 days after deposit",
+     "mail_id": "R1-I1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "T/T 30% deposit, 70% before shipment",
+     "mail_id": "R1-I1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 10.5395,
+    "total": 12647.4,
+    "quantity": 1200,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "9.05 USD × 1（1 USD 换多少美元） × 1,200 件",
+      "total": 10860.0,
+      "per_unit": 9.05
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 24 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 432.0,
+      "per_unit": 0.36
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.075
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "0",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 10,860.00 × 9%",
+      "rate_key": "import_tax|SG",
+      "rate": {
+       "percent_of_customs_value_and_duty": 9
+      },
+      "total": 977.4,
+      "per_unit": 0.8145
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 24 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 288.0,
+      "per_unit": 0.24
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船",
+     "海运",
+     "货运保险"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R1-A1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    },
+    {
+     "mail_id": "R1-I1",
+     "date": "2026-11-15",
+     "what": "同一家公司换了发件人报价，用这一份"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "永康市岭南休闲用品厂",
+   "other_names": [],
+   "senders": [
+    "zhou@lingnan-leisure.example"
+   ],
+   "mail_ids": [
+    "R1-B1"
+   ],
+   "binding_mail_id": "R1-B1",
+   "binding_sender": "zhou@lingnan-leisure.example",
+   "merged_because": [],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [
+    "warranty",
+    "certificates"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 52.8,
+     "quote": "1200 把的话给你 52.8 元一把",
+     "mail_id": "R1-B1"
+    },
+    "currency": {
+     "value": "CNY",
+     "quote": "1200 把的话给你 52.8 元一把",
+     "mail_id": "R1-B1"
+    },
+    "trade_term": {
+     "value": "EXW",
+     "quote": "工厂交货",
+     "mail_id": "R1-B1"
+    },
+    "named_place": {
+     "value": "Yongkang",
+     "at_door": false,
+     "quote": "工厂交货",
+     "mail_id": "R1-B1"
+    },
+    "moq": {
+     "value": 300,
+     "quote": "最少 300 把起做",
+     "mail_id": "R1-B1"
+    },
+    "lead_time_days": {
+     "value": 35,
+     "quote": "交期 30 天左右，旺季可能会慢几天，我尽量给你压在 35 天以内",
+     "mail_id": "R1-B1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "定金三成，剩下的提货前付清",
+     "mail_id": "R1-B1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 10.8058,
+    "total": 12966.91,
+    "quantity": 1200,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "52.8 CNY × 0.149632（1 CNY 换多少美元） × 1,200 件",
+      "total": 9480.6835,
+      "per_unit": 7.90057
+     },
+     {
+      "leg": "origin_inland",
+      "name": "工厂到装货港",
+      "formula": "每立方米 14 × 24 立方米",
+      "rate_key": "origin_inland|inland",
+      "rate": {
+       "per_m3": 14
+      },
+      "total": 336.0,
+      "per_unit": 0.28
+     },
+     {
+      "leg": "export_clearance",
+      "name": "出口报关",
+      "formula": "每票 60",
+      "rate_key": "export_clearance|default",
+      "rate": {
+       "per_shipment": 60
+      },
+      "total": 60.0,
+      "per_unit": 0.05
+     },
+     {
+      "leg": "origin_loading",
+      "name": "装船",
+      "formula": "每立方米 10 × 24 立方米",
+      "rate_key": "origin_loading|default",
+      "rate": {
+       "per_m3": 10
+      },
+      "total": 240.0,
+      "per_unit": 0.2
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 42 × 24 立方米",
+      "rate_key": "main_freight|asia_east>asia_se",
+      "rate": {
+       "per_m3": 42
+      },
+      "total": 1008.0,
+      "per_unit": 0.84
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 9,480.68 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 28.4421,
+      "per_unit": 0.023702
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 24 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 432.0,
+      "per_unit": 0.36
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.075
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "0",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 11,153.13 × 9%",
+      "rate_key": "import_tax|SG",
+      "rate": {
+       "percent_of_customs_value_and_duty": 9
+      },
+      "total": 1003.7813,
+      "per_unit": 0.836484
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 24 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 288.0,
+      "per_unit": 0.24
+     }
+    ],
+    "seller_pays": [],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R1-B1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Sunnycamp",
+   "other_names": [],
+   "senders": [
+    "kevin@sunnycamp.example"
+   ],
+   "mail_ids": [
+    "R1-D1"
+   ],
+   "binding_mail_id": "R1-D1",
+   "binding_sender": "kevin@sunnycamp.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "currency"
+   ],
+   "not_stated": [
+    "currency",
+    "warranty",
+    "certificates"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 8.1,
+     "quote": "8.10 a chair",
+     "mail_id": "R1-D1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB Shenzhen",
+     "mail_id": "R1-D1"
+    },
+    "named_place": {
+     "value": "Shenzhen",
+     "at_door": false,
+     "quote": "FOB Shenzhen",
+     "mail_id": "R1-D1"
+    },
+    "moq": {
+     "value": 600,
+     "quote": "600",
+     "mail_id": "R1-D1"
+    },
+    "lead_time_days": {
+     "value": 40,
+     "quote": "40 days from order",
+     "mail_id": "R1-D1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% down and the rest before loading",
+     "mail_id": "R1-D1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R1-D1",
+     "date": "2026-11-11",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "en",
+    "subject": "Your quotation: 1 point to confirm (folding camping chair, 1,200 pcs)",
+    "body": "Hello Kevin,\n\nThank you for your quotation of 2026-11-11. Before we can compare it with the other offers, please confirm:\n\n1. Which currency is your unit price of 8.1 in?\n\nPlease reply to this email. We will hold your offer out of the comparison until then.\n"
+   }
+  },
+  {
+   "company": "远途户外用品有限公司",
+   "other_names": [],
+   "senders": [
+    "sales@yuantu-outdoor.example"
+   ],
+   "mail_ids": [
+    "R1-E1"
+   ],
+   "binding_mail_id": "R1-E1",
+   "binding_sender": "sales@yuantu-outdoor.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "named_place"
+   ],
+   "not_stated": [
+    "named_place",
+    "warranty",
+    "certificates"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 7.85,
+     "quote": "7.85 美元/张（FOB）",
+     "mail_id": "R1-E1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "7.85 美元/张（FOB）",
+     "mail_id": "R1-E1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB",
+     "mail_id": "R1-E1"
+    },
+    "moq": {
+     "value": 800,
+     "quote": "800 张",
+     "mail_id": "R1-E1"
+    },
+    "lead_time_days": {
+     "value": 35,
+     "quote": "35 天",
+     "mail_id": "R1-E1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% 定金，70% 见提单副本付款",
+     "mail_id": "R1-E1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R1-E1",
+     "date": "2026-11-12",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "zh",
+    "subject": "报价还差 1 项，请补充（折叠椅，1,200 件）",
+    "body": "您好，陈小姐：\n\n谢谢您 2026-11-12 的报价。我们要把几家放在一起比，还差下面 1 项：\n\n1. FOB 是从哪个港口装船？\n\n麻烦直接回复这封邮件。收到之前，这份报价先不参加比较。\n"
+   }
+  },
+  {
+   "company": "Viet Trail Co., Ltd",
+   "other_names": [],
+   "senders": [
+    "hoa.nguyen@viettrail.example"
+   ],
+   "mail_ids": [
+    "R1-C1"
+   ],
+   "binding_mail_id": "R1-C1",
+   "binding_sender": "hoa.nguyen@viettrail.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "moq",
+     "text": "起订量 2,000 件，大于要买的 1,200 件",
+     "mail_id": "R1-C1",
+     "quote": "2,000 pcs per colour"
+    }
+   ],
+   "missing": [],
+   "not_stated": [
+    "warranty",
+    "certificates"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 7.9,
+     "quote": "USD 7.90/pc FOB Ho Chi Minh City",
+     "mail_id": "R1-C1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "USD 7.90/pc FOB Ho Chi Minh City",
+     "mail_id": "R1-C1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB Ho Chi Minh City",
+     "mail_id": "R1-C1"
+    },
+    "named_place": {
+     "value": "Ho Chi Minh City",
+     "at_door": false,
+     "quote": "FOB Ho Chi Minh City",
+     "mail_id": "R1-C1"
+    },
+    "moq": {
+     "value": 2000,
+     "quote": "2,000 pcs per colour",
+     "mail_id": "R1-C1"
+    },
+    "lead_time_days": {
+     "value": 40,
+     "quote": "40 days",
+     "mail_id": "R1-C1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% deposit, balance before shipment",
+     "mail_id": "R1-C1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 9.9658,
+    "total": 11959.0,
+    "quantity": 1200,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "7.9 USD × 1（1 USD 换多少美元） × 1,200 件",
+      "total": 9480.0,
+      "per_unit": 7.9
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 30 × 24 立方米",
+      "rate_key": "main_freight|asia_se>asia_se",
+      "rate": {
+       "per_m3": 30
+      },
+      "total": 720.0,
+      "per_unit": 0.6
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 9,480.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 28.44,
+      "per_unit": 0.0237
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 24 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 432.0,
+      "per_unit": 0.36
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.075
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "0",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 10,228.44 × 9%",
+      "rate_key": "import_tax|SG",
+      "rate": {
+       "percent_of_customs_value_and_duty": 9
+      },
+      "total": 920.5596,
+      "per_unit": 0.767133
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 24 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 288.0,
+      "per_unit": 0.24
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R1-C1",
+     "date": "2026-11-11",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Twin Pine Export Desk",
+   "other_names": [],
+   "senders": [
+    "export@twinpine.example"
+   ],
+   "mail_ids": [
+    "R1-J1"
+   ],
+   "binding_mail_id": "R1-J1",
+   "binding_sender": "export@twinpine.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "lead_time",
+     "text": "交期 60 天，超过上限 45 天",
+     "mail_id": "R1-J1",
+     "quote": "60 days"
+    }
+   ],
+   "missing": [],
+   "not_stated": [
+    "warranty",
+    "certificates"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 7.9,
+     "quote": "USD 15.80 per set of 2 chairs",
+     "mail_id": "R1-J1",
+     "how": "15.8 ÷ 2 件"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "USD 15.80 per set of 2 chairs",
+     "mail_id": "R1-J1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB Qingdao",
+     "mail_id": "R1-J1"
+    },
+    "named_place": {
+     "value": "Qingdao",
+     "at_door": false,
+     "quote": "FOB Qingdao",
+     "mail_id": "R1-J1"
+    },
+    "moq": {
+     "value": 600,
+     "quote": "300 sets",
+     "mail_id": "R1-J1"
+    },
+    "lead_time_days": {
+     "value": 60,
+     "quote": "60 days",
+     "mail_id": "R1-J1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% T/T deposit, balance against B/L copy",
+     "mail_id": "R1-J1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 10.2274,
+    "total": 12272.92,
+    "quantity": 1200,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "7.9 USD × 1（1 USD 换多少美元） × 1,200 件",
+      "total": 9480.0,
+      "per_unit": 7.9
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 42 × 24 立方米",
+      "rate_key": "main_freight|asia_east>asia_se",
+      "rate": {
+       "per_m3": 42
+      },
+      "total": 1008.0,
+      "per_unit": 0.84
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 9,480.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 28.44,
+      "per_unit": 0.0237
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 24 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 432.0,
+      "per_unit": 0.36
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.075
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "0",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 10,516.44 × 9%",
+      "rate_key": "import_tax|SG",
+      "rate": {
+       "percent_of_customs_value_and_duty": 9
+      },
+      "total": 946.4796,
+      "per_unit": 0.788733
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 24 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 288.0,
+      "per_unit": 0.24
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R1-J1",
+     "date": "2026-11-13",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Island Gear Trading Pte Ltd",
+   "other_names": [],
+   "senders": [
+    "marcus@islandgear.example"
+   ],
+   "mail_ids": [
+    "R1-F1"
+   ],
+   "binding_mail_id": "R1-F1",
+   "binding_sender": "marcus@islandgear.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "payment",
+     "text": "要先付 50%，超过上限 40%",
+     "mail_id": "R1-F1",
+     "quote": "50% with order, 50% on delivery"
+    }
+   ],
+   "missing": [],
+   "not_stated": [
+    "warranty",
+    "certificates"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 11.2,
+     "quote": "USD 11.20 each",
+     "mail_id": "R1-F1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "USD 11.20 each",
+     "mail_id": "R1-F1"
+    },
+    "trade_term": {
+     "value": "DDP",
+     "quote": "DDP Singapore",
+     "mail_id": "R1-F1"
+    },
+    "named_place": {
+     "value": "Singapore",
+     "at_door": true,
+     "quote": "DDP Singapore",
+     "mail_id": "R1-F1"
+    },
+    "moq": {
+     "value": 200,
+     "quote": "200 pieces",
+     "mail_id": "R1-F1"
+    },
+    "lead_time_days": {
+     "value": 28,
+     "quote": "28 days",
+     "mail_id": "R1-F1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 50.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "50% with order, 50% on delivery",
+     "mail_id": "R1-F1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 11.2,
+    "total": 13440.0,
+    "quantity": 1200,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "11.2 USD × 1（1 USD 换多少美元） × 1,200 件",
+      "total": 13440.0,
+      "per_unit": 11.2
+     }
+    ],
+    "seller_pays": [],
+    "customs_value_basis": "CIF",
+    "notes": [
+     "供应商和仓库在同一个国家，按本地供货算，不加进口的几段；请确认货已经清过关"
+    ]
+   },
+   "history": [
+    {
+     "mail_id": "R1-F1",
+     "date": "2026-11-12",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [
+    "供应商和仓库在同一个国家，按本地供货算，不加进口的几段；请确认货已经清过关"
+   ],
+   "follow_up": null
+  },
+  {
+   "company": "Alpine Seat Industries",
+   "other_names": [
+    "Olga Petrenko"
+   ],
+   "senders": [
+    "olga@alpine-seat.example"
+   ],
+   "mail_ids": [
+    "R1-H1",
+    "R1-H2"
+   ],
+   "binding_mail_id": "R1-H1",
+   "binding_sender": "olga@alpine-seat.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "withdrawn",
+     "text": "供应商撤回了报价",
+     "mail_id": "R1-H2",
+     "quote": "I am sorry, our tube supplier has stopped deliveries and we must withdraw our quotation AS-2207."
+    }
+   ],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {},
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R1-H1",
+     "date": "2026-11-11",
+     "what": "第一次报价"
+    },
+    {
+     "mail_id": "R1-H2",
+     "date": "2026-11-16",
+     "what": "撤回报价",
+     "quote": "I am sorry, our tube supplier has stopped deliveries and we must withdraw our quotation AS-2207."
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  }
+ ],
+ "dropped_quotes": 0
+}

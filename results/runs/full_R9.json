@@ -1,0 +1,1418 @@
+{
+ "request_id": "R9",
+ "method": "full",
+ "report_currency": "USD",
+ "mailbox": {
+  "total": 14,
+  "picked": [
+   "R9-A1",
+   "R9-B1",
+   "R9-C1",
+   "R9-D1",
+   "R9-E1",
+   "R9-F1",
+   "R9-G1",
+   "R9-H1",
+   "R9-I1",
+   "R9-J1",
+   "R9-K1",
+   "R9-L1",
+   "R9-M1",
+   "R9-N1"
+  ],
+  "left_out_but_like_a_quote": [],
+  "why": {
+   "R9-A1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R9-B1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R9-C1": "像报价：lead、payment、price、quote、term、warranty",
+   "R9-D1": "像报价：lead、moq、payment、price、term",
+   "R9-E1": "像报价：lead、payment、price、term、warranty",
+   "R9-F1": "像报价：lead、moq、payment、price、quote、term",
+   "R9-G1": "像报价：lead、payment、price、term、warranty",
+   "R9-H1": "像报价：lead、moq、payment、price、term、warranty",
+   "R9-I1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R9-J1": "像报价：lead、payment、term、warranty",
+   "R9-K1": "像报价：lead、payment、price、quote、term、warranty",
+   "R9-L1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R9-M1": "像报价：lead、moq、payment、price、term、warranty",
+   "R9-N1": "像报价：lead、moq、payment、price、quote、term、warranty"
+  },
+  "other_products": {}
+ },
+ "chosen_company": null,
+ "chosen_mail_id": null,
+ "chosen_sender": null,
+ "chosen_landed_cost": null,
+ "runner_up": null,
+ "runner_up_landed_cost": null,
+ "still_open": [
+  "Bruno",
+  "Fiona Grant",
+  "Ivy",
+  "Marek",
+  "Oscar Lind",
+  "Tara",
+  "Wendy",
+  "何老板",
+  "孙小姐",
+  "小崔",
+  "老秦",
+  "郭经理",
+  "阿峰"
+ ],
+ "companies": [
+  {
+   "company": "Bruno",
+   "other_names": [],
+   "senders": [
+    "bruno@terraforma.example"
+   ],
+   "mail_ids": [
+    "R9-C1"
+   ],
+   "binding_mail_id": "R9-C1",
+   "binding_sender": "bruno@terraforma.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "moq"
+   ],
+   "not_stated": [
+    "moq"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 1.32,
+     "quote": "EUR 1.32 each",
+     "mail_id": "R9-C1"
+    },
+    "currency": {
+     "value": "EUR",
+     "quote": "EUR 1.32 each",
+     "mail_id": "R9-C1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB Leixoes",
+     "mail_id": "R9-C1"
+    },
+    "named_place": {
+     "value": "Leixoes",
+     "at_door": false,
+     "quote": "FOB Leixoes",
+     "mail_id": "R9-C1"
+    },
+    "lead_time_days": {
+     "value": 30,
+     "quote": "30 days",
+     "mail_id": "R9-C1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 40.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "40% deposit, balance before shipment",
+     "mail_id": "R9-C1"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "12 months guarantee",
+     "mail_id": "R9-C1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FDA"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "FDA certificate",
+     "mail_id": "R9-C1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R9-C1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "en",
+    "subject": "Your quotation: 1 point to confirm (ceramic coffee mug, 4,000 pcs)",
+    "body": "Hello Bruno,\n\nThank you for your quotation of 2026-11-10. Before we can compare it with the other offers, please confirm:\n\n1. What is your minimum order quantity? We need 4,000 pcs.\n\nPlease reply to this email. We will hold your offer out of the comparison until then.\n"
+   }
+  },
+  {
+   "company": "Fiona Grant",
+   "other_names": [],
+   "senders": [
+    "fiona@claycraft.example"
+   ],
+   "mail_ids": [
+    "R9-E1"
+   ],
+   "binding_mail_id": "R9-E1",
+   "binding_sender": "fiona@claycraft.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "payment"
+   ],
+   "not_stated": [
+    "payment"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 1.28,
+     "quote": "USD 1.28 per mug",
+     "mail_id": "R9-E1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "USD 1.28 per mug",
+     "mail_id": "R9-E1"
+    },
+    "trade_term": {
+     "value": "CIF",
+     "quote": "CIF Rotterdam",
+     "mail_id": "R9-E1"
+    },
+    "named_place": {
+     "value": "Rotterdam",
+     "at_door": false,
+     "quote": "CIF Rotterdam",
+     "mail_id": "R9-E1"
+    },
+    "moq": {
+     "value": 2000,
+     "quote": "Minimum 2,000 mugs",
+     "mail_id": "R9-E1"
+    },
+    "lead_time_days": {
+     "value": 35,
+     "quote": "Lead time 5 weeks",
+     "mail_id": "R9-E1"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "one-year warranty",
+     "mail_id": "R9-E1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FDA"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "FDA certified",
+     "mail_id": "R9-E1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R9-E1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "en",
+    "subject": "Your quotation: 1 point to confirm (ceramic coffee mug, 4,000 pcs)",
+    "body": "Hello Fiona Grant,\n\nThank you for your quotation of 2026-11-10. Before we can compare it with the other offers, please confirm:\n\n1. What are your payment terms: how much deposit, and when is the balance due?\n\nPlease reply to this email. We will hold your offer out of the comparison until then.\n"
+   }
+  },
+  {
+   "company": "Ivy",
+   "other_names": [],
+   "senders": [
+    "ivy@glazehouse.example"
+   ],
+   "mail_ids": [
+    "R9-A1"
+   ],
+   "binding_mail_id": "R9-A1",
+   "binding_sender": "ivy@glazehouse.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "currency"
+   ],
+   "not_stated": [
+    "currency"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 1.15,
+     "quote": "1.15 per piece FOB Shenzhen",
+     "mail_id": "R9-A1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB Shenzhen",
+     "mail_id": "R9-A1"
+    },
+    "named_place": {
+     "value": "Shenzhen",
+     "at_door": false,
+     "quote": "FOB Shenzhen",
+     "mail_id": "R9-A1"
+    },
+    "moq": {
+     "value": 1000,
+     "quote": "1000 pcs",
+     "mail_id": "R9-A1"
+    },
+    "lead_time_days": {
+     "value": 35,
+     "quote": "35 days after deposit",
+     "mail_id": "R9-A1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% deposit and 70% before shipment",
+     "mail_id": "R9-A1"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "12 months warranty",
+     "mail_id": "R9-A1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FDA"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "FDA passed",
+     "mail_id": "R9-A1"
+    },
+    "extras": {
+     "value": [
+      {
+       "amount": 20.0,
+       "currency": "USD",
+       "per_unit": false
+      }
+     ],
+     "quote": "USD 20 plus courier",
+     "mail_id": "R9-A1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R9-A1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "en",
+    "subject": "Your quotation: 1 point to confirm (ceramic coffee mug, 4,000 pcs)",
+    "body": "Hello Ivy,\n\nThank you for your quotation of 2026-11-10. Before we can compare it with the other offers, please confirm:\n\n1. Which currency is your unit price of 1.15 in?\n\nPlease reply to this email. We will hold your offer out of the comparison until then.\n"
+   }
+  },
+  {
+   "company": "Marek",
+   "other_names": [],
+   "senders": [
+    "marek@bolesware.example"
+   ],
+   "mail_ids": [
+    "R9-G1"
+   ],
+   "binding_mail_id": "R9-G1",
+   "binding_sender": "marek@bolesware.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "certificates"
+   ],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 1.45,
+     "quote": "1,45 EUR per mug",
+     "mail_id": "R9-G1"
+    },
+    "currency": {
+     "value": "EUR",
+     "quote": "1,45 EUR per mug",
+     "mail_id": "R9-G1"
+    },
+    "trade_term": {
+     "value": "DAP",
+     "quote": "DAP Rotterdam",
+     "mail_id": "R9-G1"
+    },
+    "named_place": {
+     "value": "Rotterdam",
+     "at_door": true,
+     "quote": "DAP Rotterdam",
+     "mail_id": "R9-G1"
+    },
+    "moq": {
+     "value": 1000,
+     "quote": "1000 pcs",
+     "mail_id": "R9-G1"
+    },
+    "lead_time_days": {
+     "value": 28,
+     "quote": "4 weeks",
+     "mail_id": "R9-G1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% deposit, rest before shipment",
+     "mail_id": "R9-G1"
+    },
+    "warranty_months": {
+     "value": 24,
+     "quote": "24 months",
+     "mail_id": "R9-G1"
+    },
+    "certificates": {
+     "value": {
+      "held": [],
+      "lacking": [],
+      "vague": [
+       "FDA"
+      ]
+     },
+     "quote": "If you need FDA please tell us, we can check with the lab.",
+     "mail_id": "R9-G1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R9-G1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "en",
+    "subject": "Your quotation: 1 point to confirm (ceramic coffee mug, 4,000 pcs)",
+    "body": "Hello Marek,\n\nThank you for your quotation of 2026-11-10. Before we can compare it with the other offers, please confirm:\n\n1. Do you hold FDA? Please attach a copy that shows the validity date.\n\nPlease reply to this email. We will hold your offer out of the comparison until then.\n"
+   }
+  },
+  {
+   "company": "Oscar Lind",
+   "other_names": [],
+   "senders": [
+    "oscar@nordiccup.example"
+   ],
+   "mail_ids": [
+    "R9-K1"
+   ],
+   "binding_mail_id": "R9-K1",
+   "binding_sender": "oscar@nordiccup.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "trade_term",
+    "named_place"
+   ],
+   "not_stated": [
+    "trade_term",
+    "named_place"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 1.19,
+     "quote": "USD 1.19 per piece",
+     "mail_id": "R9-K1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "USD 1.19 per piece",
+     "mail_id": "R9-K1"
+    },
+    "moq": {
+     "value": 2000,
+     "quote": "2000 pieces",
+     "mail_id": "R9-K1"
+    },
+    "lead_time_days": {
+     "value": 35,
+     "quote": "5 weeks after deposit",
+     "mail_id": "R9-K1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% deposit and 70% before shipment",
+     "mail_id": "R9-K1"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "12 months warranty",
+     "mail_id": "R9-K1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FDA"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "FDA ok",
+     "mail_id": "R9-K1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R9-K1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "en",
+    "subject": "Your quotation: 2 points to confirm (ceramic coffee mug, 4,000 pcs)",
+    "body": "Hello Oscar Lind,\n\nThank you for your quotation of 2026-11-10. Before we can compare it with the other offers, please confirm:\n\n1. Which delivery term is your price based on? Please name the term and the place, for example FOB plus the port of loading.\n2. Which port of loading is your FOB price based on?\n\nPlease reply to this email. We will hold your offer out of the comparison until then.\n"
+   }
+  },
+  {
+   "company": "Tara",
+   "other_names": [],
+   "senders": [
+    "tara@mugmakers.example"
+   ],
+   "mail_ids": [
+    "R9-I1"
+   ],
+   "binding_mail_id": "R9-I1",
+   "binding_sender": "tara@mugmakers.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "unit_price",
+    "currency"
+   ],
+   "not_stated": [
+    "unit_price",
+    "currency"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB Ningbo",
+     "mail_id": "R9-I1"
+    },
+    "named_place": {
+     "value": "Ningbo",
+     "at_door": false,
+     "quote": "FOB Ningbo",
+     "mail_id": "R9-I1"
+    },
+    "moq": {
+     "value": 1000,
+     "quote": "1,000 pcs",
+     "mail_id": "R9-I1"
+    },
+    "lead_time_days": {
+     "value": 30,
+     "quote": "30 days",
+     "mail_id": "R9-I1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% deposit then balance before shipping",
+     "mail_id": "R9-I1"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "1 year warranty",
+     "mail_id": "R9-I1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FDA"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "FDA",
+     "mail_id": "R9-I1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R9-I1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "en",
+    "subject": "Your quotation: 2 points to confirm (ceramic coffee mug, 4,000 pcs)",
+    "body": "Hello Tara,\n\nThank you for your quotation of 2026-11-10. Before we can compare it with the other offers, please confirm:\n\n1. What is your unit price for 4,000 pcs? Please state the currency and the unit.\n2. Which currency is your quotation in?\n\nPlease reply to this email. We will hold your offer out of the comparison until then.\n"
+   }
+  },
+  {
+   "company": "Wendy",
+   "other_names": [],
+   "senders": [
+    "wendy@cupandco.example"
+   ],
+   "mail_ids": [
+    "R9-M1"
+   ],
+   "binding_mail_id": "R9-M1",
+   "binding_sender": "wendy@cupandco.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "named_place"
+   ],
+   "not_stated": [
+    "named_place"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 1.22,
+     "quote": "USD 1.22/pc CIF",
+     "mail_id": "R9-M1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "USD 1.22/pc CIF",
+     "mail_id": "R9-M1"
+    },
+    "trade_term": {
+     "value": "CIF",
+     "quote": "USD 1.22/pc CIF, sailing to Rotterdam takes around 33 days.",
+     "mail_id": "R9-M1"
+    },
+    "moq": {
+     "value": 1000,
+     "quote": "1000 pcs",
+     "mail_id": "R9-M1"
+    },
+    "lead_time_days": {
+     "value": 25,
+     "quote": "Production 25 days",
+     "mail_id": "R9-M1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% deposit, balance on copy documents",
+     "mail_id": "R9-M1"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "12 months warranty",
+     "mail_id": "R9-M1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FDA"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "FDA yes",
+     "mail_id": "R9-M1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R9-M1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "en",
+    "subject": "Your quotation: 1 point to confirm (ceramic coffee mug, 4,000 pcs)",
+    "body": "Hello Wendy,\n\nThank you for your quotation of 2026-11-10. Before we can compare it with the other offers, please confirm:\n\n1. Which port or place is your CIF price to?\n\nPlease reply to this email. We will hold your offer out of the comparison until then.\n"
+   }
+  },
+  {
+   "company": "何老板",
+   "other_names": [],
+   "senders": [
+    "he@cz-taoci.example"
+   ],
+   "mail_ids": [
+    "R9-J1"
+   ],
+   "binding_mail_id": "R9-J1",
+   "binding_sender": "he@cz-taoci.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "currency"
+   ],
+   "not_stated": [
+    "currency"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 1.02,
+     "quote": "1.02",
+     "mail_id": "R9-J1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB 深圳",
+     "mail_id": "R9-J1"
+    },
+    "named_place": {
+     "value": "Shenzhen",
+     "at_door": false,
+     "quote": "FOB 深圳",
+     "mail_id": "R9-J1"
+    },
+    "moq": {
+     "value": 1000,
+     "quote": "1000 个",
+     "mail_id": "R9-J1"
+    },
+    "lead_time_days": {
+     "value": 30,
+     "quote": "30 天",
+     "mail_id": "R9-J1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% 定金，出货前付清",
+     "mail_id": "R9-J1"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "质保一年",
+     "mail_id": "R9-J1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FDA"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "FDA 有",
+     "mail_id": "R9-J1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R9-J1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "zh",
+    "subject": "报价还差 1 项，请补充（陶瓷马克杯，4,000 件）",
+    "body": "您好，何老板：\n\n谢谢您 2026-11-10 的报价。我们要把几家放在一起比，还差下面 1 项：\n\n1. 单价 1.02 是什么币种？美元还是人民币？\n\n麻烦直接回复这封邮件。收到之前，这份报价先不参加比较。\n"
+   }
+  },
+  {
+   "company": "孙小姐",
+   "other_names": [],
+   "senders": [
+    "sun@jdz-cup.example"
+   ],
+   "mail_ids": [
+    "R9-B1"
+   ],
+   "binding_mail_id": "R9-B1",
+   "binding_sender": "sun@jdz-cup.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "named_place"
+   ],
+   "not_stated": [
+    "named_place"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 0.98,
+     "quote": "0.98 美元/个",
+     "mail_id": "R9-B1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "0.98 美元/个",
+     "mail_id": "R9-B1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB",
+     "mail_id": "R9-B1"
+    },
+    "moq": {
+     "value": 2000,
+     "quote": "2000 个",
+     "mail_id": "R9-B1"
+    },
+    "lead_time_days": {
+     "value": 40,
+     "quote": "40 天",
+     "mail_id": "R9-B1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "定金 30%，尾款发货前付清",
+     "mail_id": "R9-B1"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "质保一年",
+     "mail_id": "R9-B1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FDA"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "FDA 有",
+     "mail_id": "R9-B1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R9-B1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "zh",
+    "subject": "报价还差 1 项，请补充（陶瓷马克杯，4,000 件）",
+    "body": "您好，孙小姐：\n\n谢谢您 2026-11-10 的报价。我们要把几家放在一起比，还差下面 1 项：\n\n1. FOB 是从哪个港口装船？\n\n麻烦直接回复这封邮件。收到之前，这份报价先不参加比较。\n"
+   }
+  },
+  {
+   "company": "小崔",
+   "other_names": [],
+   "senders": [
+    "cui@liling-ciqi.example"
+   ],
+   "mail_ids": [
+    "R9-F1"
+   ],
+   "binding_mail_id": "R9-F1",
+   "binding_sender": "cui@liling-ciqi.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "warranty"
+   ],
+   "not_stated": [
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 1.05,
+     "quote": "USD 1.05/个",
+     "mail_id": "R9-F1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "USD 1.05/个",
+     "mail_id": "R9-F1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB 上海",
+     "mail_id": "R9-F1"
+    },
+    "named_place": {
+     "value": "Shanghai",
+     "at_door": false,
+     "quote": "FOB 上海",
+     "mail_id": "R9-F1"
+    },
+    "moq": {
+     "value": 1500,
+     "quote": "1500 个",
+     "mail_id": "R9-F1"
+    },
+    "lead_time_days": {
+     "value": 30,
+     "quote": "30 天交货",
+     "mail_id": "R9-F1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% 定金，70% 发货前",
+     "mail_id": "R9-F1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FDA"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "FDA 证书有",
+     "mail_id": "R9-F1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R9-F1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "zh",
+    "subject": "报价还差 1 项，请补充（陶瓷马克杯，4,000 件）",
+    "body": "您好，小崔：\n\n谢谢您 2026-11-10 的报价。我们要把几家放在一起比，还差下面 1 项：\n\n1. 质保多长时间？我们要求至少 6 个月。\n\n麻烦直接回复这封邮件。收到之前，这份报价先不参加比较。\n"
+   }
+  },
+  {
+   "company": "老秦",
+   "other_names": [],
+   "senders": [
+    "qin@zibo-taoci.example"
+   ],
+   "mail_ids": [
+    "R9-D1"
+   ],
+   "binding_mail_id": "R9-D1",
+   "binding_sender": "qin@zibo-taoci.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "lead_time"
+   ],
+   "not_stated": [
+    "lead_time"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 7.2,
+     "quote": "7.2 元一个",
+     "mail_id": "R9-D1"
+    },
+    "currency": {
+     "value": "CNY",
+     "quote": "7.2 元一个",
+     "mail_id": "R9-D1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB 青岛",
+     "mail_id": "R9-D1"
+    },
+    "named_place": {
+     "value": "Qingdao",
+     "at_door": false,
+     "quote": "FOB 青岛",
+     "mail_id": "R9-D1"
+    },
+    "moq": {
+     "value": 3000,
+     "quote": "3000 个",
+     "mail_id": "R9-D1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "定金三成，发货前付清。",
+     "mail_id": "R9-D1"
+    },
+    "warranty_months": {
+     "value": 6,
+     "quote": "保半年",
+     "mail_id": "R9-D1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FDA"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "FDA 有报告",
+     "mail_id": "R9-D1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R9-D1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "zh",
+    "subject": "报价还差 1 项，请补充（陶瓷马克杯，4,000 件）",
+    "body": "您好，老秦：\n\n谢谢您 2026-11-10 的报价。我们要把几家放在一起比，还差下面 1 项：\n\n1. 从下单到能交货要多少天？我们需要在 45 天以内。\n\n麻烦直接回复这封邮件。收到之前，这份报价先不参加比较。\n"
+   }
+  },
+  {
+   "company": "郭经理",
+   "other_names": [],
+   "senders": [
+    "guo@foshan-mug.example"
+   ],
+   "mail_ids": [
+    "R9-L1"
+   ],
+   "binding_mail_id": "R9-L1",
+   "binding_sender": "guo@foshan-mug.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "named_place"
+   ],
+   "not_stated": [
+    "named_place"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 8.1,
+     "quote": "8.1 元/个（不含税）",
+     "mail_id": "R9-L1"
+    },
+    "currency": {
+     "value": "CNY",
+     "quote": "8.1 元/个（不含税）",
+     "mail_id": "R9-L1"
+    },
+    "trade_term": {
+     "value": "EXW",
+     "quote": "EXW",
+     "mail_id": "R9-L1"
+    },
+    "moq": {
+     "value": 2000,
+     "quote": "2000 个",
+     "mail_id": "R9-L1"
+    },
+    "lead_time_days": {
+     "value": 25,
+     "quote": "25 天出货",
+     "mail_id": "R9-L1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% 定金、提货前付清",
+     "mail_id": "R9-L1"
+    },
+    "warranty_months": {
+     "value": 6,
+     "quote": "6 个月",
+     "mail_id": "R9-L1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FDA"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "FDA 检测报告齐全",
+     "mail_id": "R9-L1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R9-L1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "zh",
+    "subject": "报价还差 1 项，请补充（陶瓷马克杯，4,000 件）",
+    "body": "您好，郭经理：\n\n谢谢您 2026-11-10 的报价。我们要把几家放在一起比，还差下面 1 项：\n\n1. EXW 的提货地点在哪里？请写明城市和地址。\n\n麻烦直接回复这封邮件。收到之前，这份报价先不参加比较。\n"
+   }
+  },
+  {
+   "company": "阿峰",
+   "other_names": [],
+   "senders": [
+    "feng@dehua-cup.example"
+   ],
+   "mail_ids": [
+    "R9-H1"
+   ],
+   "binding_mail_id": "R9-H1",
+   "binding_sender": "feng@dehua-cup.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "pack_size",
+    "moq"
+   ],
+   "not_stated": [
+    "unit_price",
+    "moq"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "_missing_unit": {
+     "value": "pack_size",
+     "per_word": "箱",
+     "quote": "USD 42 一箱",
+     "mail_id": "R9-H1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "USD 42 一箱",
+     "mail_id": "R9-H1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB 厦门",
+     "mail_id": "R9-H1"
+    },
+    "named_place": {
+     "value": "Xiamen",
+     "at_door": false,
+     "quote": "FOB 厦门",
+     "mail_id": "R9-H1"
+    },
+    "lead_time_days": {
+     "value": 35,
+     "quote": "35 天",
+     "mail_id": "R9-H1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% 定金，见提单付尾款",
+     "mail_id": "R9-H1"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "质保 12 个月",
+     "mail_id": "R9-H1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FDA"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "FDA 有",
+     "mail_id": "R9-H1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R9-H1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "zh",
+    "subject": "报价还差 2 项，请补充（陶瓷马克杯，4,000 件）",
+    "body": "您好，阿峰：\n\n谢谢您 2026-11-10 的报价。我们要把几家放在一起比，还差下面 2 项：\n\n1. 价格是按箱（包）报的，请问一箱（包）有多少件？\n2. 起订量是多少？我们这次要 4,000 件。\n\n麻烦直接回复这封邮件。收到之前，这份报价先不参加比较。\n"
+   }
+  },
+  {
+   "company": "Raj",
+   "other_names": [],
+   "senders": [
+    "raj@khurjaware.example"
+   ],
+   "mail_ids": [
+    "R9-N1"
+   ],
+   "binding_mail_id": "R9-N1",
+   "binding_sender": "raj@khurjaware.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "certificates",
+     "text": "要 FDA，对方没有 FDA",
+     "mail_id": "R9-N1",
+     "quote": "We are ISO 9001 factory and all goods are inspected before shipment"
+    }
+   ],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 0.92,
+     "quote": "$0.92/pc",
+     "mail_id": "R9-N1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "$0.92/pc",
+     "mail_id": "R9-N1",
+     "how": "只写了 $，按美元算"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB Mundra",
+     "mail_id": "R9-N1"
+    },
+    "named_place": {
+     "value": "Mundra",
+     "at_door": false,
+     "quote": "FOB Mundra",
+     "mail_id": "R9-N1"
+    },
+    "moq": {
+     "value": 3000,
+     "quote": "3000 pcs",
+     "mail_id": "R9-N1"
+    },
+    "lead_time_days": {
+     "value": 35,
+     "quote": "35 days",
+     "mail_id": "R9-N1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% advance 70% before shipment",
+     "mail_id": "R9-N1"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "one year warranty",
+     "mail_id": "R9-N1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "We are ISO 9001 factory and all goods are inspected before shipment",
+     "mail_id": "R9-N1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 1.2522,
+    "total": 5008.76,
+    "quantity": 4000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "0.92 USD × 1（1 USD 换多少美元） × 4,000 件",
+      "total": 3680.0,
+      "per_unit": 0.92
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 90 × 6 立方米",
+      "rate_key": "main_freight|asia_south>europe",
+      "rate": {
+       "per_m3": 90
+      },
+      "total": 540.0,
+      "per_unit": 0.135
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 3,680.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 11.04,
+      "per_unit": 0.00276
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 6 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 108.0,
+      "per_unit": 0.027
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.0225
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 4,231.04 × 12%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 12
+      },
+      "total": 507.7248,
+      "per_unit": 0.126931
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "0",
+      "rate_key": "import_tax|default",
+      "rate": {
+       "percent_of_customs_value_and_duty": 0
+      },
+      "total": 0.0,
+      "per_unit": 0.0
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 6 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 72.0,
+      "per_unit": 0.018
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R9-N1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  }
+ ],
+ "dropped_quotes": 4
+}

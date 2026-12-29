@@ -1,0 +1,53 @@
+{
+ "request_id": "R8",
+ "method": "lowest",
+ "report_currency": "USD",
+ "mailbox": {
+  "total": 18,
+  "picked": [
+   "R8-A1",
+   "R8-B1",
+   "R8-C1",
+   "R8-D1",
+   "R8-E1",
+   "R8-F1",
+   "R8-G1",
+   "R8-H1",
+   "R8-I1",
+   "R8-J1",
+   "R8-K1",
+   "R8-L1",
+   "R8-M1",
+   "R8-N1",
+   "R8-O1",
+   "R8-P1",
+   "R8-Q1",
+   "R8-N2"
+  ],
+  "left_out_but_like_a_quote": [],
+  "why": {
+   "R8-A1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R8-B1": "像报价：lead、payment、price、term",
+   "R8-C1": "像报价：lead、payment、price、term",
+   "R8-D1": "像报价：lead、moq、payment、price、term、warranty",
+   "R8-E1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R8-F1": "像报价：price、term、warranty",
+   "R8-G1": "像报价：lead、moq、payment、term、warranty",
+   "R8-H1": "像报价：lead、moq、payment、price、quote、term",
+   "R8-I1": "像报价：payment、price、quote、term",
+   "R8-J1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R8-K1": "像报价：lead、moq、price、quote、term、warranty",
+   "R8-L1": "像报价：lead、payment、price、term",
+   "R8-M1": "像报价：lead、price、term、warranty",
+   "R8-N1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R8-O1": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "R8-P1": "像报价：lead、payment、price、quote、warranty",
+   "R8-Q1": "像报价：lead、payment、term、warranty",
+   "R8-N2": "像报价：price、quote"
+  }
+ },
+ "chosen_company": "Pooja Shah",
+ "chosen_mail_id": "R8-K1",
+ "listed_price_usd": 2.05,
+ "companies": []
+}

@@ -101,7 +101,7 @@ FCA、FAS、CPT、CIP、DPU 也按同样的办法拆。依据是国际商会 Inc
 
 ## 留出的题看了几次
 
-第一次：程序是标签 `dev-done-before-held-out` 的版本。成绩存在 `results/held_out_first_look.json`，不再改动，说明里的主表用的就是这一次。
+第一次：程序是标签 `dev-done-before-held-out` 的版本。成绩存在 `results/first_looks.json`，不再改动，说明里的主表用的就是这一次。
 
 看完改了一处：大模型抄来的「CE」，程序在邮件里找的时候，先碰到了 reference 这个词里的 ce，于是两家的证书没读出来。改成只认完整的单词和完整的数字。改完又跑了一次（第二次），成绩写在说明里，注明是看过以后的。规则和提示词没有因为留出的题改过别的地方。
 

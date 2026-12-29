@@ -1,0 +1,1321 @@
+{
+ "request_id": "R4",
+ "method": "rules",
+ "report_currency": "USD",
+ "mailbox": {
+  "total": 10,
+  "picked": [
+   "R4-F1",
+   "R4-A1",
+   "R4-B1",
+   "R4-C1",
+   "R4-E1",
+   "R4-D1",
+   "R4-G1",
+   "R4-H1",
+   "R4-I1",
+   "R4-F2"
+  ],
+  "left_out_but_like_a_quote": [],
+  "why": {
+   "R4-F1": "像报价：lead、moq、payment、price、quote、term",
+   "R4-A1": "像报价：lead、moq、payment、price、quote、term",
+   "R4-B1": "像报价：lead、payment、price、quote、term",
+   "R4-C1": "像报价：lead、moq、payment、price、term",
+   "R4-E1": "像报价：lead、price、term",
+   "R4-D1": "像报价：lead、payment、price、term",
+   "R4-G1": "像报价：lead、moq、price、quote、term",
+   "R4-H1": "像报价：lead、payment、price、quote、term",
+   "R4-I1": "像报价：lead、moq、price、quote、term",
+   "R4-F2": "像报价：lead、moq、payment、price、quote、term"
+  },
+  "other_products": {}
+ },
+ "chosen_company": "河北永年冀中紧固件厂",
+ "chosen_mail_id": "R4-A1",
+ "chosen_sender": "gao@jizhong-fastener.example",
+ "chosen_landed_cost": 0.112,
+ "runner_up": "海盐县宏达标准件有限公司",
+ "runner_up_landed_cost": 0.1181,
+ "still_open": [
+  "Rheinschraube GmbH",
+  "小郑",
+  "潘经理"
+ ],
+ "companies": [
+  {
+   "company": "河北永年冀中紧固件厂",
+   "other_names": [],
+   "senders": [
+    "gao@jizhong-fastener.example"
+   ],
+   "mail_ids": [
+    "R4-A1"
+   ],
+   "binding_mail_id": "R4-A1",
+   "binding_sender": "gao@jizhong-fastener.example",
+   "merged_because": [],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 0.62,
+     "quote": "M12×80 8.8 级六角螺栓，发黑，每千支 620 元人民币，FOB 天津。",
+     "mail_id": "R4-A1",
+     "how": "620 ÷ 1000 件"
+    },
+    "currency": {
+     "value": "CNY",
+     "quote": "M12×80 8.8 级六角螺栓，发黑，每千支 620 元人民币，FOB 天津。",
+     "mail_id": "R4-A1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "M12×80 8.8 级六角螺栓，发黑，每千支 620 元人民币，FOB 天津。",
+     "mail_id": "R4-A1"
+    },
+    "named_place": {
+     "value": "Tianjin",
+     "at_door": false,
+     "quote": "M12×80 8.8 级六角螺栓，发黑，每千支 620 元人民币，FOB 天津。",
+     "mail_id": "R4-A1"
+    },
+    "moq": {
+     "value": 10526,
+     "quote": "起订量 1 吨",
+     "mail_id": "R4-A1"
+    },
+    "lead_time_days": {
+     "value": 25,
+     "quote": "交期 25 天",
+     "mail_id": "R4-A1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "付款：预付 30%，余款发货前结清。",
+     "mail_id": "R4-A1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "EN 10204 3.1"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "随货提供 EN 10204 3.1 材质证明。",
+     "mail_id": "R4-A1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 0.112,
+    "total": 5600.91,
+    "quantity": 50000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "0.62 CNY × 0.149632（1 CNY 换多少美元） × 50,000 件",
+      "total": 4638.592,
+      "per_unit": 0.092772
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 42 × 1.5 立方米",
+      "rate_key": "main_freight|asia_east>asia_se",
+      "rate": {
+       "per_m3": 42
+      },
+      "total": 63.0,
+      "per_unit": 0.00126
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 4,638.59 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 13.9158,
+      "per_unit": 0.000278
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 1.5 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 27.0,
+      "per_unit": 0.00054
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.0018
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 4,715.51 × 5%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 5
+      },
+      "total": 235.7754,
+      "per_unit": 0.004716
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 4,951.28 × 10%",
+      "rate_key": "import_tax|MY",
+      "rate": {
+       "percent_of_customs_value_and_duty": 10
+      },
+      "total": 495.1283,
+      "per_unit": 0.009903
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 25 × 1.5 立方米",
+      "rate_key": "dest_inland|inland",
+      "rate": {
+       "per_m3": 25
+      },
+      "total": 37.5,
+      "per_unit": 0.00075
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R4-A1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "海盐县宏达标准件有限公司",
+   "other_names": [
+    "邵总"
+   ],
+   "senders": [
+    "shao@haiyan-std.example"
+   ],
+   "mail_ids": [
+    "R4-F1",
+    "R4-F2"
+   ],
+   "binding_mail_id": "R4-F2",
+   "binding_sender": "shao@haiyan-std.example",
+   "merged_because": [],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 0.098,
+     "quote": "M12*80 8.8 级 USD 98/千支，FOB 宁波，起订 30000 支，交期 28 天，付款 30% 定金、70% 发货前。",
+     "mail_id": "R4-F2",
+     "how": "98 ÷ 1000 件"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "M12*80 8.8 级 USD 98/千支，FOB 宁波，起订 30000 支，交期 28 天，付款 30% 定金、70% 发货前。",
+     "mail_id": "R4-F2"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "M12*80 8.8 级 USD 98/千支，FOB 宁波，起订 30000 支，交期 28 天，付款 30% 定金、70% 发货前。",
+     "mail_id": "R4-F2"
+    },
+    "named_place": {
+     "value": "Ningbo",
+     "at_door": false,
+     "quote": "M12*80 8.8 级 USD 98/千支，FOB 宁波，起订 30000 支，交期 28 天，付款 30% 定金、70% 发货前。",
+     "mail_id": "R4-F2"
+    },
+    "moq": {
+     "value": 30000,
+     "quote": "起订 30000 支",
+     "mail_id": "R4-F2"
+    },
+    "lead_time_days": {
+     "value": 28,
+     "quote": "交期 28 天",
+     "mail_id": "R4-F2"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "M12*80 8.8 级 USD 98/千支，FOB 宁波，起订 30000 支，交期 28 天，付款 30% 定金、70% 发货前。",
+     "mail_id": "R4-F2"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "EN 10204 3.1"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "随货附 EN10204 3.1 证书。",
+     "mail_id": "R4-F2"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 0.1181,
+    "total": 5903.74,
+    "quantity": 50000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "0.098 USD × 1（1 USD 换多少美元） × 50,000 件",
+      "total": 4900.0,
+      "per_unit": 0.098
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 42 × 1.5 立方米",
+      "rate_key": "main_freight|asia_east>asia_se",
+      "rate": {
+       "per_m3": 42
+      },
+      "total": 63.0,
+      "per_unit": 0.00126
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 4,900.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 14.7,
+      "per_unit": 0.000294
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 1.5 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 27.0,
+      "per_unit": 0.00054
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.0018
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 4,977.70 × 5%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 5
+      },
+      "total": 248.885,
+      "per_unit": 0.004978
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 5,226.59 × 10%",
+      "rate_key": "import_tax|MY",
+      "rate": {
+       "percent_of_customs_value_and_duty": 10
+      },
+      "total": 522.6585,
+      "per_unit": 0.010453
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 25 × 1.5 立方米",
+      "rate_key": "dest_inland|inland",
+      "rate": {
+       "per_m3": 25
+      },
+      "total": 37.5,
+      "per_unit": 0.00075
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R4-F1",
+     "date": "2026-11-09",
+     "what": "第一次报价"
+    },
+    {
+     "mail_id": "R4-F2",
+     "date": "2026-11-17",
+     "what": "重新报价，前面的作废"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Coromandel Bolts Pvt Ltd",
+   "other_names": [],
+   "senders": [
+    "meera@coromandelbolts.example"
+   ],
+   "mail_ids": [
+    "R4-B1"
+   ],
+   "binding_mail_id": "R4-B1",
+   "binding_sender": "meera@coromandelbolts.example",
+   "merged_because": [],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 0.1121,
+     "quote": "Price USD 1.18 per kg CIF Port Klang.",
+     "mail_id": "R4-B1",
+     "how": "1.18 ÷ 10.5263 件"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "Price USD 1.18 per kg CIF Port Klang.",
+     "mail_id": "R4-B1"
+    },
+    "trade_term": {
+     "value": "CIF",
+     "quote": "Price USD 1.18 per kg CIF Port Klang.",
+     "mail_id": "R4-B1"
+    },
+    "named_place": {
+     "value": "Port Klang",
+     "at_door": false,
+     "quote": "Price USD 1.18 per kg CIF Port Klang.",
+     "mail_id": "R4-B1"
+    },
+    "moq": {
+     "value": 21053,
+     "quote": "Minimum 2,000 kg",
+     "mail_id": "R4-B1"
+    },
+    "lead_time_days": {
+     "value": 21,
+     "quote": "Ready in 21 days",
+     "mail_id": "R4-B1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 100.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "Payment 100% T/T before shipment.",
+     "mail_id": "R4-B1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "EN 10204 3.1"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "EN 10204 3.1 mill certificate is supplied with every lot.",
+     "mail_id": "R4-B1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 0.1326,
+    "total": 6628.27,
+    "quantity": 50000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "0.1121 USD × 1（1 USD 换多少美元） × 50,000 件",
+      "total": 5605.0,
+      "per_unit": 0.1121
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 1.5 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 27.0,
+      "per_unit": 0.00054
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.0018
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 5,605.00 × 5%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 5
+      },
+      "total": 280.25,
+      "per_unit": 0.005605
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 5,885.25 × 10%",
+      "rate_key": "import_tax|MY",
+      "rate": {
+       "percent_of_customs_value_and_duty": 10
+      },
+      "total": 588.525,
+      "per_unit": 0.01177
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 25 × 1.5 立方米",
+      "rate_key": "dest_inland|inland",
+      "rate": {
+       "per_m3": 25
+      },
+      "total": 37.5,
+      "per_unit": 0.00075
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船",
+     "海运",
+     "货运保险"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R4-B1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Selangor Hardware Supply Sdn Bhd",
+   "other_names": [],
+   "senders": [
+    "farid@selangorhardware.example"
+   ],
+   "mail_ids": [
+    "R4-E1"
+   ],
+   "binding_mail_id": "R4-E1",
+   "binding_sender": "farid@selangorhardware.example",
+   "merged_because": [],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 0.55,
+     "quote": "RM 0.55 each, DAP your warehouse in Shah Alam, minimum 5,000 pcs.",
+     "mail_id": "R4-E1"
+    },
+    "currency": {
+     "value": "MYR",
+     "quote": "RM 0.55 each, DAP your warehouse in Shah Alam, minimum 5,000 pcs.",
+     "mail_id": "R4-E1"
+    },
+    "trade_term": {
+     "value": "DAP",
+     "quote": "RM 0.55 each, DAP your warehouse in Shah Alam, minimum 5,000 pcs.",
+     "mail_id": "R4-E1"
+    },
+    "named_place": {
+     "value": "Shah Alam",
+     "at_door": true,
+     "quote": "RM 0.55 each, DAP your warehouse in Shah Alam, minimum 5,000 pcs.",
+     "mail_id": "R4-E1"
+    },
+    "moq": {
+     "value": 5000,
+     "quote": "minimum 5,000 pcs",
+     "mail_id": "R4-E1"
+    },
+    "lead_time_days": {
+     "value": 3,
+     "quote": "Delivered within 3 days after your PO",
+     "mail_id": "R4-E1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 0.0,
+      "credit_days": 30,
+      "lc": false
+     },
+     "quote": "Payment 30 days credit.",
+     "mail_id": "R4-E1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "EN 10204 3.1"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "EN 10204 type 3.1 certs come with the goods.",
+     "mail_id": "R4-E1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 0.1452,
+    "total": 7258.61,
+    "quantity": 50000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "0.55 MYR × 0.239954（1 MYR 换多少美元） × 50,000 件",
+      "total": 6598.735,
+      "per_unit": 0.131975
+     },
+     {
+      "leg": "local_tax",
+      "name": "本地销售税",
+      "formula": "计税基数 6,598.73 × 10%",
+      "rate_key": "import_tax|MY",
+      "rate": {
+       "percent_of_customs_value_and_duty": 10
+      },
+      "total": 659.8735,
+      "per_unit": 0.013197
+     }
+    ],
+    "seller_pays": [],
+    "customs_value_basis": "CIF",
+    "notes": [
+     "供应商和仓库在同一个国家，按本地供货算，不加进口的几段；请确认货已经清过关"
+    ]
+   },
+   "history": [
+    {
+     "mail_id": "R4-E1",
+     "date": "2026-11-11",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [
+    "供应商和仓库在同一个国家，按本地供货算，不加进口的几段；请确认货已经清过关"
+   ],
+   "follow_up": null
+  },
+  {
+   "company": "Rheinschraube GmbH",
+   "other_names": [],
+   "senders": [
+    "tom@rheinschraube.example"
+   ],
+   "mail_ids": [
+    "R4-I1"
+   ],
+   "binding_mail_id": "R4-I1",
+   "binding_sender": "tom@rheinschraube.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "payment"
+   ],
+   "not_stated": [
+    "payment",
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 0.14,
+     "quote": "0,14 EUR per piece, CIF Port Klang, minimum quantity 10.000 pieces, delivery time 3 weeks, certificate 3.1 according to EN 10204 included.",
+     "mail_id": "R4-I1"
+    },
+    "currency": {
+     "value": "EUR",
+     "quote": "0,14 EUR per piece, CIF Port Klang, minimum quantity 10.000 pieces, delivery time 3 weeks, certificate 3.1 according to EN 10204 included.",
+     "mail_id": "R4-I1"
+    },
+    "trade_term": {
+     "value": "CIF",
+     "quote": "0,14 EUR per piece, CIF Port Klang, minimum quantity 10.000 pieces, delivery time 3 weeks, certificate 3.1 according to EN 10204 included.",
+     "mail_id": "R4-I1"
+    },
+    "named_place": {
+     "value": "Port Klang",
+     "at_door": false,
+     "quote": "0,14 EUR per piece, CIF Port Klang, minimum quantity 10.000 pieces, delivery time 3 weeks, certificate 3.1 according to EN 10204 included.",
+     "mail_id": "R4-I1"
+    },
+    "moq": {
+     "value": 10000,
+     "quote": "minimum quantity 10.000 pieces",
+     "mail_id": "R4-I1"
+    },
+    "lead_time_days": {
+     "value": 21,
+     "quote": "delivery time 3 weeks",
+     "mail_id": "R4-I1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "EN 10204 3.1"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "0,14 EUR per piece, CIF Port Klang, minimum quantity 10.000 pieces, delivery time 3 weeks, certificate 3.1 according to EN 10204 included.",
+     "mail_id": "R4-I1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R4-I1",
+     "date": "2026-11-13",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "en",
+    "subject": "Your quotation: 1 point to confirm (M12 x 80 hex bolt, grade 8.8, 50,000 pcs)",
+    "body": "Hello Tom Becker,\n\nThank you for your quotation of 2026-11-13. Before we can compare it with the other offers, please confirm:\n\n1. What are your payment terms: how much deposit, and when is the balance due?\n\nPlease reply to this email. We will hold your offer out of the comparison until then.\n"
+   }
+  },
+  {
+   "company": "小郑",
+   "other_names": [],
+   "senders": [
+    "zheng@bolt-king.example"
+   ],
+   "mail_ids": [
+    "R4-D1"
+   ],
+   "binding_mail_id": "R4-D1",
+   "binding_sender": "zheng@bolt-king.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "currency",
+    "named_place"
+   ],
+   "not_stated": [
+    "currency",
+    "named_place",
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 0.71,
+     "quote": "老板，M12*80 的 0.71 一支，FOB，3 万支起。",
+     "mail_id": "R4-D1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "老板，M12*80 的 0.71 一支，FOB，3 万支起。",
+     "mail_id": "R4-D1"
+    },
+    "moq": {
+     "value": 30000,
+     "quote": "3 万支起",
+     "mail_id": "R4-D1"
+    },
+    "lead_time_days": {
+     "value": 20,
+     "quote": "二十天出货",
+     "mail_id": "R4-D1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "订金三成，尾款发货前。",
+     "mail_id": "R4-D1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "EN 10204 3.1"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "3.1 证书可以给。",
+     "mail_id": "R4-D1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R4-D1",
+     "date": "2026-11-11",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "zh",
+    "subject": "报价还差 2 项，请补充（M12×80 螺栓，50,000 件）",
+    "body": "您好，小郑：\n\n谢谢您 2026-11-11 的报价。我们要把几家放在一起比，还差下面 2 项：\n\n1. 单价 0.71 是什么币种？美元还是人民币？\n2. FOB 是从哪个港口装船？\n\n麻烦直接回复这封邮件。收到之前，这份报价先不参加比较。\n"
+   }
+  },
+  {
+   "company": "潘经理",
+   "other_names": [],
+   "senders": [
+    "pan@tengda-screw.example"
+   ],
+   "mail_ids": [
+    "R4-H1"
+   ],
+   "binding_mail_id": "R4-H1",
+   "binding_sender": "pan@tengda-screw.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "moq"
+   ],
+   "not_stated": [
+    "moq",
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 0.108,
+     "quote": "潘经理这边，M12×80 报 0.108 美元/支，CFR 巴生港，15 个工作日交货。",
+     "mail_id": "R4-H1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "潘经理这边，M12×80 报 0.108 美元/支，CFR 巴生港，15 个工作日交货。",
+     "mail_id": "R4-H1"
+    },
+    "trade_term": {
+     "value": "CFR",
+     "quote": "潘经理这边，M12×80 报 0.108 美元/支，CFR 巴生港，15 个工作日交货。",
+     "mail_id": "R4-H1"
+    },
+    "named_place": {
+     "value": "Port Klang",
+     "at_door": false,
+     "quote": "潘经理这边，M12×80 报 0.108 美元/支，CFR 巴生港，15 个工作日交货。",
+     "mail_id": "R4-H1"
+    },
+    "lead_time_days": {
+     "value": 21,
+     "quote": "15 个工作日交货",
+     "mail_id": "R4-H1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% 定金，发货前付 70%。",
+     "mail_id": "R4-H1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "EN 10204 3.1"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "EN10204-3.1 有的。",
+     "mail_id": "R4-H1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R4-H1",
+     "date": "2026-11-12",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "zh",
+    "subject": "报价还差 1 项，请补充（M12×80 螺栓，50,000 件）",
+    "body": "您好，潘经理：\n\n谢谢您 2026-11-12 的报价。我们要把几家放在一起比，还差下面 1 项：\n\n1. 起订量是多少？我们这次要 50,000 件。\n\n麻烦直接回复这封邮件。收到之前，这份报价先不参加比较。\n"
+   }
+  },
+  {
+   "company": "James Hsu",
+   "other_names": [],
+   "senders": [
+    "james@sunrise-fasteners.example"
+   ],
+   "mail_ids": [
+    "R4-C1"
+   ],
+   "binding_mail_id": "R4-C1",
+   "binding_sender": "james@sunrise-fasteners.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "moq",
+     "text": "起订量 100,000 件，大于要买的 50,000 件",
+     "mail_id": "R4-C1",
+     "quote": "Our MOQ for this size is 100,000 pcs"
+    }
+   ],
+   "missing": [],
+   "not_stated": [
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 0.102,
+     "quote": "USD 102 per 1,000 pcs, FOB Kaohsiung.",
+     "mail_id": "R4-C1",
+     "how": "102 ÷ 1000 件"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "USD 102 per 1,000 pcs, FOB Kaohsiung.",
+     "mail_id": "R4-C1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "USD 102 per 1,000 pcs, FOB Kaohsiung.",
+     "mail_id": "R4-C1"
+    },
+    "named_place": {
+     "value": "Kaohsiung",
+     "at_door": false,
+     "quote": "USD 102 per 1,000 pcs, FOB Kaohsiung.",
+     "mail_id": "R4-C1"
+    },
+    "moq": {
+     "value": 100000,
+     "quote": "Our MOQ for this size is 100,000 pcs",
+     "mail_id": "R4-C1"
+    },
+    "lead_time_days": {
+     "value": 28,
+     "quote": "Delivery 28 days",
+     "mail_id": "R4-C1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "T/T 30% deposit, balance before shipment.",
+     "mail_id": "R4-C1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "EN 10204 3.1"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "Inspection certificate 3.1 to EN 10204.",
+     "mail_id": "R4-C1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 0.1227,
+    "total": 6135.44,
+    "quantity": 50000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "0.102 USD × 1（1 USD 换多少美元） × 50,000 件",
+      "total": 5100.0,
+      "per_unit": 0.102
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 42 × 1.5 立方米",
+      "rate_key": "main_freight|asia_east>asia_se",
+      "rate": {
+       "per_m3": 42
+      },
+      "total": 63.0,
+      "per_unit": 0.00126
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 5,100.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 15.3,
+      "per_unit": 0.000306
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 1.5 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 27.0,
+      "per_unit": 0.00054
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.0018
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 5,178.30 × 5%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 5
+      },
+      "total": 258.915,
+      "per_unit": 0.005178
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 5,437.22 × 10%",
+      "rate_key": "import_tax|MY",
+      "rate": {
+       "percent_of_customs_value_and_duty": 10
+      },
+      "total": 543.7215,
+      "per_unit": 0.010874
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 25 × 1.5 立方米",
+      "rate_key": "dest_inland|inland",
+      "rate": {
+       "per_m3": 25
+      },
+      "total": 37.5,
+      "per_unit": 0.00075
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R4-C1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Iberfix Lda",
+   "other_names": [],
+   "senders": [
+    "paulo@iberfix.example"
+   ],
+   "mail_ids": [
+    "R4-G1"
+   ],
+   "binding_mail_id": "R4-G1",
+   "binding_sender": "paulo@iberfix.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "certificates",
+     "text": "要 EN 10204 3.1，对方没有 EN 10204 3.1",
+     "mail_id": "R4-G1",
+     "quote": "A 3.1 certificate is not possible for this lot."
+    }
+   ],
+   "missing": [],
+   "not_stated": [
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 0.12,
+     "quote": "M12 x 80, 8.8: EUR 0.12 per piece, FOB Leixoes, MOQ 25,000 pieces, lead time 4 weeks, 30% on order and 70% before shipment.",
+     "mail_id": "R4-G1"
+    },
+    "currency": {
+     "value": "EUR",
+     "quote": "M12 x 80, 8.8: EUR 0.12 per piece, FOB Leixoes, MOQ 25,000 pieces, lead time 4 weeks, 30% on order and 70% before shipment.",
+     "mail_id": "R4-G1"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "M12 x 80, 8.8: EUR 0.12 per piece, FOB Leixoes, MOQ 25,000 pieces, lead time 4 weeks, 30% on order and 70% before shipment.",
+     "mail_id": "R4-G1"
+    },
+    "named_place": {
+     "value": "Leixoes",
+     "at_door": false,
+     "quote": "M12 x 80, 8.8: EUR 0.12 per piece, FOB Leixoes, MOQ 25,000 pieces, lead time 4 weeks, 30% on order and 70% before shipment.",
+     "mail_id": "R4-G1"
+    },
+    "moq": {
+     "value": 25000,
+     "quote": "MOQ 25,000 pieces",
+     "mail_id": "R4-G1"
+    },
+    "lead_time_days": {
+     "value": 28,
+     "quote": "lead time 4 weeks",
+     "mail_id": "R4-G1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "M12 x 80, 8.8: EUR 0.12 per piece, FOB Leixoes, MOQ 25,000 pieces, lead time 4 weeks, 30% on order and 70% before shipment.",
+     "mail_id": "R4-G1"
+    },
+    "certificates": {
+     "value": {
+      "held": [],
+      "lacking": [
+       "EN 10204 3.1"
+      ],
+      "vague": []
+     },
+     "quote": "A 3.1 certificate is not possible for this lot.",
+     "mail_id": "R4-G1"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 0.1545,
+    "total": 7723.12,
+    "quantity": 50000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "0.12 EUR × 1.0677（1 EUR 换多少美元） × 50,000 件",
+      "total": 6406.2,
+      "per_unit": 0.128124
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 85 × 1.5 立方米",
+      "rate_key": "main_freight|europe>asia_se",
+      "rate": {
+       "per_m3": 85
+      },
+      "total": 127.5,
+      "per_unit": 0.00255
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 6,406.20 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 19.2186,
+      "per_unit": 0.000384
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 1.5 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 27.0,
+      "per_unit": 0.00054
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.0018
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 6,552.92 × 5%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 5
+      },
+      "total": 327.6459,
+      "per_unit": 0.006553
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 6,880.56 × 10%",
+      "rate_key": "import_tax|MY",
+      "rate": {
+       "percent_of_customs_value_and_duty": 10
+      },
+      "total": 688.0565,
+      "per_unit": 0.013761
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 25 × 1.5 立方米",
+      "rate_key": "dest_inland|inland",
+      "rate": {
+       "per_m3": 25
+      },
+      "total": 37.5,
+      "per_unit": 0.00075
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "R4-G1",
+     "date": "2026-11-12",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  }
+ ],
+ "dropped_quotes": 0
+}
