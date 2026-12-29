@@ -1,6 +1,6 @@
 {
- "total": 26,
- "caught": 26,
+ "total": 28,
+ "caught": 28,
  "list": [
   {
    "broken": "FOB 的海运算成卖家付",
@@ -18,7 +18,7 @@
    "broken": "汇率用反了",
    "file": "sqc/cost.py",
    "caught": true,
-   "by": "tests/test_cost.py::test_currency_is_converted_once"
+   "by": "tests/test_atlas_like.py::test_the_agent_is_not_the_supplier"
   },
   {
    "broken": "进口税没把关税算进基数",
@@ -102,7 +102,19 @@
    "broken": "阶梯价总取最便宜的一档",
    "file": "sqc/timeline.py",
    "caught": true,
-   "by": "tests/test_timeline.py::test_price_steps"
+   "by": "tests/test_atlas_like.py::test_the_agent_is_not_the_supplier"
+  },
+  {
+   "broken": "大模型说是起订量就信",
+   "file": "sqc/readers.py",
+   "caught": true,
+   "by": "tests/test_judge.py::test_the_order_quantity_is_not_the_minimum_order"
+  },
+  {
+   "broken": "只写了海上走几天也当交期",
+   "file": "sqc/clauses.py",
+   "caught": true,
+   "by": "tests/test_clauses.py::test_look_alikes_are_not_taken"
   },
   {
    "broken": "撤回信不起作用",
@@ -120,7 +132,7 @@
    "broken": "退回原报价时退到最近一份",
    "file": "sqc/timeline.py",
    "caught": true,
-   "by": "tests/test_timeline.py::test_back_to_the_original"
+   "by": "tests/test_atlas_like.py::test_a_retracted_revision_goes_back_to_the_first_quotation"
   },
   {
    "broken": "一样特征相同就合并公司",

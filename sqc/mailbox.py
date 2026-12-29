@@ -99,9 +99,16 @@ def other_product(mail: dict, text: str, product: str | None, req: dict) -> str 
     """这封信报的是别的东西吗？是就返回那个东西的名字。"""
     if about_product(mail["subject"] + "\n" + text, req) == "yes":
         return None
-    if product and about_product(product, req) == "no":
+    if not product:
+        return None
+    if about_product(product, req) == "no":
         return product
-    return None
+    # 只有最后一个词相同，前面的修饰词全不一样：monitor stand 不是 laptop stand
+    words = lambda s: set(re.findall(r"[a-z]{4,}", s.lower().replace("aluminium", "aluminum").replace("anodis", "anodiz"))) - {"model", "item", "your", "this", "with", "type", "series"}
+    ours, theirs = words(req["product"]), words(product)
+    noun = (re.findall(r"[a-z]{3,}", req["product"].lower().split(",")[0]) or [""])[-1]
+    extra = {w for w in theirs - ours if not w.startswith(noun.rstrip("s"))}
+    return product if extra and not (theirs & ours - {noun}) and about_product(product, req) != "yes" else None
 
 
 SMALL = 80      # 不到这么多封，多半是已经挑过的一叠报价，不再按产品名筛，只提醒

@@ -136,3 +136,8 @@ def test_the_old_expiry_date_does_not_follow_a_new_price():
     assert r["verdict"] == "comparable" and price(r) == 8.3
     _, r = after(FIRST + " Valid until 11 November 2026.")
     assert r["reasons"][0]["rule"] == "quote_valid"
+
+
+def test_the_port_may_stand_next_to_a_second_mention_of_the_term():
+    r = one("Our FOB price is USD 4.20 per piece.\nMOQ 500 pcs. Lead time 30 days.\nTerms: FOB Ningbo, 30% deposit, 70% before shipment.")
+    assert r["fields"]["named_place"]["value"] == "Ningbo" and r["missing"] == []

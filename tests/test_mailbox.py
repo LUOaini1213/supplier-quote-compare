@@ -50,6 +50,8 @@ def test_other_product():
     assert other_product(mail, "Bolts USD 1 per piece", "Bolts", REQ) == "Bolts"
     assert other_product(mail, "Model GY-20, the desk lamp", "GY-20", REQ) is None
     assert other_product(mail, "USD 6 per piece", None, REQ) is None
+    assert other_product(mail, "Floor lamp USD 6 per piece", "Floor lamp", REQ) == "Floor lamp"
+    assert other_product(mail, "The lamp costs USD 6", "The lamp", REQ) is None and other_product(mail, "LED lamp, LL-20", "LED lamp", REQ) is None
 
 
 def test_a_short_chat_offer_is_still_picked():

@@ -34,9 +34,16 @@ def read_fields(reading: dict, mail: dict, text: str, req: dict, tables: dict, c
     for s in [*q["trade_term"], *([] if q["trade_term"] else q["price_lines"])]:
         hit = c.read_term(s)
         if hit:
-            line = _line_of(s, text)
-            place = c.read_place(line if c.read_term(line) and c.read_term(line)[0] == hit[0] else s, hit[0], req, tables, text)
-            out["term"] = _field({"code": hit[0], **(place or {"place": None, "at_door": False})}, s, mid)
+            # 同一个条件可能写了几处，港口只在其中一处写明，所以带这个条件的行都看一遍
+            place, said_at = None, s
+            for line in [_line_of(s, text), s, *text.split("\n")]:
+                again = c.read_term(line)
+                got = c.read_place(line, hit[0], req, tables, text) if again and again[0] == hit[0] else None
+                if got and (place is None or place.get("conflict")):
+                    place, said_at = got, s if s in line else line.strip()
+                if place and not place.get("conflict"):
+                    break
+            out["term"] = _field({"code": hit[0], **(place or {"place": None, "at_door": False})}, said_at, mid)
             if place and not place.get("conflict"):
                 break
     if "term" not in out or not out["term"]["value"].get("place"):      # “改从上海出”这种只换港口的补充
