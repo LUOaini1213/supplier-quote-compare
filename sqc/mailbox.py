@@ -111,7 +111,7 @@ def other_product(mail: dict, text: str, product: str | None, req: dict) -> str 
     return product if extra and not (theirs & ours - {noun}) and about_product(product, req) != "yes" else None
 
 
-SMALL = 80      # 不到这么多封，多半是已经挑过的一叠报价，不再按产品名筛，只提醒
+SMALL = 80      # 不超过这么多封，多半是已经挑过的一叠报价：有数字就读，不按产品名筛，对不上只提醒
 
 
 def pick(mails: list[dict], req: dict) -> dict:
@@ -130,7 +130,9 @@ def pick(mails: list[dict], req: dict) -> dict:
             out[m["id"]] = (False, "群发或系统通知")
         elif about == "yes" and "price" in s and re.search(r"\d", text) or len(s) >= 3 and about != "no":
             out[m["id"]] = (True, "像报价：" + "、".join(sorted(s)))
-        elif small and len(s) >= 3 or len(s) >= 4 and not _names_other_product(m, req):
+        elif small and (re.search(r"\d", digits(own_text(m))) or FOLLOW.search(text)):
+            out[m["id"]] = (True, "一小叠信，有数字就读")
+        elif len(s) >= 4 and not _names_other_product(m, req):
             out[m["id"]] = (True, "像报价，没点名产品")
         elif len(s) >= 3:
             out[m["id"]] = (False, "像报价，但没提到要买的产品")

@@ -22,8 +22,9 @@ def row(res, name):
 
 
 def test_only_the_right_mails_are_read(res):
-    """邮箱小，不按产品名筛，所以 USB 集线器那封也读了；自己公司的、只说改账户的不读。"""
-    assert set(res["mailbox"]["picked"]) == {f"msg-000{i}" for i in (1, 2, 3, 4, 5, 6, 8, 9)}
+    """邮箱小，有数字的都读，只有自己公司的那封不读；要求改收款账户的那封没有报价，不会变成一家供应商。"""
+    assert set(res["mailbox"]["picked"]) == {f"msg-000{i}" for i in range(1, 10)}
+    assert not any("msg-0007" in c["mail_ids"] for c in res["companies"])
 
 
 def test_a_retracted_revision_goes_back_to_the_first_quotation(res):
