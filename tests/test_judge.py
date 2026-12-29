@@ -80,6 +80,8 @@ def test_dollar_sign_alone():
     text = "$6.35 per piece"
     fields = lambda country: read_fields(read_by_model(m, text, REQ, Fake({**GOOD, "price_lines": [text]})), m, text, REQ, T, country)["price"]["value"][0]["currency"]
     assert fields("CN") == "USD" and fields("SG") is None and fields("AU") is None
+    text = "$6.35 per piece\nAll prices are quoted in US dollars."
+    assert read_fields(read_by_model(m, text, REQ, Fake({**GOOD, "price_lines": ["$6.35 per piece"]})), m, text, REQ, T, "SG")["price"]["value"][0]["currency"] == "USD"
 
 
 def test_quotes_are_found_despite_spacing_but_not_despite_changes():

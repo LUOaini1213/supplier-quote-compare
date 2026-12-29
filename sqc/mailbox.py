@@ -104,8 +104,12 @@ def other_product(mail: dict, text: str, product: str | None, req: dict) -> str 
     return None
 
 
+SMALL = 80      # 不到这么多封，多半是已经挑过的一叠报价，不再按产品名筛，只提醒
+
+
 def pick(mails: list[dict], req: dict) -> dict:
     """返回 {mail_id: (是否拿去读, 理由)}。便宜的规则，不用大模型。"""
+    small = len(mails) <= SMALL
     own = req.get("buyer_domain") or _own_domain(mails)
     out, chosen_dom, chosen_addr = {}, set(), set()
     for m in mails:
@@ -119,7 +123,7 @@ def pick(mails: list[dict], req: dict) -> dict:
             out[m["id"]] = (False, "群发或系统通知")
         elif about == "yes" and "price" in s and re.search(r"\d", text) or len(s) >= 3 and about != "no":
             out[m["id"]] = (True, "像报价：" + "、".join(sorted(s)))
-        elif len(s) >= 4 and not _names_other_product(m, req):
+        elif small and len(s) >= 3 or len(s) >= 4 and not _names_other_product(m, req):
             out[m["id"]] = (True, "像报价，没点名产品")
         elif len(s) >= 3:
             out[m["id"]] = (False, "像报价，但没提到要买的产品")

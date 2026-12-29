@@ -67,7 +67,7 @@ EXTRA = re.compile(r"mould|mold|tooling|plate charge|setup|set-up|surcharge|hand
 
 # 大模型抄来的话在原文里找到以后，还要看旁边的字：说是起订量，旁边就得有“起订、MOQ、minimum”这类字。
 # 不然它会把“3000 台的话”这种购买数量当成起订量，把账期当成交期。
-SHOWS = {"moq": re.compile(MOQ.pattern + r"|nothing (?:below|under)|less than|below|fewer|smallest|no order under|不少于|低于|少于|起", I),
+SHOWS = {"moq": re.compile(MOQ.pattern + r"|nothing (?:below|under)|less than|below|fewer|smallest|no order under|不少于|低于|少于|(?<!一)起(?![来初])", I),
          "warranty": re.compile(WARRANTY.pattern + r"|cover|free replacement|包换|三包", I),
          "valid_until": re.compile(VALID.pattern + r"|until|till|holds?\b|good for|有效|截止|过期|之前", I)}
 CLASH = {"lead_time": NOT_LEAD}

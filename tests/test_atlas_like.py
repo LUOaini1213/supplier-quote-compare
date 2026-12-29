@@ -22,8 +22,8 @@ def row(res, name):
 
 
 def test_only_the_right_mails_are_read(res):
-    assert set(res["mailbox"]["picked"]) == {f"msg-000{i}" for i in (1, 2, 3, 4, 5, 6, 9)}
-    assert res["mailbox"]["left_out_but_like_a_quote"] == ["msg-0008"]
+    """邮箱小，不按产品名筛，所以 USB 集线器那封也读了；自己公司的、只说改账户的不读。"""
+    assert set(res["mailbox"]["picked"]) == {f"msg-000{i}" for i in (1, 2, 3, 4, 5, 6, 8, 9)}
 
 
 def test_a_retracted_revision_goes_back_to_the_first_quotation(res):
@@ -57,3 +57,13 @@ def test_reasons(res):
     assert [r["rule"] for r in row(res, "Nippon")["reasons"]] == ["payment", "moq"]
     assert [r["rule"] for r in row(res, "Britstand")["reasons"]] == ["spec"]
     json.dumps(res)
+
+
+def test_in_a_big_mailbox_other_products_stay_out(tmp_path):
+    for f in D.iterdir():
+        (tmp_path / f.name).write_text(f.read_text(encoding="utf-8"), encoding="utf-8")
+    mails = json.loads((tmp_path / "mails.json").read_text(encoding="utf-8"))
+    mails += [{"id": f"ad-{i}", "from": "News", "fromEmail": "news@ads.example", "to": "dana@northbridge.example.com", "subject": "Weekly digest", "body": "Nothing to see.", "fullDate": "2026-04-01 08:00"} for i in range(100)]
+    (tmp_path / "mails.json").write_text(json.dumps(mails), encoding="utf-8")
+    r = run(tmp_path, "rules")
+    assert r["mailbox"]["left_out_but_like_a_quote"] == ["msg-0008"] and len(r["companies"]) == 5

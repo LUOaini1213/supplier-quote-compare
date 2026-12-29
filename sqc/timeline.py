@@ -131,6 +131,8 @@ def _price_rows(rows: list[dict], said, country) -> list[dict]:
             cur, note = said[0], f"币种写在：{said[1]}"
         if cur == "CNY" and country == "JP" and re.search("[¥￥]", r["quote"]):
             cur, note = "JPY", "日本供应商写的 ¥ 按日元算"
+        if cur == "$" and said:
+            cur, note = said[0], f"币种写在：{said[1]}"
         if cur == "$":
             cur, note = (None, "只写了 $，供应商所在地的本国货币也写成 $") if country in c.DOLLAR_COUNTRIES else ("USD", "只写了 $，按美元算")
         each = r["amount"] / r["per"] if r["per"] else None

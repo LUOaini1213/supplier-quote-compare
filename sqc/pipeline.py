@@ -9,7 +9,7 @@ from . import ask, companies
 from .cost import load_tables
 from .judge import judge
 from .llm import LLM
-from .mailbox import load_mails, other_product, own_text, pick
+from .mailbox import SMALL, load_mails, other_product, own_text, pick
 from .readers import read_by_model, read_by_rules
 from .timeline import build, read_fields
 
@@ -53,7 +53,8 @@ def run(folder: str | pathlib.Path, method: str = "full", llm: LLM | None = None
 
     readings = read_all(use, req, method, llm)
     others = {m["id"]: other_product(m, texts[m["id"]], readings[m["id"]].get("product"), req) for m in use}
-    use = [m for m in use if not others[m["id"]]]        # 读过才知道报的是别的东西
+    if len(mails) > SMALL:                               # 大邮箱里，读过才知道报的是别的东西的，拿掉；小文件夹里只提醒
+        use = [m for m in use if not others[m["id"]]]
     mailbox["picked"], mailbox["other_products"] = [m["id"] for m in use], {i: p for i, p in others.items() if p}
     by_id = {m["id"]: m for m in use}
     rows = []
@@ -67,6 +68,7 @@ def run(folder: str | pathlib.Path, method: str = "full", llm: LLM | None = None
         built = build(items, req)
         res = judge(built, req, tables, [(m["id"], texts[m["id"]]) for m in gm if m["id"] in built["alive"]], country)
         rows.append(_company_row(g, gm, readings, built, res, req, texts))
+        rows[-1]["warnings"] += [f"邮件 {i} 报的是「{others[i]}」，和要买的产品名对不上，请核对" for i in g["mail_ids"] if others[i]]
     rows = _same_names(rows)
     return {**_head(req, method, mailbox), **_choose(rows), "companies": rows,
             "dropped_quotes": sum(len(r["dropped"]) for r in readings.values())}

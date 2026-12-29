@@ -73,7 +73,7 @@ def pieces_per(word: str, req: dict, packs: dict) -> tuple[float | None, str | N
     if re.fullmatch(PACK, w):
         if _pack_key(w) in packs:
             return packs[_pack_key(w)], None
-        if re.search(rf"{re.escape(w.rstrip('s'))}", product) and w not in ("箱", "carton", "cartons", "ctn"):
+        if re.search(rf"(?<![a-z]){re.escape(w[:-2] if w.endswith('xes') else w.rstrip('s'))}", product) and w not in ("箱", "carton", "cartons", "ctn"):
             return 1, None                                    # 买的就是盒子、袋子
         return None, "pack_size"
     return 1, None
@@ -116,8 +116,7 @@ def _tokens(line: str) -> list[dict]:
         g = m.groupdict()
         if g["m1"] or g["m2"] or g["m3"]:
             i = "1" if g["m1"] else "2" if g["m2"] else "3"
-            tag = {"1": "1", "2": "2", "3": "3"}[i]
-            out.append({"k": "money", "v": to_number(g["n" + i]), "cur": _cur(m, tag), "s": m.start(), "e": m.end()})
+            out.append({"k": "money", "v": to_number(g["n" + i]), "cur": _cur(m, i), "s": m.start(), "e": m.end()})
         elif g["per"]:
             word = re.sub(r"\s+of\s+\d+$", "", g["pu"], flags=I)
             known = re.fullmatch(UNIT, word, I)
