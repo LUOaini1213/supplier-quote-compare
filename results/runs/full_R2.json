@@ -27,9 +27,7 @@
    "R2-G1": "像报价：lead、payment、price、quote、term、warranty",
    "R2-H1": "像报价：lead、moq、payment、price、quote、term、warranty"
   },
-  "other_products": {
-   "R2-F1": "Model K3"
-  }
+  "other_products": {}
  },
  "chosen_company": "深圳市广雅照明有限公司",
  "chosen_mail_id": "R2-A1",
@@ -444,9 +442,7 @@
      "what": "第一次报价"
     }
    ],
-   "warnings": [
-    "邮件 R2-F1 报的是「Model K3」，和要买的产品名对不上，请核对"
-   ],
+   "warnings": [],
    "follow_up": null
   },
   {

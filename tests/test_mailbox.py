@@ -49,7 +49,10 @@ def test_other_product():
     mail = m("1", "a@b.example", "Offer", "")
     assert other_product(mail, "Bolts USD 1 per piece", "Bolts", REQ) == "Bolts"
     assert other_product(mail, "Model GY-20, the desk lamp", "GY-20", REQ) is None
-    assert other_product(mail, "USD 6 per piece", None, REQ) is None
+    assert other_product(mail, "New price USD 5.80, the rest as before", None, REQ) is None
+    assert other_product(mail, "USD 6 per piece, FOB Ningbo, MOQ 100, 30 days, 30% deposit", None, REQ) == "没写是什么东西"
+    assert other_product(m("1", "a@b.example", "Quotation KW lamps", ""), "Model K3, dimmable, USD 6.60", "Model K3", REQ) is None
+    assert other_product(mail, "M12x80 USD 0.1", "M12x80", REQ) == "M12x80"
     assert other_product(mail, "Floor lamp USD 6 per piece", "Floor lamp", REQ) == "Floor lamp"
     assert other_product(mail, "The lamp costs USD 6", "The lamp", REQ) is None and other_product(mail, "LED lamp, LL-20", "LED lamp", REQ) is None
 

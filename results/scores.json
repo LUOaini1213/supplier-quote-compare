@@ -1082,7 +1082,13 @@
   "quotations": 9,
   "picked": 10,
   "lost": 0,
-  "extra": 1
+  "extra": 1,
+  "companies": 9,
+  "verdict_right": 9,
+  "extra_companies": 0,
+  "stated_fields": 78,
+  "right_fields": 78,
+  "chosen": "深圳市广雅照明有限公司"
  },
  "quotes": {
   "mails": 142,

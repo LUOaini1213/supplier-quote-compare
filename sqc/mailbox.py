@@ -99,8 +99,12 @@ def other_product(mail: dict, text: str, product: str | None, req: dict) -> str 
     """这封信报的是别的东西吗？是就返回那个东西的名字。"""
     if about_product(mail["subject"] + "\n" + text, req) == "yes":
         return None
-    if not product:
-        return None
+    if not product:                                   # 一份完整的报价，却从头到尾没提要买的东西；改价、撤回这种短信不算
+        whole = mail["subject"] + "\n" + text
+        return "没写是什么东西" if len(signs(whole)) >= 4 and about_product(whole, req) == "no" else None
+    code_only = not re.search(r"[a-z]{4,}|[\u4e00-\u9fa5]{2,}", re.sub(r"\b(?:model|item|type|series|size|grade|no)\b|型号", " ", product.lower()))
+    if code_only:                                     # 只写了型号，比如 Model K3、M12x80：看信里有没有提到这类东西
+        return product if about_product(mail["subject"] + "\n" + text, req) == "no" else None
     if about_product(product, req) == "no":
         return product
     # 只有最后一个词相同，前面的修饰词全不一样：monitor stand 不是 laptop stand

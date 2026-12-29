@@ -70,6 +70,28 @@
 "status": ""
 }
 },
+"0541ece6ca708460fc911f91": {
+"model": "qwen3.5:4b",
+"seconds": 16.2,
+"prompt_tokens": 503,
+"answer_tokens": 144,
+"answer": {
+"product": "dimmable LED desk lamp",
+"price_lines": [
+"0,14 EUR per piece"
+],
+"trade_term": "CIF Port Klang",
+"moq": "10.000 pieces",
+"lead_time": "3 weeks",
+"payment": "",
+"warranty": "",
+"certificates": "certificate 3.1 according to EN 10204 included",
+"valid_until": "",
+"extra_costs": [],
+"company": "Rheinschraube GmbH",
+"status": ""
+}
+},
 "05c3ad84bb02c5064c41c70c": {
 "model": "qwen3.5:4b",
 "seconds": 9.7,

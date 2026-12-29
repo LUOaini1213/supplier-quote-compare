@@ -57,7 +57,11 @@ def results(llm: LLM) -> tuple[dict[str, str], dict]:
         best, have = best_by_truth(r), [m for m in METHODS if (m, r) in runs]
         picks[r] = {"should_be": best["company"], "cost": best["per_unit"], **{m: chosen_ok(runs[(m, r)], best) for m in have}, **{f"{m}_company": runs[(m, r)].get("chosen_company") for m in have}}
     scores["chosen"] = {"sets": picks, "n": len(ALL), "right": {m: sum(picks[r].get(m, False) for r in ALL) for m in METHODS}}
-    scores["mailbox"] = mailbox_score()
+    box = ROOT / "data" / "dev" / "mailbox"             # 从 300 封里挑信，一直走到结论
+    res = run(box, "full", llm)
+    files["results/runs/full_mailbox.json"] = dump(res)
+    t = score(json.loads((box / "truth.json").read_text(encoding="utf-8")), res, load_tables())
+    scores["mailbox"] = {**mailbox_score(), **{k: t[k] for k in ("companies", "verdict_right", "extra_companies", "stated_fields", "right_fields")}, "chosen": res["chosen_company"]}
     scores["quotes"] = dict(zip(("mails", "dropped", "filled"), quote_counts(llm)))
     scores["total"] = {"sets": len(ALL), "companies": scores["full"]["all"]["companies"], "mails": sum(len(load_mails(ROOT / "data" / "dev" / r)) for r in ALL)}
     files["results/scores.json"] = dump(scores)

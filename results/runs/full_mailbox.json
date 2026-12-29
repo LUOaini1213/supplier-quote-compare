@@ -1,0 +1,1536 @@
+{
+ "request_id": "MAILBOX",
+ "method": "full",
+ "report_currency": "USD",
+ "mailbox": {
+  "total": 300,
+  "picked": [
+   "msg-0165",
+   "msg-0090",
+   "msg-0088",
+   "msg-0078",
+   "msg-0072",
+   "msg-0070",
+   "msg-0063",
+   "msg-0049",
+   "msg-0044"
+  ],
+  "left_out_but_like_a_quote": [
+   "msg-0295",
+   "msg-0291",
+   "msg-0285",
+   "msg-0281",
+   "msg-0259",
+   "msg-0247",
+   "msg-0234",
+   "msg-0209",
+   "msg-0204",
+   "msg-0202",
+   "msg-0197",
+   "msg-0167",
+   "msg-0160",
+   "msg-0159",
+   "msg-0145",
+   "msg-0140",
+   "msg-0136",
+   "msg-0121",
+   "msg-0105",
+   "msg-0098",
+   "msg-0094",
+   "msg-0091",
+   "msg-0082",
+   "msg-0081",
+   "msg-0079",
+   "msg-0077",
+   "msg-0076",
+   "msg-0074",
+   "msg-0073",
+   "msg-0071",
+   "msg-0069",
+   "msg-0068",
+   "msg-0067",
+   "msg-0065",
+   "msg-0062",
+   "msg-0061",
+   "msg-0059",
+   "msg-0056",
+   "msg-0055",
+   "msg-0054",
+   "msg-0053",
+   "msg-0052",
+   "msg-0051",
+   "msg-0050",
+   "msg-0048",
+   "msg-0047",
+   "msg-0046",
+   "msg-0045",
+   "msg-0040",
+   "msg-0039",
+   "msg-0038",
+   "msg-0035",
+   "msg-0033",
+   "msg-0028",
+   "msg-0022",
+   "msg-0016",
+   "msg-0011"
+  ],
+  "why": {
+   "msg-0165": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "msg-0090": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "msg-0088": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "msg-0078": "像报价：lead、moq、payment、price、term",
+   "msg-0072": "像报价：lead、moq、payment、price、term、warranty",
+   "msg-0070": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "msg-0063": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "msg-0049": "像报价：lead、payment、price、quote、term、warranty",
+   "msg-0044": "像报价：lead、moq、payment、price、quote、term、warranty",
+   "msg-0041": "像报价，没点名产品"
+  },
+  "other_products": {
+   "msg-0041": "没写是什么东西"
+  }
+ },
+ "chosen_company": "深圳市广雅照明有限公司",
+ "chosen_mail_id": "msg-0090",
+ "chosen_sender": "linchu@guangya-lighting.example",
+ "chosen_landed_cost": 8.773,
+ "runner_up": "Kelvin Works Ltd",
+ "runner_up_landed_cost": 9.3824,
+ "still_open": [
+  "Brightnest Lighting",
+  "正明灯饰有限公司",
+  "荣丰电器"
+ ],
+ "companies": [
+  {
+   "company": "深圳市广雅照明有限公司",
+   "other_names": [],
+   "senders": [
+    "linchu@guangya-lighting.example"
+   ],
+   "mail_ids": [
+    "msg-0090"
+   ],
+   "binding_mail_id": "msg-0090",
+   "binding_sender": "linchu@guangya-lighting.example",
+   "merged_because": [],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 6.35,
+     "quote": "3000 台以上 | USD 6.35",
+     "mail_id": "msg-0090"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "3000 台以上 | USD 6.35",
+     "mail_id": "msg-0090"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 1000.0,
+       "each": 6.8,
+       "currency": "USD"
+      },
+      {
+       "from": 3000.0,
+       "each": 6.35,
+       "currency": "USD"
+      }
+     ],
+     "quote": "3000 台以上 | USD 6.35",
+     "mail_id": "msg-0090"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB 盐田",
+     "mail_id": "msg-0090"
+    },
+    "named_place": {
+     "value": "Shenzhen",
+     "at_door": false,
+     "quote": "FOB 盐田",
+     "mail_id": "msg-0090"
+    },
+    "moq": {
+     "value": 1000,
+     "quote": "1000 台",
+     "mail_id": "msg-0090"
+    },
+    "lead_time_days": {
+     "value": 35,
+     "quote": "收到定金后 30-35 天",
+     "mail_id": "msg-0090"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% 定金，70% 发货前付清",
+     "mail_id": "msg-0090"
+    },
+    "warranty_months": {
+     "value": 24,
+     "quote": "2 年",
+     "mail_id": "msg-0090"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "CE、RoHS 齐全，见附件",
+     "mail_id": "msg-0090"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 8.773,
+    "total": 26318.99,
+    "quantity": 3000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "6.35 USD × 1（1 USD 换多少美元） × 3,000 件",
+      "total": 19050.0,
+      "per_unit": 6.35
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 95 × 18 立方米",
+      "rate_key": "main_freight|asia_east>europe",
+      "rate": {
+       "per_m3": 95
+      },
+      "total": 1710.0,
+      "per_unit": 0.57
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 19,050.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 57.15,
+      "per_unit": 0.01905
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 18 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 324.0,
+      "per_unit": 0.108
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.03
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 20,817.15 × 3.7%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 3.7
+      },
+      "total": 770.2346,
+      "per_unit": 0.256745
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 21,587.38 × 19%",
+      "rate_key": "import_tax|DE",
+      "rate": {
+       "percent_of_customs_value_and_duty": 19
+      },
+      "total": 4101.6031,
+      "per_unit": 1.367201
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 18 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 216.0,
+      "per_unit": 0.072
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "msg-0090",
+     "date": "2026-11-09",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Kelvin Works Ltd",
+   "other_names": [],
+   "senders": [
+    "sophie@kelvinworks.example"
+   ],
+   "mail_ids": [
+    "msg-0063"
+   ],
+   "binding_mail_id": "msg-0063",
+   "binding_sender": "sophie@kelvinworks.example",
+   "merged_because": [],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 6.6,
+     "quote": "USD 6.60/pc",
+     "mail_id": "msg-0063"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "USD 6.60/pc",
+     "mail_id": "msg-0063"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB Shenzhen",
+     "mail_id": "msg-0063"
+    },
+    "named_place": {
+     "value": "Shenzhen",
+     "at_door": false,
+     "quote": "FOB Shenzhen",
+     "mail_id": "msg-0063"
+    },
+    "moq": {
+     "value": 1000,
+     "quote": "1,000 pcs",
+     "mail_id": "msg-0063"
+    },
+    "lead_time_days": {
+     "value": 38,
+     "quote": "38 days",
+     "mail_id": "msg-0063"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% deposit, 70% before shipment",
+     "mail_id": "msg-0063"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "12 months",
+     "mail_id": "msg-0063"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "CE and RoHS approved",
+     "mail_id": "msg-0063"
+    },
+    "extras": {
+     "value": [
+      {
+       "amount": 900.0,
+       "currency": "USD",
+       "per_unit": false
+      }
+     ],
+     "quote": "USD 900",
+     "mail_id": "msg-0063"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 9.3824,
+    "total": 28147.29,
+    "quantity": 3000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "6.6 USD × 1（1 USD 换多少美元） × 3,000 件",
+      "total": 19800.0,
+      "per_unit": 6.6
+     },
+     {
+      "leg": "extra",
+      "name": "一次性费用",
+      "formula": "900 USD × 1",
+      "total": 900.0,
+      "per_unit": 0.3
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 95 × 18 立方米",
+      "rate_key": "main_freight|asia_east>europe",
+      "rate": {
+       "per_m3": 95
+      },
+      "total": 1710.0,
+      "per_unit": 0.57
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 19,800.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 59.4,
+      "per_unit": 0.0198
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 18 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 324.0,
+      "per_unit": 0.108
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.03
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 21,569.40 × 3.7%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 3.7
+      },
+      "total": 798.0678,
+      "per_unit": 0.266023
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 22,367.47 × 19%",
+      "rate_key": "import_tax|DE",
+      "rate": {
+       "percent_of_customs_value_and_duty": 19
+      },
+      "total": 4249.8189,
+      "per_unit": 1.416606
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 18 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 216.0,
+      "per_unit": 0.072
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "msg-0063",
+     "date": "2026-11-11",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Nordlicht Supply Sp. z o.o",
+   "other_names": [],
+   "senders": [
+    "k.vogel@nordlicht-supply.example"
+   ],
+   "mail_ids": [
+    "msg-0088"
+   ],
+   "binding_mail_id": "msg-0088",
+   "binding_sender": "k.vogel@nordlicht-supply.example",
+   "merged_because": [],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 7.4,
+     "quote": "EUR 7,40 per piece",
+     "mail_id": "msg-0088"
+    },
+    "currency": {
+     "value": "EUR",
+     "quote": "EUR 7,40 per piece",
+     "mail_id": "msg-0088"
+    },
+    "trade_term": {
+     "value": "DAP",
+     "quote": "DAP Hamburg",
+     "mail_id": "msg-0088"
+    },
+    "named_place": {
+     "value": "Hamburg",
+     "at_door": true,
+     "quote": "DAP Hamburg",
+     "mail_id": "msg-0088"
+    },
+    "moq": {
+     "value": 500,
+     "quote": "500 pieces",
+     "mail_id": "msg-0088"
+    },
+    "lead_time_days": {
+     "value": 35,
+     "quote": "5 weeks",
+     "mail_id": "msg-0088"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 0.0,
+      "credit_days": 30,
+      "lc": false
+     },
+     "quote": "net 30 days from invoice",
+     "mail_id": "msg-0088"
+    },
+    "warranty_months": {
+     "value": 24,
+     "quote": "24 months",
+     "mail_id": "msg-0088"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "CE and RoHS declarations are included with each delivery.",
+     "mail_id": "msg-0088"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 9.78,
+    "total": 29340.14,
+    "quantity": 3000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "7.4 EUR × 1.0677（1 EUR 换多少美元） × 3,000 件",
+      "total": 23702.94,
+      "per_unit": 7.90098
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.03
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 23,702.94 × 3.7%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 3.7
+      },
+      "total": 877.0088,
+      "per_unit": 0.292336
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 24,579.95 × 19%",
+      "rate_key": "import_tax|DE",
+      "rate": {
+       "percent_of_customs_value_and_duty": 19
+      },
+      "total": 4670.1903,
+      "per_unit": 1.55673
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船",
+     "海运",
+     "货运保险",
+     "目的港卸货",
+     "目的港到仓库"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "msg-0088",
+     "date": "2026-11-09",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Brightnest Lighting",
+   "other_names": [],
+   "senders": [
+    "leo@brightnest.example"
+   ],
+   "mail_ids": [
+    "msg-0078"
+   ],
+   "binding_mail_id": "msg-0078",
+   "binding_sender": "leo@brightnest.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "warranty"
+   ],
+   "not_stated": [
+    "warranty"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 6.1,
+     "quote": "US$6.10 CIF Hamburg",
+     "mail_id": "msg-0078"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "US$6.10 CIF Hamburg",
+     "mail_id": "msg-0078"
+    },
+    "trade_term": {
+     "value": "CIF",
+     "quote": "CIF Hamburg",
+     "mail_id": "msg-0078"
+    },
+    "named_place": {
+     "value": "Hamburg",
+     "at_door": false,
+     "quote": "CIF Hamburg",
+     "mail_id": "msg-0078"
+    },
+    "moq": {
+     "value": 1000,
+     "quote": "1,000",
+     "mail_id": "msg-0078"
+    },
+    "lead_time_days": {
+     "value": 35,
+     "quote": "35 days",
+     "mail_id": "msg-0078"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "T/T 30/70, the balance before shipment",
+     "mail_id": "msg-0078"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "CE + RoHS certificates are ready",
+     "mail_id": "msg-0078"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "msg-0078",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "en",
+    "subject": "Your quotation: 1 point to confirm (dimmable LED desk lamp, 3,000 pcs)",
+    "body": "Hello Leo Zhang,\n\nThank you for your quotation of 2026-11-10. Before we can compare it with the other offers, please confirm:\n\n1. How long is your warranty? We need at least 12 months.\n\nPlease reply to this email. We will hold your offer out of the comparison until then.\n"
+   }
+  },
+  {
+   "company": "正明灯饰有限公司",
+   "other_names": [],
+   "senders": [
+    "trade@zhengming-light.example"
+   ],
+   "mail_ids": [
+    "msg-0070"
+   ],
+   "binding_mail_id": "msg-0070",
+   "binding_sender": "trade@zhengming-light.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "named_place"
+   ],
+   "not_stated": [
+    "named_place"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 6.5,
+     "quote": "6.50 美金/台",
+     "mail_id": "msg-0070"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "6.50 美金/台",
+     "mail_id": "msg-0070"
+    },
+    "trade_term": {
+     "value": "CIF",
+     "quote": "CIF 宁波",
+     "mail_id": "msg-0070"
+    },
+    "_place_conflict": {
+     "value": "Ningbo",
+     "zh": "宁波",
+     "near_us": false,
+     "quote": "CIF 宁波",
+     "mail_id": "msg-0070"
+    },
+    "moq": {
+     "value": 2000,
+     "quote": "2000 台",
+     "mail_id": "msg-0070"
+    },
+    "lead_time_days": {
+     "value": 30,
+     "quote": "30 天",
+     "mail_id": "msg-0070"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% 定金 + 70% 发货前",
+     "mail_id": "msg-0070"
+    },
+    "warranty_months": {
+     "value": 18,
+     "quote": "18 个月",
+     "mail_id": "msg-0070"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "CE/RoHS 均有",
+     "mail_id": "msg-0070"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "msg-0070",
+     "date": "2026-11-11",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "zh",
+    "subject": "报价还差 1 项，请补充（可调光 LED 台灯，3,000 件）",
+    "body": "您好，外贸部：\n\n谢谢您 2026-11-11 的报价。我们要把几家放在一起比，还差下面 1 项：\n\n1. 您写的是 CIF 宁波，宁波 是装货的地方。CIF 后面应该写目的港，请问是到哪个港？还是想报 FOB 宁波？\n\n麻烦直接回复这封邮件。收到之前，这份报价先不参加比较。\n"
+   }
+  },
+  {
+   "company": "荣丰电器",
+   "other_names": [],
+   "senders": [
+    "ho@wingfung-elec.example"
+   ],
+   "mail_ids": [
+    "msg-0044"
+   ],
+   "binding_mail_id": "msg-0044",
+   "binding_sender": "ho@wingfung-elec.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "certificates"
+   ],
+   "not_stated": [
+    "certificates"
+   ],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 49.0,
+     "quote": "3000 台，每台港币 49 元",
+     "mail_id": "msg-0044"
+    },
+    "currency": {
+     "value": "HKD",
+     "quote": "3000 台，每台港币 49 元",
+     "mail_id": "msg-0044"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB 香港",
+     "mail_id": "msg-0044"
+    },
+    "named_place": {
+     "value": "Hong Kong",
+     "at_door": false,
+     "quote": "FOB 香港",
+     "mail_id": "msg-0044"
+    },
+    "moq": {
+     "value": 1000,
+     "quote": "1000 台",
+     "mail_id": "msg-0044"
+    },
+    "lead_time_days": {
+     "value": 35,
+     "quote": "5 周",
+     "mail_id": "msg-0044"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "30% 订金，余款出货前",
+     "mail_id": "msg-0044"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "12 个月",
+     "mail_id": "msg-0044"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "msg-0044",
+     "date": "2026-11-12",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "zh",
+    "subject": "报价还差 1 项，请补充（可调光 LED 台灯，3,000 件）",
+    "body": "您好，何生：\n\n谢谢您 2026-11-12 的报价。我们要把几家放在一起比，还差下面 1 项：\n\n1. 有没有 CE、RoHS 证书？请附上扫描件，写明有效期。\n\n麻烦直接回复这封邮件。收到之前，这份报价先不参加比较。\n"
+   }
+  },
+  {
+   "company": "天禾半导体照明",
+   "other_names": [],
+   "senders": [
+    "zhoumin@tianhe-led.example"
+   ],
+   "mail_ids": [
+    "msg-0165"
+   ],
+   "binding_mail_id": "msg-0165",
+   "binding_sender": "zhoumin@tianhe-led.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "quote_valid",
+     "text": "报价只到 2026-11-10，今天是 2026-11-20，已经过期",
+     "mail_id": "msg-0165",
+     "quote": "2026 年 11 月 10 日"
+    }
+   ],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 5.95,
+     "quote": "USD 5.95/台",
+     "mail_id": "msg-0165"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "USD 5.95/台",
+     "mail_id": "msg-0165"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB 上海",
+     "mail_id": "msg-0165"
+    },
+    "named_place": {
+     "value": "Shanghai",
+     "at_door": false,
+     "quote": "FOB 上海",
+     "mail_id": "msg-0165"
+    },
+    "moq": {
+     "value": 1000,
+     "quote": "1000 台",
+     "mail_id": "msg-0165"
+    },
+    "lead_time_days": {
+     "value": 30,
+     "quote": "30 天",
+     "mail_id": "msg-0165"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "T/T 30% 定金，70% 发货前",
+     "mail_id": "msg-0165"
+    },
+    "warranty_months": {
+     "value": 24,
+     "quote": "质保两年",
+     "mail_id": "msg-0165"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "有 CE 和 RoHS 证书",
+     "mail_id": "msg-0165"
+    },
+    "valid_until": {
+     "value": "2026-11-10",
+     "quote": "2026 年 11 月 10 日",
+     "mail_id": "msg-0165"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 8.2779,
+    "total": 24833.71,
+    "quantity": 3000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "5.95 USD × 1（1 USD 换多少美元） × 3,000 件",
+      "total": 17850.0,
+      "per_unit": 5.95
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 95 × 18 立方米",
+      "rate_key": "main_freight|asia_east>europe",
+      "rate": {
+       "per_m3": 95
+      },
+      "total": 1710.0,
+      "per_unit": 0.57
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 17,850.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 53.55,
+      "per_unit": 0.01785
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 18 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 324.0,
+      "per_unit": 0.108
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.03
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 19,613.55 × 3.7%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 3.7
+      },
+      "total": 725.7014,
+      "per_unit": 0.2419
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 20,339.25 × 19%",
+      "rate_key": "import_tax|DE",
+      "rate": {
+       "percent_of_customs_value_and_duty": 19
+      },
+      "total": 3864.4578,
+      "per_unit": 1.288153
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 18 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 216.0,
+      "per_unit": 0.072
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "msg-0165",
+     "date": "2026-10-20",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "Luxora Exports",
+   "other_names": [],
+   "senders": [
+    "dinesh@luxora.example"
+   ],
+   "mail_ids": [
+    "msg-0049"
+   ],
+   "binding_mail_id": "msg-0049",
+   "binding_sender": "dinesh@luxora.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "warranty",
+     "text": "质保 6 个月，少于要求的 12 个月",
+     "mail_id": "msg-0049",
+     "quote": "6 months warranty on the driver and LEDs"
+    }
+   ],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 6.05,
+     "quote": "USD 6.05 per piece",
+     "mail_id": "msg-0049"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "USD 6.05 per piece",
+     "mail_id": "msg-0049"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "FOB Nhava Sheva",
+     "mail_id": "msg-0049"
+    },
+    "named_place": {
+     "value": "Nhava Sheva",
+     "at_door": false,
+     "quote": "FOB Nhava Sheva",
+     "mail_id": "msg-0049"
+    },
+    "moq": {
+     "value": 1500,
+     "quote": "1500 pcs",
+     "mail_id": "msg-0049"
+    },
+    "lead_time_days": {
+     "value": 35,
+     "quote": "35 days",
+     "mail_id": "msg-0049"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 40.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "40% advance and balance against documents",
+     "mail_id": "msg-0049"
+    },
+    "warranty_months": {
+     "value": 6,
+     "quote": "6 months warranty on the driver and LEDs",
+     "mail_id": "msg-0049"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "CE and RoHS",
+     "mail_id": "msg-0049"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 8.3647,
+    "total": 25093.97,
+    "quantity": 3000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "6.05 USD × 1（1 USD 换多少美元） × 3,000 件",
+      "total": 18150.0,
+      "per_unit": 6.05
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 90 × 18 立方米",
+      "rate_key": "main_freight|asia_south>europe",
+      "rate": {
+       "per_m3": 90
+      },
+      "total": 1620.0,
+      "per_unit": 0.54
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 18,150.00 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 54.45,
+      "per_unit": 0.01815
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 18 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 324.0,
+      "per_unit": 0.108
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.03
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 19,824.45 × 3.7%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 3.7
+      },
+      "total": 733.5047,
+      "per_unit": 0.244502
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 20,557.95 × 19%",
+      "rate_key": "import_tax|DE",
+      "rate": {
+       "percent_of_customs_value_and_duty": 19
+      },
+      "total": 3906.0114,
+      "per_unit": 1.302004
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 18 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 216.0,
+      "per_unit": 0.072
+     }
+    ],
+    "seller_pays": [
+     "工厂到装货港",
+     "出口报关",
+     "装船"
+    ],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "msg-0049",
+     "date": "2026-11-12",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  },
+  {
+   "company": "阿健",
+   "other_names": [],
+   "senders": [
+    "jian@lumi-factory.example"
+   ],
+   "mail_ids": [
+    "msg-0072"
+   ],
+   "binding_mail_id": "msg-0072",
+   "binding_sender": "jian@lumi-factory.example",
+   "merged_because": [],
+   "verdict": "does_not_meet",
+   "reasons": [
+    {
+     "rule": "certificates",
+     "text": "要 CE、RoHS，对方没有 RoHS",
+     "mail_id": "msg-0072",
+     "quote": "CE 有，RoHS 还在做，估计明年二月拿到"
+    }
+   ],
+   "missing": [],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 41.0,
+     "quote": "41 块一台",
+     "mail_id": "msg-0072"
+    },
+    "currency": {
+     "value": "CNY",
+     "quote": "41 块一台",
+     "mail_id": "msg-0072"
+    },
+    "trade_term": {
+     "value": "EXW",
+     "quote": "EXW",
+     "mail_id": "msg-0072"
+    },
+    "named_place": {
+     "value": "Zhongshan",
+     "at_door": false,
+     "quote": "EXW",
+     "mail_id": "msg-0072"
+    },
+    "moq": {
+     "value": 1000,
+     "quote": "1000 台起订",
+     "mail_id": "msg-0072"
+    },
+    "lead_time_days": {
+     "value": 25,
+     "quote": "25 天能好",
+     "mail_id": "msg-0072"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "定金 30%，尾款出货前给",
+     "mail_id": "msg-0072"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "保修一年",
+     "mail_id": "msg-0072"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "lacking": [
+       "RoHS"
+      ],
+      "vague": []
+     },
+     "quote": "CE 有，RoHS 还在做，估计明年二月拿到",
+     "mail_id": "msg-0072"
+    }
+   },
+   "landed_cost": {
+    "currency": "USD",
+    "per_unit": 8.7092,
+    "total": 26127.47,
+    "quantity": 3000,
+    "lines": [
+     {
+      "leg": "goods",
+      "name": "货款",
+      "formula": "41 CNY × 0.149632（1 CNY 换多少美元） × 3,000 件",
+      "total": 18404.736,
+      "per_unit": 6.134912
+     },
+     {
+      "leg": "origin_inland",
+      "name": "工厂到装货港",
+      "formula": "每立方米 14 × 18 立方米",
+      "rate_key": "origin_inland|inland",
+      "rate": {
+       "per_m3": 14
+      },
+      "total": 252.0,
+      "per_unit": 0.084
+     },
+     {
+      "leg": "export_clearance",
+      "name": "出口报关",
+      "formula": "每票 60",
+      "rate_key": "export_clearance|default",
+      "rate": {
+       "per_shipment": 60
+      },
+      "total": 60.0,
+      "per_unit": 0.02
+     },
+     {
+      "leg": "origin_loading",
+      "name": "装船",
+      "formula": "每立方米 10 × 18 立方米",
+      "rate_key": "origin_loading|default",
+      "rate": {
+       "per_m3": 10
+      },
+      "total": 180.0,
+      "per_unit": 0.06
+     },
+     {
+      "leg": "main_freight",
+      "name": "海运",
+      "formula": "每立方米 95 × 18 立方米",
+      "rate_key": "main_freight|asia_east>europe",
+      "rate": {
+       "per_m3": 95
+      },
+      "total": 1710.0,
+      "per_unit": 0.57
+     },
+     {
+      "leg": "insurance",
+      "name": "货运保险",
+      "formula": "货款 18,404.74 × 0.3%",
+      "rate_key": "insurance|default",
+      "rate": {
+       "percent_of_goods": 0.3
+      },
+      "total": 55.2142,
+      "per_unit": 0.018405
+     },
+     {
+      "leg": "dest_port",
+      "name": "目的港卸货",
+      "formula": "每立方米 18 × 18 立方米",
+      "rate_key": "dest_port|default",
+      "rate": {
+       "per_m3": 18
+      },
+      "total": 324.0,
+      "per_unit": 0.108
+     },
+     {
+      "leg": "import_clearance",
+      "name": "进口报关",
+      "formula": "每票 90",
+      "rate_key": "import_clearance|default",
+      "rate": {
+       "per_shipment": 90
+      },
+      "total": 90.0,
+      "per_unit": 0.03
+     },
+     {
+      "leg": "duty",
+      "name": "关税",
+      "formula": "计税基数 20,661.95 × 3.7%",
+      "rate_key": "duty|request",
+      "rate": {
+       "percent_of_customs_value": 3.7
+      },
+      "total": 764.4922,
+      "per_unit": 0.254831
+     },
+     {
+      "leg": "import_tax",
+      "name": "进口环节税",
+      "formula": "计税基数 21,426.44 × 19%",
+      "rate_key": "import_tax|DE",
+      "rate": {
+       "percent_of_customs_value_and_duty": 19
+      },
+      "total": 4071.024,
+      "per_unit": 1.357008
+     },
+     {
+      "leg": "dest_inland",
+      "name": "目的港到仓库",
+      "formula": "每立方米 12 × 18 立方米",
+      "rate_key": "dest_inland|port",
+      "rate": {
+       "per_m3": 12
+      },
+      "total": 216.0,
+      "per_unit": 0.072
+     }
+    ],
+    "seller_pays": [],
+    "customs_value_basis": "CIF",
+    "notes": []
+   },
+   "history": [
+    {
+     "mail_id": "msg-0072",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": null
+  }
+ ],
+ "dropped_quotes": 1
+}

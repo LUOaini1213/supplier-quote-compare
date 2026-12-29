@@ -82,7 +82,7 @@
 
 最后选中的公司对不对，{{chosen.n}} 个要求里：本方案对 {{chosen.right.full}} 个，关键词规则对 {{chosen.right.rules}} 个，直接选标价最低对 {{chosen.right.lowest}} 个。这一行也是改完以后的。
 
-挑信这一步另外试过：把 9 封台灯报价混进 {{mailbox.mails}} 封的模拟邮箱，挑出 {{mailbox.picked}} 封，漏 {{mailbox.lost}} 封，多拿 {{mailbox.extra}} 封。大模型读 {{quotes.mails}} 封信时，程序丢掉它抄的 {{quotes.dropped}} 句，又用关键词补回 {{quotes.filled}} 项。
+整个邮箱也试过：把 9 封台灯报价混进 {{mailbox.mails}} 封的模拟邮箱，便宜的规则挑出 {{mailbox.picked}} 封，漏 {{mailbox.lost}} 封，多拿 {{mailbox.extra}} 封；大模型读完，{{mailbox.companies}} 家的结论对 {{mailbox.verdict_right}} 家，多出别的产品 {{mailbox.extra_companies}} 家。这也是改过的成绩：第一次跑丢了 1 家（信里只写型号「Model K3」），又多收了 1 家卖螺栓的。大模型读 {{quotes.mails}} 封信时，程序丢掉它抄的 {{quotes.dropped}} 句，又用关键词补回 {{quotes.filled}} 项。
 
 ## 自己跑
 

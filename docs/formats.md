@@ -58,7 +58,7 @@ python -m eval.score <文件夹> <结果文件> [<文件夹2> <结果文件2> ..
 | 字段 | 说明 |
 |---|---|
 | `product`、`quantity`、`destination`、`today` | 必填。`product` 会写进给大模型的提示词，请写英文或中文的全名，最后一个词是东西本身（desk lamp、laptop stand） |
-| `product_keywords` | 认产品用的词，中英文都写。邮箱里有别的产品的报价时很重要。项目名也可以写进来 |
+| `product_keywords` | 认产品用的词，中英文都写。邮箱里有别的产品的报价时很重要，同义词尽量写全（laptop stand、notebook stand、laptop riser）。项目名也可以写进来 |
 | `destination` | `place` 是仓库所在地；仓库不在港口时另写 `port`；地名不在表里时写 `country`（两位代码，如 US） |
 | `unit` | 默认 `pcs`。按重量买就写 `kg` |
 | `volume_m3_per_unit` | 每件体积，立方米。运费按体积算时必填 |

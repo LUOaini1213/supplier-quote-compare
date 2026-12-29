@@ -197,3 +197,12 @@ def test_a_bare_number_is_read_with_its_sentence():
     assert r["fields"]["unit_price"]["value"] == 6.35 and r["fields"]["currency"]["value"] == "USD"
     r, _ = run({"price_lines": ["76.20"]}, body="The price per dozen lamps is 76.20, desk lamp model A." + rest)
     assert r["fields"]["unit_price"]["value"] == 6.35 and r["missing"] == ["currency"]
+
+
+def test_very_long_mails_are_shortened_for_the_model_only():
+    from sqc.readers import prompt_for, shorten
+    body = "\n".join(["Desk lamp USD 6.35 per piece."] + [f"Line {i} about our factory history and values." for i in range(900)] + ["FOB Shenzhen, MOQ 1,000 pcs."])
+    short = shorten(body)
+    assert short.startswith("Desk lamp USD 6.35") and short.endswith("MOQ 1,000 pcs.") and len(short) < 12000 and "[...]" in short
+    assert shorten("a short mail") == "a short mail"
+    assert "The buyer wants: desk lamp" in prompt_for({"subject": "x"}, body, REQ)

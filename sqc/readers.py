@@ -202,7 +202,24 @@ SCHEMA = {"type": "object", "properties": {"product": STR, "price_lines": LST, "
           "required": ["product", "price_lines", "trade_term", "moq", "lead_time", "payment", "warranty", "certificates", "valid_until", "extra_costs", "company", "status"]}
 
 
+def shorten(text: str, limit: int = 2600) -> str:
+    """太长的信只给大模型看头和尾，免得超出它一次能读的长度、把前面的说明挤掉。核对原话时仍用整封信。"""
+    size = lambda s: sum(0.3 if ch.isascii() else 1.0 for ch in s)      # 粗算：英文约 3 到 4 个字母一个词元，中文约一个字一个
+    if size(text) <= limit:
+        return text
+    head, tail, used = [], [], 0.0
+    lines = text.split("\n")
+    while lines and used < limit * 0.7:
+        used += size(lines[0]) + 1
+        head.append(lines.pop(0))
+    while lines and used < limit:
+        used += size(lines[-1]) + 1
+        tail.insert(0, lines.pop())
+    return "\n".join([*head, "[...]", *tail])
+
+
 def prompt_for(mail: dict, text: str, req: dict) -> str:
+    text = shorten(text)
     return (f"{INSTRUCTIONS}\nThe buyer wants: {req['product']}\n\nSubject: {mail['subject']}\n--- email starts ---\n{text}\n--- email ends ---\n"
             "Return the JSON.")
 

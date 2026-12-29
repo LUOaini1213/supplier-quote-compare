@@ -57,7 +57,13 @@
    "R10-23": "像报价：lead、moq、payment、price、quote、term、warranty",
    "R10-24": "像报价：lead、moq、payment、price、quote、term、warranty"
   },
-  "other_products": {}
+  "other_products": {
+   "R10-05": "没写是什么东西",
+   "R10-11": "没写是什么东西",
+   "R10-13": "没写是什么东西",
+   "R10-14": "没写是什么东西",
+   "R10-17": "没写是什么东西"
+  }
  },
  "chosen_company": "Hannah Reid",
  "chosen_mail_id": "R10-01",
@@ -1923,7 +1929,9 @@
      "what": "第一次报价"
     }
    ],
-   "warnings": [],
+   "warnings": [
+    "邮件 R10-17 报的是「没写是什么东西」，和要买的产品名对不上，请核对"
+   ],
    "follow_up": {
     "language": "zh",
     "subject": "报价还差 4 项，请补充（竹砧板，2,000 件）",
@@ -2124,7 +2132,9 @@
      "what": "第一次报价"
     }
    ],
-   "warnings": [],
+   "warnings": [
+    "邮件 R10-05 报的是「没写是什么东西」，和要买的产品名对不上，请核对"
+   ],
    "follow_up": null
   },
   {
@@ -2477,7 +2487,9 @@
      "what": "第一次报价"
     }
    ],
-   "warnings": [],
+   "warnings": [
+    "邮件 R10-13 报的是「没写是什么东西」，和要买的产品名对不上，请核对"
+   ],
    "follow_up": null
   },
   {
@@ -2934,7 +2946,9 @@
      "what": "第一次报价"
     }
    ],
-   "warnings": [],
+   "warnings": [
+    "邮件 R10-11 报的是「没写是什么东西」，和要买的产品名对不上，请核对"
+   ],
    "follow_up": null
   },
   {
@@ -3125,7 +3139,9 @@
      "what": "第一次报价"
     }
    ],
-   "warnings": [],
+   "warnings": [
+    "邮件 R10-14 报的是「没写是什么东西」，和要买的产品名对不上，请核对"
+   ],
    "follow_up": null
   }
  ],
