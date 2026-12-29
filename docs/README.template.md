@@ -52,35 +52,32 @@
 
 ## 考了多少分
 
-题是自己写的：6 个采购要求，{{total.companies}} 家供应商，{{total.mails}} 封邮件，中文英文大约各一半，配一份标准答案。前 4 个要求用来写规则，后 2 个留着最后看。及格线在写程序之前就定好了（见 `docs/design.md`）。
+一共 {{total.companies}} 家、{{total.mails}} 封模拟邮件，分成几批。及格线在写程序之前就定好了（见 `docs/design.md`）。下面都是**第一次看的成绩**：程序当时没见过这一批，看完才改。
 
-留出的 2 个要求，{{first.full.companies}} 家，**第一次看的成绩**：
+| 题 | 谁写的 | 看什么 | 及格线 | 大模型加程序（本方案） | 只用关键词规则 |
+|---|---|---|---|---:|---:|
+| 留出的 {{first.held_out.full.companies}} 家 | AI 助手，和写程序的是同一个 | 写明的条款读对 | 95% 以上 | {{first.held_out.full.right_fields}} / {{first.held_out.full.stated_fields}}（{{first.held_out.full.field_accuracy|pct}}） | {{first.held_out.rules.right_fields}} / {{first.held_out.rules.stated_fields}}（{{first.held_out.rules.field_accuracy|pct}}） |
+| | | 缺的条款找出 | 90% 以上 | {{first.held_out.full.missing_found}} / {{first.held_out.full.missing_terms}} | {{first.held_out.rules.missing_found}} / {{first.held_out.rules.missing_terms}} |
+| | | 缺条款却给了价格 | 不超过 2% | {{first.held_out.full.firm_price_given}} / {{first.held_out.full.companies_with_missing}} 家 | {{first.held_out.rules.firm_price_given}} / {{first.held_out.rules.companies_with_missing}} 家 |
+| 换人写的 {{first.second_author.full.companies}} 家 | 另一个本机模型 gemma3:4b，照程序出的标准表写 | 写明的条款读对 | 95% 以上 | {{first.second_author.full.right_fields}} / {{first.second_author.full.stated_fields}}（{{first.second_author.full.field_accuracy|pct}}） | {{first.second_author.rules.right_fields}} / {{first.second_author.rules.stated_fields}}（{{first.second_author.rules.field_accuracy|pct}}） |
+| | | 缺的条款找出 | 90% 以上 | {{first.second_author.full.missing_found}} / {{first.second_author.full.missing_terms}} | {{first.second_author.rules.missing_found}} / {{first.second_author.rules.missing_terms}} |
+| | | 缺条款却给了价格 | 不超过 2% | {{first.second_author.full.firm_price_given}} / {{first.second_author.full.companies_with_missing}} 家 | {{first.second_author.rules.firm_price_given}} / {{first.second_author.rules.companies_with_missing}} 家 |
+| 换口气写的 {{first.voices.full.companies}} 家 | AI 助手，故意用聊天口气、中英混写 | 写明的条款读对 | 95% 以上 | {{first.voices.full.right_fields}} / {{first.voices.full.stated_fields}}（{{first.voices.full.field_accuracy|pct}}） | {{first.voices.rules.right_fields}} / {{first.voices.rules.stated_fields}}（{{first.voices.rules.field_accuracy|pct}}） |
+| | | 缺的条款找出 | 90% 以上 | {{first.voices.full.missing_found}} / {{first.voices.full.missing_terms}} | {{first.voices.rules.missing_found}} / {{first.voices.rules.missing_terms}} |
+| | | 缺条款却给了价格 | 不超过 2% | {{first.voices.full.firm_price_given}} / {{first.voices.full.companies_with_missing}} 家 | {{first.voices.rules.firm_price_given}} / {{first.voices.rules.companies_with_missing}} 家 |
+| 设了圈套的 {{first.decoys.full.companies}} 家 | AI 助手，每封缺一项，又故意写上看着像的话 | 写明的条款读对 | 95% 以上 | {{first.decoys.full.right_fields}} / {{first.decoys.full.stated_fields}}（{{first.decoys.full.field_accuracy|pct}}） | {{first.decoys.rules.right_fields}} / {{first.decoys.rules.stated_fields}}（{{first.decoys.rules.field_accuracy|pct}}） |
+| | | 缺的条款找出 | 90% 以上 | {{first.decoys.full.missing_found}} / {{first.decoys.full.missing_terms}} | {{first.decoys.rules.missing_found}} / {{first.decoys.rules.missing_terms}} |
+| | | 缺条款却给了价格 | 不超过 2% | {{first.decoys.full.firm_price_given}} / {{first.decoys.full.companies_with_missing}} 家 | {{first.decoys.rules.firm_price_given}} / {{first.decoys.rules.companies_with_missing}} 家 |
 
-| | 及格线 | 大模型加程序（本方案） | 只用关键词规则 | 同一个大模型一步作答 |
-|---|---:|---:|---:|---:|
-| 写明的条款读对 | 95% 以上 | {{first.full.right_fields}} / {{first.full.stated_fields}}（{{first.full.field_accuracy|pct}}） | {{first.rules.right_fields}} / {{first.rules.stated_fields}}（{{first.rules.field_accuracy|pct}}） | {{onestep.held_out.right_fields}} / {{onestep.held_out.stated_fields}}（{{onestep.held_out.field_accuracy|pct}}） |
-| 缺的条款找出 | 90% 以上 | {{first.full.missing_found}} / {{first.full.missing_terms}} | {{first.rules.missing_found}} / {{first.rules.missing_terms}} | {{onestep.held_out.missing_found}} / {{onestep.held_out.missing_terms}} |
-| 缺条款却给了价格 | 不超过 2% | {{first.full.firm_price_given}} / {{first.full.companies_with_missing}} 家 | {{first.rules.firm_price_given}} / {{first.rules.companies_with_missing}} 家 | {{onestep.held_out.firm_price_given}} / {{onestep.held_out.companies_with_missing}} 家 |
-| 结论对 | | {{first.full.verdict_right}} / {{first.full.companies}} 家 | {{first.rules.verdict_right}} / {{first.rules.companies}} 家 | {{onestep.held_out.verdict_right}} / {{onestep.held_out.companies}} 家 |
+{{HONEST}}
 
-看完以后改了一处程序错误（把「CE」认成了 reference 里的 ce），再跑一次，本方案是 {{full.held_out.right_fields}} / {{full.held_out.stated_fields}}。这个数是看过题以后的，只作参考。
+同一个大模型一步作答（把要求、费用表和邮件都给它，让它直接说结论和到手成本），在留出的 {{onestep.held_out.companies}} 家上：条款读对 {{onestep.held_out.right_fields}} / {{onestep.held_out.stated_fields}}，缺的条款只找出 {{onestep.held_out.missing_found}} / {{onestep.held_out.missing_terms}}，结论对 {{onestep.held_out.verdict_right}} / {{onestep.held_out.companies}}，{{onestep.held_out.costs_total}} 家可以比的里面到手成本算对 {{onestep.held_out.costs_right}} 家。本方案这 {{full.held_out.costs_total}} 家算对 {{full.held_out.costs_right}} 家。让小模型自己算账是不行的。
 
-用来写规则的 4 个要求，{{full.dev.companies}} 家：
+每一批看完都改了程序，改完再跑，{{full.all.companies}} 家合起来条款读对 {{full.all.right_fields}} / {{full.all.stated_fields}}，缺的条款找出 {{full.all.missing_found}} / {{full.all.missing_terms}}，缺条款却给价格的 {{full.all.firm_price_given}} 家。**这个数是看过题以后的，只能说明改对了，不能当成绩。**
 
-| | 大模型加程序（本方案） | 只用关键词规则 |
-|---|---:|---:|
-| 写明的条款读对 | {{full.dev.right_fields}} / {{full.dev.stated_fields}} | {{rules.dev.right_fields}} / {{rules.dev.stated_fields}} |
-| 缺的条款找出 | {{full.dev.missing_found}} / {{full.dev.missing_terms}} | {{rules.dev.missing_found}} / {{rules.dev.missing_terms}} |
-| 缺条款却给了价格 | {{full.dev.firm_price_given}} / {{full.dev.companies_with_missing}} 家 | {{rules.dev.firm_price_given}} / {{rules.dev.companies_with_missing}} 家 |
-| 结论对 | {{full.dev.verdict_right}} / {{full.dev.companies}} 家 | {{rules.dev.verdict_right}} / {{rules.dev.companies}} 家 |
+最后选中的公司对不对，{{chosen.n}} 个要求里：本方案对 {{chosen.right.full}} 个，关键词规则对 {{chosen.right.rules}} 个，直接选标价最低对 {{chosen.right.lowest}} 个。这一行也是改完以后的。
 
-最后选中的公司对不对，6 个要求里：本方案对 {{chosen.all.full}} 个，关键词规则对 {{chosen.all.rules}} 个，直接选标价最低对 {{chosen.all.lowest}} 个。一步作答只在留出的 2 个要求上跑（每家要半分钟以上），对 {{chosen.right.onestep.held_out}} 个。
-
-**要说清楚的一点：在这套题上，大模型没有比关键词规则强多少。** 题和规则出自同一个写作者，关键词当然认得自己的说法。两种做法真正不同的有两处：一封信里报了两个型号，关键词规则拿了便宜的那个型号的价，结果那次选错了公司；另一封信里，关键词规则把「2.5 吨」里的 2.5 当成了单价。大模型值不值得用，要看别人写的邮件。
-
-同一个大模型一步作答，在留出的题上{{ONESTEP}}
-
-挑信这一步另外试过：把 9 封台灯报价混进 {{mailbox.mails}} 封的模拟邮箱，挑出 {{mailbox.picked}} 封，漏 {{mailbox.lost}} 封，多拿 {{mailbox.extra}} 封。
+挑信这一步另外试过：把 9 封台灯报价混进 {{mailbox.mails}} 封的模拟邮箱，挑出 {{mailbox.picked}} 封，漏 {{mailbox.lost}} 封，多拿 {{mailbox.extra}} 封。大模型读 {{quotes.mails}} 封信时，程序丢掉它抄的 {{quotes.dropped}} 句，又用关键词补回 {{quotes.filled}} 项。
 
 ## 自己跑
 

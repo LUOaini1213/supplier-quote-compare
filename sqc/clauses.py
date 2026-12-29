@@ -236,7 +236,7 @@ TERM_WORDS = [("DDP", r"\bDDP(?![A-Za-z])|delivered,? duty paid|完税后交货|
 DOOR = re.compile(r"your (?:own )?(?:\w+ )?(?:door|warehouse|address|site|premises|dc|distribution cent\w+|facility)|to (?:the )?door|你们?(?:仓库|公司|指定)|贵司(?:仓库|指定)|您(?:的|们)?仓库|送到门|到门|送货上门|到仓", I)
 NOT_A_PLACE = re.compile(r"^(?:price|prices|terms?|basis|value|and|with|per|usd|eur|cny|rmb|gbp|sgd|hkd|aud|myr|jpy|moq|china|vietnam|india|malaysia|taiwan|thailand|"
                          r"turkey|germany|main|any|port|ports|our|your|the|for|at|to|is|as|or|incoterms?|offer|quotation|unit|each|only|by|sea|air|in|on|from|"
-                         r"minimum|lead|delivery|payment|t/t|warranty|dear|regards|best|sorry|tbc|tbd|tba|cost|shipment|freight|both|all|gst|vat|tax|taxes|duty|duties|incl|including|customs|europe|european|eu|usa?|uk|asia|asian|africa|south|north|east|west|chinese|nearest|own|main)$", I)
+                         r"minimum|lead|delivery|payment|t/t|warranty|dear|regards|best|sorry|tbc|tbd|tba|cost|shipment|freight|both|all|gst|vat|tax|taxes|duty|duties|incl|including|customs|europe|european|eu|usa?|uk|asia|asian|africa|south|north|east|west|chinese|nearest|own|main|origin|factory|warehouse|please|pls|let|hope|thank|thanks|sincerely|sample|balance|deposit|production|valid|packing|package|total|also|we|i|you|this|that|if|no|not|yes|ok)$", I)
 
 
 EITHER = re.compile(r"\bor\b|either|up to you|whatever|as you (?:like|prefer|wish)|your choice|或者?|都可以|都行|都能|随[您你]|看[您你]", I)

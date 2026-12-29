@@ -160,3 +160,21 @@ def test_wrong_place_after_the_term_gets_the_right_question():
     assert "深圳 是装货的地方" in ask.draft(r, REQ, "X", "Amy", "zh", "2026-11-10")["body"]
     r, _ = run({"trade_term": "CIF Rotterdam"})
     assert "What is your price to Hamburg?" in ask.draft(r, REQ, "X", "Amy", "en", "2026-11-10")["body"]
+
+
+def test_a_bare_price_is_judged_by_the_words_around_it():
+    """大模型只抄了一个价，前后的话说明它不是这次的单价。"""
+    rest = " FOB Shenzhen. MOQ 1,000 pcs. 35 days. 30% deposit, 70% before shipment. 2 years warranty. CE and RoHS certificates"
+    for body in ("Desk lamp. Last year a similar lamp was USD 6.10, I will confirm the new price tomorrow.", "台灯，去年这款是 USD 6.10，新价明天给您。", "Desk lamp samples cost USD 6.10 each.", "Desk lamps, total USD 6.10 for all."):
+        r, _ = run({"price_lines": ["USD 6.10"]}, body=body + rest)
+        assert r["landed_cost"] is None and "unit_price" in r["missing"], body
+    r, _ = run({"price_lines": ["USD 6.60", "USD 6.35"]}, body="Desk lamp USD 6.60 作废，现在是 USD 6.35." + rest)
+    assert r["fields"]["unit_price"]["value"] == 6.35
+
+
+def test_short_quotes_are_read_with_their_sentence():
+    rest = " Desk lamp USD 6.35 per piece. MOQ 1,000 pcs. 35 days. 30% deposit, 70% before shipment. 2 years warranty."
+    r, _ = run({"certificates": "CE"}, body="FOB Shenzhen. If you need CE and RoHS please tell us, we can ask the lab." + rest)
+    assert "certificates" in r["missing"] and r["landed_cost"] is None
+    r, _ = run({"trade_term": "FOB"}, body="We can do FOB or CIF, as you like. CE and RoHS certificates." + rest)
+    assert "trade_term" in r["missing"] and r["landed_cost"] is None

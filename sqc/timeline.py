@@ -6,7 +6,7 @@ import re
 
 from . import clauses as c
 from .numbers import digits, plain
-from .readers import GO_BACK, SAME_REST
+from .readers import GO_BACK, SAME_REST, sentences
 
 I = re.I | re.A              # 不分大小写；英文单词的边界只看英文字母，中文紧挨着也算边界
 
@@ -24,8 +24,11 @@ def read_fields(reading: dict, mail: dict, text: str, req: dict, tables: dict, c
     # 单价，可能有几档
     rows, said = [], c.stated_currency(whole)
     for line in q["price_lines"]:
+        i = text.find(line)
+        before, after = (plain(text[max(0, i - 24):i]), plain(text[i + len(line):i + len(line) + 24])) if i >= 0 else ("", "")
+        gone = bool(c.OLD_BEFORE.search(before) or c.OLD_AFTER.search(after))      # “不是 8.60”“4.50 作废”
         for p in c.read_prices(line, req, packs, trusted=True):
-            rows.append({**p, "quote": line})
+            rows.append({**p, "old": p["old"] or gone, "quote": line})
     if rows:
         rows = _settle(rows, text)
         out["price"] = _field(_price_rows(rows, said, country), rows[0]["quote"], mid)
@@ -33,6 +36,8 @@ def read_fields(reading: dict, mail: dict, text: str, req: dict, tables: dict, c
     # 交货条件和地点
     for s in [*q["trade_term"], *([] if q["trade_term"] else q["price_lines"])]:
         hit = c.read_term(s)
+        if hit and s in text and c.read_term(_sentence_of(s, text)) is None:
+            continue                                  # 整句说的是“FOB 或 CIF 都可以”
         if hit:
             # 同一个条件可能写了几处，港口只在其中一处写明，所以带这个条件的行都看一遍
             place, said_at = None, s
@@ -81,7 +86,7 @@ def read_fields(reading: dict, mail: dict, text: str, req: dict, tables: dict, c
         if v is not None:
             out["warranty"] = _field(v, s, mid)
             break
-    certs = [(c.read_certificates(s, req), s) for s in q["certificates"]]
+    certs = [(c.read_certificates(_sentence_of(s, text), req), s) for s in q["certificates"]]      # 看整句：“需要 FDA 的话请说”不算有
     certs = [(v, s) for v, s in certs if v]
     if certs:
         lack = [x for v, _ in certs for x in v["lacking"]]
@@ -101,6 +106,10 @@ def read_fields(reading: dict, mail: dict, text: str, req: dict, tables: dict, c
     if re.search(r"含税|tax(?:es)? included|incl(?:uding|\.)? (?:gst|vat|tax)|(?:gst|vat) (?:is )?included", plain(text), I) and not re.search("不含税|未税", text):
         out["tax_included"] = _field(True, "", mid)
     return out
+
+
+def _sentence_of(s: str, text: str) -> str:
+    return next((x for x in sentences(text) if s in x), s)
 
 
 def _line_of(s: str, text: str) -> str:
@@ -261,7 +270,7 @@ _NAMES = {"price": "单价", "term": "交货条件", "moq": "起订量", "lead_t
 
 
 def _status_quote(it: dict) -> str:
-    from .readers import WITHDRAW, sentences
+    from .readers import WITHDRAW
     if it["reading"].get("status"):
         return it["reading"]["status"]
     return next((s for s in sentences(it["text"]) if WITHDRAW.search(plain(s)) or GO_BACK.search(plain(s)) or relative_change(s)), "")
