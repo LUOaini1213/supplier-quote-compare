@@ -1,0 +1,120 @@
+#request
+{"id":"R9","product":"ceramic coffee mug","product_zh":"陶瓷马克杯","product_keywords":["mug","马克杯","陶瓷杯","咖啡杯"],
+ "quantity":4000,"unit":"pcs","destination":{"place":"Rotterdam"},"today":"2026-11-20","report_currency":"USD",
+ "volume_m3_per_unit":0.0015,"weight_kg_per_unit":0.4,"duty_percent":12,
+ "rules":{"max_lead_days":45,"max_deposit_percent":40,"min_warranty_months":6,"required_certificates":["FDA"]}}
+
+#mail A1
+From: Ivy <ivy@glazehouse.example>
+Date: 2026-11-10T09:00:00+08:00
+Subject: mug quotation
+
+Hi, mug 1.15 per piece FOB Shenzhen. A sample costs USD 20 plus courier, refundable later. MOQ 1000 pcs, 35 days after deposit, 30% deposit and 70% before shipment. FDA passed, 12 months warranty. Our bank account is in USD.
+
+#mail B1
+From: 孙小姐 <sun@jdz-cup.example>
+Date: 2026-11-10T09:30:00+08:00
+Subject: 马克杯报价
+
+您好，马克杯 0.98 美元/个，FOB 价。工厂在景德镇，我们每个月都有货发到鹿特丹。起订 2000 个，交期 40 天，定金 30%，尾款发货前付清。FDA 有，质保一年。
+
+#mail C1
+From: Bruno <bruno@terraforma.example>
+Date: 2026-11-10T10:00:00+01:00
+Subject: Offer mugs
+
+Hello, for your 4,000 mugs the price is EUR 1.32 each, FOB Leixoes. For smaller orders the price goes up a little. 30 days, 40% deposit, balance before shipment, FDA certificate, 12 months guarantee.
+
+#mail D1
+From: 老秦 <qin@zibo-taoci.example>
+Date: 2026-11-10T10:30:00+08:00
+Subject: 陶瓷杯
+
+老板好，陶瓷杯 7.2 元一个，FOB 青岛，3000 个起订。样品 7 天寄出，海运到鹿特丹大概 32 天。大货时间要看窑炉排期，定下来再告诉您。定金三成，发货前付清。FDA 有报告，保半年。
+
+#mail E1
+From: Fiona Grant <fiona@claycraft.example>
+Date: 2026-11-10T11:00:00+00:00
+Subject: Ceramic mugs
+
+Dear buyer, USD 1.28 per mug, CIF Rotterdam. Minimum 2,000 mugs. Lead time 5 weeks. We accept T/T or PayPal, and terms can be discussed once you confirm. FDA certified, one-year warranty.
+
+#mail F1
+From: 小崔 <cui@liling-ciqi.example>
+Date: 2026-11-10T11:30:00+08:00
+Subject: 咖啡杯报价
+
+咖啡杯 USD 1.05/个，FOB 上海，起订 1500 个，30 天交货，30% 定金，70% 发货前。FDA 证书有。我们做了 15 年陶瓷，质量您放心，有问题随时找我。
+
+#mail G1
+From: Marek <marek@bolesware.example>
+Date: 2026-11-10T12:00:00+01:00
+Subject: Mugs from Poland
+
+Hi, 1,45 EUR per mug, DAP Rotterdam. We need 1000 pcs or more. 4 weeks. 30% deposit, rest before shipment. 24 months warranty. If you need FDA please tell us, we can check with the lab.
+
+#mail H1
+From: 阿峰 <feng@dehua-cup.example>
+Date: 2026-11-10T12:30:00+08:00
+Subject: 马克杯 4000 个
+
+马克杯 USD 42 一箱，FOB 厦门。箱规 60x40x35 cm，毛重 15 公斤。起订 100 箱，交期 35 天，30% 定金，见提单付尾款。FDA 有，质保 12 个月。
+
+#mail I1
+From: Tara <tara@mugmakers.example>
+Date: 2026-11-10T13:00:00+08:00
+Subject: Your mug enquiry
+
+Hi, happy to help with the 4,000 ceramic mugs. FOB Ningbo, MOQ 1,000 pcs, 30 days, 30% deposit then balance before shipping, FDA, 1 year warranty. Price depends on the glaze: last year a similar mug was USD 1.10, but clay went up, so I will confirm the new price tomorrow.
+
+#mail J1
+From: 何老板 <he@cz-taoci.example>
+Date: 2026-11-10T13:30:00+08:00
+Subject: 马克杯
+
+马克杯这边报 1.02，美元账户收款，人民币也可以商量。FOB 深圳，1000 个起，交期 30 天，30% 定金，出货前付清，FDA 有，质保一年。
+
+#mail K1
+From: Oscar Lind <oscar@nordiccup.example>
+Date: 2026-11-10T14:00:00+01:00
+Subject: Mug offer
+
+Hello. Our offer: USD 1.19 per piece, minimum 2000 pieces, 5 weeks after deposit, 30% deposit and 70% before shipment, FDA ok, 12 months warranty. The delivery term is up to you, we can do FOB or CIF or whatever you like.
+
+#mail L1
+From: 郭经理 <guo@foshan-mug.example>
+Date: 2026-11-10T14:30:00+08:00
+Subject: 报价单
+
+马克杯报价：8.1 元/个（不含税），EXW，起订 2000 个，25 天出货，付款 30% 定金、提货前付清，FDA 检测报告齐全，质保 6 个月。
+地址：佛山市南海区里水镇 12 号
+
+#mail M1
+From: Wendy <wendy@cupandco.example>
+Date: 2026-11-10T15:00:00+08:00
+Subject: mugs CIF
+
+Hi! USD 1.22/pc CIF, sailing to Rotterdam takes around 33 days. MOQ 1000 pcs. Production 25 days. 30% deposit, balance on copy documents. FDA yes. 12 months warranty.
+
+#mail N1
+From: Raj <raj@khurjaware.example>
+Date: 2026-11-10T15:30:00+05:30
+Subject: Coffee mug best offer
+
+Dear Sir, $0.92/pc FOB Mundra, MOQ 3000 pcs, 35 days, payment 30% advance 70% before shipment, one year warranty. We are ISO 9001 factory and all goods are inspected before shipment.
+
+#truth
+A | Ivy | mails=A1 | price=1.15 - | term=FOB Shenzhen | moq=1000 | lead=35 | pay=30/0 | war=12 | cert=FDA | miss=currency | verdict=cannot_compare_yet | rule=
+B | 孙小姐 | mails=B1 | price=0.98 USD | term=FOB - | moq=2000 | lead=40 | pay=30/0 | war=12 | cert=FDA | miss=named_place | verdict=cannot_compare_yet | rule=
+C | Bruno | mails=C1 | price=1.32 EUR | term=FOB Leixoes | moq=- | lead=30 | pay=40/0 | war=12 | cert=FDA | miss=moq | verdict=cannot_compare_yet | rule=
+D | 老秦 | mails=D1 | price=7.2 CNY | term=FOB Qingdao | moq=3000 | lead=- | pay=30/0 | war=6 | cert=FDA | miss=lead_time | verdict=cannot_compare_yet | rule=
+E | Fiona Grant | mails=E1 | price=1.28 USD | term=CIF Rotterdam | moq=2000 | lead=35 | pay=- | war=12 | cert=FDA | miss=payment | verdict=cannot_compare_yet | rule=
+F | 小崔 | mails=F1 | price=1.05 USD | term=FOB Shanghai | moq=1500 | lead=30 | pay=30/0 | war=- | cert=FDA | miss=warranty | verdict=cannot_compare_yet | rule=
+G | Marek | mails=G1 | price=1.45 EUR | term=DAP Rotterdam | moq=1000 | lead=28 | pay=30/0 | war=24 | cert=- | miss=certificates | verdict=cannot_compare_yet | rule=
+H | 阿峰 | mails=H1 | price=- USD | term=FOB Xiamen | moq=- | lead=35 | pay=30/0 | war=12 | cert=FDA | miss=pack_size,moq | verdict=cannot_compare_yet | rule=
+I | Tara | mails=I1 | price=- - | term=FOB Ningbo | moq=1000 | lead=30 | pay=30/0 | war=12 | cert=FDA | miss=unit_price,currency | verdict=cannot_compare_yet | rule=
+J | 何老板 | mails=J1 | price=1.02 - | term=FOB Shenzhen | moq=1000 | lead=30 | pay=30/0 | war=12 | cert=FDA | miss=currency | verdict=cannot_compare_yet | rule=
+K | Oscar Lind | mails=K1 | price=1.19 USD | term=- - | moq=2000 | lead=35 | pay=30/0 | war=12 | cert=FDA | miss=trade_term,named_place | verdict=cannot_compare_yet | rule=
+L | 郭经理 | mails=L1 | price=8.1 CNY | term=EXW - | moq=2000 | lead=25 | pay=30/0 | war=6 | cert=FDA | miss=named_place | verdict=cannot_compare_yet | rule=
+M | Wendy | mails=M1 | price=1.22 USD | term=CIF - | moq=1000 | lead=25 | pay=30/0 | war=12 | cert=FDA | miss=named_place | verdict=cannot_compare_yet | rule=
+N | Raj | mails=N1 | price=0.92 USD | term=FOB Mundra | moq=3000 | lead=35 | pay=30/0 | war=12 | cert=ISO 9001 | miss= | verdict=does_not_meet | rule=certificates

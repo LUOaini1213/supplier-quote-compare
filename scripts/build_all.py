@@ -19,12 +19,13 @@ from eval.score import score, total          # noqa: E402
 from sqc.cost import load_tables             # noqa: E402
 from sqc.llm import CACHE, LLM, SAVED        # noqa: E402
 from sqc.mailbox import load_mails, pick     # noqa: E402
-from sqc.pipeline import load_request, run   # noqa: E402
+from sqc.pipeline import load_request, read_all, run   # noqa: E402
 
-DEV, HELD = ["R1", "R2", "R3", "R4"], ["R5", "R6"]
+GROUPS = {"dev": ["R1", "R2", "R3", "R4"], "held_out": ["R5", "R6"], "second_author": ["R7"], "voices": ["R8"], "decoys": ["R9"]}
+ALL = [r for g in GROUPS.values() for r in g]
 METHODS = ["full", "rules", "onestep", "lowest"]
-ONLY_HELD = {"onestep"}      # 一步作答每家要花半分钟以上，只在留出的题上跑
-TITLES = {"R1": "折叠椅", "R2": "可调光 LED 台灯", "R3": "帆布购物袋", "R4": "M12×80 螺栓", "R5": "手动液压搬运车", "R6": "飞机盒（纸盒）"}
+ONLY = {"onestep": GROUPS["held_out"]}      # 一步作答每家要十几秒到半分钟，只在留出的题上跑
+TITLES = {"R1": "折叠椅", "R2": "可调光 LED 台灯", "R3": "帆布购物袋", "R4": "M12×80 螺栓", "R5": "手动液压搬运车", "R6": "飞机盒（纸盒）", "R7": "TPE 瑜伽垫", "R8": "保温午餐包", "R9": "陶瓷马克杯"}
 
 
 def dump(v) -> str:
@@ -34,31 +35,46 @@ def dump(v) -> str:
 def results(llm: LLM) -> tuple[dict[str, str], dict]:
     files, scores, runs = {}, {}, {}
     for method in METHODS:
-        for r in HELD if method in ONLY_HELD else DEV + HELD:
+        for r in ONLY.get(method, ALL):
             res = run(ROOT / "data" / "dev" / r, method, llm)
             files[f"results/runs/{method}_{r}.json"] = dump(res)
             runs[(method, r)] = res
-        if method == "lowest":
-            continue
-        for name, group in (("dev", DEV), ("held_out", HELD)):
-            if name == "dev" and method in ONLY_HELD:
+    for method in ("full", "rules", "onestep"):
+        scores[method] = {}
+        for name, sets in [*GROUPS.items(), ("all", ALL)]:
+            if any((method, r) not in runs for r in sets):
                 continue
-            parts = [score(json.loads((ROOT / "data" / "dev" / r / "truth.json").read_text(encoding="utf-8")), runs[(method, r)], load_tables()) for r in group]
-            scores.setdefault(method, {})[name] = {**total(parts), "detail": [{"set": r, "problems": [x for x in p["rows"] if x["wrong"] or x["invented"] or not x["verdict_ok"] or not x["merged_ok"]
-                                                                                or x["missing_extra"] or len(x["missing_found"]) < len(x["missing"])]} for r, p in zip(group, parts)]}
+            parts = [score(truth(r), runs[(method, r)], load_tables()) for r in sets]
+            costs = [costs_right(runs[(method, r)], r) for r in sets]
+            t = total(parts)
+            t.pop("gates")
+            scores[method][name] = {**t, "costs_right": sum(x for x, _ in costs), "costs_total": sum(n for _, n in costs),
+                                    "problems": [{"set": r, **{k: x[k] for k in ("company", "wrong", "invented", "missing", "missing_found", "missing_extra", "verdict", "verdict_got")}}
+                                                 for r, p in zip(sets, parts) for x in p["rows"] if x["wrong"] or x["invented"] or not x["verdict_ok"] or x["missing_extra"] or len(x["missing_found"]) < len(x["missing"])]}
     picks = {}
-    for r in DEV + HELD:                              # 选中的公司：标准答案按写对的条款算一遍到手成本
-        best = best_by_truth(r)
-        have = [m for m in METHODS if (m, r) in runs]
-        picks[r] = {"should_be": best["company"], "cost": best["per_unit"], **{m: chosen_ok(runs[(m, r)], best) for m in have},
-                    **{f"{m}_company": runs[(m, r)].get("chosen_company") for m in have}}
-    scores["chosen"] = {"sets": picks, "right": {m: {"dev": None if m in ONLY_HELD else sum(picks[r][m] for r in DEV), "held_out": sum(picks[r][m] for r in HELD)} for m in METHODS},
-                        "all": {m: sum(picks[r][m] for r in DEV + HELD) for m in METHODS if m not in ONLY_HELD}}
-    scores["total"] = {"companies": scores["full"]["dev"]["companies"] + scores["full"]["held_out"]["companies"], "mails": sum(len(load_mails(ROOT / "data" / "dev" / r)) for r in DEV + HELD)}
+    for r in ALL:                                     # 选中的公司对不对：和按标准答案算出来的最低一家比
+        best, have = best_by_truth(r), [m for m in METHODS if (m, r) in runs]
+        picks[r] = {"should_be": best["company"], "cost": best["per_unit"], **{m: chosen_ok(runs[(m, r)], best) for m in have}, **{f"{m}_company": runs[(m, r)].get("chosen_company") for m in have}}
+    scores["chosen"] = {"sets": picks, "n": len(ALL), "right": {m: sum(picks[r].get(m, False) for r in ALL) for m in METHODS}}
     scores["mailbox"] = mailbox_score()
-    scores["quotes"] = {m: {"read": sum(len(runs[(m, r)]["mailbox"]["picked"]) for r in DEV + HELD), "dropped": sum(runs[(m, r)].get("dropped_quotes", 0) for r in DEV + HELD)} for m in ("full",)}
+    scores["quotes"] = dict(zip(("mails", "dropped", "filled"), quote_counts(llm)))
+    scores["total"] = {"sets": len(ALL), "companies": scores["full"]["all"]["companies"], "mails": sum(len(load_mails(ROOT / "data" / "dev" / r)) for r in ALL)}
     files["results/scores.json"] = dump(scores)
     return files, {"scores": scores, "runs": runs}
+
+
+def truth(r: str) -> dict:
+    return json.loads((ROOT / "data" / "dev" / r / "truth.json").read_text(encoding="utf-8"))
+
+
+def quote_counts(llm: LLM) -> tuple[int, int, int]:
+    """大模型读了几封；程序丢掉几句（邮件里找不到，或旁边的字对不上）；用关键词补了几项。"""
+    n = dropped = filled = 0
+    for r in ALL:
+        d = ROOT / "data" / "dev" / r
+        for x in read_all(load_mails(d), load_request(d), "full", llm).values():
+            n, dropped, filled = n + 1, dropped + len(x["dropped"]), filled + len(x["filled"])
+    return n, dropped, filled
 
 
 def costs_by_truth(r: str) -> list[dict]:
@@ -68,7 +84,7 @@ def costs_by_truth(r: str) -> list[dict]:
     d = ROOT / "data" / "dev" / r
     req, tables, mails = load_request(d), load_tables(d), {m["id"]: m for m in load_mails(d)}
     rows = []
-    for c in json.loads((d / "truth.json").read_text(encoding="utf-8"))["companies"]:
+    for c in truth(r)["companies"]:
         if c["verdict"] != "comparable":
             continue
         f, text = c["fields"], "\n".join(mails[i]["body"] for i in c["mail_ids"])
@@ -131,7 +147,7 @@ def page(runs: dict, method: str = "full", llm: LLM | None = None) -> str:
     places = {k: ZH.get(k) or next((a for a in v["aliases"] if re.search("[\u4e00-\u9fa5]", a)), k) for k, v in t["places"].items()}
     lanes = {**{f"{a}>{b}": f"{x}到{y}" for a, x in REGION.items() for b, y in REGION.items()}, "port": "在港口城市", "inland": "在内地", **LAND}
     sets = []
-    for r in DEV + HELD:
+    for r in ALL:
         d = ROOT / "data" / "dev" / r
         res = with_basis(json.loads(dump(runs[("full", r)])), d, method, llm or LLM(budget=0.001))
         for c in res["companies"]:
@@ -163,7 +179,7 @@ def fill(template: str, facts: dict) -> str:
 def readme(scores: dict) -> str:
     facts = {**scores}
     facts["mutation"] = json.loads((ROOT / "results" / "mutation.json").read_text(encoding="utf-8"))
-    facts["first"] = json.loads((ROOT / "results" / "held_out_first_look.json").read_text(encoding="utf-8"))
+    facts["first"] = json.loads((ROOT / "results" / "first_looks.json").read_text(encoding="utf-8"))
     return fill((ROOT / "docs" / "README.template.md").read_text(encoding="utf-8"), facts)
 
 

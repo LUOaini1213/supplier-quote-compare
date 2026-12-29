@@ -119,6 +119,8 @@ NOT_UNIT_PRICE = re.compile(r"sample|mould|mold|tooling|courier|setup|set-up|pla
 OLD_BEFORE = re.compile(r"(?:不是|并非|而不是|instead of|rather than|\bnot\b|\bfrom\b|\bwas\b|\bwere\b|previously|原价|原来|原先|原为|由|(?<!不)从|超过|above your target of)[^\d]{0,14}$", I)
 TOTAL = re.compile(r"(?:total|amount|sum|in all|合计|总价|总计|总额|共计|一共|=)\s*(?:is|of|约|是|为)?\s*:?\s*$", I)
 SIDE_COST = re.compile(r"^\s*(?:for (?:the |all |a )*(?:lot|whole|order|total|full)|in total|total|altogether|总共|合计)|^[^\d,;。]{0,8}(?:for (?:a |the |one )?(?:sample|mould|mold|tooling)|sample|mould|样品|模具|刀模)", I)
+# 去年的价、上次的价、别家的价、对方的目标价：不管旁边有没有新价，都不是这次的报价
+HISTORIC = re.compile(r"(?:last (?:year|month|time|season|order)|used to|in the past|previous order|market price|competitor|your target|target price|去年|上次|上回|以前|往年|同行|市场价|别家|目标价|您说的|你说的)[^;。\n]{0,46}$", I)
 OLD_AFTER = re.compile(r"^[^\d,;。\n]{0,10}(?:作废|不算数?|取消|报错|写错|打错|算错|is void|(?:is|was) (?:wrong|a typo|a mistake|cancelled|withdrawn)|no longer)", I)
 PRICE_WORD = re.compile(r"price|quote|quotation|offer|rate|cost|单价|报价|价格|价|报|@|\bat\b|\bdo\b|\bis\b|给你|算|:|：", I)
 
@@ -156,12 +158,12 @@ def read_prices(line: str, req: dict, packs: dict, trusted: bool = False) -> lis
     t = as_pieces(digits(line), req)
     toks = _tokens(t)
     money = [x for x in toks if x["k"] == "money" and not (NOT_UNIT_PRICE.search(t[max(0, x["s"] - 16):x["s"]]) or SIDE_COST.search(t[x["e"]:x["e"] + 14])
-                                                         or TOTAL.search(t[max(0, x["s"] - 14):x["s"]]))]      # 样品价、总价都不是单价
+                                                         or TOTAL.search(t[max(0, x["s"] - 14):x["s"]]) or HISTORIC.search(t[:x["s"]]))]      # 样品价、总价、去年的价都不是单价
     if len(money) > 1:
         keep = [x for x in money if not OLD_BEFORE.search(t[max(0, x["s"] - 24):x["s"]]) and not OLD_AFTER.search(t[x["e"]:x["e"] + 24])]
         money = keep or money
     if not money:
-        bare = [x for x in toks if x["k"] == "bare" and x["v"] > 0]
+        bare = [x for x in toks if x["k"] == "bare" and x["v"] > 0 and not HISTORIC.search(t[:x["s"]])]
         bare = [x for x in bare if not OLD_BEFORE.search(t[max(0, x["s"] - 24):x["s"]])] or bare
         after_per = [x for x in bare if any(p["k"] == "per" and (p["u"] or trusted) and 0 <= p["s"] - x["e"] <= 2 for p in toks)]
         dec = [x for x in bare if re.search(r"[.,]\d{1,4}$", x["raw"])]
@@ -237,10 +239,16 @@ NOT_A_PLACE = re.compile(r"^(?:price|prices|terms?|basis|value|and|with|per|usd|
                          r"minimum|lead|delivery|payment|t/t|warranty|dear|regards|best|sorry|tbc|tbd|tba|cost|shipment|freight|both|all|gst|vat|tax|taxes|duty|duties|incl|including|customs|europe|european|eu|usa?|uk|asia|asian|africa|south|north|east|west|chinese|nearest|own|main)$", I)
 
 
+EITHER = re.compile(r"\bor\b|either|up to you|whatever|as you (?:like|prefer|wish)|your choice|或者?|都可以|都行|都能|随[您你]|看[您你]", I)
+
+
 def read_term(text: str) -> tuple[str, int, int] | None:
+    """这句话里写的交货条件。“FOB 或 CIF 都可以”不算写明。"""
     t = plain(text)
     hits = [(m.start(), m.end(), code) for code, pat in TERM_WORDS for m in re.finditer(pat, t, I)]
     if not hits:
+        return None
+    if len({h[2] for h in hits}) > 1 and EITHER.search(t) and not re.search(r"\d", t[min(hits)[0]:max(hits)[1]]):
         return None
     s, e, code = min(hits)
     return code, s, e
@@ -274,8 +282,8 @@ def read_place(text: str, term: str, req: dict, tables: dict, whole: str = "") -
         if near:
             gap = after[:near[0][0]] if term != "EXW" else re.sub(r"factory|works|工厂|厂", "", after[:near[0][0]], flags=I)
             # 条件和地名中间只能有虚词、逗号、括号、价钱，不能隔着另一句话
-            if len(gap) <= 26 and not re.search(r"we |ship|every|usually|起订|交期|付款|moq|lead|payment|发货|从|货|工厂|factory|for (?:your|the)", gap, I):
-                if not re.match(r"[^,;。]{0,12}?\d+\s*(?:天|周|days?|weeks?)", after[near[0][1]:]):       # “CIF，到汉堡大概 30 天”说的是航程
+            if len(gap) <= 26 and not re.search(r"we |ship|every|usually|起订|交期|付款|moq|lead|payment|发货|从|货|工厂|factory|sail|transit|voyage|takes|海运|航程|for (?:your|the)", gap, I):
+                if not re.match(r"[^,;。]{0,26}?\d+\s*(?:天|周|days?|weeks?)", after[near[0][1]:]):       # “CIF，到汉堡大概 30 天”说的是航程
                     found = near[0][2]
         if term in DEST_TERMS and not found and DOOR.search(after):
             return {"place": dest["place"], "at_door": True}

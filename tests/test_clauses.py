@@ -370,6 +370,14 @@ def test_look_alikes_are_not_taken():
     assert K("需要 CE、RoHS 的话请告诉我们") == ([], []) and K("Do you need CE?") == ([], []) and K("CE 可以办") == ([], [])
 
 
+def test_traps_that_would_hide_a_gap():
+    assert P("last year a similar mug was USD 1.10, but clay went up") == [] and P("去年这款是 4.2 美元") == [] and P("your target of USD 3.80 is too low") == []
+    assert P("last year it was USD 4.10; now it is USD 4.35 per piece") == [(4.35, "USD", None)]
+    assert read_term("The delivery term is up to you, we can do FOB or CIF or whatever you like") is None and read_term("FOB、CIF 都可以") is None
+    assert L("FOB Ningbo USD 4.20 or CIF Hamburg USD 4.60") == ("FOB", "Ningbo", False)
+    assert L("USD 1.22/pc CIF, sailing to Hamburg takes around 33 days") == ("CIF", None, False)
+
+
 def test_lead_time_needs_the_right_neighbours():
     from sqc.readers import fits
     for text, quote, want in (("样品 7 天寄出。", "7 天", False), ("Samples in 7 days", "7 days", False), ("样品确认后 35 天出货", "35 天", True), ("35 days after sample approval", "35 days", True),

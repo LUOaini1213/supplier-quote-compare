@@ -11,7 +11,7 @@ from sqc.llm import LLM
 from sqc.pipeline import load_request, run
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SETS = ["R1", "R2", "R3", "R4", "R5", "R6"]
+SETS = ["R1", "R2", "R3", "R4", "R5", "R6", "R7", "R8", "R9"]
 NODE = shutil.which("node")
 SCRIPT = """
 const { recompute } = require(process.argv[1]);

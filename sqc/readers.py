@@ -71,12 +71,12 @@ def small_clauses(s: str) -> list[str]:
 
 
 LEAD = re.compile(r"lead[\s-]?time|deliver|production|ready in|ship(?:ment|ped)?\b|from order|after (?:deposit|order|po)|from (?:receipt|po)|交期|交货|出货|货期|能好|可以出|生产|发货|大货|排产", I)
-NOT_LEAD = re.compile(r"warrant|guarantee|质保|保修|保用|valid|有效|credit|\bnet\b|invoice|月结|账期|reply|回复|答复|"
+NOT_LEAD = re.compile(r"warrant|guarantee|质保|保修|保用|[保包](?:[一二两三四五六\d]+|半)\s*(?:年|个月)|valid|有效|credit|\bnet\b|invoice|月结|账期|reply|回复|答复|"
                       r"(?:sample|样品|打样)(?![^,;。]{0,12}(?:approv|confirm|确认|封样|ok))|transit|sailing|by sea|on the water|海运|航程|船期|海上", I)
 MUST_NOT = re.compile(r"warrant|guarantee|质保|保修|保用|valid|有效|(?:sample|样品|打样)(?![^,;。]{0,12}(?:approv|confirm|确认|封样|ok))", I)
 TIME = re.compile(r"\d+(?:\s*(?:-|to|~|至|到)\s*\d+)?\s*(?:working |calendar |business |个)?(?:days?|weeks?|wks?|months?|天|日(?!期)|工作日|周|星期|礼拜|个月)", I)
 PAY = re.compile(r"payment|deposit|advance|\bt/?t\b|\bl/?c\b|letter of credit|net \d+|up\s?front|\bdown\b|days credit|付款|定金|订金|预付|月结|款到|先付|尾款|余款|信用证|账期|三七|四六|五五开|\d\s*%[^\n]{0,24}(?:before|on order|with order|发货前|出货前)", I)
-MOQ = re.compile(r"(?<![A-Za-z])moq(?![A-Za-z])|minimum|\bmin\.?\s|at least|起订|订货量|起做|最少|最低|起批|smallest|(?:start|begin) (?:from|at)|(?:won't|don't|do not|cannot|can't) (?:run|make|take|accept|go) (?:fewer|less|below|under)|fewer than|就不接|(?<=[张个只台支把件万套条包\d])\s?起(?![来初])", I)
+MOQ = re.compile(r"(?<![A-Za-z])moq(?![A-Za-z])|minimum|\bmin\.?\s|at least|起订|订货量|起做|最少|最低|起批|smallest|(?:start|begin) (?:from|at)|(?:won't|don't|do not|cannot|can't) (?:run|make|take|accept|go) (?:fewer|less|below|under)|fewer than|就不接|we (?:need|require|ask for)\b[^.;,]{0,14}\d[^.;]{0,16}(?:or more|minimum|at least)|(?<=[张个只台支把件万套条包\d])\s?起(?![来初])", I)
 WARRANTY = re.compile(r"warrant|guarantee|\bcover\b|we (?:will )?replace|质保|保修|保用|质量保证|包换|保固|[保包](?:[一二两三四五六\d]+|半)\s*(?:年|个月)", I)
 VALID = re.compile(r"valid|expir|有效期|有效至|天内有效", I)
 EXTRA = re.compile(r"mould|mold|tooling|plate charge|setup|set-up|surcharge|handling fee|document(?:ation)? fee|模具费|刀模费|开模费|制版费|版费|附加费|手续费", I)

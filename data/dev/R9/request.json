@@ -1,0 +1,29 @@
+{
+ "id": "R9",
+ "product": "ceramic coffee mug",
+ "product_zh": "陶瓷马克杯",
+ "product_keywords": [
+  "mug",
+  "马克杯",
+  "陶瓷杯",
+  "咖啡杯"
+ ],
+ "quantity": 4000,
+ "unit": "pcs",
+ "destination": {
+  "place": "Rotterdam"
+ },
+ "today": "2026-11-20",
+ "report_currency": "USD",
+ "volume_m3_per_unit": 0.0015,
+ "weight_kg_per_unit": 0.4,
+ "duty_percent": 12,
+ "rules": {
+  "max_lead_days": 45,
+  "max_deposit_percent": 40,
+  "min_warranty_months": 6,
+  "required_certificates": [
+   "FDA"
+  ]
+ }
+}

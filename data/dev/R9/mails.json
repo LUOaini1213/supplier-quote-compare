@@ -1,0 +1,268 @@
+[
+ {
+  "id": "R9-N1",
+  "from": "Raj",
+  "fromEmail": "raj@khurjaware.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Coffee mug best offer",
+  "snippet": "Dear Sir, $0.92/pc FOB Mundra, MOQ 3000 pcs, 35 days, payment 30% advance 70% be",
+  "body": "Dear Sir, $0.92/pc FOB Mundra, MOQ 3000 pcs, 35 days, payment 30% advance 70% before shipment, one year warranty. We are ISO 9001 factory and all goods are inspected before shipment.\n",
+  "fullDate": "2026-11-10 15:30",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R9-M1",
+  "from": "Wendy",
+  "fromEmail": "wendy@cupandco.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "mugs CIF",
+  "snippet": "Hi! USD 1.22/pc CIF, sailing to Rotterdam takes around 33 days. MOQ 1000 pcs. Pr",
+  "body": "Hi! USD 1.22/pc CIF, sailing to Rotterdam takes around 33 days. MOQ 1000 pcs. Production 25 days. 30% deposit, balance on copy documents. FDA yes. 12 months warranty.\n",
+  "fullDate": "2026-11-10 15:00",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R9-L1",
+  "from": "郭经理",
+  "fromEmail": "guo@foshan-mug.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "报价单",
+  "snippet": "马克杯报价：8.1 元/个（不含税），EXW，起订 2000 个，25 天出货，付款 30% 定金、提货前付清，FDA 检测报告齐全，质保 6 个月。",
+  "body": "马克杯报价：8.1 元/个（不含税），EXW，起订 2000 个，25 天出货，付款 30% 定金、提货前付清，FDA 检测报告齐全，质保 6 个月。\n地址：佛山市南海区里水镇 12 号\n",
+  "fullDate": "2026-11-10 14:30",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R9-K1",
+  "from": "Oscar Lind",
+  "fromEmail": "oscar@nordiccup.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Mug offer",
+  "snippet": "Hello. Our offer: USD 1.19 per piece, minimum 2000 pieces, 5 weeks after deposit",
+  "body": "Hello. Our offer: USD 1.19 per piece, minimum 2000 pieces, 5 weeks after deposit, 30% deposit and 70% before shipment, FDA ok, 12 months warranty. The delivery term is up to you, we can do FOB or CIF or whatever you like.\n",
+  "fullDate": "2026-11-10 14:00",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R9-J1",
+  "from": "何老板",
+  "fromEmail": "he@cz-taoci.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "马克杯",
+  "snippet": "马克杯这边报 1.02，美元账户收款，人民币也可以商量。FOB 深圳，1000 个起，交期 30 天，30% 定金，出货前付清，FDA 有，质保一年。",
+  "body": "马克杯这边报 1.02，美元账户收款，人民币也可以商量。FOB 深圳，1000 个起，交期 30 天，30% 定金，出货前付清，FDA 有，质保一年。\n",
+  "fullDate": "2026-11-10 13:30",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R9-I1",
+  "from": "Tara",
+  "fromEmail": "tara@mugmakers.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Your mug enquiry",
+  "snippet": "Hi, happy to help with the 4,000 ceramic mugs. FOB Ningbo, MOQ 1,000 pcs, 30 day",
+  "body": "Hi, happy to help with the 4,000 ceramic mugs. FOB Ningbo, MOQ 1,000 pcs, 30 days, 30% deposit then balance before shipping, FDA, 1 year warranty. Price depends on the glaze: last year a similar mug was USD 1.10, but clay went up, so I will confirm the new price tomorrow.\n",
+  "fullDate": "2026-11-10 13:00",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R9-H1",
+  "from": "阿峰",
+  "fromEmail": "feng@dehua-cup.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "马克杯 4000 个",
+  "snippet": "马克杯 USD 42 一箱，FOB 厦门。箱规 60x40x35 cm，毛重 15 公斤。起订 100 箱，交期 35 天，30% 定金，见提单付尾款。FDA ",
+  "body": "马克杯 USD 42 一箱，FOB 厦门。箱规 60x40x35 cm，毛重 15 公斤。起订 100 箱，交期 35 天，30% 定金，见提单付尾款。FDA 有，质保 12 个月。\n",
+  "fullDate": "2026-11-10 12:30",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R9-G1",
+  "from": "Marek",
+  "fromEmail": "marek@bolesware.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Mugs from Poland",
+  "snippet": "Hi, 1,45 EUR per mug, DAP Rotterdam. We need 1000 pcs or more. 4 weeks. 30% depo",
+  "body": "Hi, 1,45 EUR per mug, DAP Rotterdam. We need 1000 pcs or more. 4 weeks. 30% deposit, rest before shipment. 24 months warranty. If you need FDA please tell us, we can check with the lab.\n",
+  "fullDate": "2026-11-10 12:00",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R9-F1",
+  "from": "小崔",
+  "fromEmail": "cui@liling-ciqi.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "咖啡杯报价",
+  "snippet": "咖啡杯 USD 1.05/个，FOB 上海，起订 1500 个，30 天交货，30% 定金，70% 发货前。FDA 证书有。我们做了 15 年陶瓷，质量您放心，",
+  "body": "咖啡杯 USD 1.05/个，FOB 上海，起订 1500 个，30 天交货，30% 定金，70% 发货前。FDA 证书有。我们做了 15 年陶瓷，质量您放心，有问题随时找我。\n",
+  "fullDate": "2026-11-10 11:30",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R9-E1",
+  "from": "Fiona Grant",
+  "fromEmail": "fiona@claycraft.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Ceramic mugs",
+  "snippet": "Dear buyer, USD 1.28 per mug, CIF Rotterdam. Minimum 2,000 mugs. Lead time 5 wee",
+  "body": "Dear buyer, USD 1.28 per mug, CIF Rotterdam. Minimum 2,000 mugs. Lead time 5 weeks. We accept T/T or PayPal, and terms can be discussed once you confirm. FDA certified, one-year warranty.\n",
+  "fullDate": "2026-11-10 11:00",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R9-D1",
+  "from": "老秦",
+  "fromEmail": "qin@zibo-taoci.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "陶瓷杯",
+  "snippet": "老板好，陶瓷杯 7.2 元一个，FOB 青岛，3000 个起订。样品 7 天寄出，海运到鹿特丹大概 32 天。大货时间要看窑炉排期，定下来再告诉您。定金三成，发",
+  "body": "老板好，陶瓷杯 7.2 元一个，FOB 青岛，3000 个起订。样品 7 天寄出，海运到鹿特丹大概 32 天。大货时间要看窑炉排期，定下来再告诉您。定金三成，发货前付清。FDA 有报告，保半年。\n",
+  "fullDate": "2026-11-10 10:30",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R9-C1",
+  "from": "Bruno",
+  "fromEmail": "bruno@terraforma.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Offer mugs",
+  "snippet": "Hello, for your 4,000 mugs the price is EUR 1.32 each, FOB Leixoes. For smaller ",
+  "body": "Hello, for your 4,000 mugs the price is EUR 1.32 each, FOB Leixoes. For smaller orders the price goes up a little. 30 days, 40% deposit, balance before shipment, FDA certificate, 12 months guarantee.\n",
+  "fullDate": "2026-11-10 10:00",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R9-B1",
+  "from": "孙小姐",
+  "fromEmail": "sun@jdz-cup.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "马克杯报价",
+  "snippet": "您好，马克杯 0.98 美元/个，FOB 价。工厂在景德镇，我们每个月都有货发到鹿特丹。起订 2000 个，交期 40 天，定金 30%，尾款发货前付清。FDA",
+  "body": "您好，马克杯 0.98 美元/个，FOB 价。工厂在景德镇，我们每个月都有货发到鹿特丹。起订 2000 个，交期 40 天，定金 30%，尾款发货前付清。FDA 有，质保一年。\n",
+  "fullDate": "2026-11-10 09:30",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R9-A1",
+  "from": "Ivy",
+  "fromEmail": "ivy@glazehouse.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "mug quotation",
+  "snippet": "Hi, mug 1.15 per piece FOB Shenzhen. A sample costs USD 20 plus courier, refunda",
+  "body": "Hi, mug 1.15 per piece FOB Shenzhen. A sample costs USD 20 plus courier, refundable later. MOQ 1000 pcs, 35 days after deposit, 30% deposit and 70% before shipment. FDA passed, 12 months warranty. Our bank account is in USD.\n",
+  "fullDate": "2026-11-10 09:00",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ }
+]

@@ -1,0 +1,363 @@
+{
+ "note": "模拟数据",
+ "companies": [
+  {
+   "company": "Ivy",
+   "mail_ids": [
+    "R9-A1"
+   ],
+   "fields": {
+    "unit_price": 1.15,
+    "moq": 1000,
+    "lead_time_days": 35,
+    "warranty_months": 12,
+    "trade_term": "FOB",
+    "named_place": "Shenzhen",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [
+    "currency"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "孙小姐",
+   "mail_ids": [
+    "R9-B1"
+   ],
+   "fields": {
+    "unit_price": 0.98,
+    "moq": 2000,
+    "lead_time_days": 40,
+    "warranty_months": 12,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [
+    "named_place"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Bruno",
+   "mail_ids": [
+    "R9-C1"
+   ],
+   "fields": {
+    "unit_price": 1.32,
+    "lead_time_days": 30,
+    "warranty_months": 12,
+    "currency": "EUR",
+    "trade_term": "FOB",
+    "named_place": "Leixoes",
+    "payment": {
+     "deposit_percent": 40.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [
+    "moq"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "老秦",
+   "mail_ids": [
+    "R9-D1"
+   ],
+   "fields": {
+    "unit_price": 7.2,
+    "moq": 3000,
+    "warranty_months": 6,
+    "currency": "CNY",
+    "trade_term": "FOB",
+    "named_place": "Qingdao",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [
+    "lead_time"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Fiona Grant",
+   "mail_ids": [
+    "R9-E1"
+   ],
+   "fields": {
+    "unit_price": 1.28,
+    "moq": 2000,
+    "lead_time_days": 35,
+    "warranty_months": 12,
+    "currency": "USD",
+    "trade_term": "CIF",
+    "named_place": "Rotterdam",
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [
+    "payment"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "小崔",
+   "mail_ids": [
+    "R9-F1"
+   ],
+   "fields": {
+    "unit_price": 1.05,
+    "moq": 1500,
+    "lead_time_days": 30,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Shanghai",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [
+    "warranty"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Marek",
+   "mail_ids": [
+    "R9-G1"
+   ],
+   "fields": {
+    "unit_price": 1.45,
+    "moq": 1000,
+    "lead_time_days": 28,
+    "warranty_months": 24,
+    "currency": "EUR",
+    "trade_term": "DAP",
+    "named_place": "Rotterdam",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [
+    "certificates"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "阿峰",
+   "mail_ids": [
+    "R9-H1"
+   ],
+   "fields": {
+    "lead_time_days": 35,
+    "warranty_months": 12,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Xiamen",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [
+    "pack_size",
+    "moq"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Tara",
+   "mail_ids": [
+    "R9-I1"
+   ],
+   "fields": {
+    "moq": 1000,
+    "lead_time_days": 30,
+    "warranty_months": 12,
+    "trade_term": "FOB",
+    "named_place": "Ningbo",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [
+    "unit_price",
+    "currency"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "何老板",
+   "mail_ids": [
+    "R9-J1"
+   ],
+   "fields": {
+    "unit_price": 1.02,
+    "moq": 1000,
+    "lead_time_days": 30,
+    "warranty_months": 12,
+    "trade_term": "FOB",
+    "named_place": "Shenzhen",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [
+    "currency"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Oscar Lind",
+   "mail_ids": [
+    "R9-K1"
+   ],
+   "fields": {
+    "unit_price": 1.19,
+    "moq": 2000,
+    "lead_time_days": 35,
+    "warranty_months": 12,
+    "currency": "USD",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [
+    "trade_term",
+    "named_place"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "郭经理",
+   "mail_ids": [
+    "R9-L1"
+   ],
+   "fields": {
+    "unit_price": 8.1,
+    "moq": 2000,
+    "lead_time_days": 25,
+    "warranty_months": 6,
+    "currency": "CNY",
+    "trade_term": "EXW",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [
+    "named_place"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Wendy",
+   "mail_ids": [
+    "R9-M1"
+   ],
+   "fields": {
+    "unit_price": 1.22,
+    "moq": 1000,
+    "lead_time_days": 25,
+    "warranty_months": 12,
+    "currency": "USD",
+    "trade_term": "CIF",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FDA"
+    ]
+   },
+   "missing": [
+    "named_place"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Raj",
+   "mail_ids": [
+    "R9-N1"
+   ],
+   "fields": {
+    "unit_price": 0.92,
+    "moq": 3000,
+    "lead_time_days": 35,
+    "warranty_months": 12,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Mundra",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "ISO 9001"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "certificates"
+  }
+ ]
+}
