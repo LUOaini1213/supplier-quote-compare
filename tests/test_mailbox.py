@@ -50,3 +50,12 @@ def test_other_product():
     assert other_product(mail, "Bolts USD 1 per piece", "Bolts", REQ) == "Bolts"
     assert other_product(mail, "Model GY-20, the desk lamp", "GY-20", REQ) is None
     assert other_product(mail, "USD 6 per piece", None, REQ) is None
+
+
+def test_a_short_chat_offer_is_still_picked():
+    assert pick([m("1", "li@x.example", "台灯", "台灯 52 块一台，要的话跟我说")], REQ)["1"][0]
+
+
+def test_buyer_on_a_public_mail_domain():
+    box = [{**m("1", "li@example.com", "Quote", QUOTE), "to": "buyer@example.com"}]
+    assert pick(box, REQ)["1"][0]

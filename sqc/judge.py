@@ -53,7 +53,7 @@ def flat_fields(state: dict, req: dict) -> dict:
         if t["value"].get("place") and not t["value"].get("conflict"):
             out["named_place"] = {"value": t["value"]["place"], "at_door": t["value"].get("at_door", False), **src}
         elif t["value"].get("conflict"):
-            out["_place_conflict"] = {"value": t["value"]["place"], **src}
+            out["_place_conflict"] = {"value": t["value"]["place"], "zh": t["value"].get("zh", t["value"]["place"]), **src}
     for k in ("moq", "lead_time", "payment", "warranty", "certificates", "valid_until", "extras"):
         if k in state:
             out[{"lead_time": "lead_time_days", "warranty": "warranty_months"}.get(k, k)] = state[k]

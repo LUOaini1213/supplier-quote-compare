@@ -28,7 +28,7 @@ def _questions(res: dict, req: dict, lang: str) -> list[str]:
             else:
                 out.append("报价用什么币种？" if zh else "Which currency is your quotation in?")
         elif k == "named_place":
-            bad = f.get("_place_conflict", {}).get("value")
+            bad = f.get("_place_conflict", {}).get("zh" if zh else "value")
             t = term or "FOB"
             if bad and t not in ORIGIN_TERMS:
                 out.append(f"您写的是 {t} {bad}，{bad} 是装货的地方。{t} 后面应该写目的港，请问是到哪个港？还是想报 FOB {bad}？" if zh

@@ -12,7 +12,7 @@ from .numbers import digits, plain
 I = re.I | re.A              # 不分大小写；英文单词的边界只看英文字母，中文紧挨着也算边界
 
 PUBLIC_MAIL = {"gmail.com", "outlook.com", "hotmail.com", "yahoo.com", "qq.com", "163.com", "126.com", "foxmail.com", "sina.com",
-               "icloud.com", "aol.com", "live.com", "139.com", "freemail.example"}
+               "icloud.com", "aol.com", "live.com", "139.com", "freemail.example", "example.com", "example.org", "example.net"}
 
 
 def load_mails(path: str | pathlib.Path) -> list[dict]:
@@ -117,7 +117,7 @@ def pick(mails: list[dict], req: dict) -> dict:
         about = about_product(text, req)
         if MARKETING.search(text) and len(s) < 4:
             out[m["id"]] = (False, "群发或系统通知")
-        elif len(s) >= 3 and about != "no":
+        elif about == "yes" and "price" in s and re.search(r"\d", text) or len(s) >= 3 and about != "no":
             out[m["id"]] = (True, "像报价：" + "、".join(sorted(s)))
         elif len(s) >= 4 and not _names_other_product(m, req):
             out[m["id"]] = (True, "像报价，没点名产品")
@@ -155,4 +155,5 @@ def c_withdraw(text: str) -> bool:
 
 def _own_domain(mails: list[dict]) -> str:
     n = Counter(a.rsplit("@", 1)[-1].strip("> ").lower() for m in mails for a in re.split(r"[,;]", m["to"]) if "@" in a)
-    return n.most_common(1)[0][0] if n else ""
+    top = n.most_common(1)[0][0] if n else ""
+    return "" if top in PUBLIC_MAIL else top

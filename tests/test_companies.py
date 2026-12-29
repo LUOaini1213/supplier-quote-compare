@@ -64,6 +64,19 @@ def test_public_mail_domain_is_not_a_company():
     assert groups(mail("1", "amy@freemail.example", "price USD 4"), mail("2", "li@freemail.example", "price USD 5")) == [["1"], ["2"]]
 
 
+def test_a_shared_platform_domain_is_not_a_company():
+    ms = [mail(str(i), f"seller{i}@portal.example", f"price USD {i}") for i in range(1, 6)]
+    assert groups(*ms) == [[str(i)] for i in range(1, 6)]
+    ms = [mail(str(i), f"seller{i}@example.com", f"price USD {i}") for i in range(1, 3)]
+    assert groups(*ms) == [["1"], ["2"]]
+
+
+def test_one_address_with_offers_from_two_companies():
+    ms = [mail("1", "desk@relay.example", "USD 4 per piece\nLotus Metal Co., Ltd"), mail("2", "desk@relay.example", "USD 5 per piece\nPeony Hardware Co., Ltd"),
+          mail("3", "desk@relay.example", "Sorry, Lotus withdraws the offer")]
+    assert ["1"] in groups(*ms[:2]) and ["2"] in groups(*ms[:2])
+
+
 def test_agent_writes_for_two_principals():
     x = "We write on behalf of our principal Lotus Metal Co., Ltd.\nExport licence: 3100-111111\nBeneficiary: Lotus Metal Co., Ltd"
     y = "We write on behalf of our principal Peony Metal Co., Ltd.\nExport licence: 3100-222222\nBeneficiary: Peony Metal Co., Ltd"

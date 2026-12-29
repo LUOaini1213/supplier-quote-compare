@@ -7,7 +7,7 @@ from __future__ import annotations
 import re
 
 from .clauses import places_in
-from .mailbox import PUBLIC_MAIL, domain
+from .mailbox import MONEY, PUBLIC_MAIL, domain
 from .numbers import plain
 
 I = re.I | re.A              # 不分大小写；英文单词的边界只看英文字母，中文紧挨着也算边界
@@ -159,9 +159,20 @@ def _name_lines(text: str) -> list[str]:
     return out or [x for x in payee if x]
 
 
+def _other_name(a: dict, b: dict) -> bool:
+    """两封信都写了公司名，而且明显不是同一个。"""
+    x, y = a["name"], b["name"]
+    return bool(x and y) and x not in y and y not in x and _dice(x, y) < 0.5
+
+
 def group(mails: list[dict], texts: dict[str, str]) -> list[dict]:
     """把邮件并成公司。返回 [{mail_ids, traits, because, near}]。"""
-    info = {m["id"]: {"mail": m, "traits": traits(m, texts[m["id"]]), "principal": principal(texts[m["id"]])} for m in mails}
+    info = {}
+    for m in mails:
+        text = texts[m["id"]]
+        lines = _name_lines(text) or ([m["from"]] if LEGAL.search(m["from"]) else [])
+        info[m["id"]] = {"mail": m, "traits": traits(m, text), "principal": principal(text), "name": norm_name(lines[-1]) if lines else "", "price": bool(MONEY.search(plain(text)))}
+    crowd = {d for d in map(domain, mails) if len({m["email"] for m in mails if domain(m) == d}) > 3}      # 四个以上的人共用的网址，多半是平台，不当成一家公司
     ids = [m["id"] for m in mails]
     boss = {i: i for i in ids}
 
@@ -176,13 +187,14 @@ def group(mails: list[dict], texts: dict[str, str]) -> list[dict]:
             a, b = info[i], info[j]
             same, bad = shared(a["traits"], b["traits"]), differ(a["traits"], b["traits"])
             agent = a["principal"] or b["principal"]
-            same_box = a["mail"]["email"] == b["mail"]["email"]
-            same_dom = domain(a["mail"]) == domain(b["mail"]) and domain(a["mail"]) not in PUBLIC_MAIL
+            same_box = bool(a["mail"]["email"]) and a["mail"]["email"] == b["mail"]["email"]
+            same_dom = "@" in a["mail"]["email"] and domain(a["mail"]) == domain(b["mail"]) and domain(a["mail"]) not in PUBLIC_MAIL | crowd
+            two_offers = _other_name(a, b) and a["price"] and b["price"] and not same      # 同一个地址，却替两家报了价
             if agent:
                 both = a["principal"] and b["principal"] and norm_name(a["principal"]) == norm_name(b["principal"])
                 join = len(same) >= 2 or (both and (same_box or same_dom))
             else:
-                join = len(same) >= 2 or ((same_box or same_dom) and not (len(bad) >= 2 and not same))
+                join = len(same) >= 2 or ((same_box or same_dom) and not (len(bad) >= 2 and not same) and not two_offers)
             if join:
                 boss[root(i)] = root(j)
                 if a["mail"]["email"] != b["mail"]["email"]:
