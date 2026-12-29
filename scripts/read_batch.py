@@ -8,20 +8,17 @@ import sys
 import time
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
-from sqc.llm import LLM, LLMDown, preload   # noqa: E402
+from sqc.llm import LLM, LLMDown   # noqa: E402
 from sqc.pipeline import run       # noqa: E402
 
 ap = argparse.ArgumentParser()
 ap.add_argument("method", choices=["full", "onestep"])
 ap.add_argument("folders", nargs="+")
 ap.add_argument("--budget", type=float, default=540)
-ap.add_argument("--gpu-layers", type=int, help="先装好模型，并指定放几层到显卡；显卡有别人在用时写 8 到 12")
+ap.add_argument("--gpu-layers", type=int, help="放几层到显卡；不写就看剩多少显存")
 a = ap.parse_args()
 sys.stdout.reconfigure(encoding="utf-8")
-t = time.time()
-if a.gpu_layers is not None:
-    preload("qwen3.5:4b", a.gpu_layers)
-llm = LLM(budget=a.budget)
+llm, t = LLM(budget=a.budget, gpu_layers=a.gpu_layers), time.time()
 for d in a.folders:
     try:
         run(d, a.method, llm)
