@@ -1,0 +1,150 @@
+#request
+{"id":"R5","product":"hydraulic hand pallet truck 2.5 t","product_keywords":["pallet truck","pallet jack","搬运车","地牛","液压车"],
+ "quantity":60,"unit":"pcs","destination":{"place":"Singapore"},"today":"2026-11-20","report_currency":"USD",
+ "volume_m3_per_unit":0.25,"weight_kg_per_unit":70,"duty_percent":0,
+ "rules":{"max_lead_days":30,"max_deposit_percent":30,"min_warranty_months":12,"required_certificates":["CE"]}}
+
+#mail A1
+From: Grace Xu <grace@forkmate.example>
+Date: 2026-11-11T09:30:00+08:00
+Subject: Offer hand pallet truck 2.5T
+
+Dear Sir or Madam,
+
+With reference to your enquiry we are pleased to offer:
+
+Item: hand pallet truck 2.5 t, fork 1150 x 550 mm
+Price: US$ 165.00 / unit, FOB Shanghai
+MOQ: 20 units
+Delivery: 25 days after deposit
+Payment: T/T, 30% deposit, 70% before dispatch
+Warranty: 18 months
+Certificate: CE
+
+Grace Xu
+Forkmate Machinery Co., Ltd.
+Add: 55 Xinqiao Road, Songjiang, Shanghai, China
+Tel: +86 21 5550 6644
+
+#mail B1
+From: 孙工 <sun@taizhou-lift.example>
+Date: 2026-11-11T13:15:00+08:00
+Subject: 2.5吨手动搬运车报价
+
+孙工回复：2.5 吨地牛，980 元/台，FOB 上海港，10 台起订。现在排产 20 天可以出。先付三成，余款发货前结清。整机质保一年，有 CE 证书。
+
+台州力升机械有限公司
+收款户名：台州力升机械有限公司
+出口许可证号：3310-880245
+地址：台州市椒江区工业园 3 号
+电话：0576-5550 7090
+
+#mail C1
+From: Lim Wei Jie <weijie@harbourlift.example>
+Date: 2026-11-11T15:50:00+08:00
+Subject: Pallet jacks, ex stock Singapore
+
+Hi,
+
+We have 80 units on the floor in Tuas. S$268 each, DDP, delivered to your door in Singapore. Minimum 5 units, delivery within 4 working days.
+Account customers get 30 days credit, no deposit. 1 year warranty, CE marked.
+
+Lim Wei Jie
+Harbour Lift Equipment Pte Ltd
+Tel +65 5550 3020
+
+#mail D1
+From: 冯小姐 <feng@nuoli-type.example>
+Date: 2026-11-12T10:26:00+08:00
+Subject: 搬运车报价
+
+您好，手动液压搬运车 2.5T：175 美元/台，CIF 价。
+最小起订 15 台，交货期 28 天，30% 预付，70% 发货前付。
+质保 12 个月，CE 认证。
+
+冯小姐
+湖州顺力搬运设备
+
+#mail E1
+From: 老何 <he@hengli-hydraulic.example>
+Date: 2026-11-12T16:08:00+08:00
+Subject: 地牛
+
+地牛 2.5 吨的 158 美金一台，FOB 宁波，30 台起，25 天，定金 30%，发货前付尾款。保两年。
+
+恒力液压 老何
+
+#mail E2
+From: 老何 <he@hengli-hydraulic.example>
+Date: 2026-11-13T09:12:00+08:00
+Subject: Re: 地牛
+
+忘了说，CE 证书我们有的，要的话发你扫描件。
+
+老何
+
+#mail F1
+From: Siti Rahman <siti@eastcoastmhe.example>
+Date: 2026-11-12T11:45:00+08:00
+Subject: Hand pallet truck quotation
+
+Dear customer,
+
+2.5 ton pallet truck: $240 each, DAP your warehouse in Singapore.
+MOQ 5 units, 14 days, 30% deposit and the rest on delivery. 12 months warranty, CE certified.
+
+Siti Rahman
+East Coast MHE Pte Ltd
+8 Sample Crescent, Singapore
+
+#mail G1
+From: Markus Lehmann <lehmann@hubwagenwerk.example>
+Date: 2026-11-12T14:00:00+01:00
+Subject: Angebot Handhubwagen / quotation
+
+Dear Sirs,
+hand pallet truck HW 25: EUR 210,00 each, EXW Stuttgart, minimum quantity 10 pieces, delivery time 8 weeks, payment 30% with order, 70% before pick-up, warranty 24 months, CE.
+Markus Lehmann
+Hubwagenwerk GmbH
+
+#mail H1
+From: Cindy Zhao <cindy@greatwall-handling.example>
+Date: 2026-11-13T10:10:00+08:00
+Subject: Pallet truck offer
+
+Hello,
+Pallet truck 2500 kg, USD 185/unit FOB Qingdao, MOQ 30 units, 30 days, deposit 30% and 70% against B/L copy, one-year guarantee, CE.
+Cindy Zhao
+Greatwall Handling
+
+#mail H2
+From: Peter Song <peter@greatwall-handling.example>
+Date: 2026-11-17T18:30:00+08:00
+Subject: Revised price pallet truck
+
+Hello,
+I am Cindy's manager. After checking the steel cost I can revise the unit price to USD 158 for your 60 units. All other terms stay as Cindy wrote.
+Peter Song
+Greatwall Handling
+
+> Pallet truck 2500 kg, USD 185/unit FOB Qingdao
+
+#mail I1
+From: Lisa <lisa@lisheng-global.example>
+Date: 2026-11-16T09:00:00+08:00
+Subject: Hand pallet truck direct from factory
+
+Hi, this is Lisa from Lisheng Global. For 60 hand pallet trucks: USD 148 per unit, FOB Ningbo, MOQ 10 units, 20 days production, 30% deposit, 70% before shipment, 12 months warranty, CE certificate.
+
+Beneficiary: 台州力升机械有限公司
+Export licence: 3310-880245
+
+#truth
+A | Forkmate Machinery Co., Ltd. | mails=A1 | price=165 USD | term=FOB Shanghai | moq=20 | lead=25 | pay=30/0 | war=18 | cert=CE | miss= | verdict=comparable | rule=
+B | 台州力升机械有限公司 | mails=B1,I1 | price=148 USD | term=FOB Ningbo | moq=10 | lead=20 | pay=30/0 | war=12 | cert=CE | miss= | verdict=comparable | rule=
+C | Harbour Lift Equipment Pte Ltd | mails=C1 | price=268 SGD | term=DDP Singapore | moq=5 | lead=6 | pay=0/30 | war=12 | cert=CE | miss= | verdict=comparable | rule=
+D | 湖州顺力搬运设备 | mails=D1 | price=175 USD | term=CIF - | moq=15 | lead=28 | pay=30/0 | war=12 | cert=CE | miss=named_place | verdict=cannot_compare_yet | rule=
+E | 恒力液压 | mails=E1,E2 | price=158 USD | term=FOB Ningbo | moq=30 | lead=25 | pay=30/0 | war=24 | cert=CE | miss= | verdict=comparable | rule=
+F | East Coast MHE Pte Ltd | mails=F1 | price=240 - | term=DAP Singapore | moq=5 | lead=14 | pay=30/0 | war=12 | cert=CE | miss=currency | verdict=cannot_compare_yet | rule=
+G | Hubwagenwerk GmbH | mails=G1 | price=210 EUR | term=EXW Stuttgart | moq=10 | lead=56 | pay=30/0 | war=24 | cert=CE | miss= | verdict=does_not_meet | rule=lead_time
+H | Greatwall Handling | mails=H1,H2 | price=158 USD | term=FOB Qingdao | moq=30 | lead=30 | pay=30/0 | war=12 | cert=CE | miss= | verdict=comparable | rule=

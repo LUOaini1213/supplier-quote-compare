@@ -1,0 +1,141 @@
+#request
+{"id":"R2","product":"dimmable LED desk lamp","product_keywords":["desk lamp","table lamp","led lamp","台灯"],
+ "quantity":3000,"unit":"pcs","destination":{"place":"Hamburg"},"today":"2026-11-20","report_currency":"USD",
+ "volume_m3_per_unit":0.006,"weight_kg_per_unit":0.9,"duty_percent":3.7,
+ "rules":{"max_lead_days":40,"min_warranty_months":12,"required_certificates":["CE","RoHS"]}}
+
+#mail A1
+From: 林楚 <linchu@guangya-lighting.example>
+Date: 2026-11-09T10:22:00+08:00
+Subject: 台灯报价单 GY-DL20
+
+尊敬的客户：
+
+型号 GY-DL20，可调光，报价如下：
+
+| 数量 | 单价 |
+| 1000-2999 台 | USD 6.80 |
+| 3000 台以上 | USD 6.35 |
+
+贸易条款：FOB 盐田
+起订量：1000 台
+交货期：收到定金后 30-35 天
+付款：30% 定金，70% 发货前付清
+质保：2 年
+证书：CE、RoHS 齐全，见附件
+
+林楚
+深圳市广雅照明有限公司
+地址：深圳市宝安区沙井街道环镇路 66 号
+电话：0755-5550 3310
+
+#mail B1
+From: Katrin Vogel <k.vogel@nordlicht-supply.example>
+Date: 2026-11-09T17:45:00+01:00
+Subject: Angebot / offer desk lamp
+
+Hello,
+
+we can deliver the desk lamp from our Polish plant.
+
+Unit price: EUR 7,40 per piece, DAP Hamburg
+Minimum order: 500 pieces
+Lead time: 5 weeks
+Payment: net 30 days from invoice
+Warranty: 24 months
+CE and RoHS declarations are included with each delivery.
+
+Mit freundlichen Gruessen / kind regards
+Katrin Vogel
+Nordlicht Supply Sp. z o.o.
+ul. Przykladowa 9, Poznan, Poland
+
+#mail C1
+From: Leo Zhang <leo@brightnest.example>
+Date: 2026-11-10T11:30:00+08:00
+Subject: Re: LED desk lamp 3000pcs
+
+Hi, thanks for your message. For 3,000 pcs of the dimmable desk lamp our price is US$6.10 CIF Hamburg. MOQ 1,000. We need 35 days. Payment T/T 30/70, the balance before shipment. CE + RoHS certificates are ready, I can send you the PDFs.
+
+Leo
+Brightnest Lighting
+
+#mail D1
+From: 阿健 <jian@lumi-factory.example>
+Date: 2026-11-10T20:12:00+08:00
+Subject: 台灯
+
+老板你好，台灯 3000 台我这边做 41 块一台，工厂在中山古镇，EXW。1000 台起订。25 天能好。定金 30%，尾款出货前给。保修一年。CE 有，RoHS 还在做，估计明年二月拿到。
+
+#mail E1
+From: 外贸部 <trade@zhengming-light.example>
+Date: 2026-11-11T09:05:00+08:00
+Subject: LED 台灯报价
+
+您好！贵司询价的 LED 台灯，报价 6.50 美金/台，CIF 宁波，起订量 2000 台，交期 30 天，付款方式 30% 定金 + 70% 发货前，质保 18 个月，CE/RoHS 均有。
+
+正明灯饰有限公司 外贸部
+地址：宁波市余姚市泗门镇工业路 8 号
+
+#mail F1
+From: Sophie Wu <sophie@kelvinworks.example>
+Date: 2026-11-11T14:14:00+08:00
+Subject: Quotation KW lamps
+
+Dear Sir,
+
+We have two models:
+Model K1, on/off only, USD 5.20/pc
+Model K3, dimmable, which is what you described, USD 6.60/pc
+Both FOB Shenzhen, MOQ 1,000 pcs.
+
+Sample: USD 25 each, sent by courier.
+If you want your logo in the plastic there is a one-time mould fee of USD 900, and your enquiry does ask for the logo, so please count it in.
+
+Lead time 38 days. Payment 30% deposit, 70% before shipment. Warranty 12 months. CE and RoHS approved.
+
+Sophie Wu
+Kelvin Works Ltd
+
+#mail G1
+From: Dinesh Rao <dinesh@luxora.example>
+Date: 2026-11-12T12:40:00+05:30
+Subject: Desk lamp offer
+
+Dear purchaser,
+Our offer for 3000 nos dimmable LED desk lamps: USD 6.05 per piece FOB Nhava Sheva, minimum 1500 pcs, 35 days, 40% advance and balance against documents. The lamps carry CE and RoHS. We give 6 months warranty on the driver and LEDs.
+Dinesh Rao, Luxora Exports, Pune, India
+
+#mail H1
+From: 何生 <ho@wingfung-elec.example>
+Date: 2026-11-12T18:02:00+08:00
+Subject: 报价 座枱燈 / LED 台灯
+
+你好，LED 台灯 3000 台，每台港币 49 元，FOB 香港。
+起订 1000 台，交期约 5 周。
+付款：30% 订金，余款出货前。
+保用 12 个月。
+
+何生
+荣丰电器
+
+#mail I1
+From: 周敏 <zhoumin@tianhe-led.example>
+Date: 2026-10-20T10:00:00+08:00
+Subject: 天禾 LED 台灯报价
+
+您好，台灯 USD 5.95/台，FOB 上海，起订量 1000 台，交期 30 天，T/T 30% 定金，70% 发货前，质保两年，有 CE 和 RoHS 证书。
+本报价有效期至 2026 年 11 月 10 日，过期请重新询价。
+
+周敏 天禾半导体照明
+
+#truth
+A | 深圳市广雅照明有限公司 | mails=A1 | price=6.35 USD | term=FOB Shenzhen | moq=1000 | lead=35 | pay=30/0 | war=24 | cert=CE,RoHS | miss= | verdict=comparable | rule=
+B | Nordlicht Supply Sp. z o.o. | mails=B1 | price=7.40 EUR | term=DAP Hamburg | moq=500 | lead=35 | pay=0/30 | war=24 | cert=CE,RoHS | miss= | verdict=comparable | rule=
+C | Brightnest Lighting | mails=C1 | price=6.10 USD | term=CIF Hamburg | moq=1000 | lead=35 | pay=30/0 | war=- | cert=CE,RoHS | miss=warranty | verdict=cannot_compare_yet | rule=
+D | 阿健 | mails=D1 | price=41 CNY | term=EXW Zhongshan | moq=1000 | lead=25 | pay=30/0 | war=12 | cert=CE | miss= | verdict=does_not_meet | rule=certificates
+E | 正明灯饰有限公司 | mails=E1 | price=6.50 USD | term=CIF - | moq=2000 | lead=30 | pay=30/0 | war=18 | cert=CE,RoHS | miss=named_place | verdict=cannot_compare_yet | rule=
+F | Kelvin Works Ltd | mails=F1 | price=6.60 USD | term=FOB Shenzhen | moq=1000 | lead=38 | pay=30/0 | war=12 | cert=CE,RoHS | miss= | verdict=comparable | rule= | extra=900 USD
+G | Luxora Exports | mails=G1 | price=6.05 USD | term=FOB Nhava Sheva | moq=1500 | lead=35 | pay=40/0 | war=6 | cert=CE,RoHS | miss= | verdict=does_not_meet | rule=warranty
+H | 荣丰电器 | mails=H1 | price=49 HKD | term=FOB Hong Kong | moq=1000 | lead=35 | pay=30/0 | war=12 | cert=- | miss=certificates | verdict=cannot_compare_yet | rule=
+I | 天禾半导体照明 | mails=I1 | price=5.95 USD | term=FOB Shanghai | moq=1000 | lead=30 | pay=30/0 | war=24 | cert=CE,RoHS | miss= | verdict=does_not_meet | rule=quote_valid

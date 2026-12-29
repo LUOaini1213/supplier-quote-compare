@@ -1,0 +1,124 @@
+#request
+{"id":"R6","product":"corrugated mailer box, printed one colour","product_keywords":["mailer box","carton","corrugated","飞机盒","纸盒","纸箱"],
+ "quantity":20000,"unit":"pcs","destination":{"place":"Sydney"},"today":"2026-11-20","report_currency":"USD",
+ "volume_m3_per_unit":0.0008,"weight_kg_per_unit":0.12,"duty_percent":5,
+ "rules":{"max_lead_days":25,"max_deposit_percent":50,"required_certificates":["FSC"]}}
+
+#mail A1
+From: 黎小姐 <li@dongguan-zhihe.example>
+Date: 2026-11-10T10:40:00+08:00
+Subject: 飞机盒报价
+
+您好，飞机盒单色印刷报价：
+
+5000 个：1.45 元
+10000 个：1.28 元
+20000 个：1.15 元
+50000 个：1.02 元
+
+以上为 EXW 价，工厂在东莞厚街，不含税。首次做需要刀模费 800 元。
+起订 5000 个，交期 12-15 天，定金 50%，出货前付清。纸张有 FSC 认证。
+
+东莞市纸禾包装有限公司 黎小姐
+0769-5550 4418
+
+#mail B1
+From: Raymond Fok <raymond@packright.example>
+Date: 2026-11-10T14:05:00+08:00
+Subject: Mailer boxes - quotation
+
+Dear Purchasing,
+
+Mailer box, one colour print: USD 215.00 per 1,000 pcs, FOB Shenzhen.
+MOQ 10,000 pcs, production three weeks, payment 30% deposit / 70% before shipment. FSC certified board.
+
+Raymond Fok
+Packright Packaging (HK) Ltd
+
+#mail C1
+From: Megan Doyle <megan@harboursidepack.example>
+Date: 2026-11-11T08:15:00+11:00
+Subject: Boxes made in Sydney
+
+Hi there,
+
+We make these in Smithfield. AUD 0.42 per box, DDP Sydney, GST included. Minimum run 5,000 boxes, ready in 10 working days. Payment is 14 days from invoice, no deposit needed. All our board is FSC Mix.
+
+Megan Doyle
+Harbourside Packaging Pty Ltd
+
+#mail D1
+From: 丁经理 <ding@wenzhou-caiyin.example>
+Date: 2026-11-11T11:11:00+08:00
+Subject: 纸盒报价
+
+您好，飞机盒 20000 个，0.17 美元/个，FOB 宁波，起订 10000 个，18 天交货，30% 定金 70% 发货前。FSC 认证目前没有，如果一定要，需要另外申请，大概三个月。
+
+温州彩印 丁经理
+
+#mail E1
+From: Arjun Mehta <arjun@westernboard.example>
+Date: 2026-11-11T16:35:00+05:30
+Subject: Corrugated mailers
+
+Dear Sir,
+We supply mailers in bundles. USD 4.60 per bundle CFR Sydney. MOQ 10,000 boxes. Lead time 24 days. 40% advance, 60% against documents. FSC certificate available and valid to 2028.
+Arjun Mehta
+Western Board Converters
+
+#mail F1
+From: 阿芳 <fang@yiwu-hezi.example>
+Date: 2026-11-12T20:33:00+08:00
+Subject: 飞机盒子
+
+亲，飞机盒两万个的话 1.2 元一个，义乌工厂自提，1 万个起做。FSC 的纸我们有证的。
+
+阿芳
+
+#mail G1
+From: Daniel Ho <daniel@orchidprint.example>
+Date: 2026-11-10T09:00:00+08:00
+Subject: Offer for mailer boxes
+
+Dear Ms,
+USD 0.19 per box, FOB Port Klang, MOQ 10,000, 20 days, 30% deposit and balance before shipment, FSC.
+Daniel Ho, Orchid Print & Pack Sdn Bhd
+
+#mail G2
+From: Daniel Ho <daniel@orchidprint.example>
+Date: 2026-11-18T09:00:00+08:00
+Subject: RE: Offer for mailer boxes
+
+Dear Ms,
+Our machines are fully booked until February. Please disregard our offer of 10 November. We hope to work with you next year.
+Daniel Ho
+
+#mail H1
+From: 汤先生 <tang@foshan-zhixiang.example>
+Date: 2026-11-12T09:09:00+08:00
+Subject: 纸箱厂报价
+
+飞机盒 FOB 广州 0.16 美金一个，我们机器大，3 万个起订。两周交货，定金四成，其余出货前付。FSC 有。
+
+佛山南海志祥纸箱厂 汤先生
+
+#mail I1
+From: Hannah <hannah@boxly.example>
+Date: 2026-11-13T12:00:00+08:00
+Subject: mailer boxes 20k
+
+Hi! For 20k mailer boxes we can do 0.23/box, CIF Sydney. MOQ is 5k boxes. 3 weeks. 50% upfront, 50% before it ships. FSC paper yes.
+
+Hannah
+Boxly
+
+#truth
+A | 东莞市纸禾包装有限公司 | mails=A1 | price=1.15 CNY | term=EXW Dongguan | moq=5000 | lead=15 | pay=50/0 | war=- | cert=FSC | miss= | verdict=comparable | rule= | extra=800 CNY
+B | Packright Packaging (HK) Ltd | mails=B1 | price=0.215 USD | term=FOB Shenzhen | moq=10000 | lead=21 | pay=30/0 | war=- | cert=FSC | miss= | verdict=comparable | rule=
+C | Harbourside Packaging Pty Ltd | mails=C1 | price=0.42 AUD | term=DDP Sydney | moq=5000 | lead=14 | pay=0/14 | war=- | cert=FSC | miss= | verdict=comparable | rule=
+D | 温州彩印 | mails=D1 | price=0.17 USD | term=FOB Ningbo | moq=10000 | lead=18 | pay=30/0 | war=- | cert=- | miss= | verdict=does_not_meet | rule=certificates
+E | Western Board Converters | mails=E1 | price=- USD | term=CFR Sydney | moq=10000 | lead=24 | pay=40/0 | war=- | cert=FSC | miss=pack_size | verdict=cannot_compare_yet | rule=
+F | 阿芳 | mails=F1 | price=1.2 CNY | term=EXW Yiwu | moq=10000 | lead=- | pay=- | war=- | cert=FSC | miss=lead_time,payment | verdict=cannot_compare_yet | rule=
+G | Orchid Print & Pack Sdn Bhd | mails=G1,G2 | price=- - | term=- - | moq=- | lead=- | pay=- | war=- | cert=- | miss= | verdict=does_not_meet | rule=withdrawn
+H | 佛山南海志祥纸箱厂 | mails=H1 | price=0.16 USD | term=FOB Guangzhou | moq=30000 | lead=14 | pay=40/0 | war=- | cert=FSC | miss= | verdict=does_not_meet | rule=moq
+I | Boxly | mails=I1 | price=0.23 - | term=CIF Sydney | moq=5000 | lead=21 | pay=50/0 | war=- | cert=FSC | miss=currency | verdict=cannot_compare_yet | rule=

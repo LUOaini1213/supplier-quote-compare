@@ -1,0 +1,131 @@
+#request
+{"id":"R3","product":"cotton canvas tote bag","product_keywords":["tote","canvas bag","帆布袋","帆布包","购物袋"],
+ "quantity":10000,"unit":"pcs","destination":{"place":"London","port":"Felixstowe"},"today":"2026-11-20","report_currency":"USD",
+ "volume_m3_per_unit":0.0012,"weight_kg_per_unit":0.18,"duty_percent":3.7,
+ "rules":{"max_lead_days":35,"max_deposit_percent":30}}
+
+#mail A1
+From: S. Banerjee <banerjee@hooghlytextile.example>
+Date: 2026-11-10T11:10:00+05:30
+Subject: Tote bags - our best offer
+
+Dear Sir,
+
+Cotton canvas tote bag 38 x 42 cm, 10 oz, one colour print:
+USD 14.40 per dozen, FOB Kolkata.
+Minimum order 500 dozen.
+Shipment 30 days from receipt of advance.
+Payment: 30% advance by T/T, balance against shipping documents.
+
+With regards,
+S. Banerjee
+Hooghly Textile Mills
+
+#mail B1
+From: 温先生 <wen@cangnan-bag.example>
+Date: 2026-11-10T15:33:00+08:00
+Subject: 帆布袋报价
+
+您好，10 安帆布袋单色印刷，每百只 780 元，出厂价，工厂在苍南。5000 只起订，交期 20 天。付款三七开，30% 定金，70% 发货前。
+
+苍南县金乡镇兴旺制袋厂
+温先生 0577-5550 6120
+
+#mail C1
+From: Elif Kaya <elif@anadolubag.example>
+Date: 2026-11-11T09:15:00+03:00
+Subject: Offer for canvas bags
+
+Hello from Izmir,
+
+for the cotton tote bag we offer 1.05 EUR each, CFR Felixstowe.
+MOQ is 8.000 pieces. We need four weeks for production.
+Payment by irrevocable L/C at sight, no deposit.
+
+Elif Kaya
+Anadolu Bag & Textile
+
+#mail D1
+From: 小吴 <wu@qingsong-pack.example>
+Date: 2026-11-11T16:47:00+08:00
+Subject: 购物袋
+
+你好呀，帆布购物袋可以做的。整箱报价 118 美元一箱，FOB 上海，1 万个的量没问题，起订 5000 个。交期 25 天，30% 定金，70% 发货前。
+有问题随时找我哈
+
+小吴
+青松包装
+
+#mail E1
+From: Harriet Cole <harriet@mercerandcole.example>
+Date: 2026-11-12T10:30:00+00:00
+Subject: Your tote bag enquiry
+
+Hi,
+
+We hold plain canvas totes in our own warehouse and print them in Kent. For 10,000 we would charge GBP 1.10 a bag, DDP to your London address. Our minimum is 1,000 bags.
+
+I will send you a proof when you have a logo file.
+
+Harriet Cole
+Mercer & Cole Promotions Ltd
+
+#mail F1
+From: 林主管 <lin@xiamen-buyi.example>
+Date: 2026-11-12T09:58:00+08:00
+Subject: 报价：canvas tote bag
+
+Hi，帆布包 price list 如下（FOB 厦门，USD）：
+5k    1.15
+10k   1.02
+20k   0.96
+MOQ 就按 5k 起。交期 30 天，付款 30% deposit，70% 见提单 copy。
+
+林主管 / 厦门布艺工贸
+
+#mail G1
+From: Rafiq Ahmed <rafiq@padmabags.example>
+Date: 2026-11-12T13:05:00+06:00
+Subject: Quotation canvas tote bag
+
+Dear buyer, greetings.
+Unit price USD 0.98/pc FOB Chattogram. MOQ 10,000 pcs. Lead time is 75 days including fabric weaving. Payment 30% T/T, 70% on B/L copy.
+Rafiq Ahmed, Padma Bags Ltd, Dhaka
+
+#mail H1
+From: 许晴 <xuqing@hemei-textile.example>
+Date: 2026-11-12T14:20:00+08:00
+Subject: 帆布袋报价
+
+您好，帆布袋 USD 1.08/只，FOB 宁波，起订量 3000 只，交期 28 天，30% 定金，70% 发货前付清。
+
+许晴
+和美纺织品有限公司
+
+#mail H2
+From: 许晴 <xuqing@hemei-textile.example>
+Date: 2026-11-14T10:02:00+08:00
+Subject: 回复：帆布袋报价
+
+您好，补充一下，这批货改从上海出，条款按 FOB 上海，价格不变，交期也不变。给您添麻烦了。
+
+许晴
+
+#mail I1
+From: Victor <victor@easybagz.example>
+Date: 2026-11-13T19:40:00+08:00
+Subject: tote bag price
+
+hello friend, tote bag 0.99 each, FOB Guangzhou, moq 2000, 20 days. we take 50% deposit and 50% before ship.
+Victor
+
+#truth
+A | Hooghly Textile Mills | mails=A1 | price=1.20 USD | term=FOB Kolkata | moq=6000 | lead=30 | pay=30/0 | war=- | cert=- | miss= | verdict=comparable | rule=
+B | 苍南县金乡镇兴旺制袋厂 | mails=B1 | price=7.80 CNY | term=EXW Cangnan | moq=5000 | lead=20 | pay=30/0 | war=- | cert=- | miss= | verdict=comparable | rule=
+C | Anadolu Bag & Textile | mails=C1 | price=1.05 EUR | term=CFR Felixstowe | moq=8000 | lead=28 | pay=0/0 | war=- | cert=- | miss= | verdict=comparable | rule=
+D | 青松包装 | mails=D1 | price=- USD | term=FOB Shanghai | moq=5000 | lead=25 | pay=30/0 | war=- | cert=- | miss=pack_size | verdict=cannot_compare_yet | rule=
+E | Mercer & Cole Promotions Ltd | mails=E1 | price=1.10 GBP | term=DDP London | moq=1000 | lead=- | pay=- | war=- | cert=- | miss=lead_time,payment | verdict=cannot_compare_yet | rule=
+F | 厦门布艺工贸 | mails=F1 | price=1.02 USD | term=FOB Xiamen | moq=5000 | lead=30 | pay=30/0 | war=- | cert=- | miss= | verdict=comparable | rule=
+G | Padma Bags Ltd | mails=G1 | price=0.98 USD | term=FOB Chattogram | moq=10000 | lead=75 | pay=30/0 | war=- | cert=- | miss= | verdict=does_not_meet | rule=lead_time
+H | 和美纺织品有限公司 | mails=H1,H2 | price=1.08 USD | term=FOB Shanghai | moq=3000 | lead=28 | pay=30/0 | war=- | cert=- | miss= | verdict=comparable | rule=
+I | easybagz | mails=I1 | price=0.99 - | term=FOB Guangzhou | moq=2000 | lead=20 | pay=50/0 | war=- | cert=- | miss=currency | verdict=does_not_meet | rule=payment

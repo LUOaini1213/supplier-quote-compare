@@ -1,0 +1,121 @@
+#request
+{"id":"R4","product":"M12 x 80 hex bolt, grade 8.8","product_keywords":["bolt","m12","螺栓","螺丝"],
+ "quantity":50000,"unit":"pcs","destination":{"place":"Shah Alam","port":"Port Klang"},"today":"2026-11-20","report_currency":"USD",
+ "volume_m3_per_unit":0.00003,"weight_kg_per_unit":0.095,"duty_percent":5,
+ "rules":{"max_lead_days":30,"required_certificates":["EN 10204 3.1"]}}
+
+#mail A1
+From: 高建国 <gao@jizhong-fastener.example>
+Date: 2026-11-10T08:45:00+08:00
+Subject: 六角螺栓 M12*80 8.8级 报价
+
+您好：
+M12×80 8.8 级六角螺栓，发黑，每千支 620 元人民币，FOB 天津。
+起订量 1 吨。交期 25 天。
+付款：预付 30%，余款发货前结清。
+随货提供 EN 10204 3.1 材质证明。
+
+高建国
+河北永年冀中紧固件厂
+
+#mail B1
+From: Meera Pillai <meera@coromandelbolts.example>
+Date: 2026-11-10T12:15:00+05:30
+Subject: Quote: hex bolts M12x80 gr 8.8
+
+Dear Sir,
+Price USD 1.18 per kg CIF Port Klang. Minimum 2,000 kg. Ready in 21 days.
+Payment 100% T/T before shipment. EN 10204 3.1 mill certificate is supplied with every lot.
+Meera Pillai
+Coromandel Bolts Pvt Ltd, Chennai
+
+#mail C1
+From: James Hsu <james@sunrise-fasteners.example>
+Date: 2026-11-10T16:30:00+08:00
+Subject: M12 hex bolts
+
+Dear customer,
+USD 102 per 1,000 pcs, FOB Kaohsiung.
+Our MOQ for this size is 100,000 pcs, sorry, the heading machine needs a long run.
+Delivery 28 days. T/T 30% deposit, balance before shipment. Inspection certificate 3.1 to EN 10204.
+James Hsu
+Sunrise Fasteners Co., Taiwan
+
+#mail D1
+From: 小郑 <zheng@bolt-king.example>
+Date: 2026-11-11T21:06:00+08:00
+Subject: 螺栓
+
+老板，M12*80 的 0.71 一支，FOB，3 万支起。二十天出货。3.1 证书可以给。订金三成，尾款发货前。
+
+#mail E1
+From: Farid Hassan <farid@selangorhardware.example>
+Date: 2026-11-11T09:20:00+08:00
+Subject: M12 bolts from our Klang stock
+
+Hi,
+
+We keep M12x80 8.8 in stock. RM 0.55 each, DAP your warehouse in Shah Alam, minimum 5,000 pcs. Delivered within 3 days after your PO.
+Payment 30 days credit. EN 10204 type 3.1 certs come with the goods.
+
+Farid Hassan
+Selangor Hardware Supply Sdn Bhd
+Lot 12, Jalan Contoh 3, Klang, Malaysia
+
+#mail F1
+From: 邵总 <shao@haiyan-std.example>
+Date: 2026-11-09T10:00:00+08:00
+Subject: 海盐标准件 报价
+
+M12*80 8.8级 USD 92/千支，FOB 上海，起订 20000 支，交期 25 天，30% 定金 70% 发货前，3.1 证书。
+邵总 海盐县宏达标准件有限公司
+
+#mail F2
+From: 邵总 <shao@haiyan-std.example>
+Date: 2026-11-17T10:00:00+08:00
+Subject: 新报价（之前的作废）
+
+您好，原材料涨价，11 月 9 日的报价作废，以这封为准：
+M12*80 8.8 级 USD 98/千支，FOB 宁波，起订 30000 支，交期 28 天，付款 30% 定金、70% 发货前。随货附 EN10204 3.1 证书。
+邵总
+
+#mail G1
+From: Paulo Neves <paulo@iberfix.example>
+Date: 2026-11-12T10:10:00+00:00
+Subject: Hex bolts - quotation 4471
+
+Good morning,
+M12 x 80, 8.8: EUR 0.12 per piece, FOB Leixoes, MOQ 25,000 pieces, lead time 4 weeks, 30% on order and 70% before shipment.
+We can only give a 2.2 test report. A 3.1 certificate is not possible for this lot.
+Paulo Neves, Iberfix Lda
+
+#mail H1
+From: 潘经理 <pan@tengda-screw.example>
+Date: 2026-11-12T11:48:00+08:00
+Subject: 8.8级螺栓报价
+
+潘经理这边，M12×80 报 0.108 美元/支，CFR 巴生港，15 个工作日交货。30% 定金，发货前付 70%。EN10204-3.1 有的。
+
+腾达紧固件
+
+#mail I1
+From: Tom Becker <tom@rheinschraube.example>
+Date: 2026-11-13T15:00:00+01:00
+Subject: Offer M12x80
+
+Hello,
+0,14 EUR per piece, CIF Port Klang, minimum quantity 10.000 pieces, delivery time 3 weeks, certificate 3.1 according to EN 10204 included.
+Regards
+Tom Becker
+Rheinschraube GmbH
+
+#truth
+A | 河北永年冀中紧固件厂 | mails=A1 | price=0.62 CNY | term=FOB Tianjin | moq=10526 | lead=25 | pay=30/0 | war=- | cert=EN 10204 3.1 | miss= | verdict=comparable | rule=
+B | Coromandel Bolts Pvt Ltd | mails=B1 | price=0.1121 USD | term=CIF Port Klang | moq=21053 | lead=21 | pay=100/0 | war=- | cert=EN 10204 3.1 | miss= | verdict=comparable | rule=
+C | Sunrise Fasteners Co. | mails=C1 | price=0.102 USD | term=FOB Kaohsiung | moq=100000 | lead=28 | pay=30/0 | war=- | cert=EN 10204 3.1 | miss= | verdict=does_not_meet | rule=moq
+D | 小郑 | mails=D1 | price=0.71 - | term=FOB - | moq=30000 | lead=20 | pay=30/0 | war=- | cert=EN 10204 3.1 | miss=currency,named_place | verdict=cannot_compare_yet | rule=
+E | Selangor Hardware Supply Sdn Bhd | mails=E1 | price=0.55 MYR | term=DAP Shah Alam | moq=5000 | lead=3 | pay=0/30 | war=- | cert=EN 10204 3.1 | miss= | verdict=comparable | rule=
+F | 海盐县宏达标准件有限公司 | mails=F1,F2 | price=0.098 USD | term=FOB Ningbo | moq=30000 | lead=28 | pay=30/0 | war=- | cert=EN 10204 3.1 | miss= | verdict=comparable | rule=
+G | Iberfix Lda | mails=G1 | price=0.12 EUR | term=FOB Leixoes | moq=25000 | lead=28 | pay=30/0 | war=- | cert=- | miss= | verdict=does_not_meet | rule=certificates
+H | 腾达紧固件 | mails=H1 | price=0.108 USD | term=CFR Port Klang | moq=- | lead=21 | pay=30/0 | war=- | cert=EN 10204 3.1 | miss=moq | verdict=cannot_compare_yet | rule=
+I | Rheinschraube GmbH | mails=I1 | price=0.14 EUR | term=CIF Port Klang | moq=10000 | lead=21 | pay=- | war=- | cert=EN 10204 3.1 | miss=payment | verdict=cannot_compare_yet | rule=

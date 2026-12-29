@@ -1,0 +1,192 @@
+#request
+{"id":"R1","product":"folding camping chair","product_keywords":["camping chair","folding chair","折叠椅","露营椅","沙滩椅"],
+ "quantity":1200,"unit":"pcs","destination":{"place":"Singapore"},"today":"2026-11-20","report_currency":"USD",
+ "volume_m3_per_unit":0.02,"weight_kg_per_unit":2.6,"duty_percent":0,
+ "rules":{"max_lead_days":45,"max_deposit_percent":40}}
+
+#mail A1
+From: Amy Lin <amy.lin@lakeside-outdoor.example>
+Date: 2026-11-10T09:12:00+08:00
+Subject: Quotation for folding camping chairs
+
+Dear buyer,
+
+Thank you for the enquiry about the folding camping chair. Please find our offer below.
+
+Quantity            Unit price
+500 - 999 pcs       USD 8.90
+1,000 - 1,999 pcs   USD 8.35
+2,000 pcs and up    USD 7.95
+
+Terms: FOB Ningbo. Minimum order 500 pcs.
+Production takes 35 days after we receive the deposit.
+Payment by T/T, 30% in advance and 70% against copy of bill of lading.
+Offer valid until 31 December 2026.
+
+Best regards,
+Amy Lin
+Lakeside Outdoor (Ningbo) Co., Ltd.
+Add: No. 18 Hubin Road, Yinzhou District, Ningbo, China
+Tel: +86 574 5550 0132
+Export licence no. 3302-556701
+
+#mail B1
+From: 岭南休闲 老周 <zhou@lingnan-leisure.example>
+Date: 2026-11-10T14:40:00+08:00
+Subject: 折叠椅报价
+
+你好，折叠椅我们做得多，每个月出两三个柜。
+
+1200 把的话给你 52.8 元一把，工厂交货，我们厂在永康。最少 300 把起做。
+定金三成，剩下的提货前付清。交期 30 天左右，旺季可能会慢几天，我尽量给你压在 35 天以内。
+
+老周
+永康市岭南休闲用品厂
+电话 0579-5550 1188
+
+#mail C1
+From: Nguyen Thi Hoa <hoa.nguyen@viettrail.example>
+Date: 2026-11-11T10:05:00+07:00
+Subject: RE: RFQ folding chairs 1200 pcs
+
+Hello,
+
+Price for the folding camping chair with carry bag: USD 7.90/pc FOB Ho Chi Minh City.
+Please note our MOQ is 2,000 pcs per colour because of the fabric dyeing.
+Lead time 40 days. Payment 30% deposit, balance before shipment.
+
+Regards,
+Hoa Nguyen
+Viet Trail Co., Ltd
+12 Road No. 4, Tan Thuan Zone, District 7, Ho Chi Minh City, Vietnam
+Phone +84 28 5550 0199
+
+#mail D1
+From: Kevin <kevin@sunnycamp.example>
+Date: 2026-11-11T16:21:00+08:00
+Subject: camping chairs
+
+Hi there, Kevin from Sunnycamp here. For 1200 chairs I can do 8.10 a chair, FOB Shenzhen. MOQ 600. 40 days from order, 30% down and the rest before loading. We ship to Singapore every week so no worries about packing.
+
+Let me know quick, the fabric price is moving.
+
+Kevin
+
+#mail E1
+From: 陈小姐 <sales@yuantu-outdoor.example>
+Date: 2026-11-12T09:33:00+08:00
+Subject: 回复：露营折叠椅询价
+
+您好，
+
+产品：露营折叠椅（600D 牛津布，钢管 16mm）
+单价：7.85 美元/张（FOB）
+起订量：800 张
+交期：35 天
+付款方式：30% 定金，70% 见提单副本付款
+
+顺祝商祺
+陈小姐
+远途户外用品有限公司
+地址：福建省晋江市五里工业区 7 号
+电话：+86 595 5550 2266
+
+#mail F1
+From: Marcus Tan <marcus@islandgear.example>
+Date: 2026-11-12T11:02:00+08:00
+Subject: Offer - camping chairs delivered to you
+
+Dear Sir/Madam,
+
+We can offer the folding chair at USD 11.20 each, DDP Singapore, delivered to your warehouse with duties and GST included. MOQ 200 pieces. Goods reach you within 28 days.
+Payment terms: 50% with order, 50% on delivery.
+
+Marcus Tan
+Island Gear Trading Pte Ltd
+31 Fictional Avenue 5, Singapore
+Tel +65 5550 7741
+
+#mail G1
+From: 王经理 <wang@haosen.example>
+Date: 2026-11-12T15:18:00+08:00
+Subject: 沙滩椅/折叠椅 报价单
+
+你好，按你要的 1200 张：
+USD 8.60/张，CIF 新加坡。
+起订量 500 张，交期 38 天，付款 T/T 30% 定金，发货前付 70%。
+报价 30 天内有效。
+
+浩森户外 王经理
+手机 +86 138 5550 9021
+
+#mail G2
+From: 王经理 <wang@haosen.example>
+Date: 2026-11-13T08:50:00+08:00
+Subject: 更正：折叠椅报价
+
+不好意思，昨天那封价格打错了，应该是 8.06 美元一张，不是 8.60。其他条件不变。
+
+王经理
+
+#mail H1
+From: Olga Petrenko <olga@alpine-seat.example>
+Date: 2026-11-11T13:00:00+08:00
+Subject: Quotation AS-2207 folding chair
+
+Dear Customer,
+
+Folding chair AS-2207: USD 7.60 per piece, FOB Xiamen, MOQ 1,000 pcs, delivery 30 days after deposit, payment 30% deposit and 70% before shipment.
+
+Kind regards
+Olga Petrenko
+Alpine Seat Industries
+
+#mail H2
+From: Olga Petrenko <olga@alpine-seat.example>
+Date: 2026-11-16T09:41:00+08:00
+Subject: RE: Quotation AS-2207 folding chair
+
+Dear Customer,
+
+I am sorry, our tube supplier has stopped deliveries and we must withdraw our quotation AS-2207. We cannot take new orders before spring.
+
+Olga
+
+> Folding chair AS-2207: USD 7.60 per piece, FOB Xiamen, MOQ 1,000 pcs, delivery 30 days after deposit
+
+#mail I1
+From: Jason <jason@hubin-leisure.example>
+Date: 2026-11-15T10:10:00+08:00
+Subject: Camping chair offer
+
+Good day,
+
+We are Hubin Leisure Trading and we heard you are looking for camping chairs. Our best price for 1,200 pcs is USD 9.05 per piece CIF Singapore. Minimum quantity 300 pcs. 35 days after deposit. T/T 30% deposit, 70% before shipment.
+
+Jason
+Hubin Leisure Trading
+No.18 Hubin Rd., Yinzhou Dist., Ningbo
+Phone: 0574-55500132
+
+#mail J1
+From: Export Desk <export@twinpine.example>
+Date: 2026-11-13T17:25:00+08:00
+Subject: Twin Pine - chairs, set of 2
+
+Hello,
+
+our chairs are packed in pairs. USD 15.80 per set of 2 chairs, FOB Qingdao. MOQ 300 sets. Lead time 60 days, we are quite full until January. 30% T/T deposit, balance against B/L copy.
+
+Best,
+Twin Pine Export Desk
+
+#truth
+A | Lakeside Outdoor (Ningbo) Co., Ltd. | mails=A1,I1 | price=9.05 USD | term=CIF Singapore | moq=300 | lead=35 | pay=30/0 | war=- | cert=- | miss= | verdict=comparable | rule=
+B | 永康市岭南休闲用品厂 | mails=B1 | price=52.8 CNY | term=EXW Yongkang | moq=300 | lead=35 | pay=30/0 | war=- | cert=- | miss= | verdict=comparable | rule=
+C | Viet Trail Co., Ltd | mails=C1 | price=7.90 USD | term=FOB Ho Chi Minh City | moq=2000 | lead=40 | pay=30/0 | war=- | cert=- | miss= | verdict=does_not_meet | rule=moq
+D | Sunnycamp | mails=D1 | price=8.10 - | term=FOB Shenzhen | moq=600 | lead=40 | pay=30/0 | war=- | cert=- | miss=currency | verdict=cannot_compare_yet | rule=
+E | 远途户外用品有限公司 | mails=E1 | price=7.85 USD | term=FOB - | moq=800 | lead=35 | pay=30/0 | war=- | cert=- | miss=named_place | verdict=cannot_compare_yet | rule=
+F | Island Gear Trading Pte Ltd | mails=F1 | price=11.20 USD | term=DDP Singapore | moq=200 | lead=28 | pay=50/0 | war=- | cert=- | miss= | verdict=does_not_meet | rule=payment
+G | 浩森户外 | mails=G1,G2 | price=8.06 USD | term=CIF Singapore | moq=500 | lead=38 | pay=30/0 | war=- | cert=- | miss= | verdict=comparable | rule=
+H | Alpine Seat Industries | mails=H1,H2 | price=- - | term=- - | moq=- | lead=- | pay=- | war=- | cert=- | miss= | verdict=does_not_meet | rule=withdrawn
+J | Twin Pine | mails=J1 | price=7.90 USD | term=FOB Qingdao | moq=600 | lead=60 | pay=30/0 | war=- | cert=- | miss= | verdict=does_not_meet | rule=lead_time
