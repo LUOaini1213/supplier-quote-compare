@@ -120,3 +120,25 @@ def test_follow_up_asks_exactly_what_is_missing():
     assert "什么币种" in zh["body"] and "哪个港口装船" in zh["body"] and "1. " in zh["body"] and "4. " not in zh["body"]
     assert ask.draft(run()[0], REQ, "X", "Amy", "en", "2026-11-10") is None
     json.dumps(en)
+
+
+def test_the_order_quantity_is_not_the_minimum_order():
+    """大模型把购买数量抄成了起订量：旁边没有“起订”这类字，不收。"""
+    body = "台灯 3000 台我这边做 41 块一台，EXW，工厂在中山。25 天能好。定金 30%，尾款出货前给。保修一年。CE 和 RoHS 都有。"
+    a = {**GOOD, "price_lines": ["41 块一台"], "trade_term": "EXW", "moq": "3000 台", "lead_time": "25 天能好", "payment": "定金 30%，尾款出货前给", "warranty": "保修一年", "certificates": "CE 和 RoHS 都有"}
+    r, reading = run(a, body=body)
+    assert "moq" in r["missing"] and r["landed_cost"] is None and any(d["field"] == "moq" for d in reading["dropped"])
+    r, reading = run(a, body=body + "1000 台起订。")
+    assert r["fields"]["moq"]["value"] == 1000 and reading["filled"] == ["moq"]
+
+
+def test_credit_days_are_not_the_lead_time():
+    body = "Desk lamp USD 6.35 per piece. FOB Shenzhen. MOQ 1,000 pcs. Payment net 30 days. 2 years warranty. CE and RoHS certificates."
+    r, _ = run({"lead_time": "30 days", "payment": "net 30 days"}, body=body)
+    assert "lead_time" in r["missing"] and r["fields"]["payment"]["value"]["credit_days"] == 30
+
+
+def test_label_on_the_line_above():
+    body = "Desk lamp USD 6.35 per piece. FOB Shenzhen.\nMinimum order quantity\n1,000 pcs\nLead time: 35 days\nPayment: 30% deposit, 70% before shipment\nWarranty: 2 years\nCE and RoHS certificates"
+    r, _ = run({"moq": "1,000 pcs", "warranty": "2 years"}, body=body)
+    assert r["fields"]["moq"]["value"] == 1000 and r["fields"]["warranty_months"]["value"] == 24 and r["missing"] == []

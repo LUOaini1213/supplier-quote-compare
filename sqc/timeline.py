@@ -50,7 +50,7 @@ def read_fields(reading: dict, mail: dict, text: str, req: dict, tables: dict, c
         r0 = out["price"]["value"][0]
         price = (r0["each"], r0["currency"]) if r0["each"] else None
     for s in q["moq"]:
-        v = c.read_quantity(s, req, packs, price)
+        v = c.read_quantity(s, req, packs, price, sure=True)
         if v:
             out["moq"] = _field(v, s, mid)
             break

@@ -76,5 +76,8 @@ def test_names_and_countries():
     t = load_tables()
     assert company_name(mail("1", "a@b.example", ""), "Regards\nAmy\nLakeside Outdoor (Ningbo) Co., Ltd.\nTel 1") == "Lakeside Outdoor (Ningbo) Co., Ltd"
     assert company_name(mail("1", "a@b.example", ""), "谢谢\n远途户外用品有限公司\n地址：") == "远途户外用品有限公司"
+    footer = "Finish: gray\n\nOrchid Forge Metalworks Co., Ltd.\nFactory: Bldg 7, Jinhai Rd, Ningbo\nProforma settlement: beneficiary Orchid Holdings Ltd, Bank of Example"
+    assert company_name(mail("1", "a@b.example", ""), footer) == "Orchid Forge Metalworks Co., Ltd"
+    assert company_name(mail("1", "a@b.example", ""), "Amy\nBeneficiary: Orchid Holdings Ltd, Bank of Example") == "Orchid Holdings Ltd"
     assert country_of("Tel +65 5550 7741", [], t) == "SG" and country_of("", ["Lot 12, Jalan 3, Klang, Malaysia"], t) == "MY"
     assert shared({"address": [], "phone": [], "beneficiary": [], "licence": []}, {"address": [], "phone": [], "beneficiary": [], "licence": []}) == []

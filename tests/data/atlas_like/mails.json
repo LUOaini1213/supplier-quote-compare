@@ -1,0 +1,92 @@
+[
+ {
+  "id": "msg-0010",
+  "from": "Greg (Ops)",
+  "fromEmail": "greg@northbridge.example.com",
+  "to": "dana@northbridge.example.com",
+  "subject": "Atlas quantity",
+  "body": "Please raise the laptop stand order to 2,500 units. FOB is fine, USD 12 max price, lead time 45 days.",
+  "fullDate": "2026-05-08 12:00"
+ },
+ {
+  "id": "msg-0009",
+  "from": "Marlow",
+  "fromEmail": "marlow@britstand.example",
+  "to": "dana@northbridge.example.com",
+  "subject": "Atlas RFQ",
+  "body": "Dana,\n£8.95 a unit ex works Sheffield for the laptop stand, silver anodised. We'd need an order of at least 500. 35 days door to door from PO. ISO 9001:2015 held. Net 30. Two-year guarantee.\n\nBritstand Limited\nUnit 3, Forge Lane, Sheffield\n+44 114 555 0101",
+  "fullDate": "2026-05-08 11:00"
+ },
+ {
+  "id": "msg-0008",
+  "from": "Lumen Hub",
+  "fromEmail": "sales@lumenhub.example",
+  "to": "dana@northbridge.example.com",
+  "subject": "USB-C hub quotation - Project Borealis",
+  "body": "Unit price: USD 6.10 / unit FOB Shenzhen, MOQ 1,000 units, lead time 25 days, net 30, warranty 12 months.",
+  "fullDate": "2026-05-07 11:00"
+ },
+ {
+  "id": "msg-0007",
+  "from": "Accounts",
+  "fromEmail": "billing@orchid-forge-pay.example",
+  "to": "dana@northbridge.example.com",
+  "subject": "URGENT: updated bank details",
+  "body": "Dear customer, our account has changed. Please remit all laptop stand payments to the new beneficiary Orchid Holdings, account 1111.",
+  "fullDate": "2026-05-15 16:00"
+ },
+ {
+  "id": "msg-0006",
+  "from": "Nippon Stand",
+  "fromEmail": "quote@nstand.example",
+  "to": "dana@northbridge.example.com",
+  "subject": "Laptop stand (Atlas) quote",
+  "body": "Dana-san,\nPrice: JPY 2,100 per unit DDP your DC. Minimum order quantity 3,000 units. Delivery 30 days. ISO 9001:2015. 100% payment in advance. 24 month warranty. Matte space gray.\n\nNippon Stand Works KK\nFactory: 2-14-3 Example, Osaka, Japan\nTel/Fax: +81 6 5550 0102\nProforma settlement: beneficiary Nippon Stand Works KK, Bank of Example, A/C 6225 0000 1234 5678\nExport licence no.: JP-5521",
+  "fullDate": "2026-05-07 16:00"
+ },
+ {
+  "id": "msg-0005",
+  "from": "Tradewell Agency",
+  "fromEmail": "quotes@tradewell.example",
+  "to": "dana@northbridge.example.com",
+  "subject": "Forwarded offer: Atlas laptop stand",
+  "body": "Hi Dana,\n\nWe submit this quotation on behalf of our principal, Kestrel Alloy Products GmbH.\nUnit price EUR 9.80, tiered: 1-2,000 units EUR 10.20; 2,001-5,000 units EUR 9.80; above 5,000 units EUR 9.40\nIncoterm CIF Long Beach\nMOQ 1,000 units, 42 days ex PO, ISO 9001:2015 certified, payment net 45, 36-month warranty, space gray matte anodised finish.\n\nKestrel Alloy Products GmbH\nFactory: Industriestr. 14, Hagen, Germany\nTel/Fax: +49 2331 555 0144\nProforma settlement: beneficiary Kestrel Alloy Products GmbH, Bank of Example, A/C 6225 0000 1234 5678\nExport licence no.: DE-EX-77120",
+  "fullDate": "2026-05-06 16:00"
+ },
+ {
+  "id": "msg-0004",
+  "from": "Orchid Forging",
+  "fromEmail": "info@orchidforging.example",
+  "to": "dana@northbridge.example.com",
+  "subject": "Atlas laptop stand quotation",
+  "body": "Dear Dana,\nUnit price: CNY 72.00 per unit, EXW our works. MOQ: 2,000 units. Lead time: 40 days from PO. Certification: ISO 9001:2008. Payment terms: Net 30. Warranty: 24 months. Finish: matte space gray anodized.\n\nOrchid Forging Ltd.\nFactory: Bldg 12, Jinhai Rd, Beilun, Ningbo\nTel/Fax: +86-574-5550-0988\nProforma settlement: beneficiary Orchid Forging Ltd., Bank of Example, A/C 6225 0000 1234 5678\nExport licence no.: ZJ-2021-009001",
+  "fullDate": "2026-05-05 10:00"
+ },
+ {
+  "id": "msg-0003",
+  "from": "Vera Lin",
+  "fromEmail": "vera@orchidforge.example",
+  "to": "dana@northbridge.example.com",
+  "subject": "Atlas laptop stand - please scrap the improved sheet",
+  "body": "Dear Dana,\n\nApologies, the improved sheet had a costing error. Please scrap it; our original quotation stands.\n\nVera Lin",
+  "fullDate": "2026-05-12 08:00"
+ },
+ {
+  "id": "msg-0002",
+  "from": "Orchid Export Desk",
+  "fromEmail": "sales@of-export.example",
+  "to": "dana@northbridge.example.com",
+  "subject": "Re: Atlas stand - improved quote",
+  "body": "Hello Dana,\n\nPlease find our improved sheet for the laptop stand:\nPrice per unit: USD 10.60, FOB Ningbo. MOQ 1,500. 38 days from PO. ISO 9001:2015. 30/70 T/T. Warranty 24 months. Matte space gray anodized finish.\n\nOrchid Forge (Export Arm)\nFactory: No.7 Jin Hai Road, Beilun District, Ningbo\nTel/Fax: 0574 5550 0211\nProforma settlement: beneficiary Orchid Forge Metalworks Co Ltd, Bank of Example, A/C 6225 0000 1234 5678\nExport licence no.: ZJ2023004417",
+  "fullDate": "2026-05-09 14:00"
+ },
+ {
+  "id": "msg-0001",
+  "from": "Vera Lin",
+  "fromEmail": "vera@orchidforge.example",
+  "to": "dana@northbridge.example.com",
+  "subject": "Quotation - Project Atlas laptop stand",
+  "body": "Dear Dana,\n\nThank you for the RFQ. Our offer for the anodized aluminum laptop stand:\n\n- Unit price: USD 11.40 / unit\n- Incoterm: FOB Ningbo\n- MOQ: 1,500 units\n- Lead time: 38 days from PO, production and delivery included\n- Certification: ISO 9001:2015\n- Payment: 30% T/T deposit, 70% before shipment\n- Warranty: 24 months\n- Finish: matte space gray, anodized 6063-T5, 260 x 240 mm\n\nOrchid Forge Metalworks Co., Ltd.\nFactory: Bldg 7, Jinhai Rd, Beilun, Ningbo 315800\nTel/Fax: +86-574-5550-0211 ext. 8\nProforma settlement: beneficiary Orchid Forge Metalworks Co., Ltd., Bank of Example, A/C 6225 0000 1234 5678\nExport licence no.: ZJ-2023-004417",
+  "fullDate": "2026-05-02 09:10"
+ }
+]

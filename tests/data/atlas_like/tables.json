@@ -1,0 +1,80 @@
+{
+ "note": "按公开题目 supplier-rfq-triage 的 landed_cost_reference.md 抄成表：每件固定价，海运按总数量分档，关税按单价的 4.5%",
+ "source": "CommerceAgentBench，作者 Accio-org，CC BY 4.0，https://github.com/Accio-org/CommerceAgentBench，路径 datasets_domain_v1/api/gmail/supplier-rfq-triage/workspace/landed_cost_reference.md；从文字改成了表格",
+ "fx_to_usd": {
+  "USD": 1.0,
+  "EUR": 1.08,
+  "GBP": 1.27,
+  "JPY": 0.0067,
+  "CNY": 0.14
+ },
+ "customs_value": {
+  "default": "unit_price"
+ },
+ "buyer_pays": {
+  "EXW": [
+   "export_clearance",
+   "main_freight",
+   "duty",
+   "dest_port"
+  ],
+  "FOB": [
+   "main_freight",
+   "duty",
+   "dest_port"
+  ],
+  "FCA": [
+   "main_freight",
+   "duty",
+   "dest_port"
+  ],
+  "CIF": [
+   "duty",
+   "dest_port"
+  ],
+  "CIP": [
+   "duty",
+   "dest_port"
+  ],
+  "DDP": []
+ },
+ "legs": {
+  "export_clearance": {
+   "default": {
+    "per_unit": 0.85
+   }
+  },
+  "main_freight": {
+   "default": {
+    "tiers": [
+     {
+      "up_to": 2000,
+      "per_unit": 2.9
+     },
+     {
+      "up_to": 3000,
+      "per_unit": 2.5
+     },
+     {
+      "up_to": 5000,
+      "per_unit": 2.2
+     },
+     {
+      "up_to": null,
+      "per_unit": 1.95
+     }
+    ]
+   }
+  },
+  "duty": {
+   "default": {
+    "percent_of_customs_value": 4.5
+   }
+  },
+  "dest_port": {
+   "default": {
+    "per_unit": 1.15
+   }
+  }
+ }
+}

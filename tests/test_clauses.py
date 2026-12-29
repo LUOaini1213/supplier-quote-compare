@@ -49,6 +49,9 @@ def test_price():
         ('- 3,000 units and above → USD 4.35 per unit', [(4.35, 'USD', 3000)]),
         ('3000 - 4999: 4.35', [(4.35, None, 3000)]),
         ('3,000 pcs | 4.35', [(4.35, None, 3000)]),
+        ('Unit price EUR 9.80, tiered: 1-2,000 units EUR 10.20; 2,001-5,000 units EUR 9.80; above 5,000 units EUR 9.40', [(9.8, 'EUR', None), (10.2, 'EUR', 1), (9.8, 'EUR', 2001), (9.4, 'EUR', 5001)]),
+        ('EUR 10.20 (1-2,000 units), EUR 9.80 (2,001+ units)', [(10.2, 'EUR', 1), (9.8, 'EUR', 2001)]),
+        ('500个以下 4.6美元，500个以上 4.2美元', [(4.6, 'USD', 1), (4.2, 'USD', 500)]),
         ('USD 52.20/dozen', [(4.35, 'USD', None)]),
         ('每打 52.2 美元', [(4.35, 'USD', None)]),
         ('USD 435 / 100 pcs', [(4.35, 'USD', None)]),
@@ -351,3 +354,23 @@ def test_numbers():
     assert [to_number(x) for x in ("1,250.00", "7,40", "0,14", "1.234,50")] == [1250, 7.4, 0.14, 1234.5]
     assert to_number("10.000", True) == 10000 and to_number("10.000") == 10
     assert digits("150万") == "1500000" and digits("一起") == "··"
+
+
+def test_look_alikes_are_not_taken():
+    """看着像条款、其实不是的话。这类一旦收下，缺条款就会被盖住。"""
+    assert [Q(s) for s in ("最低 4.2 美元", "最低价 4.2", "at least 2 weeks", "最少 25 天", "我们最低也要 4.2")] == [None] * 5
+    assert [read_days(s) for s in ("sailing time is about 25 days", "海运大概 25 天", "25 days on the water")] == [None] * 3
+    assert L("FOB，货从东莞工厂发") == ("FOB", None, False)
+    assert L("CIF，到汉堡大概 30 天") == ("CIF", None, False)
+    assert stated_currency("报价按今天的美元汇率算过") is None
+    assert P("单价 4.2，样品 USD 30") == [(4.2, None, None)]
+    assert P("4.2 per pc, USD 30 for a sample") == [(4.2, None, None)]
+    assert K("需要 CE、RoHS 的话请告诉我们") == ([], []) and K("Do you need CE?") == ([], []) and K("CE 可以办") == ([], [])
+
+
+def test_lead_time_needs_the_right_neighbours():
+    from sqc.readers import fits
+    for text, quote, want in (("样品 7 天寄出。", "7 天", False), ("Samples in 7 days", "7 days", False), ("样品确认后 35 天出货", "35 天", True), ("35 days after sample approval", "35 days", True),
+                              ("offer valid 30 days", "30 days", False), ("net 30 days", "30 days", False), ("delivery 30 days after deposit", "30 days", True), ("质保 365 天", "365 天", False),
+                              ("price is firm, 30 days, sea freight extra", "30 days", True)):
+        assert fits("lead_time", quote, text) is want, text

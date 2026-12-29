@@ -139,16 +139,24 @@ def company_name(mail: dict, text: str, told: str | None = None) -> str:
 
 
 def _name_lines(text: str) -> list[str]:
-    out = []
-    for line in _lines(text):
+    """像公司全称的行。地址行、电话行不看；收款户名只在别处没有公司名时才用。"""
+    out, payee = [], []
+    for line in _lines(plain(text)):
+        bank = BANK.search(line)
+        if bank:
+            payee.append(re.split(r",\s*(?!ltd|inc|llc|co\b)|;|\s(?:bank|a/c)\b", bank.group(1), flags=I)[0].strip(" .,"))
+            continue
+        if ADDRESS_LABEL.match(line) or LICENCE.search(line):
+            continue
+        line = re.sub(r"^\s*(?:supplier|company|from|供应商|公司名?称?|厂名)\s*:\s*", "", line, flags=I)
         for part in re.split(r"\s[|/]\s|[,，](?!\s*(?:ltd|inc|llc|co\b|limited))", line, flags=I):
-            part = re.sub(r"^\s*(?:收款户名|户名|beneficiary)\s*[:：]\s*", "", part.strip(" .:："), flags=I)
+            part = part.strip(" .:")
             words = part.split()
             m = LEGAL.search(part)
             if m and 3 <= len(part) <= 64 and len(words) <= 9 and not re.search(r"\d{2}|[。;]|@|https?:|\b(?:we|our|is|are|your|the|for|from|have|direct)\b|我们|您|贵|报价|在", part, I):
                 if part[:1].isupper() or re.search(r"[\u4e00-\u9fa5]", part[:1]):
                     out.append(part)
-    return out
+    return out or [x for x in payee if x]
 
 
 def group(mails: list[dict], texts: dict[str, str]) -> list[dict]:

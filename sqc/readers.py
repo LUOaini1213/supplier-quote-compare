@@ -54,7 +54,9 @@ def small_clauses(s: str) -> list[str]:
 
 
 LEAD = re.compile(r"lead[\s-]?time|deliver|production|ready in|ship(?:ment|ped)?\b|from order|after (?:deposit|order|po)|from (?:receipt|po)|交期|交货|出货|货期|能好|可以出|生产|发货|大货|排产", I)
-NOT_LEAD = re.compile(r"warrant|guarantee|质保|保修|保用|valid|有效|credit|net \d|invoice|月结|账期", I)
+NOT_LEAD = re.compile(r"warrant|guarantee|质保|保修|保用|valid|有效|credit|net \d|invoice|月结|账期|reply|回复|答复|"
+                      r"(?:sample|样品|打样)(?![^,;。]{0,12}(?:approv|confirm|确认|封样|ok))|transit|sailing|by sea|on the water|海运|航程|船期|海上", I)
+MUST_NOT = re.compile(r"warrant|guarantee|质保|保修|保用|valid|有效|(?:sample|样品|打样)(?![^,;。]{0,12}(?:approv|confirm|确认|封样|ok))", I)
 TIME = re.compile(r"\d+(?:\s*(?:-|to|~|至|到)\s*\d+)?\s*(?:working |calendar |business |个)?(?:days?|weeks?|months?|天|工作日|周|星期|个月)", I)
 PAY = re.compile(r"payment|deposit|advance|\bt/?t\b|\bl/?c\b|letter of credit|net \d+|up\s?front|\bdown\b|days credit|付款|定金|订金|预付|月结|款到|先付|尾款|余款|信用证|账期|三七开|\d\s*%[^\n]{0,24}(?:before|on order|with order|发货前|出货前)", I)
 MOQ = re.compile(r"\bmoq\b|minimum|\bmin\.?\s|at least|起订|起做|最少|最低|起批|(?<=[张个只台支把件万])起", I)
@@ -63,8 +65,34 @@ VALID = re.compile(r"valid|expir|有效期|有效至|天内有效", I)
 EXTRA = re.compile(r"mould|mold|tooling|plate charge|setup|set-up|surcharge|handling fee|document(?:ation)? fee|模具费|刀模费|开模费|制版费|版费|附加费|手续费", I)
 
 
-def read_by_rules(mail: dict, text: str, req: dict) -> dict:
-    """只用关键词。"""
+# 大模型抄来的话在原文里找到以后，还要看旁边的字：说是起订量，旁边就得有“起订、MOQ、minimum”这类字。
+# 不然它会把“3000 台的话”这种购买数量当成起订量，把账期当成交期。
+SHOWS = {"moq": re.compile(MOQ.pattern + r"|nothing (?:below|under)|less than|below|fewer|smallest|no order under|不少于|低于|少于|起", I),
+         "warranty": re.compile(WARRANTY.pattern + r"|cover|free replacement|包换|三包", I),
+         "valid_until": re.compile(VALID.pattern + r"|until|till|holds?\b|good for|有效|截止|过期|之前", I)}
+CLASH = {"lead_time": NOT_LEAD}
+
+
+def fits(field: str, quote: str, text: str) -> bool:
+    """原话所在的小句（以及前面不带数字的小句）里，有没有该有的字、有没有不该有的字。"""
+    t, i = plain(text), text.find(quote)
+    if i < 0 or field not in SHOWS and field not in CLASH:
+        return True
+    cut = [m.end() for m in re.finditer(r"[;。\n]|,(?!\d{3})|\.\s", t[:i])]
+    a = cut[-1] if cut else 0
+    end = re.search(r"[;。\n]|,(?!\d{3})|\.\s", t[i + len(quote):])
+    b = i + len(quote) + (end.start() if end else len(t))
+    while a and cut and not re.search(r"\d", digits(t[(cut[-2] if len(cut) > 1 else 0):a])) and len(cut) > 0 and a - (cut[-2] if len(cut) > 1 else 0) < 60:
+        cut.pop()
+        a = cut[-1] if cut else 0
+    around = t[a:b]
+    if field in SHOWS:
+        return bool(SHOWS[field].search(around))
+    return not CLASH[field].search(around) or not MUST_NOT.search(around) and bool(re.search(r"deposit|lead[\s-]?time|deliver|交期|交货|定金", around, I))
+
+
+def read_by_rules(mail: dict, text: str, req: dict, loose: bool = True) -> dict:
+    """只用关键词。loose：没有交期字样、但有一个天数时，也当成交期。给大模型补漏时不这么猜。"""
     q: dict = {f: [] for f in FIELDS}
     packs = c.pack_sizes(text)
     tierish = []
@@ -91,7 +119,7 @@ def read_by_rules(mail: dict, text: str, req: dict) -> dict:
             q["payment"].append(s)
         if c.read_certificates(s, req):
             q["certificates"].append(s)
-    if not q["lead_time"]:                            # 没有交期字样，但有一个天数，也不是质保、有效期、账期
+    if loose and not q["lead_time"]:
         q["lead_time"] = [x for s in sentences(text) for x in small_clauses(s) if TIME.search(digits(x)) and not NOT_LEAD.search(x)][:1]
     if len(tierish) >= 2:
         q["price_lines"] = tierish
@@ -165,11 +193,20 @@ def read_by_model(mail: dict, text: str, req: dict, llm) -> dict:
                     continue
                 dropped.append({"field": f, "text": item})
                 continue
+            if not fits(f, found, whole):
+                dropped.append({"field": f, "text": item, "why": "旁边的字对不上"})
+                continue
             q[f].append(found)
+    # 大模型没抄到的，用关键词再找一遍。单价不补：别的型号、样品的价容易混进来
+    again = read_by_rules(mail, text, req, loose=False)["quotes"]
+    filled = [f for f in FIELDS if f not in ("price_lines", "extra_costs") and not q[f] and again[f]]
+    for f in filled:
+        q[f] = [x for x in again[f] if fits(f, x, whole)]
     company = clean_find(raw.get("company", ""), mail["from"] + "\n" + whole) if raw.get("company") else None
     status = clean_find(raw.get("status", ""), whole) if raw.get("status") else None
     if raw.get("company") and not company:
         dropped.append({"field": "company", "text": raw["company"]})
     product = clean_find(raw.get("product", ""), whole) if raw.get("product") else None
     kind = kind_by_rules(text, q["price_lines"], bool(q["trade_term"]))
-    return {"kind": kind, "quotes": q, "dropped": dropped, "by": "model", "company": company, "status": status, "product": product}
+    return {"kind": kind, "quotes": q, "dropped": dropped, "by": "model", "company": company, "status": status, "product": product,
+            "filled": [f for f in filled if q[f]]}

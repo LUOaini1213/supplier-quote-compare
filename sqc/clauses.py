@@ -103,6 +103,7 @@ TOKEN = re.compile(rf"""
 NOT_UNIT_PRICE = re.compile(r"sample|mould|mold|tooling|courier|setup|set-up|plate charge|样品|样板|打样|模具|刀模|开模|版费|制版|快递|"
                             r"deposit of|minimum order value|discount of|sea freight|ocean freight|海运费约", I)
 OLD_BEFORE = re.compile(r"(?:不是|并非|而不是|instead of|rather than|\bnot\b|\bfrom\b|\bwas\b|\bwere\b|previously|原价|原来|原先|原为|由|(?<!不)从|超过|above your target of)[^\d]{0,14}$", I)
+SIDE_COST = re.compile(r"^[^\d,;。]{0,8}(?:for (?:a |the |one )?(?:sample|mould|mold|tooling)|sample|mould|样品|模具|刀模)", I)
 OLD_AFTER = re.compile(r"^[^\d,;。\n]{0,10}(?:作废|不算数?|取消|报错|写错|打错|算错|is void|(?:is|was) (?:wrong|a typo|a mistake|cancelled|withdrawn)|no longer)", I)
 PRICE_WORD = re.compile(r"price|quote|quotation|offer|rate|cost|单价|报价|价格|价|报|@|\bat\b|\bdo\b|\bis\b|给你|算|:|：", I)
 
@@ -128,7 +129,8 @@ def _tokens(line: str) -> list[dict]:
             out.append({"k": "qty", "v": to_number(g["r1"], True) * mul, "s": m.start(), "e": m.end(), "sure": True})
         elif g["qty"]:
             below = bool(g["dn"] or re.search(r"(?:under|below|less than|fewer than|up to|不到|小于|低于)\s*$", line[:m.start()], I))
-            out.append({"k": "qty" if g["qu"] or g["qk"] or g["up"] or g["dn"] else "bare", "v": to_number(g["q"], bool(g["qu"] or g["qk"])) * (1000 if g["qk"] else 1),
+            over = bool(re.search(r"(?:above|over|more than|exceeding|超过|大于|高于)\s*$", line[:m.start()], I)) and bool(g["qu"])
+            out.append({"k": "qty" if g["qu"] or g["qk"] or g["up"] or g["dn"] else "bare", "v": to_number(g["q"], bool(g["qu"] or g["qk"])) * (1000 if g["qk"] else 1) + over,
                         "raw": g["q"], "u": g["qu"] or "", "s": m.start(), "e": m.end(), "below": below, "sure": bool(g["qk"] or g["up"] or g["dn"] or g["qu"])})
         else:
             out.append({"k": k or "other", "s": m.start(), "e": m.end()})
@@ -139,7 +141,7 @@ def read_prices(line: str, req: dict, packs: dict, trusted: bool = False) -> lis
     """一行里的价格。trusted：这行已经由大模型认定是单价行，没写币种的数字也收。"""
     t = digits(line)
     toks = _tokens(t)
-    money = [x for x in toks if x["k"] == "money"]
+    money = [x for x in toks if x["k"] == "money" and not (NOT_UNIT_PRICE.search(t[max(0, x["s"] - 16):x["s"]]) or SIDE_COST.search(t[x["e"]:x["e"] + 14]))]
     if len(money) > 1:
         keep = [x for x in money if not OLD_BEFORE.search(t[max(0, x["s"] - 24):x["s"]]) and not OLD_AFTER.search(t[x["e"]:x["e"] + 24])]
         money = keep or money
@@ -153,7 +155,10 @@ def read_prices(line: str, req: dict, packs: dict, trusted: bool = False) -> lis
         money = after_per or [x for x in dec if trusted or PRICE_WORD.search(t[:x["s"]]) or tier] or tier[-1:] or said[-1:]
         money = [{**x, "cur": None} for x in money]
     out = []
-    first_is_money = bool(money) and not any(q["k"] == "qty" and q["e"] <= money[0]["s"] for q in toks)
+    qtys = [q for q in toks if q["k"] == "qty"]
+    before = sum(any(0 <= m["s"] - q["e"] <= 8 for q in qtys) for m in money)      # 数量写在价格前面的有几处
+    behind = sum(any(0 <= q["s"] - m["e"] <= 8 for q in qtys) for m in money)      # 写在后面的有几处
+    first_is_money = bool(money) and behind > before or not any(q["e"] <= m["s"] for m in money[:1] for q in qtys) and before == 0
     for i, m in enumerate(money):
         if not trusted and NOT_UNIT_PRICE.search(t[max(0, m["s"] - 40):m["e"] + 25]):
             continue
@@ -194,7 +199,7 @@ def stated_currency(text: str) -> tuple[str, str] | None:
     """单独写明的币种，比如“以上价格为美元”“Unit price (USD)”。银行账户那一行的不算。返回 (币种, 那一行)。"""
     for line in text.split("\n"):
         t = plain(line)
-        if BANKISH.search(t) or not PRICEISH.search(t):
+        if BANKISH.search(t) or not PRICEISH.search(t) or re.search(r"汇率|exchange rate", t, I):
             continue
         for m in re.finditer(CUR_RE.replace("{tag}", "9"), t, I):
             c = _cur(m, "9")
@@ -253,8 +258,9 @@ def read_place(text: str, term: str, req: dict, tables: dict, whole: str = "") -
         if near:
             gap = after[:near[0][0]]
             # 条件和地名中间只能有虚词、逗号、括号、价钱，不能隔着另一句话
-            if len(gap) <= 26 and not re.search(r"we |ship|every|usually|起订|交期|付款|moq|lead|payment|发货|for (?:your|the)", gap, I):
-                found = near[0][2]
+            if len(gap) <= 26 and not re.search(r"we |ship|every|usually|起订|交期|付款|moq|lead|payment|发货|从|货|工厂|factory|for (?:your|the)", gap, I):
+                if not re.match(r"[^,;。]{0,12}?\d+\s*(?:天|周|days?|weeks?)", after[near[0][1]:]):       # “CIF，到汉堡大概 30 天”说的是航程
+                    found = near[0][2]
         if term in DEST_TERMS and not found and DOOR.search(after):
             return {"place": dest["place"], "at_door": True}
         if not found:
@@ -282,7 +288,7 @@ def read_place(text: str, term: str, req: dict, tables: dict, whole: str = "") -
         for m in re.finditer(pats[0], p, I):
             tail = p[m.end():m.end() + 24]
             near = places_in(tail, tables)
-            if near and near[0][0] <= 8:
+            if near and near[0][0] <= 8 and (term == "EXW" or tables["places"][near[0][2]]["kind"] == "port"):
                 found = near[0][2]
                 break
     if term == "EXW" and not found:                 # “永康工厂交货”“义乌工厂自提”
@@ -306,8 +312,8 @@ def read_place(text: str, term: str, req: dict, tables: dict, whole: str = "") -
 
 
 # ---------- 数量 ----------
-def read_quantity(text: str, req: dict, packs: dict, price: tuple[float, str] | None = None) -> int | None:
-    """起订量，换成件。"""
+def read_quantity(text: str, req: dict, packs: dict, price: tuple[float, str] | None = None, sure: bool = False) -> int | None:
+    """起订量，换成件。sure：已经看过旁边有“起订”这类字，光一个整数也收。"""
     t = digits(text)
     if re.search(r"\bno (?:moq|minimum)|without (?:any )?(?:moq|minimum)|没有起订|无起订|不限(?:起订|数量)|不设起订", t, I):
         return 1
@@ -317,7 +323,8 @@ def read_quantity(text: str, req: dict, packs: dict, price: tuple[float, str] | 
     toks = _tokens(t)
     q = [x for x in toks if x["k"] in ("qty", "bare")]
     val = [x for x in toks if x["k"] == "money"]
-    if not q and val and price and price[0] and price[1] == val[0]["cur"]:
+    strict = re.search(r"\bmoq\b|minimum (?:order|qty|quantity|run|lot|value|purchase)|\bmin\.? ?(?:order|qty)|起订|起做|起批|order of", t, I)
+    if not q and val and strict and price and price[0] and price[1] == val[0]["cur"]:
         return int(-(-val[0]["v"] // price[0]))       # 起订金额换成件数，向上取整
     if not q:
         ton = re.search(rf"({NUM})\s*(kgs?|tons?|tonnes?|吨|公斤)(?![A-Za-z])", t, I)
@@ -329,6 +336,9 @@ def read_quantity(text: str, req: dict, packs: dict, price: tuple[float, str] | 
         before = [x for x in q if x["e"] <= m.start() + 3 and m.start() - x["e"] <= 6]
         zh_after = re.match(r"起订量|最少|最低|至少", m.group()) or (after and after[0]["s"] - m.end() <= 3)
         q = ([*after, *before] if zh_after or m.group()[0].isascii() else [*before, *after]) or q
+    q = [x for x in q if x["v"] == int(x["v"]) and x["v"] >= 1 and (x.get("u") or x.get("sure") or strict or sure or (m and 0 <= x["s"] - m.end() <= 4))]
+    if not q:                                         # “最低 4.2”说的是价钱
+        return None
     x = q[0]
     n, miss = pieces_per(x.get("u") or "pcs", req, packs)
     if miss:
@@ -337,7 +347,7 @@ def read_quantity(text: str, req: dict, packs: dict, price: tuple[float, str] | 
 
 
 # ---------- 时间 ----------
-TRANSIT = r"sail|transit|on the water|by sea|sea freight|shipping time|voyage|ocean|vessel|海运|航程|船期|在途|运输|路上"
+TRANSIT = r"sail|transit|on the water|by sea|sea freight|voyage|ocean|vessel|海运|航程|船期|在途|运输|路上|海上"
 MAKE = r"produc|manufactur|making|make|factory time|生产|制作|做货|大货|排产"
 
 
@@ -378,7 +388,7 @@ def read_days(text: str, whole_trip: bool = False) -> int | None:
             return int(sum(days))
         return int(top)
     own = [d for d, near in found if not re.search(TRANSIT, near, I)]
-    return int(max(own or days))
+    return int(max(own)) if own else int(max(days)) if whole_trip else None      # 只写了海上走几天，不是交期
 
 
 def read_months(text: str) -> int | None:
@@ -459,9 +469,19 @@ NO_CERT = re.compile(r"没有|还没|暂无|尚未|未取得|未办|在做|在�
                      r"in progress|in process|under way|underway|applying|applied for|application|expired|expected|cannot|can't|don't|do not|yet to|haven't|not yet|to be issued|planned", I)
 
 
+ASK_CERT = re.compile(r"if (?:you )?(?:need|require)|do you (?:need|require)|if required|需要的话|如需|如果要|如果需要|要不要|是否需要|需不需要|可以办|能办|可以去办|can (?:apply|be arranged|arrange|obtain|get)|"
+                      r"to be confirmed|\btbc\b|will confirm|再确认|确认一下|回头", I)
+
+
 def cert_pattern(name: str) -> str:
     base = name.split(":")[0].strip()
     return CERT_ALIASES.get(base.upper()) or CERT_ALIASES.get(base) or r"[\s-]*".join(re.escape(x) for x in re.split(r"[\s-]+", base))
+
+
+def clause_asks(text: str, clause: str) -> bool:
+    """这一小句以问号结尾：是在问我们，不是说自己有。"""
+    i = text.find(clause)
+    return i >= 0 and bool(re.match(r"[^.;。\n]{0,40}\?", text[i + len(clause):])) or clause.strip().endswith("?")
 
 
 def read_certificates(text: str, req: dict) -> dict | None:
@@ -486,7 +506,7 @@ def read_certificates(text: str, req: dict) -> dict | None:
                 if year.group() != canon.split(":")[1].strip():
                     lacking.append(canon)
                     continue
-            (lacking if NO_CERT.search(clause) else held).append(canon)
+            (lacking if NO_CERT.search(clause) else vague if ASK_CERT.search(clause) or clause_asks(t, clause) else held).append(canon)
     held = [x for x in dict.fromkeys(held) if x not in lacking]
     if not held and not lacking and not vague:
         if re.search(r"no certificat|没有证书|无证书|without certificat", t, I):
