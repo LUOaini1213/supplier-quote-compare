@@ -172,6 +172,8 @@ def read_prices(line: str, req: dict, packs: dict, trusted: bool = False) -> lis
             q = next((x for x in toks if x["k"] == "qty" and m["e"] <= x["s"] < hi and x.get("sure")), None)
         else:
             q = next((x for x in reversed(toks) if x["k"] in ("qty", "bare") and lo <= x["s"] < m["s"]), None)
+        if q and per and n and q["v"] == n:           # “每箱 20 个”里的 20 不是购买数量
+            q = None
         out.append({"amount": m["v"], "currency": m["cur"], "per": n, "missing": miss, "per_word": (per or {}).get("word", ""),
                     "min_qty": q["v"] if q else None, "text": t[m["s"]:m["e"]].strip()})
     return out

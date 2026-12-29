@@ -1,0 +1,122 @@
+"""三种结论，以及“缺条款就不给价格”。"""
+import json
+
+import pytest
+
+from sqc import ask
+from sqc.cost import load_tables
+from sqc.judge import judge, must_state
+from sqc.readers import SCHEMA, clean_find, read_by_model
+from sqc.timeline import build, read_fields
+
+T = load_tables()
+REQ = {"product": "desk lamp", "quantity": 3000, "unit": "pcs", "destination": {"place": "Hamburg"}, "today": "2026-11-20", "volume_m3_per_unit": 0.006, "duty_percent": 3.7,
+       "report_currency": "USD", "rules": {"max_lead_days": 40, "max_deposit_percent": 40, "min_warranty_months": 12, "required_certificates": ["CE", "RoHS"]}}
+GOOD = {"price_lines": ["USD 6.35 per piece"], "trade_term": "FOB Shenzhen", "moq": "MOQ 1,000 pcs", "lead_time": "35 days", "payment": "30% deposit, 70% before shipment",
+        "warranty": "2 years warranty", "certificates": "CE and RoHS certificates", "valid_until": "", "extra_costs": [], "company": "", "status": "", "product": "desk lamp"}
+
+
+class Fake:
+    """假的大模型：直接交出写好的回答。"""
+    def __init__(self, answer):
+        self.answer = answer
+
+    def json(self, prompt, schema):
+        assert schema is SCHEMA
+        return self.answer
+
+
+def run(change=None, body=None, req=REQ, invent=None):
+    a = {**GOOD, **(change or {})}
+    text = body if body is not None else ". ".join(x for v in a.values() for x in (v if isinstance(v, list) else [v]) if x)
+    m = {"id": "m", "from": "Amy", "email": "a@x.example", "subject": "desk lamp", "date": "2026-11-10 09:00", "body": text}
+    r = read_by_model(m, text, req, Fake({**a, **(invent or {})}))
+    b = build([{"mail": m, "reading": r, "text": text, "sender_key": "x", "fields": read_fields(r, m, text, req, T, "CN")}], req)
+    return judge(b, req, T, [("m", text)], "CN"), r
+
+
+def test_complete_offer_is_comparable():
+    r, _ = run()
+    assert r["verdict"] == "comparable" and r["missing"] == [] and r["landed_cost"]["per_unit"] > 6.35
+
+
+@pytest.mark.parametrize("change,missing", [
+    ({"price_lines": ["6.35 per piece"]}, "currency"), ({"trade_term": "FOB"}, "named_place"), ({"trade_term": ""}, "trade_term"), ({"moq": ""}, "moq"),
+    ({"lead_time": ""}, "lead_time"), ({"payment": ""}, "payment"), ({"warranty": ""}, "warranty"), ({"certificates": ""}, "certificates"),
+    ({"price_lines": ["USD 120 per carton"]}, "pack_size"), ({"price_lines": []}, "unit_price"), ({"trade_term": "CIF Shenzhen"}, "named_place"), ({"payment": "T/T"}, "payment")])
+def test_one_gap_means_no_price(change, missing):
+    r, _ = run(change)
+    assert missing in r["missing"] and r["landed_cost"] is None and r["verdict"] == "cannot_compare_yet"
+
+
+@pytest.mark.parametrize("change,rule", [
+    ({"moq": "MOQ 5,000 pcs"}, "moq"), ({"lead_time": "60 days"}, "lead_time"), ({"payment": "50% deposit, 50% before shipment"}, "payment"), ({"warranty": "6 months warranty"}, "warranty"),
+    ({"certificates": "CE yes, RoHS pending"}, "certificates"), ({"certificates": "CE certificate"}, "certificates"), ({"valid_until": "valid until 10 November 2026"}, "quote_valid")])
+def test_a_broken_rule_is_named_with_its_sentence(change, rule):
+    r, _ = run(change)
+    assert r["verdict"] == "does_not_meet" and [x["rule"] for x in r["reasons"]] == [rule] and r["reasons"][0]["quote"]
+
+
+def test_broken_rule_and_gap_gives_no_price():
+    r, _ = run({"moq": "MOQ 5,000 pcs", "price_lines": ["6.35 per piece"]})
+    assert r["verdict"] == "does_not_meet" and r["missing"] == ["currency"] and r["landed_cost"] is None
+
+
+def test_exact_limits_pass():
+    r, _ = run({"moq": "MOQ 3,000 pcs", "lead_time": "40 days", "payment": "40% deposit, 60% before shipment", "warranty": "12 months warranty"})
+    assert r["verdict"] == "comparable"
+
+
+def test_invented_words_are_dropped():
+    """大模型写了邮件里没有的话：丢掉，按没写处理。"""
+    body = "desk lamp. USD 6.35 per piece. FOB. MOQ 1,000 pcs. 35 days. 30% deposit, 70% before shipment. 2 years warranty. CE and RoHS certificates"
+    r, reading = run(body=body, invent={"trade_term": "FOB Shenzhen"})
+    assert {"field": "trade_term", "text": "FOB Shenzhen"} in reading["dropped"]
+    assert r["landed_cost"] is None and "named_place" in r["missing"]
+
+
+def test_dollar_sign_alone():
+    m = {"id": "m", "from": "S", "email": "s@x.example", "subject": "desk lamp", "date": "2026-11-10 09:00", "body": ""}
+    text = "$6.35 per piece"
+    fields = lambda country: read_fields(read_by_model(m, text, REQ, Fake({**GOOD, "price_lines": [text]})), m, text, REQ, T, country)["price"]["value"][0]["currency"]
+    assert fields("CN") == "USD" and fields("SG") is None and fields("AU") is None
+
+
+def test_quotes_are_found_despite_spacing_but_not_despite_changes():
+    text = "单价：７.８５ 美元/张（FOB）\nMOQ  1,000 pcs"
+    assert clean_find("单价: 7.85美元/张(FOB)", text) == "单价：７.８５ 美元/张（FOB）"
+    assert clean_find("MOQ 1,000 pcs", text) == "MOQ  1,000 pcs"
+    assert clean_find("MOQ 1000 pcs", text) is None and clean_find("", text) is None
+
+
+def test_specs():
+    req = {**REQ, "rules": {"specs": [{"name": "finish", "accept": ["matte black"], "reject": ["glossy"], "words": ["finish", "painted"]}]}, "must_state": ["unit_price", "currency", "trade_term"]}
+    base = "desk lamp. USD 6.35 per piece. FOB Shenzhen. "
+    keep = {k: "" for k in ("moq", "lead_time", "payment", "warranty", "certificates")}
+    for extra, verdict in (("Finish: black, matte.", "comparable"), ("Finish: silver painted.", "does_not_meet"), ("Glossy black.", "does_not_meet"), ("", "cannot_compare_yet")):
+        assert run(keep, body=base + extra, req=req)[0]["verdict"] == verdict, extra
+
+
+def test_either_certificate_and_a_dated_version():
+    either = {**REQ, "rules": {"required_certificates": ["CE|UL"]}}
+    assert run({"certificates": "UL listed"}, req=either)[0]["verdict"] == "comparable"
+    dated = {**REQ, "rules": {"required_certificates": ["ISO 9001:2015"]}}
+    for words, want in (("ISO 9001:2015 certified", "comparable"), ("ISO 9001:2008 certified", "does_not_meet"), ("ISO 9001 certified", "cannot_compare_yet")):
+        assert run({"certificates": words}, req=dated)[0]["verdict"] == want, words
+
+
+def test_buyer_can_choose_what_must_be_stated():
+    assert "warranty" in must_state(REQ) and "warranty" not in must_state({**REQ, "rules": {}})
+    r, _ = run({"trade_term": "FOB", "payment": ""}, req={**REQ, "must_state": ["unit_price", "currency", "trade_term"], "rules": {}})
+    assert r["missing"] == [] and "payment" in r["not_stated"]
+
+
+def test_follow_up_asks_exactly_what_is_missing():
+    r, _ = run({"price_lines": ["6.35 per piece"], "trade_term": "FOB", "warranty": ""})
+    en = ask.draft(r, REQ, "X", "Amy", "en", "2026-11-10")
+    assert r["missing"] == ["currency", "named_place", "warranty"]
+    assert "currency" in en["body"] and "port of loading" in en["body"] and "at least 12 months" in en["body"] and "3 points" in en["subject"]
+    zh = ask.draft(r, REQ, "X", "陈小姐", "zh", "2026-11-10")
+    assert "什么币种" in zh["body"] and "哪个港口装船" in zh["body"] and "1. " in zh["body"] and "4. " not in zh["body"]
+    assert ask.draft(run()[0], REQ, "X", "Amy", "en", "2026-11-10") is None
+    json.dumps(en)

@@ -84,16 +84,24 @@ def product_words(req: dict) -> list[str]:
     return kw + [k.lower() for k in req.get("project_names", [])]
 
 
-STOP = set("the and for with of one color colour printed grade new set size type model our your aluminum steel plastic cotton led hand x".split())
 
 
 def about_product(text: str, req: dict) -> str:
-    """yes：点名了要买的东西；maybe：只有产品名里的一个词；no：都没有。"""
+    """yes：点名了要买的东西；maybe：只有产品名的最后一个词，比如 lamp；no：都没有。"""
     t = digits(text).lower()
     if any(digits(k).lower() in t for k in product_words(req)):
         return "yes"
-    words = [w for w in re.findall(r"[a-z]{4,}", req["product"].lower()) if w not in STOP]
-    return "maybe" if any(re.search(rf"\b{re.escape(w[:-1] if w.endswith('s') else w)}", t) for w in words) else "no"
+    noun = (re.findall(r"[a-z]{3,}", req["product"].lower().split(",")[0]) or ["\0"])[-1].rstrip("s")
+    return "maybe" if re.search(rf"\b{re.escape(noun)}", t) else "no"
+
+
+def other_product(mail: dict, text: str, product: str | None, req: dict) -> str | None:
+    """这封信报的是别的东西吗？是就返回那个东西的名字。"""
+    if about_product(mail["subject"] + "\n" + text, req) == "yes":
+        return None
+    if product and about_product(product, req) == "no":
+        return product
+    return None
 
 
 def pick(mails: list[dict], req: dict) -> dict:

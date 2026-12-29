@@ -116,8 +116,9 @@ INSTRUCTIONS = """You help a buyer read one supplier email. The email may be in 
 Copy the exact words from the email. Never translate, correct, calculate or explain. If the email does not say it, return an empty string "" or an empty list [].
 
 What to copy:
+- product: the words that name the product this email quotes.
 - price_lines: the full line or sentence that gives the unit price of the product the buyer wants. If there is a price table with quantity steps, copy every row, one item per row, with quantity and price together. Leave out sample prices, mould fees, old prices that were replaced, and prices of other models.
-- trade_term: the words that give the delivery term together with its place, for example "FOB Ningbo", "工厂交货，工厂在永康", "delivered duty paid to your door". 
+- trade_term: the words that give the delivery term (EXW, FCA, FOB, CFR, CIF, DAP, DDP, or the same thing said in Chinese) and the port or place that follows it. If the email gives a term without a place, copy only the term.
 - moq: the words that give the minimum order quantity.
 - lead_time: the words that say how long until the goods are ready or delivered.
 - payment: the words that say when and how the buyer pays, both deposit and balance.
@@ -129,9 +130,9 @@ What to copy:
 - status: the words that say an earlier offer is withdrawn, corrected or replaced. Empty if this is simply a first offer.
 """
 STR, LST = {"type": "string"}, {"type": "array", "items": {"type": "string"}, "maxItems": 8}
-SCHEMA = {"type": "object", "properties": {"price_lines": LST, "trade_term": STR, "moq": STR, "lead_time": STR, "payment": STR, "warranty": STR,
+SCHEMA = {"type": "object", "properties": {"product": STR, "price_lines": LST, "trade_term": STR, "moq": STR, "lead_time": STR, "payment": STR, "warranty": STR,
                                            "certificates": STR, "valid_until": STR, "extra_costs": {**LST, "maxItems": 3}, "company": STR, "status": STR},
-          "required": ["price_lines", "trade_term", "moq", "lead_time", "payment", "warranty", "certificates", "valid_until", "extra_costs", "company", "status"]}
+          "required": ["product", "price_lines", "trade_term", "moq", "lead_time", "payment", "warranty", "certificates", "valid_until", "extra_costs", "company", "status"]}
 
 
 def prompt_for(mail: dict, text: str, req: dict) -> str:
@@ -162,5 +163,6 @@ def read_by_model(mail: dict, text: str, req: dict, llm) -> dict:
     status = clean_find(raw.get("status", ""), whole) if raw.get("status") else None
     if raw.get("company") and not company:
         dropped.append({"field": "company", "text": raw["company"]})
+    product = clean_find(raw.get("product", ""), whole) if raw.get("product") else None
     kind = kind_by_rules(text, bool(q["price_lines"]), bool(q["trade_term"]))
-    return {"kind": kind, "quotes": q, "dropped": dropped, "by": "model", "company": company, "status": status}
+    return {"kind": kind, "quotes": q, "dropped": dropped, "by": "model", "company": company, "status": status, "product": product}

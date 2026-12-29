@@ -1,0 +1,253 @@
+{
+ "note": "模拟数据，AI 助手编写",
+ "companies": [
+  {
+   "company": "深圳市广雅照明有限公司",
+   "mail_ids": [
+    "msg-0090"
+   ],
+   "fields": {
+    "unit_price": 6.35,
+    "moq": 1000,
+    "lead_time_days": 35,
+    "warranty_months": 24,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Shenzhen",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "CE",
+     "RoHS"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "Nordlicht Supply Sp. z o.o.",
+   "mail_ids": [
+    "msg-0088"
+   ],
+   "fields": {
+    "unit_price": 7.4,
+    "moq": 500,
+    "lead_time_days": 35,
+    "warranty_months": 24,
+    "currency": "EUR",
+    "trade_term": "DAP",
+    "named_place": "Hamburg",
+    "payment": {
+     "deposit_percent": 0.0,
+     "credit_days": 30
+    },
+    "certificates": [
+     "CE",
+     "RoHS"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "Brightnest Lighting",
+   "mail_ids": [
+    "msg-0078"
+   ],
+   "fields": {
+    "unit_price": 6.1,
+    "moq": 1000,
+    "lead_time_days": 35,
+    "currency": "USD",
+    "trade_term": "CIF",
+    "named_place": "Hamburg",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "CE",
+     "RoHS"
+    ]
+   },
+   "missing": [
+    "warranty"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "阿健",
+   "mail_ids": [
+    "msg-0072"
+   ],
+   "fields": {
+    "unit_price": 41.0,
+    "moq": 1000,
+    "lead_time_days": 25,
+    "warranty_months": 12,
+    "currency": "CNY",
+    "trade_term": "EXW",
+    "named_place": "Zhongshan",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "CE"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "certificates"
+  },
+  {
+   "company": "正明灯饰有限公司",
+   "mail_ids": [
+    "msg-0070"
+   ],
+   "fields": {
+    "unit_price": 6.5,
+    "moq": 2000,
+    "lead_time_days": 30,
+    "warranty_months": 18,
+    "currency": "USD",
+    "trade_term": "CIF",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "CE",
+     "RoHS"
+    ]
+   },
+   "missing": [
+    "named_place"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Kelvin Works Ltd",
+   "mail_ids": [
+    "msg-0063"
+   ],
+   "fields": {
+    "unit_price": 6.6,
+    "moq": 1000,
+    "lead_time_days": 38,
+    "warranty_months": 12,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Shenzhen",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "CE",
+     "RoHS"
+    ],
+    "extras": {
+     "amount": 900.0,
+     "currency": "USD"
+    }
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "Luxora Exports",
+   "mail_ids": [
+    "msg-0049"
+   ],
+   "fields": {
+    "unit_price": 6.05,
+    "moq": 1500,
+    "lead_time_days": 35,
+    "warranty_months": 6,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Nhava Sheva",
+    "payment": {
+     "deposit_percent": 40.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "CE",
+     "RoHS"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "warranty"
+  },
+  {
+   "company": "荣丰电器",
+   "mail_ids": [
+    "msg-0044"
+   ],
+   "fields": {
+    "unit_price": 49.0,
+    "moq": 1000,
+    "lead_time_days": 35,
+    "warranty_months": 12,
+    "currency": "HKD",
+    "trade_term": "FOB",
+    "named_place": "Hong Kong",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [
+    "certificates"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "天禾半导体照明",
+   "mail_ids": [
+    "msg-0165"
+   ],
+   "fields": {
+    "unit_price": 5.95,
+    "moq": 1000,
+    "lead_time_days": 30,
+    "warranty_months": 24,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Shanghai",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "CE",
+     "RoHS"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "quote_valid"
+  }
+ ],
+ "quotation_mails": [
+  "msg-0044",
+  "msg-0049",
+  "msg-0063",
+  "msg-0070",
+  "msg-0072",
+  "msg-0078",
+  "msg-0088",
+  "msg-0090",
+  "msg-0165"
+ ]
+}

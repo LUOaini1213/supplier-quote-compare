@@ -9,7 +9,7 @@ from . import ask, companies
 from .cost import load_tables
 from .judge import judge
 from .llm import LLM
-from .mailbox import load_mails, own_text, pick
+from .mailbox import load_mails, other_product, own_text, pick
 from .readers import read_by_model, read_by_rules
 from .timeline import build, read_fields
 
@@ -52,6 +52,9 @@ def run(folder: str | pathlib.Path, method: str = "full", llm: LLM | None = None
         return {**_head(req, method, mailbox), **lowest(use, texts, req, tables)}
 
     readings = read_all(use, req, method, llm)
+    others = {m["id"]: other_product(m, texts[m["id"]], readings[m["id"]].get("product"), req) for m in use}
+    use = [m for m in use if not others[m["id"]]]        # 读过才知道报的是别的东西
+    mailbox["picked"], mailbox["other_products"] = [m["id"] for m in use], {i: p for i, p in others.items() if p}
     by_id = {m["id"]: m for m in use}
     rows = []
     for g in companies.group(use, texts):
