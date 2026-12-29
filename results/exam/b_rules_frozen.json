@@ -1,0 +1,4038 @@
+{
+ "method": "rules",
+ "mails": [
+  {
+   "mail_id": "q046",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 6.5
+      }
+     ],
+     "evidence": [
+      "6块5毛3一个，工厂交货 EXW 宁波"
+     ]
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": [
+      "6块5毛3一个，工厂交货 EXW 宁波"
+     ]
+    },
+    "trade_term": {
+     "value": "EXW",
+     "evidence": [
+      "6块5毛3一个，工厂交货 EXW 宁波"
+     ]
+    },
+    "port": {
+     "value": "Ningbo",
+     "evidence": [
+      "6块5毛3一个，工厂交货 EXW 宁波"
+     ]
+    },
+    "moq": {
+     "value": 5000,
+     "evidence": [
+      "5000个起"
+     ]
+    },
+    "lead_time": {
+     "value": 40,
+     "evidence": [
+      "40天"
+     ]
+    },
+    "warranty": {
+     "value": 12,
+     "evidence": [
+      "保一年"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "定金三成，尾款见提单复印件"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001",
+       "BSCI"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "ISO9001 BSCI 都过了"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q039",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 0.857
+      }
+     ],
+     "evidence": [
+      "Price: USD 0.857 per piece FOB Shanghai"
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "Price: USD 0.857 per piece FOB Shanghai"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "Price: USD 0.857 per piece FOB Shanghai"
+     ]
+    },
+    "port": {
+     "value": "Shanghai",
+     "evidence": [
+      "Price: USD 0.857 per piece FOB Shanghai"
+     ]
+    },
+    "moq": {
+     "value": 20000,
+     "evidence": [
+      "MOQ: 20,000 pieces per size"
+     ]
+    },
+    "lead_time": {
+     "value": 28,
+     "evidence": [
+      "Lead time: 4 weeks"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "Payment: 30% deposit, 70% on copy B/L"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001",
+       "BSCI"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "Certificates: ISO9001, BSCI"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q037",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 0.864
+      }
+     ],
+     "evidence": [
+      "Price : 0,864 EUR / pc"
+     ]
+    },
+    "currency": {
+     "value": "EUR",
+     "evidence": [
+      "Price : 0,864 EUR / pc"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "Delivery : FOB Izmir"
+     ]
+    },
+    "port": {
+     "value": "Izmir",
+     "evidence": [
+      "Delivery : FOB Izmir"
+     ]
+    },
+    "moq": {
+     "value": 3000,
+     "evidence": [
+      "Minimum quantity : 3.000 pcs"
+     ]
+    },
+    "lead_time": {
+     "value": 40,
+     "evidence": [
+      "Production : 40 days"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 20.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "Payment : 20% advance, 80% before loading"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001",
+       "BSCI"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "Documents : ISO 9001, BSCI"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q024",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": 2000.0,
+       "max_qty": 4999.0,
+       "price": 1.027
+      },
+      {
+       "min_qty": 5000.0,
+       "max_qty": 19999.0,
+       "price": 0.942
+      },
+      {
+       "min_qty": 20000.0,
+       "max_qty": null,
+       "price": 0.885
+      }
+     ],
+     "evidence": [
+      "5,000-19,999 pcs    USD 0.942 / pc"
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "5,000-19,999 pcs    USD 0.942 / pc"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "Terms: FOB Ningbo"
+     ]
+    },
+    "port": {
+     "value": "Ningbo",
+     "evidence": [
+      "Terms: FOB Ningbo"
+     ]
+    },
+    "moq": {
+     "value": 2000,
+     "evidence": [
+      "MOQ: 2,000 pcs"
+     ]
+    },
+    "lead_time": {
+     "value": 20,
+     "evidence": [
+      "Delivery: 20 days after deposit"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "Payment: 30% T/T deposit, 70% against copy of B/L"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001",
+       "BSCI"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "Certificates: ISO 9001, BSCI"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q023",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 6.78
+      }
+     ],
+     "evidence": [
+      "老板，昨天那个价我跟厂里又磨了一下，给你做到 6.78 一个，其他都跟昨天一样"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q021",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 6.47
+      }
+     ],
+     "evidence": [
+      "L 型支架 200×150×3，热浸镀锌，单价 RMB 6.47，FOB 天津。"
+     ]
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": [
+      "L 型支架 200×150×3，热浸镀锌，单价 RMB 6.47，FOB 天津。"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "L 型支架 200×150×3，热浸镀锌，单价 RMB 6.47，FOB 天津。"
+     ]
+    },
+    "port": {
+     "value": "Tianjin",
+     "evidence": [
+      "L 型支架 200×150×3，热浸镀锌，单价 RMB 6.47，FOB 天津。"
+     ]
+    },
+    "moq": {
+     "value": 3000,
+     "evidence": [
+      "最低 3000 件"
+     ]
+    },
+    "warranty": {
+     "value": 12,
+     "evidence": [
+      "质保 12 个月"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "付款：预付30%，余款70%凭提单复印件。"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "质保 12 个月，ISO9001 证书齐全。"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q017",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 7.19
+      }
+     ],
+     "evidence": [
+      "7.19/个 FOB天津新港"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "7.19/个 FOB天津新港"
+     ]
+    },
+    "port": {
+     "value": "Tianjin",
+     "evidence": [
+      "7.19/个 FOB天津新港"
+     ]
+    },
+    "moq": {
+     "value": 3000,
+     "evidence": [
+      "3000个起订"
+     ]
+    },
+    "lead_time": {
+     "value": 25,
+     "evidence": [
+      "25天出货"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "30%订金 70%见提单copy"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "有ISO9001"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q015",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": 2000.0,
+       "max_qty": 4999.0,
+       "price": 0.924
+      },
+      {
+       "min_qty": 5000.0,
+       "max_qty": 19999.0,
+       "price": 0.848
+      },
+      {
+       "min_qty": 20000.0,
+       "max_qty": null,
+       "price": 0.796
+      }
+     ],
+     "evidence": [
+      "5,000-19,999 pcs    USD 0.848 / pc"
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "5,000-19,999 pcs    USD 0.848 / pc"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "Terms: FOB Ningbo"
+     ]
+    },
+    "port": {
+     "value": "Ningbo",
+     "evidence": [
+      "Terms: FOB Ningbo"
+     ]
+    },
+    "moq": {
+     "value": 2000,
+     "evidence": [
+      "MOQ: 2,000 pcs"
+     ]
+    },
+    "lead_time": {
+     "value": 20,
+     "evidence": [
+      "Delivery: 20 days after deposit"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "Payment: 30% T/T deposit, 70% against copy of B/L"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001",
+       "BSCI"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "Certificates: ISO 9001, BSCI"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q014",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 1.01
+      }
+     ],
+     "evidence": [
+      "FOB 价 1.01 美金/个，起订3000个，交期38天。"
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "FOB 价 1.01 美金/个，起订3000个，交期38天。"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "FOB 价 1.01 美金/个，起订3000个，交期38天。"
+     ]
+    },
+    "moq": {
+     "value": 3000,
+     "evidence": [
+      "起订3000个"
+     ]
+    },
+    "lead_time": {
+     "value": 38,
+     "evidence": [
+      "交期38天"
+     ]
+    },
+    "warranty": {
+     "value": 12,
+     "evidence": [
+      "产品保一年"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "付款 30% 定金，70% 见提单副本。"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "ISO9001 有效期内，产品保一年。"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q011",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": 2000.0,
+       "max_qty": 4999.0,
+       "price": 0.882
+      },
+      {
+       "min_qty": 5000.0,
+       "max_qty": 19999.0,
+       "price": 0.809
+      },
+      {
+       "min_qty": 20000.0,
+       "max_qty": null,
+       "price": 0.76
+      }
+     ],
+     "evidence": [
+      "5,000 - 19,999 pcs: USD 0.809"
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "5,000 - 19,999 pcs: USD 0.809"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "FOB Shenzhen."
+     ]
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": [
+      "FOB Shenzhen."
+     ]
+    },
+    "moq": {
+     "value": 2000,
+     "evidence": [
+      "MOQ 2,000 pcs"
+     ]
+    },
+    "lead_time": {
+     "value": 38,
+     "evidence": [
+      "Lead time 38 days"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "Payment 30% deposit, 70% against B/L copy"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "Factory has ISO9001."
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q049",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": 500.0,
+       "max_qty": 999.0,
+       "price": 8.73
+      },
+      {
+       "min_qty": 1000.0,
+       "max_qty": 4999.0,
+       "price": 8.01
+      },
+      {
+       "min_qty": 5000.0,
+       "max_qty": null,
+       "price": 7.53
+      }
+     ],
+     "evidence": [
+      "500-999 pcs 8.73 USD, 1000-4999 pcs 8.01 USD, 5000 pcs and more 7.53 USD."
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "500-999 pcs 8.73 USD, 1000-4999 pcs 8.01 USD, 5000 pcs and more 7.53 USD."
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "FOB Shenzhen."
+     ]
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": [
+      "FOB Shenzhen."
+     ]
+    },
+    "moq": {
+     "value": 500,
+     "evidence": [
+      "min qty 500"
+     ]
+    },
+    "lead_time": {
+     "value": 28,
+     "evidence": [
+      "delivry 4 weeks"
+     ]
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": [
+      "24 months warranty"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "min qty 500, delivry 4 weeks, 30% deposit rest against BL copy, 24 months warranty, ISO9001 ok"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "min qty 500, delivry 4 weeks, 30% deposit rest against BL copy, 24 months warranty, ISO9001 ok"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q044",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 44.23
+      }
+     ],
+     "evidence": [
+      "90度玻璃门合页，材质SUS304，单价￥44.23，FOB深圳蛇口。"
+     ]
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": [
+      "90度玻璃门合页，材质SUS304，单价￥44.23，FOB深圳蛇口。"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "90度玻璃门合页，材质SUS304，单价￥44.23，FOB深圳蛇口。"
+     ]
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": [
+      "90度玻璃门合页，材质SUS304，单价￥44.23，FOB深圳蛇口。"
+     ]
+    },
+    "moq": {
+     "value": 2000,
+     "evidence": [
+      "起订2000个"
+     ]
+    },
+    "lead_time": {
+     "value": 40,
+     "evidence": [
+      "交期４０天"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 50.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "付款方式：合同签订付50%，发货前付50%。"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001",
+       "SGS"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "我厂已通过ISO9001，另有SGS盐雾报告。"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q029",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": 500.0,
+       "max_qty": 999.0,
+       "price": 8.73
+      },
+      {
+       "min_qty": 1000.0,
+       "max_qty": 4999.0,
+       "price": 8.01
+      },
+      {
+       "min_qty": 5000.0,
+       "max_qty": null,
+       "price": 7.53
+      }
+     ],
+     "evidence": [
+      "| 1,000 - 4,999 | 8.01 |"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "Delivery terms: FOB Shenzhen"
+     ]
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": [
+      "Delivery terms: FOB Shenzhen"
+     ]
+    },
+    "moq": {
+     "value": 500,
+     "evidence": [
+      "Minimum order quantity: 500 pieces"
+     ]
+    },
+    "lead_time": {
+     "value": 28,
+     "evidence": [
+      "Production time: 28 days"
+     ]
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": [
+      "Warranty: 24 months"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "Terms of payment: 30% deposit, balance against copy of bill of lading"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "Quality system: ISO 9001"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q027",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 7.14
+      }
+     ],
+     "evidence": [
+      "FOB Guangzhou USD 7.14 each, packed 20 pcs per carton."
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "FOB Guangzhou USD 7.14 each, packed 20 pcs per carton."
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "FOB Guangzhou USD 7.14 each, packed 20 pcs per carton."
+     ]
+    },
+    "port": {
+     "value": "Guangzhou",
+     "evidence": [
+      "FOB Guangzhou USD 7.14 each, packed 20 pcs per carton."
+     ]
+    },
+    "moq": {
+     "value": 500,
+     "evidence": [
+      "MOQ is 500 pcs"
+     ]
+    },
+    "lead_time": {
+     "value": 25,
+     "evidence": [
+      "we can ship in 25 days"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 20.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "Payment T/T 20% deposit and 80% before shipping."
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001",
+       "SGS"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "Certificates: ISO9001 and SGS salt spray test report."
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q026",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 7.26
+      }
+     ],
+     "evidence": [
+      "7.26 per pc FOB Guangzhou (Nansha)"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "7.26 per pc FOB Guangzhou (Nansha)"
+     ]
+    },
+    "port": {
+     "value": "Guangzhou",
+     "evidence": [
+      "7.26 per pc FOB Guangzhou (Nansha)"
+     ]
+    },
+    "moq": {
+     "value": 1000,
+     "evidence": [
+      "MOQ 1000 pcs"
+     ]
+    },
+    "lead_time": {
+     "value": 40,
+     "evidence": [
+      "40 days"
+     ]
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": [
+      "2 year warranty"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 0.0,
+      "credit_days": 30
+     },
+     "evidence": [
+      "Net 30 is fine for us"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001",
+       "SGS"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "ISO9001 + SGS report"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q020",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 59.36
+      }
+     ],
+     "evidence": [
+      "前天发的报价表有一处打错了，1000-4999个这一档应该是 59.36 元，不是 52.24。"
+     ]
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": [
+      "前天发的报价表有一处打错了，1000-4999个这一档应该是 59.36 元，不是 52.24。"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q019",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 44.93
+      }
+     ],
+     "evidence": [
+      "哈喽，淋浴房合页 90度 304不锈钢的，我们给到 44.93元一个，纸盒独立包装"
+     ]
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": [
+      "哈喽，淋浴房合页 90度 304不锈钢的，我们给到 44.93元一个，纸盒独立包装"
+     ]
+    },
+    "moq": {
+     "value": 1000,
+     "evidence": [
+      "1000个起"
+     ]
+    },
+    "lead_time": {
+     "value": 28,
+     "evidence": [
+      "4周交货"
+     ]
+    },
+    "warranty": {
+     "value": 36,
+     "evidence": [
+      "保修三年"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 20.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "付款先付20%，出货前付80%"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001",
+       "SGS"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "ISO9001、SGS盐雾报告都可以提供"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q009",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 62.94
+      }
+     ],
+     "evidence": [
+      "HK$62.94 per piece, CIF Los Angeles."
+     ]
+    },
+    "currency": {
+     "value": "HKD",
+     "evidence": [
+      "HK$62.94 per piece, CIF Los Angeles."
+     ]
+    },
+    "trade_term": {
+     "value": "CIF",
+     "evidence": [
+      "HK$62.94 per piece, CIF Los Angeles."
+     ]
+    },
+    "port": {
+     "value": "Los Angeles",
+     "evidence": [
+      "HK$62.94 per piece, CIF Los Angeles."
+     ]
+    },
+    "moq": {
+     "value": 500,
+     "evidence": [
+      "and the minimum is 500 pieces"
+     ]
+    },
+    "lead_time": {
+     "value": 18,
+     "evidence": [
+      "so 18 days from order is realistic"
+     ]
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": [
+      "The hinge carries a 24-month warranty"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 0.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "Terms are L/C at sight."
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001",
+       "SGS"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "The plant is ISO 9001 certified and we have an SGS salt spray report on file."
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q004",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "trade_term": {
+     "value": "EXW",
+     "evidence": [
+      "以上是广州工厂交货价（EXW Guangzhou）。"
+     ]
+    },
+    "port": {
+     "value": "Guangzhou",
+     "evidence": [
+      "以上是广州工厂交货价（EXW Guangzhou）。"
+     ]
+    },
+    "moq": {
+     "value": 500,
+     "evidence": [
+      "最少500个起订"
+     ]
+    },
+    "lead_time": {
+     "value": 40,
+     "evidence": [
+      "生产周期：40天"
+     ]
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": [
+      "质保：两年"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 20.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "付款方式：订金20%，提货前付清80%"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "体系认证：ISO9001"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q002",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 6.32
+      }
+     ],
+     "evidence": [
+      "Our best prcie is US$6.32/pc FOB Ningbo."
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "Our best prcie is US$6.32/pc FOB Ningbo."
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "Our best prcie is US$6.32/pc FOB Ningbo."
+     ]
+    },
+    "port": {
+     "value": "Ningbo",
+     "evidence": [
+      "Our best prcie is US$6.32/pc FOB Ningbo."
+     ]
+    },
+    "moq": {
+     "value": 2000,
+     "evidence": [
+      "MOQ 2000 pcs"
+     ]
+    },
+    "lead_time": {
+     "value": 50,
+     "evidence": [
+      "Delivery time 45-50 days"
+     ]
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": [
+      "Warranty 2 years"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 20.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "Payment: 20% deposit by T/T, balance 80% before shipment."
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "We are ISO 9001 certified factory."
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q051",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {}
+  },
+  {
+   "mail_id": "q036",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 81.21
+      }
+     ],
+     "evidence": [
+      "考虑到首次合作，经公司研究，600×600 面板灯单价可优惠至人民币 81.21 元/台，其余条款与 12 月 3 日报价函一致。"
+     ]
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": [
+      "考虑到首次合作，经公司研究，600×600 面板灯单价可优惠至人民币 81.21 元/台，其余条款与 12 月 3 日报价函一致。"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q033",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 14.01
+      }
+     ],
+     "evidence": [
+      "Our price for 600x600 / 40W / 4000K panel is USD 14.01 per pc, FOB Shanghai."
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "Our price for 600x600 / 40W / 4000K panel is USD 14.01 per pc, FOB Shanghai."
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "Our price for 600x600 / 40W / 4000K panel is USD 14.01 per pc, FOB Shanghai."
+     ]
+    },
+    "port": {
+     "value": "Shanghai",
+     "evidence": [
+      "Our price for 600x600 / 40W / 4000K panel is USD 14.01 per pc, FOB Shanghai."
+     ]
+    },
+    "moq": {
+     "value": 500,
+     "evidence": [
+      "MOQ 500 pcs"
+     ]
+    },
+    "lead_time": {
+     "value": 20,
+     "evidence": [
+      "Delivery 20 days"
+     ]
+    },
+    "warranty": {
+     "value": 60,
+     "evidence": [
+      "Warranty 60 months"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "Payment 30% TT deposit and 70% against BL copy."
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "ISO 9001"
+      ],
+      "not_held": [
+       "RoHS"
+      ]
+     },
+     "evidence": [
+      "CE and ISO9001 certificates attached in the catalogue.",
+      "The RoHS report has expired in October and we have not renewed it."
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q032",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 14.35
+      }
+     ],
+     "evidence": [
+      "I saw your request for LED panel 600x600 40W, our price is 14.35 US dollars FOB Shenzhen."
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "I saw your request for LED panel 600x600 40W, our price is 14.35 US dollars FOB Shenzhen."
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "I saw your request for LED panel 600x600 40W, our price is 14.35 US dollars FOB Shenzhen."
+     ]
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": [
+      "I saw your request for LED panel 600x600 40W, our price is 14.35 US dollars FOB Shenzhen."
+     ]
+    },
+    "lead_time": {
+     "value": 30,
+     "evidence": [
+      "Goods ready in 30 days"
+     ]
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": [
+      "Two years warranty"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "We need 30% down payment and the remaining 70% before the goods leave."
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "CE and RoHS are both ok."
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q031",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": 300.0,
+       "max_qty": 999.0,
+       "price": 15.05
+      },
+      {
+       "min_qty": 1000.0,
+       "max_qty": 2999.0,
+       "price": 13.81
+      },
+      {
+       "min_qty": 3000.0,
+       "max_qty": null,
+       "price": 12.98
+      }
+     ],
+     "evidence": [
+      "1000–2999 pcs    US$13.81"
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "1000–2999 pcs    US$13.81"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "交货条款 Trade term：FOB Shenzhen 深圳"
+     ]
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": [
+      "交货条款 Trade term：FOB Shenzhen 深圳"
+     ]
+    },
+    "moq": {
+     "value": 300,
+     "evidence": [
+      "起订量 MOQ：300 pcs"
+     ]
+    },
+    "lead_time": {
+     "value": 20,
+     "evidence": [
+      "交货期 Lead time：20 days / 20天"
+     ]
+    },
+    "warranty": {
+     "value": 36,
+     "evidence": [
+      "质保 Warranty：3 years / 三年"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 0.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "付款 Payment：L/C at sight 即期信用证"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "认证 Certificates：CE, RoHS"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q028",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 13.4
+      }
+     ],
+     "evidence": [
+      "600×600 面板灯，40W，4000K，2000 套的价格是 USD13.40，FOB 深圳。"
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "600×600 面板灯，40W，4000K，2000 套的价格是 USD13.40，FOB 深圳。"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "600×600 面板灯，40W，4000K，2000 套的价格是 USD13.40，FOB 深圳。"
+     ]
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": [
+      "600×600 面板灯，40W，4000K，2000 套的价格是 USD13.40，FOB 深圳。"
+     ]
+    },
+    "moq": {
+     "value": 500,
+     "evidence": [
+      "MOQ：500 套"
+     ]
+    },
+    "lead_time": {
+     "value": 28,
+     "evidence": [
+      "交货时间：28 天"
+     ]
+    },
+    "warranty": {
+     "value": 36,
+     "evidence": [
+      "保修：3 年"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "付款：T/T 30% 定金，70% 见提单复印件"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "产品有 CE 证书，随时可以发"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q018",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 14.35
+      }
+     ],
+     "evidence": [
+      "USD 14.35"
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "USD 14.35"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "FOB Shenzhen"
+     ]
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": [
+      "FOB Shenzhen"
+     ]
+    },
+    "lead_time": {
+     "value": 30,
+     "evidence": [
+      "30 days"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "Payment ........... 30% deposit, 70% before shipment"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "CE, RoHS"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q012",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 90.23
+      }
+     ],
+     "evidence": [
+      "一、单价：人民币 90.23 元/台，FOB 宁波。"
+     ]
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": [
+      "一、单价：人民币 90.23 元/台，FOB 宁波。"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "一、单价：人民币 90.23 元/台，FOB 宁波。"
+     ]
+    },
+    "port": {
+     "value": "Ningbo",
+     "evidence": [
+      "一、单价：人民币 90.23 元/台，FOB 宁波。"
+     ]
+    },
+    "moq": {
+     "value": 200,
+     "evidence": [
+      "二、最小起订量：200 台"
+     ]
+    },
+    "lead_time": {
+     "value": 25,
+     "evidence": [
+      "三、交货期：合同生效后 25 天"
+     ]
+    },
+    "warranty": {
+     "value": 60,
+     "evidence": [
+      "五、质保：五年"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 0.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "四、付款方式：即期信用证。"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS",
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "六、认证：CE、RoHS、ISO9001。"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q008",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "Price term is FOB China main port."
+     ]
+    },
+    "moq": {
+     "value": 300,
+     "evidence": [
+      "Min. order 300 pcs"
+     ]
+    },
+    "lead_time": {
+     "value": 35,
+     "evidence": [
+      "Production 30-35 days"
+     ]
+    },
+    "warranty": {
+     "value": 60,
+     "evidence": [
+      "We give 5 years warranty for this model"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "30% deposit, 70% balance on copy of BL."
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS",
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "CE / RoHS / ISO9001 available."
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q006",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 15.4
+      }
+     ],
+     "evidence": [
+      "- Unit price: 15.40 USD"
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "- Unit price: 15.40 USD"
+     ]
+    },
+    "trade_term": {
+     "value": "CIF",
+     "evidence": [
+      "- Term: CIF Rotterdam"
+     ]
+    },
+    "port": {
+     "value": "Rotterdam",
+     "evidence": [
+      "- Term: CIF Rotterdam"
+     ]
+    },
+    "moq": {
+     "value": 1000,
+     "evidence": [
+      "- MOQ: 1,000 pcs"
+     ]
+    },
+    "lead_time": {
+     "value": 35,
+     "evidence": [
+      "- Lead time: 5 weeks after deposit"
+     ]
+    },
+    "warranty": {
+     "value": 36,
+     "evidence": [
+      "- Warranty: 36 months"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 20.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "- Payment: T/T 20% in advance, 80% against copy of B/L"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "- Certificate: CE, RoHS, ENEC"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q003",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 105.78
+      }
+     ],
+     "evidence": [
+      "给你报105.78一个，人民币，江门工厂自提（EXW）"
+     ]
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": [
+      "给你报105.78一个，人民币，江门工厂自提（EXW）"
+     ]
+    },
+    "trade_term": {
+     "value": "EXW",
+     "evidence": [
+      "给你报105.78一个，人民币，江门工厂自提（EXW）"
+     ]
+    },
+    "port": {
+     "value": "Jiangmen",
+     "evidence": [
+      "给你报105.78一个，人民币，江门工厂自提（EXW）"
+     ]
+    },
+    "moq": {
+     "value": 200,
+     "evidence": [
+      "200个起做"
+     ]
+    },
+    "lead_time": {
+     "value": 25,
+     "evidence": [
+      "货期25天左右"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "定金30%，剩下70%见提单复印件付"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "RoHS"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "CE、RoHS、ENEC 全套都有"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q050",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 1.87
+      }
+     ],
+     "evidence": [
+      "原纸降价了，飞机盒可以做到 ¥1.87/个，但这个价要开大机，起订量改为 3 万个。"
+     ]
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": [
+      "原纸降价了，飞机盒可以做到 ¥1.87/个，但这个价要开大机，起订量改为 3 万个。"
+     ]
+    },
+    "moq": {
+     "value": 30000,
+     "evidence": [
+      "起订量改为 3 万个"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q043",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 0.253
+      }
+     ],
+     "evidence": [
+      "We can supply mailer box 250x180x80mm with two color printing at USD 0.253/pc FOB Qingdao."
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "We can supply mailer box 250x180x80mm with two color printing at USD 0.253/pc FOB Qingdao."
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "We can supply mailer box 250x180x80mm with two color printing at USD 0.253/pc FOB Qingdao."
+     ]
+    },
+    "port": {
+     "value": "Qingdao",
+     "evidence": [
+      "We can supply mailer box 250x180x80mm with two color printing at USD 0.253/pc FOB Qingdao."
+     ]
+    },
+    "moq": {
+     "value": 3000,
+     "evidence": [
+      "- MOQ 3,000 pcs"
+     ]
+    },
+    "lead_time": {
+     "value": 20,
+     "evidence": [
+      "- 20 days delivery"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "- 30% deposit, 70% before shipment"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "not_held": [
+       "FSC"
+      ]
+     },
+     "evidence": [
+      "- ISO9001 certified",
+      "Please note we are not FSC certified, but the paper is good quality recycled kraft and nobody complained until now."
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q040",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 0.269
+      }
+     ],
+     "evidence": [
+      "0.269一个"
+     ]
+    },
+    "moq": {
+     "value": 3000,
+     "evidence": [
+      "3000起做"
+     ]
+    },
+    "lead_time": {
+     "value": 21,
+     "evidence": [
+      "3个星期"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 50.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "先付一半，发货前付另一半"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "纸是FSC的，证书有"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q038",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 2.06
+      }
+     ],
+     "evidence": [
+      "250×180×80 双色飞机盒：¥2.06/个，FOB 深圳"
+     ]
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": [
+      "250×180×80 双色飞机盒：¥2.06/个，FOB 深圳"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "250×180×80 双色飞机盒：¥2.06/个，FOB 深圳"
+     ]
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": [
+      "250×180×80 双色飞机盒：¥2.06/个，FOB 深圳"
+     ]
+    },
+    "moq": {
+     "value": 10000,
+     "evidence": [
+      "最少 1 万个"
+     ]
+    },
+    "lead_time": {
+     "value": 28,
+     "evidence": [
+      "大货 28 天"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 0.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "付款：即期信用证 L/C"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC",
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "FSC、ISO9001 齐全"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q025",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": 5000.0,
+       "max_qty": 9999.0,
+       "price": 0.376
+      },
+      {
+       "min_qty": 10000.0,
+       "max_qty": 49999.0,
+       "price": 0.345
+      },
+      {
+       "min_qty": 50000.0,
+       "max_qty": null,
+       "price": 0.324
+      }
+     ],
+     "evidence": [
+      "10000-49999个：0.345"
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "10000-49999个：0.345"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "您好，我们是折鹤包装外贸二部，飞机盒 250*180*80 双色印刷，报价如下（美金，FOB深圳盐田）："
+     ]
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": [
+      "您好，我们是折鹤包装外贸二部，飞机盒 250*180*80 双色印刷，报价如下（美金，FOB深圳盐田）："
+     ]
+    },
+    "moq": {
+     "value": 5000,
+     "evidence": [
+      "5000个起订"
+     ]
+    },
+    "lead_time": {
+     "value": 21,
+     "evidence": [
+      "21天交货"
+     ]
+    },
+    "warranty": {
+     "value": 12,
+     "evidence": [
+      "印刷保一年不掉色"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "印刷保一年不掉色，FSC 认证齐"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q022",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": 1000.0,
+       "max_qty": 4999.0,
+       "price": 0.316
+      },
+      {
+       "min_qty": 5000.0,
+       "max_qty": null,
+       "price": 0.284
+      }
+     ],
+     "evidence": [
+      "5000-9999 pcs: $0.284 USD"
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "5000-9999 pcs: $0.284 USD"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "FOB 盐田, MOQ 1000 pcs, 21 days delivery, L/C at sight ok."
+     ]
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": [
+      "FOB 盐田, MOQ 1000 pcs, 21 days delivery, L/C at sight ok."
+     ]
+    },
+    "moq": {
+     "value": 1000,
+     "evidence": [
+      "MOQ 1000 pcs"
+     ]
+    },
+    "lead_time": {
+     "value": 21,
+     "evidence": [
+      "21 days delivery"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 0.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "FOB 盐田, MOQ 1000 pcs, 21 days delivery, L/C at sight ok."
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "FSC paper, certificate can be provided."
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q013",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "Quantity break / unit price (USD), FOB Yantian, Shenzhen"
+     ]
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": [
+      "Quantity break / unit price (USD), FOB Yantian, Shenzhen"
+     ]
+    },
+    "moq": {
+     "value": 5000,
+     "evidence": [
+      "Minimum order: 5,000 pcs"
+     ]
+    },
+    "lead_time": {
+     "value": 21,
+     "evidence": [
+      "Lead time: 21 days after artwork approval"
+     ]
+    },
+    "warranty": {
+     "value": 12,
+     "evidence": [
+      "Quality guarantee: 12 months against print fading"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 0.0,
+      "credit_days": 30
+     },
+     "evidence": [
+      "Payment: net 30 days"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "Certificate: FSC"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q007",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 2.28
+      }
+     ],
+     "evidence": [
+      "老板好，飞机盒 250*180*80 双色印，按2万个给你算，228元/百个，义乌厂里提货（EXW Yiwu）"
+     ]
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": [
+      "老板好，飞机盒 250*180*80 双色印，按2万个给你算，228元/百个，义乌厂里提货（EXW Yiwu）"
+     ]
+    },
+    "trade_term": {
+     "value": "EXW",
+     "evidence": [
+      "老板好，飞机盒 250*180*80 双色印，按2万个给你算，228元/百个，义乌厂里提货（EXW Yiwu）"
+     ]
+    },
+    "port": {
+     "value": "Yiwu",
+     "evidence": [
+      "老板好，飞机盒 250*180*80 双色印，按2万个给你算，228元/百个，义乌厂里提货（EXW Yiwu）"
+     ]
+    },
+    "moq": {
+     "value": 3000,
+     "evidence": [
+      "起订三千个就行"
+     ]
+    },
+    "lead_time": {
+     "value": 20,
+     "evidence": [
+      "20天交货"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 20.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "定金两成，提货前付清"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC",
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "FSC有的，ISO9001也有"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q005",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 0.283
+      }
+     ],
+     "evidence": [
+      "For 250 x 180 x 80 mm, E flute, two colours outside, we can do £0.283 each, delivered duty paid (DDP) to your address in Felixstowe."
+     ]
+    },
+    "currency": {
+     "value": "GBP",
+     "evidence": [
+      "For 250 x 180 x 80 mm, E flute, two colours outside, we can do £0.283 each, delivered duty paid (DDP) to your address in Felixstowe."
+     ]
+    },
+    "trade_term": {
+     "value": "DDP",
+     "evidence": [
+      "For 250 x 180 x 80 mm, E flute, two colours outside, we can do £0.283 each, delivered duty paid (DDP) to your address in Felixstowe."
+     ]
+    },
+    "port": {
+     "value": "Felixstowe",
+     "evidence": [
+      "For 250 x 180 x 80 mm, E flute, two colours outside, we can do £0.283 each, delivered duty paid (DDP) to your address in Felixstowe."
+     ]
+    },
+    "moq": {
+     "value": 10000,
+     "evidence": [
+      "Our minimum run on this board is 10,000 boxes"
+     ]
+    },
+    "lead_time": {
+     "value": 20,
+     "evidence": [
+      "Turnaround is 20 days from artwork sign-off"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 0.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "We'd ask for payment by letter of credit at sight."
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC",
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "We hold FSC chain of custody and ISO 9001, both current."
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q001",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 0.29
+      }
+     ],
+     "evidence": [
+      "价格：USD 0.29/个，FOB 宁波"
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "价格：USD 0.29/个，FOB 宁波"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "价格：USD 0.29/个，FOB 宁波"
+     ]
+    },
+    "port": {
+     "value": "Ningbo",
+     "evidence": [
+      "价格：USD 0.29/个，FOB 宁波"
+     ]
+    },
+    "lead_time": {
+     "value": 28,
+     "evidence": [
+      "交货：收到定金、稿件确认后4周"
+     ]
+    },
+    "warranty": {
+     "value": 12,
+     "evidence": [
+      "保12个月"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 50.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "付款：50%定金，余下50%发货前付"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "FSC",
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "证书：FSC 和 ISO9001 都有，需要可以发扫描件"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q048",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 15.85
+      }
+     ],
+     "evidence": [
+      "12V 2A 澳规适配器，15.85元/只，FOB深圳"
+     ]
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": [
+      "12V 2A 澳规适配器，15.85元/只，FOB深圳"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "12V 2A 澳规适配器，15.85元/只，FOB深圳"
+     ]
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": [
+      "12V 2A 澳规适配器，15.85元/只，FOB深圳"
+     ]
+    },
+    "moq": {
+     "value": 1000,
+     "evidence": [
+      "MOQ 1000只"
+     ]
+    },
+    "lead_time": {
+     "value": 21,
+     "evidence": [
+      "交期三周"
+     ]
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": [
+      "质保：2年"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "付款：30%定金，见提单副本付70%"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "RCM"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "认证：RCM"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q047",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 18.93
+      }
+     ],
+     "evidence": [
+      "New price: HK$18.93 per unit, CIF Sydney"
+     ]
+    },
+    "currency": {
+     "value": "HKD",
+     "evidence": [
+      "New price: HK$18.93 per unit, CIF Sydney"
+     ]
+    },
+    "trade_term": {
+     "value": "CIF",
+     "evidence": [
+      "New price: HK$18.93 per unit, CIF Sydney"
+     ]
+    },
+    "port": {
+     "value": "Sydney",
+     "evidence": [
+      "New price: HK$18.93 per unit, CIF Sydney"
+     ]
+    },
+    "moq": {
+     "value": 1000,
+     "evidence": [
+      "Minimum 1,000 units"
+     ]
+    },
+    "lead_time": {
+     "value": 40,
+     "evidence": [
+      "40 days"
+     ]
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": [
+      "Two years warranty"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "30% deposit, 70% against B/L copy"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "RCM",
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "Two years warranty, RCM approved, ISO 9001 factory"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q045",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 2.52
+      }
+     ],
+     "evidence": [
+      "另外变压器降了点价，单价改成 USD 2.52/pc，前面的 2.65 作废。"
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "另外变压器降了点价，单价改成 USD 2.52/pc，前面的 2.65 作废。"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "上次忘了写港口，是 FOB 宁波。"
+     ]
+    },
+    "port": {
+     "value": "Ningbo",
+     "evidence": [
+      "上次忘了写港口，是 FOB 宁波。"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q042",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 2.11
+      }
+     ],
+     "evidence": [
+      "USD 2.11 /pc，FOB Shenzhen"
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "USD 2.11 /pc，FOB Shenzhen"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "USD 2.11 /pc，FOB Shenzhen"
+     ]
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": [
+      "USD 2.11 /pc，FOB Shenzhen"
+     ]
+    },
+    "moq": {
+     "value": 3000,
+     "evidence": [
+      "3000 pcs 起订"
+     ]
+    },
+    "lead_time": {
+     "value": 21,
+     "evidence": [
+      "三周出货"
+     ]
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": [
+      "质保 24 个月"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "30% 定金，70% 出货前"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "CE",
+       "FCC"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "CE、FCC 证书可以提供"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q041",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": 1000.0,
+       "max_qty": 2999.0,
+       "price": 2.53
+      },
+      {
+       "min_qty": 3000.0,
+       "max_qty": 9999.0,
+       "price": 2.32
+      },
+      {
+       "min_qty": 10000.0,
+       "max_qty": null,
+       "price": 2.18
+      }
+     ],
+     "evidence": [
+      "3,000 - 9,999 pcs: USD 2.32"
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "3,000 - 9,999 pcs: USD 2.32"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "Term FOB Shenzhen, MOQ 1,000 pcs, lead time 25-28 days."
+     ]
+    },
+    "port": {
+     "value": "Shenzhen",
+     "evidence": [
+      "Term FOB Shenzhen, MOQ 1,000 pcs, lead time 25-28 days."
+     ]
+    },
+    "moq": {
+     "value": 1000,
+     "evidence": [
+      "MOQ 1,000 pcs"
+     ]
+    },
+    "lead_time": {
+     "value": 28,
+     "evidence": [
+      "lead time 25-28 days"
+     ]
+    },
+    "warranty": {
+     "value": 36,
+     "evidence": [
+      "3 years warranty"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 20.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "Payment 20% deposit, 80% before delivery."
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "SAA",
+       "RCM",
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "Prices for our BH-24W-AU adapter (12V 2A, SAA plug):",
+      "RCM approved, ISO9001 factory."
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q035",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 2.65
+      }
+     ],
+     "evidence": [
+      "FOB USD 2.65/pc"
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "FOB USD 2.65/pc"
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "FOB USD 2.65/pc"
+     ]
+    },
+    "moq": {
+     "value": 2000,
+     "evidence": [
+      "MOQ 2000"
+     ]
+    },
+    "lead_time": {
+     "value": 35,
+     "evidence": [
+      "lead time 35天"
+     ]
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": [
+      "质保两年"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "30% deposit，70%见提单copy"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "RCM",
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "RCM、ISO9001 都有"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q034",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 20.26
+      }
+     ],
+     "evidence": [
+      "Price: HKD 20.26 per unit"
+     ]
+    },
+    "currency": {
+     "value": "HKD",
+     "evidence": [
+      "Price: HKD 20.26 per unit"
+     ]
+    },
+    "trade_term": {
+     "value": "CIF",
+     "evidence": [
+      "Delivery term: CIF Sydney"
+     ]
+    },
+    "port": {
+     "value": "Sydney",
+     "evidence": [
+      "Delivery term: CIF Sydney"
+     ]
+    },
+    "moq": {
+     "value": 1000,
+     "evidence": [
+      "Minimum order: 1,000 units"
+     ]
+    },
+    "lead_time": {
+     "value": 40,
+     "evidence": [
+      "Lead time: 40 days"
+     ]
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": [
+      "Warranty: two years"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "Payment: 30% deposit with order, 70% against copy of bill of lading"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "RCM",
+       "ISO 9001"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "Approvals: RCM.",
+      "Factory ISO 9001."
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q030",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 1.91
+      }
+     ],
+     "evidence": [
+      "12V 2A with AU plug, FOB price USD1.91/pc, very competitive."
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "12V 2A with AU plug, FOB price USD1.91/pc, very competitive."
+     ]
+    },
+    "trade_term": {
+     "value": "FOB",
+     "evidence": [
+      "12V 2A with AU plug, FOB price USD1.91/pc, very competitive."
+     ]
+    },
+    "moq": {
+     "value": 2000,
+     "evidence": [
+      "MOQ: 2000pcs"
+     ]
+    },
+    "lead_time": {
+     "value": 18,
+     "evidence": [
+      "Delivery: 18 days only"
+     ]
+    },
+    "warranty": {
+     "value": 24,
+     "evidence": [
+      "Warranty: 24 months"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 30.0,
+      "credit_days": 0
+     },
+     "evidence": [
+      "Paymnet: 30% deposit, 70% before shipment"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "RCM"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "About RCM: the test is still going on in the lab, we do not have the certificate yet, expected next quarter."
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q016",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": null,
+       "max_qty": null,
+       "price": 13.67
+      }
+     ],
+     "evidence": [
+      "单价 13.67元，惠州出厂（EXW）"
+     ]
+    },
+    "currency": {
+     "value": "CNY",
+     "evidence": [
+      "单价 13.67元，惠州出厂（EXW）"
+     ]
+    },
+    "trade_term": {
+     "value": "EXW",
+     "evidence": [
+      "单价 13.67元，惠州出厂（EXW）"
+     ]
+    },
+    "port": {
+     "value": "Huizhou",
+     "evidence": [
+      "单价 13.67元，惠州出厂（EXW）"
+     ]
+    },
+    "moq": {
+     "value": 2000,
+     "evidence": [
+      "起订量 2000只"
+     ]
+    },
+    "lead_time": {
+     "value": 25,
+     "evidence": [
+      "交期 25天"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "RCM"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "RCM 证书有，质宝3年"
+     ]
+    }
+   }
+  },
+  {
+   "mail_id": "q010",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {
+    "price_tiers": {
+     "value": [
+      {
+       "min_qty": 1000.0,
+       "max_qty": 2999.0,
+       "price": 2.2
+      },
+      {
+       "min_qty": 3000.0,
+       "max_qty": 9999.0,
+       "price": 2.02
+      },
+      {
+       "min_qty": 10000.0,
+       "max_qty": null,
+       "price": 1.9
+      }
+     ],
+     "evidence": [
+      "3000-9999pcs   USD2.02"
+     ]
+    },
+    "currency": {
+     "value": "USD",
+     "evidence": [
+      "3000-9999pcs   USD2.02"
+     ]
+    },
+    "moq": {
+     "value": 1000,
+     "evidence": [
+      "MOQ 1000pcs"
+     ]
+    },
+    "lead_time": {
+     "value": 21,
+     "evidence": [
+      "lead time 3 weeks"
+     ]
+    },
+    "warranty": {
+     "value": 36,
+     "evidence": [
+      "warranty 36 months"
+     ]
+    },
+    "payment": {
+     "value": {
+      "deposit_pct": 0.0,
+      "credit_days": 30
+     },
+     "evidence": [
+      "付款可以 Net 30，我们有做信保"
+     ]
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "RCM",
+       "CE"
+      ],
+      "not_held": []
+     },
+     "evidence": [
+      "RCM、CE 证书都齐"
+     ]
+    }
+   }
+  }
+ ],
+ "requests": [
+  {
+   "request_id": "R1",
+   "chosen": {
+    "company": "公司和价格都是编的]",
+    "mail_ids": [
+     "q011"
+    ]
+   },
+   "runner_up": {
+    "company": "公司和价格都是编的]",
+    "mail_ids": [
+     "q037"
+    ]
+   },
+   "suppliers": [
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q011"
+     ],
+     "binding_mail_id": "q011",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 1.0208,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q037"
+     ],
+     "binding_mail_id": "q037",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 1.1138,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q046"
+     ],
+     "binding_mail_id": "q046",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 1.1362,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q015",
+      "q024"
+     ],
+     "binding_mail_id": "q024",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 1.1374,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q014"
+     ],
+     "binding_mail_id": "q014",
+     "verdict": "cannot_compare",
+     "reasons": [],
+     "missing": [
+      "port"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q017",
+      "q023"
+     ],
+     "binding_mail_id": "q023",
+     "verdict": "cannot_compare",
+     "reasons": [],
+     "missing": [
+      "currency"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q021"
+     ],
+     "binding_mail_id": "q021",
+     "verdict": "cannot_compare",
+     "reasons": [],
+     "missing": [
+      "lead_time"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q039"
+     ],
+     "binding_mail_id": "q039",
+     "verdict": "not_eligible",
+     "reasons": [
+      "moq"
+     ],
+     "missing": [],
+     "landed_cost_usd": 1.0551,
+     "table_gaps": []
+    }
+   ]
+  },
+  {
+   "request_id": "R2",
+   "chosen": {
+    "company": "公司和价格都是编的]",
+    "mail_ids": [
+     "q009"
+    ]
+   },
+   "runner_up": {
+    "company": "公司和价格都是编的]",
+    "mail_ids": [
+     "q029",
+     "q049"
+    ]
+   },
+   "suppliers": [
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q009"
+     ],
+     "binding_mail_id": "q009",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 8.6436,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q029",
+      "q049"
+     ],
+     "binding_mail_id": "q049",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 9.0024,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q004",
+      "q020"
+     ],
+     "binding_mail_id": "q020",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 9.4137,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q019"
+     ],
+     "binding_mail_id": "q019",
+     "verdict": "cannot_compare",
+     "reasons": [],
+     "missing": [
+      "trade_term",
+      "port"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q026"
+     ],
+     "binding_mail_id": "q026",
+     "verdict": "cannot_compare",
+     "reasons": [],
+     "missing": [
+      "currency"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q027"
+     ],
+     "binding_mail_id": "q027",
+     "verdict": "cannot_compare",
+     "reasons": [],
+     "missing": [
+      "warranty"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q002"
+     ],
+     "binding_mail_id": "q002",
+     "verdict": "not_eligible",
+     "reasons": [
+      "lead_time"
+     ],
+     "missing": [],
+     "landed_cost_usd": 7.2265,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q044"
+     ],
+     "binding_mail_id": "q044",
+     "verdict": "not_eligible",
+     "reasons": [
+      "payment_terms"
+     ],
+     "missing": [
+      "warranty"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    }
+   ]
+  },
+  {
+   "request_id": "R3",
+   "chosen": {
+    "company": "公司和价格都是编的]",
+    "mail_ids": [
+     "q031"
+    ]
+   },
+   "runner_up": {
+    "company": "公司和价格都是编的]",
+    "mail_ids": [
+     "q006"
+    ]
+   },
+   "suppliers": [
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q031"
+     ],
+     "binding_mail_id": "q031",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 15.751,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q006"
+     ],
+     "binding_mail_id": "q006",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 16.3498,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q003"
+     ],
+     "binding_mail_id": "q003",
+     "verdict": "cannot_compare",
+     "reasons": [],
+     "missing": [
+      "warranty"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q008"
+     ],
+     "binding_mail_id": "q008",
+     "verdict": "cannot_compare",
+     "reasons": [],
+     "missing": [
+      "price",
+      "currency",
+      "port"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q018"
+     ],
+     "binding_mail_id": "q018",
+     "verdict": "cannot_compare",
+     "reasons": [],
+     "missing": [
+      "moq",
+      "warranty"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q028"
+     ],
+     "binding_mail_id": "q028",
+     "verdict": "not_eligible",
+     "reasons": [
+      "certification"
+     ],
+     "missing": [],
+     "landed_cost_usd": 15.3258,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q033"
+     ],
+     "binding_mail_id": "q033",
+     "verdict": "not_eligible",
+     "reasons": [
+      "certification"
+     ],
+     "missing": [],
+     "landed_cost_usd": 15.8984,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q012",
+      "q036",
+      "q051"
+     ],
+     "binding_mail_id": "q036",
+     "verdict": "not_eligible",
+     "reasons": [
+      "withdrawn"
+     ],
+     "missing": [],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q032"
+     ],
+     "binding_mail_id": "q032",
+     "verdict": "not_eligible",
+     "reasons": [
+      "warranty"
+     ],
+     "missing": [
+      "moq"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    }
+   ]
+  },
+  {
+   "request_id": "R4",
+   "chosen": {
+    "company": "公司和价格都是编的]",
+    "mail_ids": [
+     "q022"
+    ]
+   },
+   "runner_up": {
+    "company": "公司和价格都是编的]",
+    "mail_ids": [
+     "q005"
+    ]
+   },
+   "suppliers": [
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q022"
+     ],
+     "binding_mail_id": "q022",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 0.35,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q005"
+     ],
+     "binding_mail_id": "q005",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 0.3707,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q007"
+     ],
+     "binding_mail_id": "q007",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 0.4021,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q001"
+     ],
+     "binding_mail_id": "q001",
+     "verdict": "cannot_compare",
+     "reasons": [],
+     "missing": [
+      "moq"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q013",
+      "q025"
+     ],
+     "binding_mail_id": "q025",
+     "verdict": "cannot_compare",
+     "reasons": [],
+     "missing": [
+      "payment_terms"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q040"
+     ],
+     "binding_mail_id": "q040",
+     "verdict": "cannot_compare",
+     "reasons": [],
+     "missing": [
+      "currency",
+      "trade_term",
+      "port"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q043"
+     ],
+     "binding_mail_id": "q043",
+     "verdict": "not_eligible",
+     "reasons": [
+      "certification"
+     ],
+     "missing": [],
+     "landed_cost_usd": 0.32,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q038",
+      "q050"
+     ],
+     "binding_mail_id": "q050",
+     "verdict": "not_eligible",
+     "reasons": [
+      "moq"
+     ],
+     "missing": [],
+     "landed_cost_usd": 0.3269,
+     "table_gaps": []
+    }
+   ]
+  },
+  {
+   "request_id": "R5",
+   "chosen": {
+    "company": "公司和价格都是编的]",
+    "mail_ids": [
+     "q048"
+    ]
+   },
+   "runner_up": {
+    "company": "公司和价格都是编的]",
+    "mail_ids": [
+     "q041"
+    ]
+   },
+   "suppliers": [
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q048"
+     ],
+     "binding_mail_id": "q048",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 2.4766,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q041"
+     ],
+     "binding_mail_id": "q041",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 2.591,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q047"
+     ],
+     "binding_mail_id": "q047",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 2.6182,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q034"
+     ],
+     "binding_mail_id": "q034",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 2.7972,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q035",
+      "q045"
+     ],
+     "binding_mail_id": "q045",
+     "verdict": "comparable",
+     "reasons": [],
+     "missing": [],
+     "landed_cost_usd": 2.806,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q010"
+     ],
+     "binding_mail_id": "q010",
+     "verdict": "cannot_compare",
+     "reasons": [],
+     "missing": [
+      "trade_term",
+      "port"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q016"
+     ],
+     "binding_mail_id": "q016",
+     "verdict": "cannot_compare",
+     "reasons": [],
+     "missing": [
+      "payment_terms",
+      "warranty"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q030"
+     ],
+     "binding_mail_id": "q030",
+     "verdict": "cannot_compare",
+     "reasons": [],
+     "missing": [
+      "port"
+     ],
+     "landed_cost_usd": null,
+     "table_gaps": []
+    },
+    {
+     "company": "公司和价格都是编的]",
+     "mail_ids": [
+      "q042"
+     ],
+     "binding_mail_id": "q042",
+     "verdict": "not_eligible",
+     "reasons": [
+      "certification"
+     ],
+     "missing": [],
+     "landed_cost_usd": 2.3705,
+     "table_gaps": []
+    }
+   ]
+  }
+ ]
+}

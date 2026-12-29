@@ -1,0 +1,831 @@
+{
+ "simulated": true,
+ "note": "汇率、运费、关税都是假设值，不是实时数据",
+ "fx_to_usd": {
+  "USD": 1.0,
+  "CNY": 0.1395,
+  "EUR": 1.12,
+  "HKD": 0.1282,
+  "GBP": 1.31
+ },
+ "buyer_pays": {
+  "EXW": [
+   "origin",
+   "freight",
+   "duty",
+   "destination"
+  ],
+  "FCA": [
+   "freight",
+   "duty",
+   "destination"
+  ],
+  "FOB": [
+   "freight",
+   "duty",
+   "destination"
+  ],
+  "CIF": [
+   "duty",
+   "destination"
+  ],
+  "CIP": [
+   "duty",
+   "destination"
+  ],
+  "DAP": [
+   "duty"
+  ],
+  "DDP": []
+ },
+ "by_request": {
+  "R1": {
+   "duty_rate": 0.027,
+   "destination": 0.06,
+   "places": {
+    "Ningbo": {
+     "names": [
+      "Ningbo",
+      "宁波"
+     ],
+     "origin": 0.035,
+     "freight": [
+      {
+       "up_to_qty": 9999,
+       "usd": 0.135
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.11
+      }
+     ]
+    },
+    "Qingdao": {
+     "names": [
+      "Qingdao",
+      "青岛"
+     ],
+     "origin": 0.035,
+     "freight": [
+      {
+       "up_to_qty": 9999,
+       "usd": 0.14
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.12
+      }
+     ]
+    },
+    "Tianjin": {
+     "names": [
+      "Tianjin",
+      "天津",
+      "Xingang",
+      "新港"
+     ],
+     "origin": 0.04,
+     "freight": [
+      {
+       "up_to_qty": 9999,
+       "usd": 0.145
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.125
+      }
+     ]
+    },
+    "Shanghai": {
+     "names": [
+      "Shanghai",
+      "上海"
+     ],
+     "origin": 0.04,
+     "freight": [
+      {
+       "up_to_qty": 9999,
+       "usd": 0.14
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.115
+      }
+     ]
+    },
+    "Foshan": {
+     "names": [
+      "Foshan",
+      "佛山"
+     ],
+     "origin": 0.05,
+     "freight": [
+      {
+       "up_to_qty": 9999,
+       "usd": 0.16
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.13
+      }
+     ]
+    },
+    "Izmir": {
+     "names": [
+      "Izmir",
+      "伊兹密尔"
+     ],
+     "origin": 0.04,
+     "freight": [
+      {
+       "up_to_qty": 9999,
+       "usd": 0.075
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.06
+      }
+     ]
+    },
+    "Cangzhou": {
+     "names": [
+      "Cangzhou",
+      "沧州"
+     ],
+     "origin": 0.055,
+     "freight": [
+      {
+       "up_to_qty": 9999,
+       "usd": 0.145
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.125
+      }
+     ]
+    },
+    "Shenzhen": {
+     "names": [
+      "Shenzhen",
+      "深圳",
+      "Yantian",
+      "盐田",
+      "Shekou",
+      "蛇口"
+     ],
+     "origin": 0.04,
+     "freight": [
+      {
+       "up_to_qty": 9999,
+       "usd": 0.15
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.13
+      }
+     ]
+    }
+   }
+  },
+  "R2": {
+   "duty_rate": 0.039,
+   "destination": 0.26,
+   "places": {
+    "Shenzhen": {
+     "names": [
+      "Shenzhen",
+      "深圳",
+      "Yantian",
+      "盐田",
+      "Shekou",
+      "蛇口"
+     ],
+     "origin": 0.1,
+     "freight": [
+      {
+       "up_to_qty": 2000,
+       "usd": 0.52
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.42
+      }
+     ]
+    },
+    "Guangzhou": {
+     "names": [
+      "Guangzhou",
+      "广州",
+      "Nansha",
+      "南沙"
+     ],
+     "origin": 0.11,
+     "freight": [
+      {
+       "up_to_qty": 2000,
+       "usd": 0.54
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.44
+      }
+     ]
+    },
+    "Foshan": {
+     "names": [
+      "Foshan",
+      "佛山"
+     ],
+     "origin": 0.16,
+     "freight": [
+      {
+       "up_to_qty": 2000,
+       "usd": 0.54
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.44
+      }
+     ]
+    },
+    "Zhongshan": {
+     "names": [
+      "Zhongshan",
+      "中山"
+     ],
+     "origin": 0.15,
+     "freight": [
+      {
+       "up_to_qty": 2000,
+       "usd": 0.53
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.43
+      }
+     ]
+    },
+    "Zhaoqing": {
+     "names": [
+      "Zhaoqing",
+      "肇庆"
+     ],
+     "origin": 0.2,
+     "freight": [
+      {
+       "up_to_qty": 2000,
+       "usd": 0.55
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.45
+      }
+     ]
+    },
+    "Jieyang": {
+     "names": [
+      "Jieyang",
+      "揭阳"
+     ],
+     "origin": 0.21,
+     "freight": [
+      {
+       "up_to_qty": 2000,
+       "usd": 0.55
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.45
+      }
+     ]
+    },
+    "Wenzhou": {
+     "names": [
+      "Wenzhou",
+      "温州"
+     ],
+     "origin": 0.19,
+     "freight": [
+      {
+       "up_to_qty": 2000,
+       "usd": 0.5
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.41
+      }
+     ]
+    },
+    "Ningbo": {
+     "names": [
+      "Ningbo",
+      "宁波"
+     ],
+     "origin": 0.12,
+     "freight": [
+      {
+       "up_to_qty": 2000,
+       "usd": 0.49
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.4
+      }
+     ]
+    },
+    "Jiangmen": {
+     "names": [
+      "Jiangmen",
+      "江门"
+     ],
+     "origin": 0.17,
+     "freight": [
+      {
+       "up_to_qty": 2000,
+       "usd": 0.54
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.44
+      }
+     ]
+    },
+    "Hong Kong": {
+     "names": [
+      "Hong Kong",
+      "香港",
+      "HK"
+     ],
+     "origin": 0.12,
+     "freight": [
+      {
+       "up_to_qty": 2000,
+       "usd": 0.5
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.41
+      }
+     ]
+    }
+   }
+  },
+  "R3": {
+   "duty_rate": 0.037,
+   "destination": 0.38,
+   "places": {
+    "Shenzhen": {
+     "names": [
+      "Shenzhen",
+      "深圳",
+      "Yantian",
+      "盐田",
+      "Shekou",
+      "蛇口"
+     ],
+     "origin": 0.22,
+     "freight": [
+      {
+       "up_to_qty": 1500,
+       "usd": 1.25
+      },
+      {
+       "up_to_qty": null,
+       "usd": 1.05
+      }
+     ]
+    },
+    "Ningbo": {
+     "names": [
+      "Ningbo",
+      "宁波"
+     ],
+     "origin": 0.2,
+     "freight": [
+      {
+       "up_to_qty": 1500,
+       "usd": 1.2
+      },
+      {
+       "up_to_qty": null,
+       "usd": 1.0
+      }
+     ]
+    },
+    "Zhongshan": {
+     "names": [
+      "Zhongshan",
+      "中山"
+     ],
+     "origin": 0.3,
+     "freight": [
+      {
+       "up_to_qty": 1500,
+       "usd": 1.28
+      },
+      {
+       "up_to_qty": null,
+       "usd": 1.08
+      }
+     ]
+    },
+    "Haiphong": {
+     "names": [
+      "Haiphong",
+      "海防",
+      "Hai Phong"
+     ],
+     "origin": 0.24,
+     "freight": [
+      {
+       "up_to_qty": 1500,
+       "usd": 1.22
+      },
+      {
+       "up_to_qty": null,
+       "usd": 1.04
+      }
+     ]
+    },
+    "Xiamen": {
+     "names": [
+      "Xiamen",
+      "厦门"
+     ],
+     "origin": 0.22,
+     "freight": [
+      {
+       "up_to_qty": 1500,
+       "usd": 1.26
+      },
+      {
+       "up_to_qty": null,
+       "usd": 1.06
+      }
+     ]
+    },
+    "Shanghai": {
+     "names": [
+      "Shanghai",
+      "上海"
+     ],
+     "origin": 0.22,
+     "freight": [
+      {
+       "up_to_qty": 1500,
+       "usd": 1.18
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.99
+      }
+     ]
+    },
+    "Dongguan": {
+     "names": [
+      "Dongguan",
+      "东莞"
+     ],
+     "origin": 0.29,
+     "freight": [
+      {
+       "up_to_qty": 1500,
+       "usd": 1.25
+      },
+      {
+       "up_to_qty": null,
+       "usd": 1.05
+      }
+     ]
+    },
+    "Jiangmen": {
+     "names": [
+      "Jiangmen",
+      "江门"
+     ],
+     "origin": 0.32,
+     "freight": [
+      {
+       "up_to_qty": 1500,
+       "usd": 1.28
+      },
+      {
+       "up_to_qty": null,
+       "usd": 1.08
+      }
+     ]
+    },
+    "Hangzhou": {
+     "names": [
+      "Hangzhou",
+      "杭州"
+     ],
+     "origin": 0.3,
+     "freight": [
+      {
+       "up_to_qty": 1500,
+       "usd": 1.2
+      },
+      {
+       "up_to_qty": null,
+       "usd": 1.0
+      }
+     ]
+    }
+   }
+  },
+  "R4": {
+   "duty_rate": 0.0,
+   "destination": 0.016,
+   "places": {
+    "Shenzhen": {
+     "names": [
+      "Shenzhen",
+      "深圳",
+      "Yantian",
+      "盐田",
+      "Shekou",
+      "蛇口"
+     ],
+     "origin": 0.012,
+     "freight": [
+      {
+       "up_to_qty": 9999,
+       "usd": 0.062
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.05
+      }
+     ]
+    },
+    "Yiwu": {
+     "names": [
+      "Yiwu",
+      "义乌"
+     ],
+     "origin": 0.02,
+     "freight": [
+      {
+       "up_to_qty": 9999,
+       "usd": 0.06
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.048
+      }
+     ]
+    },
+    "Ningbo": {
+     "names": [
+      "Ningbo",
+      "宁波"
+     ],
+     "origin": 0.012,
+     "freight": [
+      {
+       "up_to_qty": 9999,
+       "usd": 0.058
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.047
+      }
+     ]
+    },
+    "Qingdao": {
+     "names": [
+      "Qingdao",
+      "青岛"
+     ],
+     "origin": 0.013,
+     "freight": [
+      {
+       "up_to_qty": 9999,
+       "usd": 0.063
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.051
+      }
+     ]
+    },
+    "Dongguan": {
+     "names": [
+      "Dongguan",
+      "东莞"
+     ],
+     "origin": 0.017,
+     "freight": [
+      {
+       "up_to_qty": 9999,
+       "usd": 0.062
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.05
+      }
+     ]
+    },
+    "Suzhou": {
+     "names": [
+      "Suzhou",
+      "苏州"
+     ],
+     "origin": 0.016,
+     "freight": [
+      {
+       "up_to_qty": 9999,
+       "usd": 0.059
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.048
+      }
+     ]
+    },
+    "Shanghai": {
+     "names": [
+      "Shanghai",
+      "上海"
+     ],
+     "origin": 0.013,
+     "freight": [
+      {
+       "up_to_qty": 9999,
+       "usd": 0.059
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.048
+      }
+     ]
+    },
+    "Wenzhou": {
+     "names": [
+      "Wenzhou",
+      "温州"
+     ],
+     "origin": 0.018,
+     "freight": [
+      {
+       "up_to_qty": 9999,
+       "usd": 0.06
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.049
+      }
+     ]
+    },
+    "Zhongshan": {
+     "names": [
+      "Zhongshan",
+      "中山"
+     ],
+     "origin": 0.018,
+     "freight": [
+      {
+       "up_to_qty": 9999,
+       "usd": 0.063
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.051
+      }
+     ]
+    }
+   }
+  },
+  "R5": {
+   "duty_rate": 0.05,
+   "destination": 0.07,
+   "places": {
+    "Shenzhen": {
+     "names": [
+      "Shenzhen",
+      "深圳",
+      "Yantian",
+      "盐田",
+      "Shekou",
+      "蛇口"
+     ],
+     "origin": 0.04,
+     "freight": [
+      {
+       "up_to_qty": 3000,
+       "usd": 0.11
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.085
+      }
+     ]
+    },
+    "Dongguan": {
+     "names": [
+      "Dongguan",
+      "东莞"
+     ],
+     "origin": 0.055,
+     "freight": [
+      {
+       "up_to_qty": 3000,
+       "usd": 0.11
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.085
+      }
+     ]
+    },
+    "Huizhou": {
+     "names": [
+      "Huizhou",
+      "惠州"
+     ],
+     "origin": 0.06,
+     "freight": [
+      {
+       "up_to_qty": 3000,
+       "usd": 0.112
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.087
+      }
+     ]
+    },
+    "Hong Kong": {
+     "names": [
+      "Hong Kong",
+      "香港",
+      "HK"
+     ],
+     "origin": 0.05,
+     "freight": [
+      {
+       "up_to_qty": 3000,
+       "usd": 0.1
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.08
+      }
+     ]
+    },
+    "Ningbo": {
+     "names": [
+      "Ningbo",
+      "宁波"
+     ],
+     "origin": 0.045,
+     "freight": [
+      {
+       "up_to_qty": 3000,
+       "usd": 0.115
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.09
+      }
+     ]
+    },
+    "Xiamen": {
+     "names": [
+      "Xiamen",
+      "厦门"
+     ],
+     "origin": 0.045,
+     "freight": [
+      {
+       "up_to_qty": 3000,
+       "usd": 0.112
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.088
+      }
+     ]
+    },
+    "Zhongshan": {
+     "names": [
+      "Zhongshan",
+      "中山"
+     ],
+     "origin": 0.06,
+     "freight": [
+      {
+       "up_to_qty": 3000,
+       "usd": 0.113
+      },
+      {
+       "up_to_qty": null,
+       "usd": 0.088
+      }
+     ]
+    }
+   }
+  }
+ }
+}

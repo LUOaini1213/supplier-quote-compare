@@ -1,0 +1,368 @@
+{
+ "method": "lowest",
+ "mails": [
+  {
+   "mail_id": "q046",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {}
+  },
+  {
+   "mail_id": "q039",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {}
+  },
+  {
+   "mail_id": "q037",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {}
+  },
+  {
+   "mail_id": "q024",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {}
+  },
+  {
+   "mail_id": "q023",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {}
+  },
+  {
+   "mail_id": "q021",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {}
+  },
+  {
+   "mail_id": "q017",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {}
+  },
+  {
+   "mail_id": "q015",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {}
+  },
+  {
+   "mail_id": "q014",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {}
+  },
+  {
+   "mail_id": "q011",
+   "is_quote": true,
+   "request_id": "R1",
+   "fields": {}
+  },
+  {
+   "mail_id": "q049",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {}
+  },
+  {
+   "mail_id": "q044",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {}
+  },
+  {
+   "mail_id": "q029",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {}
+  },
+  {
+   "mail_id": "q027",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {}
+  },
+  {
+   "mail_id": "q026",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {}
+  },
+  {
+   "mail_id": "q020",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {}
+  },
+  {
+   "mail_id": "q019",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {}
+  },
+  {
+   "mail_id": "q009",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {}
+  },
+  {
+   "mail_id": "q004",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {}
+  },
+  {
+   "mail_id": "q002",
+   "is_quote": true,
+   "request_id": "R2",
+   "fields": {}
+  },
+  {
+   "mail_id": "q051",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {}
+  },
+  {
+   "mail_id": "q036",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {}
+  },
+  {
+   "mail_id": "q033",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {}
+  },
+  {
+   "mail_id": "q032",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {}
+  },
+  {
+   "mail_id": "q031",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {}
+  },
+  {
+   "mail_id": "q028",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {}
+  },
+  {
+   "mail_id": "q018",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {}
+  },
+  {
+   "mail_id": "q012",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {}
+  },
+  {
+   "mail_id": "q008",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {}
+  },
+  {
+   "mail_id": "q006",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {}
+  },
+  {
+   "mail_id": "q003",
+   "is_quote": true,
+   "request_id": "R3",
+   "fields": {}
+  },
+  {
+   "mail_id": "q050",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {}
+  },
+  {
+   "mail_id": "q043",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {}
+  },
+  {
+   "mail_id": "q040",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {}
+  },
+  {
+   "mail_id": "q038",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {}
+  },
+  {
+   "mail_id": "q025",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {}
+  },
+  {
+   "mail_id": "q022",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {}
+  },
+  {
+   "mail_id": "q013",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {}
+  },
+  {
+   "mail_id": "q007",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {}
+  },
+  {
+   "mail_id": "q005",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {}
+  },
+  {
+   "mail_id": "q001",
+   "is_quote": true,
+   "request_id": "R4",
+   "fields": {}
+  },
+  {
+   "mail_id": "q048",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {}
+  },
+  {
+   "mail_id": "q047",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {}
+  },
+  {
+   "mail_id": "q045",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {}
+  },
+  {
+   "mail_id": "q042",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {}
+  },
+  {
+   "mail_id": "q041",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {}
+  },
+  {
+   "mail_id": "q035",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {}
+  },
+  {
+   "mail_id": "q034",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {}
+  },
+  {
+   "mail_id": "q030",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {}
+  },
+  {
+   "mail_id": "q016",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {}
+  },
+  {
+   "mail_id": "q010",
+   "is_quote": true,
+   "request_id": "R5",
+   "fields": {}
+  }
+ ],
+ "requests": [
+  {
+   "request_id": "R1",
+   "chosen": {
+    "company": "公司和价格都是编的]",
+    "mail_ids": [
+     "q039"
+    ]
+   },
+   "runner_up": null,
+   "suppliers": []
+  },
+  {
+   "request_id": "R2",
+   "chosen": {
+    "company": "公司和价格都是编的]",
+    "mail_ids": [
+     "q044"
+    ]
+   },
+   "runner_up": null,
+   "suppliers": []
+  },
+  {
+   "request_id": "R3",
+   "chosen": {
+    "company": "公司和价格都是编的]",
+    "mail_ids": [
+     "q036"
+    ]
+   },
+   "runner_up": null,
+   "suppliers": []
+  },
+  {
+   "request_id": "R4",
+   "chosen": {
+    "company": "公司和价格都是编的]",
+    "mail_ids": [
+     "q043"
+    ]
+   },
+   "runner_up": null,
+   "suppliers": []
+  },
+  {
+   "request_id": "R5",
+   "chosen": {
+    "company": "公司和价格都是编的]",
+    "mail_ids": [
+     "q016"
+    ]
+   },
+   "runner_up": null,
+   "suppliers": []
+  }
+ ]
+}

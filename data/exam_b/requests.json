@@ -1,0 +1,124 @@
+{
+ "simulated": true,
+ "requests": [
+  {
+   "id": "R1",
+   "item": "L型钢支架 200×150×3 mm / L-shaped steel shelf bracket",
+   "unit": "pc",
+   "quantity": 12000,
+   "destination": "Hamburg",
+   "destination_names": [
+    "Hamburg",
+    "汉堡"
+   ],
+   "max_lead_days": 45,
+   "required_certificates": [
+    "ISO9001"
+   ],
+   "max_deposit_pct": 30,
+   "min_credit_days": null,
+   "min_warranty_months": null,
+   "spec": [
+    {
+     "item": "surface finish",
+     "accept": [
+      "hot-dip galvanized",
+      "hot dip galvanised",
+      "HDG",
+      "热浸镀锌",
+      "热镀锌"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "item": "淋浴房玻璃门合页（90度，墙对玻璃）/ shower glass door hinge",
+   "unit": "pc",
+   "quantity": 3000,
+   "destination": "Los Angeles",
+   "destination_names": [
+    "Los Angeles",
+    "LA",
+    "洛杉矶",
+    "Long Beach"
+   ],
+   "max_lead_days": 40,
+   "required_certificates": [
+    "ISO9001"
+   ],
+   "max_deposit_pct": 30,
+   "min_credit_days": null,
+   "min_warranty_months": 24,
+   "spec": [
+    {
+     "item": "material",
+     "accept": [
+      "SUS304",
+      "SS304",
+      "304 stainless steel",
+      "304不锈钢"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R3",
+   "item": "LED 面板灯 600×600 mm 40W 4000K / LED panel light",
+   "unit": "pc",
+   "quantity": 2000,
+   "destination": "Rotterdam",
+   "destination_names": [
+    "Rotterdam",
+    "鹿特丹"
+   ],
+   "max_lead_days": 35,
+   "required_certificates": [
+    "CE",
+    "RoHS"
+   ],
+   "max_deposit_pct": 30,
+   "min_credit_days": null,
+   "min_warranty_months": 36,
+   "spec": []
+  },
+  {
+   "id": "R4",
+   "item": "瓦楞飞机盒 250×180×80 mm 双色印刷 / printed corrugated mailer box",
+   "unit": "pc",
+   "quantity": 20000,
+   "destination": "Felixstowe",
+   "destination_names": [
+    "Felixstowe",
+    "费利克斯托"
+   ],
+   "max_lead_days": 30,
+   "required_certificates": [
+    "FSC"
+   ],
+   "max_deposit_pct": 50,
+   "min_credit_days": null,
+   "min_warranty_months": null,
+   "spec": []
+  },
+  {
+   "id": "R5",
+   "item": "12V 2A 电源适配器（澳规插头）/ power adapter, AU plug",
+   "unit": "pc",
+   "quantity": 5000,
+   "destination": "Sydney",
+   "destination_names": [
+    "Sydney",
+    "悉尼"
+   ],
+   "max_lead_days": 40,
+   "required_certificates": [
+    "RCM"
+   ],
+   "max_deposit_pct": 30,
+   "min_credit_days": null,
+   "min_warranty_months": 24,
+   "spec": []
+  }
+ ]
+}

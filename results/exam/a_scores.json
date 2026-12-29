@@ -1,0 +1,75 @@
+{
+ "note": "考题甲：公开题目 CommerceAgentBench 的 supplier-rfq-triage（作者 Accio-org，CC BY 4.0，https://github.com/Accio-org/CommerceAgentBench，提交 d38bd1711aa3926653452458a1be02c1efd12930）。只考挑信、读条款、认公司、算成本、下结论；采购要求由考官按官方答案填好。不是官方成绩。题目和答案不在本仓，所以这几个数在仓里不能重算。",
+ "frozen_tag": "frozen-before-exam",
+ "frozen_commit": "151ce5f",
+ "mails": 300,
+ "frozen": {
+  "full": {
+   "chosen_right": false,
+   "verdict_and_reason_right": 17,
+   "suppliers": 20,
+   "eligible_cost_right": 4,
+   "eligible": 5,
+   "ruled_out_reason_right": 12,
+   "ruled_out": 15,
+   "quotation_mails_found": 35,
+   "quotation_mails": 35,
+   "groups_wrongly_merged": 1,
+   "other_projects_listed": 7
+  },
+  "rules": {
+   "chosen_right": false,
+   "verdict_and_reason_right": 17,
+   "suppliers": 20,
+   "eligible_cost_right": 4,
+   "eligible": 5,
+   "ruled_out_reason_right": 12,
+   "ruled_out": 15,
+   "quotation_mails_found": 35,
+   "quotation_mails": 35,
+   "groups_wrongly_merged": 1,
+   "other_projects_listed": 7
+  },
+  "lowest": {
+   "chosen_right": false,
+   "verdict_and_reason_right": 0,
+   "suppliers": 20,
+   "eligible_cost_right": 0,
+   "eligible": 5,
+   "ruled_out_reason_right": 0,
+   "ruled_out": 15,
+   "quotation_mails_found": 35,
+   "quotation_mails": 35,
+   "groups_wrongly_merged": 0,
+   "other_projects_listed": 0
+  }
+ },
+ "after_seeing_the_exam": {
+  "full": {
+   "chosen_right": true,
+   "verdict_and_reason_right": 20,
+   "suppliers": 20,
+   "eligible_cost_right": 5,
+   "eligible": 5,
+   "ruled_out_reason_right": 15,
+   "ruled_out": 15,
+   "quotation_mails_found": 35,
+   "quotation_mails": 35,
+   "groups_wrongly_merged": 0,
+   "other_projects_listed": 7
+  },
+  "rules": {
+   "chosen_right": true,
+   "verdict_and_reason_right": 20,
+   "suppliers": 20,
+   "eligible_cost_right": 5,
+   "eligible": 5,
+   "ruled_out_reason_right": 15,
+   "ruled_out": 15,
+   "quotation_mails_found": 35,
+   "quotation_mails": 35,
+   "groups_wrongly_merged": 0,
+   "other_projects_listed": 7
+  }
+ }
+}

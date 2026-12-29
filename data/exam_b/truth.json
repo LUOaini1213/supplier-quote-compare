@@ -1,0 +1,4175 @@
+{
+ "note": "考题乙的标准答案。公司、人名、价格全是编的。由另一个 AI 助手会话出题，出题在先，程序冻结在后",
+ "corrections": [
+  {
+   "mail_id": "q020",
+   "term": "currency",
+   "was": null,
+   "now": "CNY",
+   "why": "信里写了「应该是 59.36 元」，按出题时定的规矩「元」就是人民币，原来漏标；考完以后核对时发现"
+  }
+ ],
+ "simulated": true,
+ "seed": 20261289,
+ "companies": {
+  "A1": {
+   "cid": "A1",
+   "road": [
+    "鲸湾工业园潮声路",
+    "Chaosheng Rd, Jingwan Industrial Park"
+   ],
+   "request_id": "R1",
+   "name_zh": "宁波鲸尾五金制品有限公司",
+   "name_en": "Ningbo Whaletail Hardware Co., Ltd",
+   "city": "Ningbo",
+   "plan": "ok",
+   "identity": {
+    "address_no": 38,
+    "address_zh": "宁波鲸湾工业园潮声路38号",
+    "address_en": "No.38 Chaosheng Rd, Jingwan Industrial Park, Ningbo",
+    "phone": "+86 574 0000 0101",
+    "beneficiary": "Ningbo Whaletail Hardware Co., Ltd",
+    "licence": "SIM186843"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Ningbo",
+    "moq": 2000,
+    "lead_days": 20,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "ISO9001",
+     "BSCI"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": 2000,
+      "max_qty": 4999,
+      "price": 1.027
+     },
+     {
+      "min_qty": 5000,
+      "max_qty": 19999,
+      "price": 0.942
+     },
+     {
+      "min_qty": 20000,
+      "max_qty": null,
+      "price": 0.885
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q015",
+    "q024"
+   ],
+   "binding_mail_ids": [
+    "q024"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "landed_cost_usd": 1.1374
+  },
+  "A2": {
+   "cid": "A2",
+   "road": [
+    "苔石路",
+    "Taishi Rd"
+   ],
+   "request_id": "R1",
+   "name_zh": "青岛苔原金属制品有限公司",
+   "name_en": "Qingdao Mosstundra Metal Products Co., Ltd",
+   "city": "Qingdao",
+   "plan": "miss:port",
+   "identity": {
+    "address_no": 62,
+    "address_zh": "青岛苔石路62号",
+    "address_en": "No.62 Taishi Rd, Qingdao",
+    "phone": "+86 532 0000 0102",
+    "beneficiary": "Qingdao Mosstundra Metal Products Co., Ltd",
+    "licence": "SIM736340"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": null,
+    "moq": 3000,
+    "lead_days": 38,
+    "warranty_months": 12,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 1.01
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q014"
+   ],
+   "binding_mail_ids": [
+    "q014"
+   ],
+   "verdict": "cannot_compare",
+   "reasons": [],
+   "missing": [
+    "port"
+   ],
+   "landed_cost_usd": null
+  },
+  "A3": {
+   "cid": "A3",
+   "road": [
+    "榫卯街",
+    "Sunmao St"
+   ],
+   "request_id": "R1",
+   "name_zh": "天津榫月五金厂",
+   "name_en": "Tianjin Sunyue Hardware Works",
+   "city": "Tianjin",
+   "plan": "miss:currency",
+   "identity": {
+    "address_no": 12,
+    "address_zh": "天津榫卯街12号",
+    "address_en": "No.12 Sunmao St, Tianjin",
+    "phone": "+86 22 0000 0103",
+    "beneficiary": "Tianjin Sunyue Hardware Works",
+    "licence": "SIM546918"
+   },
+   "terms": {
+    "currency": null,
+    "trade_term": "FOB",
+    "port": "Tianjin",
+    "moq": 3000,
+    "lead_days": 25,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 6.78
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q017",
+    "q023"
+   ],
+   "binding_mail_ids": [
+    "q017",
+    "q023"
+   ],
+   "verdict": "cannot_compare",
+   "reasons": [],
+   "missing": [
+    "currency"
+   ],
+   "landed_cost_usd": null
+  },
+  "A4": {
+   "cid": "A4",
+   "road": [
+    "鲸湾工业园潮声路",
+    "Chaosheng Rd, Jingwan Industrial Park"
+   ],
+   "request_id": "R1",
+   "name_zh": "宁波鲸尾钣金有限公司",
+   "name_en": "Ningbo Whaletail Sheetmetal Co., Ltd",
+   "city": "Ningbo",
+   "plan": "ok",
+   "identity": {
+    "address_no": 46,
+    "address_zh": "宁波鲸湾工业园潮声路46号",
+    "address_en": "No.46 Chaosheng Rd, Jingwan Industrial Park, Ningbo",
+    "phone": "+86 574 0000 0104",
+    "beneficiary": "Ningbo Whaletail Sheetmetal Co., Ltd",
+    "licence": "SIM645843"
+   },
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "EXW",
+    "port": "Ningbo",
+    "moq": 5000,
+    "lead_days": 40,
+    "warranty_months": 12,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "ISO9001",
+     "BSCI"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 6.53
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q046"
+   ],
+   "binding_mail_ids": [
+    "q046"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "landed_cost_usd": 1.1405
+  },
+  "A5": {
+   "cid": "A5",
+   "road": [
+    "冷风街",
+    "Kuzey Sk."
+   ],
+   "request_id": "R1",
+   "name_zh": "伊兹密尔北石金属",
+   "name_en": "Kuzeytas Metal San. Ltd",
+   "city": "Izmir",
+   "plan": "ok",
+   "identity": {
+    "address_no": 77,
+    "address_zh": "伊兹密尔冷风街77号",
+    "address_en": "No.77 Kuzey Sk., Izmir",
+    "phone": "+90 232 0000 0105",
+    "beneficiary": "Kuzeytas Metal San. Ltd",
+    "licence": "SIM795524"
+   },
+   "terms": {
+    "currency": "EUR",
+    "trade_term": "FOB",
+    "port": "Izmir",
+    "moq": 3000,
+    "lead_days": 40,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "20/80",
+    "certs_held": [
+     "ISO9001",
+     "BSCI"
+    ],
+    "deposit_pct": 20,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 0.864
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q037"
+   ],
+   "binding_mail_ids": [
+    "q037"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "landed_cost_usd": 1.1138
+  },
+  "A6": {
+   "cid": "A6",
+   "road": [
+    "羽毛路",
+    "Yumao Rd"
+   ],
+   "request_id": "R1",
+   "name_zh": "上海羽石紧固件有限公司",
+   "name_en": "Shanghai Featherstone Fixings Co., Ltd",
+   "city": "Shanghai",
+   "plan": "fail:moq",
+   "identity": {
+    "address_no": 84,
+    "address_zh": "上海羽毛路84号",
+    "address_en": "No.84 Yumao Rd, Shanghai",
+    "phone": "+86 21 0000 0106",
+    "beneficiary": "Shanghai Featherstone Fixings Co., Ltd",
+    "licence": "SIM225955"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shanghai",
+    "moq": 20000,
+    "lead_days": 28,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "ISO9001",
+     "BSCI"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 0.857
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q039"
+   ],
+   "binding_mail_ids": [
+    "q039"
+   ],
+   "verdict": "not_eligible",
+   "reasons": [
+    "moq"
+   ],
+   "missing": [],
+   "landed_cost_usd": 1.0551
+  },
+  "A7": {
+   "cid": "A7",
+   "road": [
+    "陶土路",
+    "Taotu Rd"
+   ],
+   "request_id": "R1",
+   "name_zh": "佛山陶鹿金属制品厂",
+   "name_en": "Foshan Claydeer Metalware Factory",
+   "city": "Foshan",
+   "plan": "fail:spec",
+   "identity": {
+    "address_no": 47,
+    "address_zh": "佛山陶土路47号",
+    "address_en": "No.47 Taotu Rd, Foshan",
+    "phone": "+86 757 0000 0107",
+    "beneficiary": "Foshan Claydeer Metalware Factory",
+    "licence": "SIM147451"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 2000,
+    "lead_days": 38,
+    "warranty_months": null,
+    "spec": [
+     {
+      "item": "surface finish",
+      "stated": "electro-galvanized 电镀锌"
+     }
+    ],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": 2000,
+      "max_qty": 4999,
+      "price": 0.882
+     },
+     {
+      "min_qty": 5000,
+      "max_qty": 19999,
+      "price": 0.809
+     },
+     {
+      "min_qty": 20000,
+      "max_qty": null,
+      "price": 0.76
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q011"
+   ],
+   "binding_mail_ids": [
+    "q011"
+   ],
+   "verdict": "not_eligible",
+   "reasons": [
+    "spec"
+   ],
+   "missing": [],
+   "landed_cost_usd": 1.0208
+  },
+  "A8": {
+   "cid": "A8",
+   "road": [
+    "铎声街",
+    "Duosheng St"
+   ],
+   "request_id": "R1",
+   "name_zh": "沧州铎山钢构配件有限公司",
+   "name_en": "Cangzhou Duoshan Steel Parts Co., Ltd",
+   "city": "Cangzhou",
+   "plan": "miss:lead_time",
+   "identity": {
+    "address_no": 14,
+    "address_zh": "沧州铎声街14号",
+    "address_en": "No.14 Duosheng St, Cangzhou",
+    "phone": "+86 317 0000 0108",
+    "beneficiary": "Cangzhou Duoshan Steel Parts Co., Ltd",
+    "licence": "SIM932303"
+   },
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "FOB",
+    "port": "Tianjin",
+    "moq": 3000,
+    "lead_days": null,
+    "warranty_months": 12,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 6.47
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q021"
+   ],
+   "binding_mail_ids": [
+    "q021"
+   ],
+   "verdict": "cannot_compare",
+   "reasons": [],
+   "missing": [
+    "lead_time"
+   ],
+   "landed_cost_usd": null
+  },
+  "B1": {
+   "cid": "B1",
+   "road": [
+    "泊舟路",
+    "Bozhou Rd"
+   ],
+   "request_id": "R2",
+   "name_zh": "佛山泊岩玻璃五金有限公司",
+   "name_en": "Foshan Moorstone Glass Hardware Co., Ltd",
+   "city": "Foshan",
+   "plan": "ok",
+   "identity": {
+    "address_no": 34,
+    "address_zh": "佛山泊舟路34号",
+    "address_en": "No.34 Bozhou Rd, Foshan",
+    "phone": "+86 757 0000 0109",
+    "beneficiary": "Foshan Moorstone Glass Hardware Co., Ltd",
+    "licence": "SIM698638"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 500,
+    "lead_days": 28,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": 500,
+      "max_qty": 999,
+      "price": 8.73
+     },
+     {
+      "min_qty": 1000,
+      "max_qty": 4999,
+      "price": 8.01
+     },
+     {
+      "min_qty": 5000,
+      "max_qty": null,
+      "price": 7.53
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q029",
+    "q049"
+   ],
+   "binding_mail_ids": [
+    "q029",
+    "q049"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "landed_cost_usd": 9.0024
+  },
+  "B2": {
+   "cid": "B2",
+   "road": [
+    "橘林路",
+    "Julin Rd"
+   ],
+   "request_id": "R2",
+   "name_zh": "中山橘灯五金制品有限公司",
+   "name_en": "Zhongshan Tangerine Lantern Hardware Co., Ltd",
+   "city": "Zhongshan",
+   "plan": "miss:trade_term",
+   "identity": {
+    "address_no": 68,
+    "address_zh": "中山橘林路68号",
+    "address_en": "No.68 Julin Rd, Zhongshan",
+    "phone": "+86 760 0000 0110",
+    "beneficiary": "Zhongshan Tangerine Lantern Hardware Co., Ltd",
+    "licence": "SIM189712"
+   },
+   "terms": {
+    "currency": "CNY",
+    "trade_term": null,
+    "port": null,
+    "moq": 1000,
+    "lead_days": 28,
+    "warranty_months": 36,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "20/80",
+    "certs_held": [
+     "ISO9001",
+     "SGS"
+    ],
+    "deposit_pct": 20,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 44.93
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q019"
+   ],
+   "binding_mail_ids": [
+    "q019"
+   ],
+   "verdict": "cannot_compare",
+   "reasons": [],
+   "missing": [
+    "trade_term"
+   ],
+   "landed_cost_usd": null
+  },
+  "B3": {
+   "cid": "B3",
+   "road": [
+    "芦苇大道",
+    "Luwei Ave"
+   ],
+   "request_id": "R2",
+   "name_zh": "肇庆芦汀五金有限公司",
+   "name_en": "Zhaoqing Reedbank Hardware Co., Ltd",
+   "city": "Zhaoqing",
+   "plan": "miss:warranty",
+   "identity": {
+    "address_no": 13,
+    "address_zh": "肇庆芦苇大道13号",
+    "address_en": "No.13 Luwei Ave, Zhaoqing",
+    "phone": "+86 758 0000 0111",
+    "beneficiary": "Zhaoqing Reedbank Hardware Co., Ltd",
+    "licence": "SIM911905"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Guangzhou",
+    "moq": 500,
+    "lead_days": 25,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "20/80",
+    "certs_held": [
+     "ISO9001",
+     "SGS"
+    ],
+    "deposit_pct": 20,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 7.14
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q027"
+   ],
+   "binding_mail_ids": [
+    "q027"
+   ],
+   "verdict": "cannot_compare",
+   "reasons": [],
+   "missing": [
+    "warranty"
+   ],
+   "landed_cost_usd": null
+  },
+  "B4": {
+   "cid": "B4",
+   "road": [
+    "栈桥横街",
+    "Zhanqiao Lane"
+   ],
+   "request_id": "R2",
+   "name_zh": "广州栈桥卫浴配件有限公司",
+   "name_en": "Guangzhou Pierside Bath Fittings Co., Ltd",
+   "city": "Guangzhou",
+   "plan": "ok",
+   "identity": {
+    "address_no": 49,
+    "address_zh": "广州栈桥横街49号",
+    "address_en": "No.49 Zhanqiao Lane, Guangzhou",
+    "phone": "+86 20 0000 0112",
+    "beneficiary": "Guangzhou Pierside Bath Fittings Co., Ltd",
+    "licence": "SIM150210"
+   },
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "EXW",
+    "port": "Guangzhou",
+    "moq": 500,
+    "lead_days": 40,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "20/80",
+    "certs_held": [
+     "ISO9001"
+    ],
+    "deposit_pct": 20,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": 500,
+      "max_qty": 999,
+      "price": 64.7
+     },
+     {
+      "min_qty": 1000,
+      "max_qty": 4999,
+      "price": 59.36
+     },
+     {
+      "min_qty": 5000,
+      "max_qty": null,
+      "price": 55.8
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q004",
+    "q020"
+   ],
+   "binding_mail_ids": [
+    "q004",
+    "q020"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "landed_cost_usd": 9.4137
+  },
+  "B5": {
+   "cid": "B5",
+   "road": [
+    "鹤影路",
+    "Heying Rd"
+   ],
+   "request_id": "R2",
+   "name_zh": "揭阳鹤砂不锈钢制品厂",
+   "name_en": "Jieyang Cranesand Stainless Works",
+   "city": "Jieyang",
+   "plan": "fail:payment_terms+miss:warranty",
+   "identity": {
+    "address_no": 24,
+    "address_zh": "揭阳鹤影路24号",
+    "address_en": "No.24 Heying Rd, Jieyang",
+    "phone": "+86 663 0000 0113",
+    "beneficiary": "Jieyang Cranesand Stainless Works",
+    "licence": "SIM995290"
+   },
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 2000,
+    "lead_days": 40,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "50/50",
+    "certs_held": [
+     "ISO9001",
+     "SGS"
+    ],
+    "deposit_pct": 50,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 44.23
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q044"
+   ],
+   "binding_mail_ids": [
+    "q044"
+   ],
+   "verdict": "not_eligible",
+   "reasons": [
+    "payment_terms"
+   ],
+   "missing": [
+    "warranty"
+   ],
+   "landed_cost_usd": null
+  },
+  "B6": {
+   "cid": "B6",
+   "road": [
+    "笛声路",
+    "Disheng Rd"
+   ],
+   "request_id": "R2",
+   "name_zh": "温州瓯笛五金有限公司",
+   "name_en": "Wenzhou Oudi Hardware Co., Ltd",
+   "city": "Wenzhou",
+   "plan": "fail:lead_time",
+   "identity": {
+    "address_no": 14,
+    "address_zh": "温州笛声路14号",
+    "address_en": "No.14 Disheng Rd, Wenzhou",
+    "phone": "+86 577 0000 0114",
+    "beneficiary": "Wenzhou Oudi Hardware Co., Ltd",
+    "licence": "SIM885275"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Ningbo",
+    "moq": 2000,
+    "lead_days": 50,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "20/80",
+    "certs_held": [
+     "ISO9001"
+    ],
+    "deposit_pct": 20,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 6.32
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q002"
+   ],
+   "binding_mail_ids": [
+    "q002"
+   ],
+   "verdict": "not_eligible",
+   "reasons": [
+    "lead_time"
+   ],
+   "missing": [],
+   "landed_cost_usd": 7.2265
+  },
+  "B7": {
+   "cid": "B7",
+   "road": [
+    "Kite String St",
+    "Kite String St, Kwun Tong"
+   ],
+   "request_id": "R2",
+   "name_zh": "纸鸢五金（香港）有限公司",
+   "name_en": "Paperkite Fittings (HK) Ltd",
+   "city": "Hong Kong",
+   "plan": "ok",
+   "identity": {
+    "address_no": 6,
+    "address_zh": "香港Kite String St6号",
+    "address_en": "No.6 Kite String St, Kwun Tong, Hong Kong",
+    "phone": "+852 0000 0115",
+    "beneficiary": "Paperkite Fittings (HK) Ltd",
+    "licence": "SIM210855"
+   },
+   "terms": {
+    "currency": "HKD",
+    "trade_term": "CIF",
+    "port": "Los Angeles",
+    "moq": 500,
+    "lead_days": 18,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "LC",
+    "certs_held": [
+     "ISO9001",
+     "SGS"
+    ],
+    "deposit_pct": 0,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 62.94
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q009"
+   ],
+   "binding_mail_ids": [
+    "q009"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "landed_cost_usd": 8.6436
+  },
+  "B8": {
+   "cid": "B8",
+   "road": [
+    "枫盐路",
+    "Fengyan Rd"
+   ],
+   "request_id": "R2",
+   "name_zh": "江门盐枫五金制品有限公司",
+   "name_en": "Jiangmen Saltmaple Hardware Co., Ltd",
+   "city": "Jiangmen",
+   "plan": "miss:currency",
+   "identity": {
+    "address_no": 70,
+    "address_zh": "江门枫盐路70号",
+    "address_en": "No.70 Fengyan Rd, Jiangmen",
+    "phone": "+86 750 0000 0116",
+    "beneficiary": "Jiangmen Saltmaple Hardware Co., Ltd",
+    "licence": "SIM432608"
+   },
+   "terms": {
+    "currency": null,
+    "trade_term": "FOB",
+    "port": "Guangzhou",
+    "moq": 1000,
+    "lead_days": 40,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "N30",
+    "certs_held": [
+     "ISO9001",
+     "SGS"
+    ],
+    "deposit_pct": 0,
+    "credit_days": 30,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 7.26
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q026"
+   ],
+   "binding_mail_ids": [
+    "q026"
+   ],
+   "verdict": "cannot_compare",
+   "reasons": [],
+   "missing": [
+    "currency"
+   ],
+   "landed_cost_usd": null
+  },
+  "C1": {
+   "cid": "C1",
+   "road": [
+    "萤火路",
+    "Yinghuo Rd"
+   ],
+   "request_id": "R3",
+   "name_zh": "深圳萤砾照明有限公司",
+   "name_en": "Shenzhen Glowgravel Lighting Co., Ltd",
+   "city": "Shenzhen",
+   "plan": "ok",
+   "identity": {
+    "address_no": 10,
+    "address_zh": "深圳萤火路10号",
+    "address_en": "No.10 Yinghuo Rd, Shenzhen",
+    "phone": "+86 755 0000 0117",
+    "beneficiary": "Shenzhen Glowgravel Lighting Co., Ltd",
+    "licence": "SIM913692"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 300,
+    "lead_days": 20,
+    "warranty_months": 36,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "LC",
+    "certs_held": [
+     "CE",
+     "RoHS"
+    ],
+    "deposit_pct": 0,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": 300,
+      "max_qty": 999,
+      "price": 15.05
+     },
+     {
+      "min_qty": 1000,
+      "max_qty": 2999,
+      "price": 13.81
+     },
+     {
+      "min_qty": 3000,
+      "max_qty": null,
+      "price": 12.98
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q031"
+   ],
+   "binding_mail_ids": [
+    "q031"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "landed_cost_usd": 15.751
+  },
+  "C2": {
+   "cid": "C2",
+   "road": [
+    "灯草街",
+    "Dengcao St"
+   ],
+   "request_id": "R3",
+   "name_zh": "中山灯芯草照明电器厂",
+   "name_en": "Zhongshan Rushwick Lighting Factory",
+   "city": "Zhongshan",
+   "plan": "miss:certification",
+   "identity": {
+    "address_no": 57,
+    "address_zh": "中山灯草街57号",
+    "address_en": "No.57 Dengcao St, Zhongshan",
+    "phone": "+86 760 0000 0118",
+    "beneficiary": "Zhongshan Rushwick Lighting Factory",
+    "licence": "SIM811967"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 500,
+    "lead_days": 28,
+    "warranty_months": 36,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "CE"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 13.4
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q028"
+   ],
+   "binding_mail_ids": [
+    "q028"
+   ],
+   "verdict": "cannot_compare",
+   "reasons": [],
+   "missing": [
+    "certification"
+   ],
+   "landed_cost_usd": null
+  },
+  "C3": {
+   "cid": "C3",
+   "road": [
+    "极昼路",
+    "Jizhou Rd"
+   ],
+   "request_id": "R3",
+   "name_zh": "宁波极昼光电有限公司",
+   "name_en": "Ningbo Polar Day Optoelectronics Co., Ltd",
+   "city": "Ningbo",
+   "plan": "ok",
+   "identity": {
+    "address_no": 23,
+    "address_zh": "宁波极昼路23号",
+    "address_en": "No.23 Jizhou Rd, Ningbo",
+    "phone": "+86 574 0000 0119",
+    "beneficiary": "Ningbo Polar Day Optoelectronics Co., Ltd",
+    "licence": "SIM384366"
+   },
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "FOB",
+    "port": "Ningbo",
+    "moq": 200,
+    "lead_days": 25,
+    "warranty_months": 60,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "LC",
+    "certs_held": [
+     "CE",
+     "RoHS",
+     "ISO9001"
+    ],
+    "deposit_pct": 0,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 90.23
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q012",
+    "q036",
+    "q051"
+   ],
+   "binding_mail_ids": [
+    "q012"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "landed_cost_usd": 14.4328
+  },
+  "C4": {
+   "cid": "C4",
+   "road": [
+    "晴檐路",
+    "Qingyan Rd"
+   ],
+   "request_id": "R3",
+   "name_zh": "东莞晴檐照明有限公司",
+   "name_en": "Dongguan Clear Eaves Lighting Co., Ltd",
+   "city": "Dongguan",
+   "plan": "fail:warranty",
+   "identity": {
+    "address_no": 36,
+    "address_zh": "东莞晴檐路36号",
+    "address_en": "No.36 Qingyan Rd, Dongguan",
+    "phone": "+86 769 0000 0120",
+    "beneficiary": "Dongguan Clear Eaves Lighting Co., Ltd",
+    "licence": "SIM819145"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 200,
+    "lead_days": 30,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70s",
+    "certs_held": [
+     "CE",
+     "RoHS"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 14.35
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q018",
+    "q032"
+   ],
+   "binding_mail_ids": [
+    "q018",
+    "q032"
+   ],
+   "verdict": "not_eligible",
+   "reasons": [
+    "warranty"
+   ],
+   "missing": [],
+   "landed_cost_usd": 16.311
+  },
+  "C5": {
+   "cid": "C5",
+   "road": [
+    "芒果路",
+    "Mangguo Rd"
+   ],
+   "request_id": "R3",
+   "name_zh": "江门芒月照明科技有限公司",
+   "name_en": "Jiangmen Mangomoon Lighting Tech Co., Ltd",
+   "city": "Jiangmen",
+   "plan": "miss:warranty",
+   "identity": {
+    "address_no": 38,
+    "address_zh": "江门芒果路38号",
+    "address_en": "No.38 Mangguo Rd, Jiangmen",
+    "phone": "+86 750 0000 0121",
+    "beneficiary": "Jiangmen Mangomoon Lighting Tech Co., Ltd",
+    "licence": "SIM148338"
+   },
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "EXW",
+    "port": "Jiangmen",
+    "moq": 200,
+    "lead_days": 25,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "CE",
+     "RoHS",
+     "ENEC"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 105.78
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q003"
+   ],
+   "binding_mail_ids": [
+    "q003"
+   ],
+   "verdict": "cannot_compare",
+   "reasons": [],
+   "missing": [
+    "warranty"
+   ],
+   "landed_cost_usd": null
+  },
+  "C6": {
+   "cid": "C6",
+   "road": [
+    "Đường Sao Đêm",
+    "Sao Dem St"
+   ],
+   "request_id": "R3",
+   "name_zh": "海防夜星照明",
+   "name_en": "Sao Dem Lighting JSC",
+   "city": "Haiphong",
+   "plan": "ok",
+   "identity": {
+    "address_no": 70,
+    "address_zh": "海防Đường Sao Đêm70号",
+    "address_en": "No.70 Sao Dem St, Haiphong",
+    "phone": "+84 225 0000 0122",
+    "beneficiary": "Sao Dem Lighting JSC",
+    "licence": "SIM162390"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "CIF",
+    "port": "Rotterdam",
+    "moq": 1000,
+    "lead_days": 35,
+    "warranty_months": 36,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "20/80",
+    "certs_held": [
+     "CE",
+     "RoHS",
+     "ENEC"
+    ],
+    "deposit_pct": 20,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 15.4
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q006"
+   ],
+   "binding_mail_ids": [
+    "q006"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "landed_cost_usd": 16.3498
+  },
+  "C7": {
+   "cid": "C7",
+   "road": [
+    "鹭影路",
+    "Luying Rd"
+   ],
+   "request_id": "R3",
+   "name_zh": "厦门鹭灯光电有限公司",
+   "name_en": "Xiamen Egretlamp Optoelectronics Co., Ltd",
+   "city": "Xiamen",
+   "plan": "miss:port",
+   "identity": {
+    "address_no": 55,
+    "address_zh": "厦门鹭影路55号",
+    "address_en": "No.55 Luying Rd, Xiamen",
+    "phone": "+86 592 0000 0123",
+    "beneficiary": "Xiamen Egretlamp Optoelectronics Co., Ltd",
+    "licence": "SIM385203"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": null,
+    "moq": 300,
+    "lead_days": 35,
+    "warranty_months": 60,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "CE",
+     "RoHS",
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": 300,
+      "max_qty": 999,
+      "price": 15.52
+     },
+     {
+      "min_qty": 1000,
+      "max_qty": 2999,
+      "price": 14.24
+     },
+     {
+      "min_qty": 3000,
+      "max_qty": null,
+      "price": 13.39
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q008"
+   ],
+   "binding_mail_ids": [
+    "q008"
+   ],
+   "verdict": "cannot_compare",
+   "reasons": [],
+   "missing": [
+    "port"
+   ],
+   "landed_cost_usd": null
+  },
+  "C8": {
+   "cid": "C8",
+   "road": [
+    "桐荫路",
+    "Tongyin Rd"
+   ],
+   "request_id": "R3",
+   "name_zh": "杭州桐影照明有限公司",
+   "name_en": "Hangzhou Tungshade Lighting Co., Ltd",
+   "city": "Hangzhou",
+   "plan": "fail:certification",
+   "identity": {
+    "address_no": 25,
+    "address_zh": "杭州桐荫路25号",
+    "address_en": "No.25 Tongyin Rd, Hangzhou",
+    "phone": "+86 571 0000 0124",
+    "beneficiary": "Hangzhou Tungshade Lighting Co., Ltd",
+    "licence": "SIM385829"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shanghai",
+    "moq": 500,
+    "lead_days": 20,
+    "warranty_months": 60,
+    "spec": [],
+    "certs_not_held": [
+     "RoHS"
+    ],
+    "pay": "30/70b",
+    "certs_held": [
+     "CE",
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 14.01
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q033"
+   ],
+   "binding_mail_ids": [
+    "q033"
+   ],
+   "verdict": "not_eligible",
+   "reasons": [
+    "certification"
+   ],
+   "missing": [],
+   "landed_cost_usd": 15.8984
+  },
+  "D1": {
+   "cid": "D1",
+   "road": [
+    "折纸路",
+    "Zhezhi Rd"
+   ],
+   "request_id": "R4",
+   "name_zh": "东莞折鹤包装制品有限公司",
+   "name_en": "Dongguan Foldcrane Packaging Co., Ltd",
+   "city": "Dongguan",
+   "plan": "ok",
+   "identity": {
+    "address_no": 22,
+    "address_zh": "东莞折纸路22号",
+    "address_en": "No.22 Zhezhi Rd, Dongguan",
+    "phone": "+86 769 0000 0125",
+    "beneficiary": "Dongguan Foldcrane Packaging Co., Ltd",
+    "licence": "SIM887530"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 5000,
+    "lead_days": 21,
+    "warranty_months": 12,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "N30",
+    "certs_held": [
+     "FSC"
+    ],
+    "deposit_pct": 0,
+    "credit_days": 30,
+    "tiers": [
+     {
+      "min_qty": 5000,
+      "max_qty": 9999,
+      "price": 0.376
+     },
+     {
+      "min_qty": 10000,
+      "max_qty": 49999,
+      "price": 0.345
+     },
+     {
+      "min_qty": 50000,
+      "max_qty": null,
+      "price": 0.324
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q013",
+    "q025"
+   ],
+   "binding_mail_ids": [
+    "q013",
+    "q025"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "landed_cost_usd": 0.411
+  },
+  "D2": {
+   "cid": "D2",
+   "road": [
+    "叠浪街",
+    "Dielang St"
+   ],
+   "request_id": "R4",
+   "name_zh": "苏州叠浪纸品厂",
+   "name_en": "Suzhou Dielang Paper Works",
+   "city": "Suzhou",
+   "plan": "miss:currency,trade_term",
+   "identity": {
+    "address_no": 26,
+    "address_zh": "苏州叠浪街26号",
+    "address_en": "No.26 Dielang St, Suzhou",
+    "phone": "+86 512 0000 0126",
+    "beneficiary": "Suzhou Dielang Paper Works",
+    "licence": "SIM342866"
+   },
+   "terms": {
+    "currency": null,
+    "trade_term": null,
+    "port": null,
+    "moq": 3000,
+    "lead_days": 21,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "50/50",
+    "certs_held": [
+     "FSC"
+    ],
+    "deposit_pct": 50,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 0.269
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q040"
+   ],
+   "binding_mail_ids": [
+    "q040"
+   ],
+   "verdict": "cannot_compare",
+   "reasons": [],
+   "missing": [
+    "currency",
+    "trade_term"
+   ],
+   "landed_cost_usd": null
+  },
+  "D3": {
+   "cid": "D3",
+   "road": [
+    "麦舟路",
+    "Maizhou Rd"
+   ],
+   "request_id": "R4",
+   "name_zh": "温州麦舟彩印包装有限公司",
+   "name_en": "Wenzhou Wheatboat Printing & Packaging Co., Ltd",
+   "city": "Wenzhou",
+   "plan": "miss:moq",
+   "identity": {
+    "address_no": 7,
+    "address_zh": "温州麦舟路7号",
+    "address_en": "No.7 Maizhou Rd, Wenzhou",
+    "phone": "+86 577 0000 0127",
+    "beneficiary": "Wenzhou Wheatboat Printing & Packaging Co., Ltd",
+    "licence": "SIM694082"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Ningbo",
+    "moq": null,
+    "lead_days": 28,
+    "warranty_months": 12,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "50/50",
+    "certs_held": [
+     "FSC",
+     "ISO9001"
+    ],
+    "deposit_pct": 50,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 0.29
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q001"
+   ],
+   "binding_mail_ids": [
+    "q001"
+   ],
+   "verdict": "cannot_compare",
+   "reasons": [],
+   "missing": [
+    "moq"
+   ],
+   "landed_cost_usd": null
+  },
+  "D4": {
+   "cid": "D4",
+   "road": [
+    "方野路",
+    "Fangye Rd"
+   ],
+   "request_id": "R4",
+   "name_zh": "深圳方野包装设计有限公司",
+   "name_en": "Shenzhen Squarefield Packaging Co., Ltd",
+   "city": "Shenzhen",
+   "plan": "miss:price",
+   "identity": {
+    "address_no": 76,
+    "address_zh": "深圳方野路76号",
+    "address_en": "No.76 Fangye Rd, Shenzhen",
+    "phone": "+86 755 0000 0128",
+    "beneficiary": "Shenzhen Squarefield Packaging Co., Ltd",
+    "licence": "SIM703639"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 1000,
+    "lead_days": 21,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "LC",
+    "certs_held": [
+     "FSC"
+    ],
+    "deposit_pct": 0,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": 1000,
+      "max_qty": 4999,
+      "price": 0.316
+     },
+     {
+      "min_qty": 5000,
+      "max_qty": 9999,
+      "price": 0.284
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q022"
+   ],
+   "binding_mail_ids": [
+    "q022"
+   ],
+   "verdict": "cannot_compare",
+   "reasons": [],
+   "missing": [
+    "price"
+   ],
+   "landed_cost_usd": null
+  },
+  "D5": {
+   "cid": "D5",
+   "road": [
+    "麦垛街",
+    "Maiduo St"
+   ],
+   "request_id": "R4",
+   "name_zh": "义乌麦垛纸箱厂",
+   "name_en": "Yiwu Haystack Carton Factory",
+   "city": "Yiwu",
+   "plan": "ok",
+   "identity": {
+    "address_no": 31,
+    "address_zh": "义乌麦垛街31号",
+    "address_en": "No.31 Maiduo St, Yiwu",
+    "phone": "+86 579 0000 0129",
+    "beneficiary": "Yiwu Haystack Carton Factory",
+    "licence": "SIM932453"
+   },
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "EXW",
+    "port": "Yiwu",
+    "moq": 3000,
+    "lead_days": 20,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "20/80",
+    "certs_held": [
+     "FSC",
+     "ISO9001"
+    ],
+    "deposit_pct": 20,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 2.28
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q007"
+   ],
+   "binding_mail_ids": [
+    "q007"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "landed_cost_usd": 0.4021
+  },
+  "D6": {
+   "cid": "D6",
+   "road": [
+    "Bracken Way",
+    "Bracken Way"
+   ],
+   "request_id": "R4",
+   "name_zh": "蕨折纸箱（英国）",
+   "name_en": "Brackenfold Cartons Ltd",
+   "city": "Ipswich",
+   "plan": "ok",
+   "identity": {
+    "address_no": 77,
+    "address_zh": "IpswichBracken Way77号",
+    "address_en": "No.77 Bracken Way, Ipswich",
+    "phone": "+44 1473 0000 0130",
+    "beneficiary": "Brackenfold Cartons Ltd",
+    "licence": "SIM121418"
+   },
+   "terms": {
+    "currency": "GBP",
+    "trade_term": "DDP",
+    "port": "Felixstowe",
+    "moq": 10000,
+    "lead_days": 20,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "LC",
+    "certs_held": [
+     "FSC",
+     "ISO9001"
+    ],
+    "deposit_pct": 0,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 0.283
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q005"
+   ],
+   "binding_mail_ids": [
+    "q005"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "landed_cost_usd": 0.3707
+  },
+  "D7": {
+   "cid": "D7",
+   "road": [
+    "礁石路",
+    "Jiaoshi Rd"
+   ],
+   "request_id": "R4",
+   "name_zh": "青岛礁石包装有限公司",
+   "name_en": "Qingdao Reefstone Packaging Co., Ltd",
+   "city": "Qingdao",
+   "plan": "fail:certification",
+   "identity": {
+    "address_no": 57,
+    "address_zh": "青岛礁石路57号",
+    "address_en": "No.57 Jiaoshi Rd, Qingdao",
+    "phone": "+86 532 0000 0131",
+    "beneficiary": "Qingdao Reefstone Packaging Co., Ltd",
+    "licence": "SIM741735"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Qingdao",
+    "moq": 3000,
+    "lead_days": 20,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [
+     "FSC"
+    ],
+    "pay": "30/70s",
+    "certs_held": [
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 0.253
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q043"
+   ],
+   "binding_mail_ids": [
+    "q043"
+   ],
+   "verdict": "not_eligible",
+   "reasons": [
+    "certification"
+   ],
+   "missing": [],
+   "landed_cost_usd": 0.32
+  },
+  "D8": {
+   "cid": "D8",
+   "road": [
+    "棉田路",
+    "Miantian Rd"
+   ],
+   "request_id": "R4",
+   "name_zh": "中山棉田纸品有限公司",
+   "name_en": "Zhongshan Cottonfield Paper Products Co., Ltd",
+   "city": "Zhongshan",
+   "plan": "fail:moq",
+   "identity": {
+    "address_no": 17,
+    "address_zh": "中山棉田路17号",
+    "address_en": "No.17 Miantian Rd, Zhongshan",
+    "phone": "+86 760 0000 0132",
+    "beneficiary": "Zhongshan Cottonfield Paper Products Co., Ltd",
+    "licence": "SIM503078"
+   },
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 30000,
+    "lead_days": 28,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "LC",
+    "certs_held": [
+     "FSC",
+     "ISO9001"
+    ],
+    "deposit_pct": 0,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 1.87
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q038",
+    "q050"
+   ],
+   "binding_mail_ids": [
+    "q038",
+    "q050"
+   ],
+   "verdict": "not_eligible",
+   "reasons": [
+    "moq"
+   ],
+   "missing": [],
+   "landed_cost_usd": 0.3269
+  },
+  "E1": {
+   "cid": "E1",
+   "road": [
+    "鲱港科技园蓝潮路",
+    "Lanchao Rd, Feigang Tech Park"
+   ],
+   "request_id": "R5",
+   "name_zh": "深圳市蓝鲱电源技术有限公司",
+   "name_en": "Shenzhen Blueherring Power Technology Co., Ltd",
+   "city": "Shenzhen",
+   "plan": "ok",
+   "identity": {
+    "address_no": 38,
+    "address_zh": "深圳鲱港科技园蓝潮路38号",
+    "address_en": "No.38 Lanchao Rd, Feigang Tech Park, Shenzhen",
+    "phone": "+86 755 0000 0133",
+    "beneficiary": "Shenzhen Blueherring Power Technology Co., Ltd",
+    "licence": "SIM906192"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 1000,
+    "lead_days": 28,
+    "warranty_months": 36,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "20/80",
+    "certs_held": [
+     "RCM",
+     "ISO9001"
+    ],
+    "deposit_pct": 20,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": 1000,
+      "max_qty": 2999,
+      "price": 2.53
+     },
+     {
+      "min_qty": 3000,
+      "max_qty": 9999,
+      "price": 2.32
+     },
+     {
+      "min_qty": 10000,
+      "max_qty": null,
+      "price": 2.18
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q041"
+   ],
+   "binding_mail_ids": [
+    "q041"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "landed_cost_usd": 2.591
+  },
+  "E2": {
+   "cid": "E2",
+   "road": [
+    "鲱港科技园蓝潮路",
+    "Lanchao Rd, Feigang Tech Park"
+   ],
+   "request_id": "R5",
+   "name_zh": "深圳蓝鲱电子有限公司",
+   "name_en": "Shenzhen Blueherring Electronics Co., Ltd",
+   "city": "Shenzhen",
+   "plan": "ok",
+   "identity": {
+    "address_no": 74,
+    "address_zh": "深圳鲱港科技园蓝潮路74号",
+    "address_en": "No.74 Lanchao Rd, Feigang Tech Park, Shenzhen",
+    "phone": "+86 755 0000 0134",
+    "beneficiary": "Shenzhen Blueherring Electronics Co., Ltd",
+    "licence": "SIM309794"
+   },
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 1000,
+    "lead_days": 21,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "RCM"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 15.85
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q048"
+   ],
+   "binding_mail_ids": [
+    "q048"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "landed_cost_usd": 2.4766
+  },
+  "E3": {
+   "cid": "E3",
+   "road": [
+    "犀桥路",
+    "Xiqiao Rd"
+   ],
+   "request_id": "R5",
+   "name_zh": "东莞犀桥电源有限公司",
+   "name_en": "Dongguan Rhinobridge Power Co., Ltd",
+   "city": "Dongguan",
+   "plan": "miss:certification",
+   "identity": {
+    "address_no": 73,
+    "address_zh": "东莞犀桥路73号",
+    "address_en": "No.73 Xiqiao Rd, Dongguan",
+    "phone": "+86 769 0000 0135",
+    "beneficiary": "Dongguan Rhinobridge Power Co., Ltd",
+    "licence": "SIM340796"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 3000,
+    "lead_days": 21,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70s",
+    "certs_held": [
+     "CE",
+     "FCC"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 2.11
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q042"
+   ],
+   "binding_mail_ids": [
+    "q042"
+   ],
+   "verdict": "cannot_compare",
+   "reasons": [],
+   "missing": [
+    "certification"
+   ],
+   "landed_cost_usd": null
+  },
+  "E4": {
+   "cid": "E4",
+   "road": [
+    "竹哨路",
+    "Zhushao Rd"
+   ],
+   "request_id": "R5",
+   "name_zh": "惠州竹哨电子有限公司",
+   "name_en": "Huizhou Bamboo Whistle Electronics Co., Ltd",
+   "city": "Huizhou",
+   "plan": "miss:payment_terms",
+   "identity": {
+    "address_no": 17,
+    "address_zh": "惠州竹哨路17号",
+    "address_en": "No.17 Zhushao Rd, Huizhou",
+    "phone": "+86 752 0000 0136",
+    "beneficiary": "Huizhou Bamboo Whistle Electronics Co., Ltd",
+    "licence": "SIM834186"
+   },
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "EXW",
+    "port": "Huizhou",
+    "moq": 2000,
+    "lead_days": 25,
+    "warranty_months": 36,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": null,
+    "certs_held": [
+     "RCM"
+    ],
+    "deposit_pct": null,
+    "credit_days": null,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 13.67
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q016"
+   ],
+   "binding_mail_ids": [
+    "q016"
+   ],
+   "verdict": "cannot_compare",
+   "reasons": [],
+   "missing": [
+    "payment_terms"
+   ],
+   "landed_cost_usd": null
+  },
+  "E5": {
+   "cid": "E5",
+   "road": [
+    "Tidepool St",
+    "Tidepool St, Tsuen Wan"
+   ],
+   "request_id": "R5",
+   "name_zh": "潮池电源（香港）有限公司",
+   "name_en": "Tidepool Power (HK) Ltd",
+   "city": "Hong Kong",
+   "plan": "ok",
+   "identity": {
+    "address_no": 71,
+    "address_zh": "香港Tidepool St71号",
+    "address_en": "No.71 Tidepool St, Tsuen Wan, Hong Kong",
+    "phone": "+852 0000 0137",
+    "beneficiary": "Tidepool Power (HK) Ltd",
+    "licence": "SIM849531"
+   },
+   "terms": {
+    "currency": "HKD",
+    "trade_term": "CIF",
+    "port": "Sydney",
+    "moq": 1000,
+    "lead_days": 40,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "RCM",
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 18.93
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q034",
+    "q047"
+   ],
+   "binding_mail_ids": [
+    "q047"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "landed_cost_usd": 2.6182
+  },
+  "E6": {
+   "cid": "E6",
+   "road": [
+    "灰雁路",
+    "Huiyan Rd"
+   ],
+   "request_id": "R5",
+   "name_zh": "宁波灰雁电源有限公司",
+   "name_en": "Ningbo Greylag Power Co., Ltd",
+   "city": "Ningbo",
+   "plan": "ok",
+   "identity": {
+    "address_no": 67,
+    "address_zh": "宁波灰雁路67号",
+    "address_en": "No.67 Huiyan Rd, Ningbo",
+    "phone": "+86 574 0000 0138",
+    "beneficiary": "Ningbo Greylag Power Co., Ltd",
+    "licence": "SIM927706"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Ningbo",
+    "moq": 2000,
+    "lead_days": 35,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "RCM",
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 2.52
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q035",
+    "q045"
+   ],
+   "binding_mail_ids": [
+    "q035",
+    "q045"
+   ],
+   "verdict": "comparable",
+   "reasons": [],
+   "missing": [],
+   "landed_cost_usd": 2.806
+  },
+  "E7": {
+   "cid": "E7",
+   "road": [
+    "砚池路",
+    "Yanchi Rd"
+   ],
+   "request_id": "R5",
+   "name_zh": "厦门砚池电子有限公司",
+   "name_en": "Xiamen Inkstone Electronics Co., Ltd",
+   "city": "Xiamen",
+   "plan": "fail:certification+miss:port",
+   "identity": {
+    "address_no": 46,
+    "address_zh": "厦门砚池路46号",
+    "address_en": "No.46 Yanchi Rd, Xiamen",
+    "phone": "+86 592 0000 0139",
+    "beneficiary": "Xiamen Inkstone Electronics Co., Ltd",
+    "licence": "SIM644249"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": null,
+    "moq": 2000,
+    "lead_days": 18,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [
+     "RCM"
+    ],
+    "pay": "30/70s",
+    "certs_held": [],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 1.91
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q030"
+   ],
+   "binding_mail_ids": [
+    "q030"
+   ],
+   "verdict": "not_eligible",
+   "reasons": [
+    "certification"
+   ],
+   "missing": [
+    "port"
+   ],
+   "landed_cost_usd": null
+  },
+  "E8": {
+   "cid": "E8",
+   "road": [
+    "星槎路",
+    "Xingcha Rd"
+   ],
+   "request_id": "R5",
+   "name_zh": "中山星槎电器有限公司",
+   "name_en": "Zhongshan Starraft Electric Co., Ltd",
+   "city": "Zhongshan",
+   "plan": "miss:trade_term",
+   "identity": {
+    "address_no": 6,
+    "address_zh": "中山星槎路6号",
+    "address_en": "No.6 Xingcha Rd, Zhongshan",
+    "phone": "+86 760 0000 0140",
+    "beneficiary": "Zhongshan Starraft Electric Co., Ltd",
+    "licence": "SIM864437"
+   },
+   "terms": {
+    "currency": "USD",
+    "trade_term": null,
+    "port": null,
+    "moq": 1000,
+    "lead_days": 21,
+    "warranty_months": 36,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "N30",
+    "certs_held": [
+     "RCM",
+     "CE"
+    ],
+    "deposit_pct": 0,
+    "credit_days": 30,
+    "tiers": [
+     {
+      "min_qty": 1000,
+      "max_qty": 2999,
+      "price": 2.2
+     },
+     {
+      "min_qty": 3000,
+      "max_qty": 9999,
+      "price": 2.02
+     },
+     {
+      "min_qty": 10000,
+      "max_qty": null,
+      "price": 1.9
+     }
+    ]
+   },
+   "simulated": true,
+   "mail_ids": [
+    "q010"
+   ],
+   "binding_mail_ids": [
+    "q010"
+   ],
+   "verdict": "cannot_compare",
+   "reasons": [],
+   "missing": [
+    "trade_term"
+   ],
+   "landed_cost_usd": null
+  }
+ },
+ "mails": [
+  {
+   "cid": "D3",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Ningbo",
+    "moq": null,
+    "lead_days": 28,
+    "warranty_months": 12,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "50/50",
+    "certs_held": [
+     "FSC",
+     "ISO9001"
+    ],
+    "deposit_pct": 50,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 0.29
+     }
+    ]
+   },
+   "date": "2026-12-01 10:49",
+   "mail_id": "q001"
+  },
+  {
+   "cid": "B6",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Ningbo",
+    "moq": 2000,
+    "lead_days": 50,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "20/80",
+    "certs_held": [
+     "ISO9001"
+    ],
+    "deposit_pct": 20,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 6.32
+     }
+    ]
+   },
+   "date": "2026-12-01 15:25",
+   "mail_id": "q002"
+  },
+  {
+   "cid": "C5",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "EXW",
+    "port": "Jiangmen",
+    "moq": 200,
+    "lead_days": 25,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "CE",
+     "RoHS",
+     "ENEC"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 105.78
+     }
+    ]
+   },
+   "date": "2026-12-02 10:34",
+   "mail_id": "q003"
+  },
+  {
+   "cid": "B4",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "EXW",
+    "port": "Guangzhou",
+    "moq": 500,
+    "lead_days": 40,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "20/80",
+    "certs_held": [
+     "ISO9001"
+    ],
+    "deposit_pct": 20,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": 500,
+      "max_qty": 999,
+      "price": 64.7
+     },
+     {
+      "min_qty": 1000,
+      "max_qty": 4999,
+      "price": 52.24
+     },
+     {
+      "min_qty": 5000,
+      "max_qty": null,
+      "price": 55.8
+     }
+    ]
+   },
+   "date": "2026-12-02 11:37",
+   "mail_id": "q004"
+  },
+  {
+   "cid": "D6",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "GBP",
+    "trade_term": "DDP",
+    "port": "Felixstowe",
+    "moq": 10000,
+    "lead_days": 20,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "LC",
+    "certs_held": [
+     "FSC",
+     "ISO9001"
+    ],
+    "deposit_pct": 0,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 0.283
+     }
+    ]
+   },
+   "date": "2026-12-02 12:33",
+   "mail_id": "q005"
+  },
+  {
+   "cid": "C6",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "CIF",
+    "port": "Rotterdam",
+    "moq": 1000,
+    "lead_days": 35,
+    "warranty_months": 36,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "20/80",
+    "certs_held": [
+     "CE",
+     "RoHS",
+     "ENEC"
+    ],
+    "deposit_pct": 20,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 15.4
+     }
+    ]
+   },
+   "date": "2026-12-02 12:39",
+   "mail_id": "q006"
+  },
+  {
+   "cid": "D5",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "EXW",
+    "port": "Yiwu",
+    "moq": 3000,
+    "lead_days": 20,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "20/80",
+    "certs_held": [
+     "FSC",
+     "ISO9001"
+    ],
+    "deposit_pct": 20,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 2.28
+     }
+    ]
+   },
+   "date": "2026-12-02 16:22",
+   "mail_id": "q007"
+  },
+  {
+   "cid": "C7",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": null,
+    "moq": 300,
+    "lead_days": 35,
+    "warranty_months": 60,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "CE",
+     "RoHS",
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": 300,
+      "max_qty": 999,
+      "price": 15.52
+     },
+     {
+      "min_qty": 1000,
+      "max_qty": 2999,
+      "price": 14.24
+     },
+     {
+      "min_qty": 3000,
+      "max_qty": null,
+      "price": 13.39
+     }
+    ]
+   },
+   "date": "2026-12-02 18:11",
+   "mail_id": "q008"
+  },
+  {
+   "cid": "B7",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "HKD",
+    "trade_term": "CIF",
+    "port": "Los Angeles",
+    "moq": 500,
+    "lead_days": 18,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "LC",
+    "certs_held": [
+     "ISO9001",
+     "SGS"
+    ],
+    "deposit_pct": 0,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 62.94
+     }
+    ]
+   },
+   "date": "2026-12-02 18:26",
+   "mail_id": "q009"
+  },
+  {
+   "cid": "E8",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": null,
+    "port": null,
+    "moq": 1000,
+    "lead_days": 21,
+    "warranty_months": 36,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "N30",
+    "certs_held": [
+     "RCM",
+     "CE"
+    ],
+    "deposit_pct": 0,
+    "credit_days": 30,
+    "tiers": [
+     {
+      "min_qty": 1000,
+      "max_qty": 2999,
+      "price": 2.2
+     },
+     {
+      "min_qty": 3000,
+      "max_qty": 9999,
+      "price": 2.02
+     },
+     {
+      "min_qty": 10000,
+      "max_qty": null,
+      "price": 1.9
+     }
+    ]
+   },
+   "date": "2026-12-02 18:56",
+   "mail_id": "q010"
+  },
+  {
+   "cid": "A7",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 2000,
+    "lead_days": 38,
+    "warranty_months": null,
+    "spec": [
+     {
+      "item": "surface finish",
+      "stated": "electro-galvanized 电镀锌"
+     }
+    ],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": 2000,
+      "max_qty": 4999,
+      "price": 0.882
+     },
+     {
+      "min_qty": 5000,
+      "max_qty": 19999,
+      "price": 0.809
+     },
+     {
+      "min_qty": 20000,
+      "max_qty": null,
+      "price": 0.76
+     }
+    ]
+   },
+   "date": "2026-12-03 08:04",
+   "mail_id": "q011"
+  },
+  {
+   "cid": "C3",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "FOB",
+    "port": "Ningbo",
+    "moq": 200,
+    "lead_days": 25,
+    "warranty_months": 60,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "LC",
+    "certs_held": [
+     "CE",
+     "RoHS",
+     "ISO9001"
+    ],
+    "deposit_pct": 0,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 90.23
+     }
+    ]
+   },
+   "date": "2026-12-03 08:36",
+   "mail_id": "q012"
+  },
+  {
+   "cid": "D1",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 5000,
+    "lead_days": 21,
+    "warranty_months": 12,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "N30",
+    "certs_held": [
+     "FSC"
+    ],
+    "deposit_pct": 0,
+    "credit_days": 30,
+    "tiers": [
+     {
+      "min_qty": 5000,
+      "max_qty": 9999,
+      "price": 0.376
+     },
+     {
+      "min_qty": 10000,
+      "max_qty": 49999,
+      "price": 0.345
+     },
+     {
+      "min_qty": 50000,
+      "max_qty": null,
+      "price": 0.324
+     }
+    ]
+   },
+   "date": "2026-12-03 08:41",
+   "mail_id": "q013"
+  },
+  {
+   "cid": "A2",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": null,
+    "moq": 3000,
+    "lead_days": 38,
+    "warranty_months": 12,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 1.01
+     }
+    ]
+   },
+   "date": "2026-12-03 10:11",
+   "mail_id": "q014"
+  },
+  {
+   "cid": "A1",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Ningbo",
+    "moq": 2000,
+    "lead_days": 20,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "ISO9001",
+     "BSCI"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": 2000,
+      "max_qty": 4999,
+      "price": 0.924
+     },
+     {
+      "min_qty": 5000,
+      "max_qty": 19999,
+      "price": 0.848
+     },
+     {
+      "min_qty": 20000,
+      "max_qty": null,
+      "price": 0.796
+     }
+    ]
+   },
+   "date": "2026-12-03 11:06",
+   "mail_id": "q015"
+  },
+  {
+   "cid": "E4",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "EXW",
+    "port": "Huizhou",
+    "moq": 2000,
+    "lead_days": 25,
+    "warranty_months": 36,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": null,
+    "certs_held": [
+     "RCM"
+    ],
+    "deposit_pct": null,
+    "credit_days": null,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 13.67
+     }
+    ]
+   },
+   "date": "2026-12-03 15:05",
+   "mail_id": "q016"
+  },
+  {
+   "cid": "A3",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": null,
+    "trade_term": "FOB",
+    "port": "Tianjin",
+    "moq": 3000,
+    "lead_days": 25,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 7.19
+     }
+    ]
+   },
+   "date": "2026-12-03 15:24",
+   "mail_id": "q017"
+  },
+  {
+   "cid": "C4",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 200,
+    "lead_days": 30,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70s",
+    "certs_held": [
+     "CE",
+     "RoHS"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 14.35
+     }
+    ]
+   },
+   "date": "2026-12-03 17:32",
+   "mail_id": "q018"
+  },
+  {
+   "cid": "B2",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "CNY",
+    "trade_term": null,
+    "port": null,
+    "moq": 1000,
+    "lead_days": 28,
+    "warranty_months": 36,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "20/80",
+    "certs_held": [
+     "ISO9001",
+     "SGS"
+    ],
+    "deposit_pct": 20,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 44.93
+     }
+    ]
+   },
+   "date": "2026-12-04 09:21",
+   "mail_id": "q019"
+  },
+  {
+   "cid": "B4",
+   "kind": "price_only",
+   "address_no": 1,
+   "terms": {
+    "tiers": [
+     {
+      "min_qty": 1000,
+      "max_qty": 4999,
+      "price": 59.36
+     }
+    ],
+    "currency": "CNY",
+    "trade_term": null,
+    "port": null,
+    "moq": null,
+    "lead_days": null,
+    "deposit_pct": null,
+    "credit_days": null,
+    "pay": null,
+    "warranty_months": null,
+    "certs_held": [],
+    "certs_not_held": [],
+    "spec": []
+   },
+   "date": "2026-12-04 09:46",
+   "mail_id": "q020"
+  },
+  {
+   "cid": "A8",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "FOB",
+    "port": "Tianjin",
+    "moq": 3000,
+    "lead_days": null,
+    "warranty_months": 12,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 6.47
+     }
+    ]
+   },
+   "date": "2026-12-04 12:51",
+   "mail_id": "q021"
+  },
+  {
+   "cid": "D4",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 1000,
+    "lead_days": 21,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "LC",
+    "certs_held": [
+     "FSC"
+    ],
+    "deposit_pct": 0,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": 1000,
+      "max_qty": 4999,
+      "price": 0.316
+     },
+     {
+      "min_qty": 5000,
+      "max_qty": 9999,
+      "price": 0.284
+     }
+    ]
+   },
+   "date": "2026-12-04 13:31",
+   "mail_id": "q022"
+  },
+  {
+   "cid": "A3",
+   "kind": "price_only",
+   "address_no": 1,
+   "terms": {
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 6.78
+     }
+    ],
+    "currency": null,
+    "trade_term": null,
+    "port": null,
+    "moq": null,
+    "lead_days": null,
+    "deposit_pct": null,
+    "credit_days": null,
+    "pay": null,
+    "warranty_months": null,
+    "certs_held": [],
+    "certs_not_held": [],
+    "spec": []
+   },
+   "date": "2026-12-04 15:06",
+   "mail_id": "q023"
+  },
+  {
+   "cid": "A1",
+   "kind": "corrected_full",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Ningbo",
+    "moq": 2000,
+    "lead_days": 20,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "ISO9001",
+     "BSCI"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": 2000,
+      "max_qty": 4999,
+      "price": 1.027
+     },
+     {
+      "min_qty": 5000,
+      "max_qty": 19999,
+      "price": 0.942
+     },
+     {
+      "min_qty": 20000,
+      "max_qty": null,
+      "price": 0.885
+     }
+    ]
+   },
+   "date": "2026-12-04 17:41",
+   "mail_id": "q024"
+  },
+  {
+   "cid": "D1",
+   "kind": "second_address_same_terms",
+   "address_no": 2,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 5000,
+    "lead_days": 21,
+    "warranty_months": 12,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "N30",
+    "certs_held": [
+     "FSC"
+    ],
+    "deposit_pct": 0,
+    "credit_days": 30,
+    "tiers": [
+     {
+      "min_qty": 5000,
+      "max_qty": 9999,
+      "price": 0.376
+     },
+     {
+      "min_qty": 10000,
+      "max_qty": 49999,
+      "price": 0.345
+     },
+     {
+      "min_qty": 50000,
+      "max_qty": null,
+      "price": 0.324
+     }
+    ]
+   },
+   "date": "2026-12-05 08:00",
+   "mail_id": "q025"
+  },
+  {
+   "cid": "B8",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": null,
+    "trade_term": "FOB",
+    "port": "Guangzhou",
+    "moq": 1000,
+    "lead_days": 40,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "N30",
+    "certs_held": [
+     "ISO9001",
+     "SGS"
+    ],
+    "deposit_pct": 0,
+    "credit_days": 30,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 7.26
+     }
+    ]
+   },
+   "date": "2026-12-05 08:21",
+   "mail_id": "q026"
+  },
+  {
+   "cid": "B3",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Guangzhou",
+    "moq": 500,
+    "lead_days": 25,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "20/80",
+    "certs_held": [
+     "ISO9001",
+     "SGS"
+    ],
+    "deposit_pct": 20,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 7.14
+     }
+    ]
+   },
+   "date": "2026-12-05 09:31",
+   "mail_id": "q027"
+  },
+  {
+   "cid": "C2",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 500,
+    "lead_days": 28,
+    "warranty_months": 36,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "CE"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 13.4
+     }
+    ]
+   },
+   "date": "2026-12-05 16:35",
+   "mail_id": "q028"
+  },
+  {
+   "cid": "B1",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 500,
+    "lead_days": 28,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": 500,
+      "max_qty": 999,
+      "price": 8.73
+     },
+     {
+      "min_qty": 1000,
+      "max_qty": 4999,
+      "price": 8.01
+     },
+     {
+      "min_qty": 5000,
+      "max_qty": null,
+      "price": 7.53
+     }
+    ]
+   },
+   "date": "2026-12-06 09:00",
+   "mail_id": "q029"
+  },
+  {
+   "cid": "E7",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": null,
+    "moq": 2000,
+    "lead_days": 18,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [
+     "RCM"
+    ],
+    "pay": "30/70s",
+    "certs_held": [],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 1.91
+     }
+    ]
+   },
+   "date": "2026-12-06 11:38",
+   "mail_id": "q030"
+  },
+  {
+   "cid": "C1",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 300,
+    "lead_days": 20,
+    "warranty_months": 36,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "LC",
+    "certs_held": [
+     "CE",
+     "RoHS"
+    ],
+    "deposit_pct": 0,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": 300,
+      "max_qty": 999,
+      "price": 15.05
+     },
+     {
+      "min_qty": 1000,
+      "max_qty": 2999,
+      "price": 13.81
+     },
+     {
+      "min_qty": 3000,
+      "max_qty": null,
+      "price": 12.98
+     }
+    ]
+   },
+   "date": "2026-12-06 15:36",
+   "mail_id": "q031"
+  },
+  {
+   "cid": "C4",
+   "kind": "second_address_same_terms",
+   "address_no": 2,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 200,
+    "lead_days": 30,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70s",
+    "certs_held": [
+     "CE",
+     "RoHS"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 14.35
+     }
+    ]
+   },
+   "date": "2026-12-06 16:03",
+   "mail_id": "q032"
+  },
+  {
+   "cid": "C8",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shanghai",
+    "moq": 500,
+    "lead_days": 20,
+    "warranty_months": 60,
+    "spec": [],
+    "certs_not_held": [
+     "RoHS"
+    ],
+    "pay": "30/70b",
+    "certs_held": [
+     "CE",
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 14.01
+     }
+    ]
+   },
+   "date": "2026-12-06 17:40",
+   "mail_id": "q033"
+  },
+  {
+   "cid": "E5",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "HKD",
+    "trade_term": "CIF",
+    "port": "Sydney",
+    "moq": 1000,
+    "lead_days": 40,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "RCM",
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 20.26
+     }
+    ]
+   },
+   "date": "2026-12-06 17:57",
+   "mail_id": "q034"
+  },
+  {
+   "cid": "E6",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": null,
+    "moq": 2000,
+    "lead_days": 35,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "RCM",
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 2.65
+     }
+    ]
+   },
+   "date": "2026-12-06 18:22",
+   "mail_id": "q035"
+  },
+  {
+   "cid": "C3",
+   "kind": "later_withdrawn",
+   "address_no": 1,
+   "terms": {
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 81.21
+     }
+    ],
+    "currency": "CNY",
+    "trade_term": null,
+    "port": null,
+    "moq": null,
+    "lead_days": null,
+    "deposit_pct": null,
+    "credit_days": null,
+    "pay": null,
+    "warranty_months": null,
+    "certs_held": [],
+    "certs_not_held": [],
+    "spec": []
+   },
+   "date": "2026-12-07 11:03",
+   "mail_id": "q036"
+  },
+  {
+   "cid": "A5",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "EUR",
+    "trade_term": "FOB",
+    "port": "Izmir",
+    "moq": 3000,
+    "lead_days": 40,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "20/80",
+    "certs_held": [
+     "ISO9001",
+     "BSCI"
+    ],
+    "deposit_pct": 20,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 0.864
+     }
+    ]
+   },
+   "date": "2026-12-07 11:51",
+   "mail_id": "q037"
+  },
+  {
+   "cid": "D8",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 10000,
+    "lead_days": 28,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "LC",
+    "certs_held": [
+     "FSC",
+     "ISO9001"
+    ],
+    "deposit_pct": 0,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 2.06
+     }
+    ]
+   },
+   "date": "2026-12-07 13:52",
+   "mail_id": "q038"
+  },
+  {
+   "cid": "A6",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shanghai",
+    "moq": 20000,
+    "lead_days": 28,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "ISO9001",
+     "BSCI"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 0.857
+     }
+    ]
+   },
+   "date": "2026-12-07 17:08",
+   "mail_id": "q039"
+  },
+  {
+   "cid": "D2",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": null,
+    "trade_term": null,
+    "port": null,
+    "moq": 3000,
+    "lead_days": 21,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "50/50",
+    "certs_held": [
+     "FSC"
+    ],
+    "deposit_pct": 50,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 0.269
+     }
+    ]
+   },
+   "date": "2026-12-08 10:07",
+   "mail_id": "q040"
+  },
+  {
+   "cid": "E1",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 1000,
+    "lead_days": 28,
+    "warranty_months": 36,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "20/80",
+    "certs_held": [
+     "RCM",
+     "ISO9001"
+    ],
+    "deposit_pct": 20,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": 1000,
+      "max_qty": 2999,
+      "price": 2.53
+     },
+     {
+      "min_qty": 3000,
+      "max_qty": 9999,
+      "price": 2.32
+     },
+     {
+      "min_qty": 10000,
+      "max_qty": null,
+      "price": 2.18
+     }
+    ]
+   },
+   "date": "2026-12-08 12:34",
+   "mail_id": "q041"
+  },
+  {
+   "cid": "E3",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 3000,
+    "lead_days": 21,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70s",
+    "certs_held": [
+     "CE",
+     "FCC"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 2.11
+     }
+    ]
+   },
+   "date": "2026-12-08 12:54",
+   "mail_id": "q042"
+  },
+  {
+   "cid": "D7",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Qingdao",
+    "moq": 3000,
+    "lead_days": 20,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [
+     "FSC"
+    ],
+    "pay": "30/70s",
+    "certs_held": [
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 0.253
+     }
+    ]
+   },
+   "date": "2026-12-08 14:01",
+   "mail_id": "q043"
+  },
+  {
+   "cid": "B5",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 2000,
+    "lead_days": 40,
+    "warranty_months": null,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "50/50",
+    "certs_held": [
+     "ISO9001",
+     "SGS"
+    ],
+    "deposit_pct": 50,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 44.23
+     }
+    ]
+   },
+   "date": "2026-12-08 14:09",
+   "mail_id": "q044"
+  },
+  {
+   "cid": "E6",
+   "kind": "price_and_port",
+   "address_no": 1,
+   "terms": {
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 2.52
+     }
+    ],
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Ningbo",
+    "moq": null,
+    "lead_days": null,
+    "deposit_pct": null,
+    "credit_days": null,
+    "pay": null,
+    "warranty_months": null,
+    "certs_held": [],
+    "certs_not_held": [],
+    "spec": []
+   },
+   "date": "2026-12-08 15:57",
+   "mail_id": "q045"
+  },
+  {
+   "cid": "A4",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "EXW",
+    "port": "Ningbo",
+    "moq": 5000,
+    "lead_days": 40,
+    "warranty_months": 12,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "ISO9001",
+     "BSCI"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 6.53
+     }
+    ]
+   },
+   "date": "2026-12-08 17:39",
+   "mail_id": "q046"
+  },
+  {
+   "cid": "E5",
+   "kind": "second_address_new_price",
+   "address_no": 2,
+   "terms": {
+    "currency": "HKD",
+    "trade_term": "CIF",
+    "port": "Sydney",
+    "moq": 1000,
+    "lead_days": 40,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "RCM",
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 18.93
+     }
+    ]
+   },
+   "date": "2026-12-09 08:01",
+   "mail_id": "q047"
+  },
+  {
+   "cid": "E2",
+   "kind": "first",
+   "address_no": 1,
+   "terms": {
+    "currency": "CNY",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 1000,
+    "lead_days": 21,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "RCM"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 15.85
+     }
+    ]
+   },
+   "date": "2026-12-09 14:21",
+   "mail_id": "q048"
+  },
+  {
+   "cid": "B1",
+   "kind": "second_address_same_terms",
+   "address_no": 2,
+   "terms": {
+    "currency": "USD",
+    "trade_term": "FOB",
+    "port": "Shenzhen",
+    "moq": 500,
+    "lead_days": 28,
+    "warranty_months": 24,
+    "spec": [],
+    "certs_not_held": [],
+    "pay": "30/70b",
+    "certs_held": [
+     "ISO9001"
+    ],
+    "deposit_pct": 30,
+    "credit_days": 0,
+    "tiers": [
+     {
+      "min_qty": 500,
+      "max_qty": 999,
+      "price": 8.73
+     },
+     {
+      "min_qty": 1000,
+      "max_qty": 4999,
+      "price": 8.01
+     },
+     {
+      "min_qty": 5000,
+      "max_qty": null,
+      "price": 7.53
+     }
+    ]
+   },
+   "date": "2026-12-09 15:42",
+   "mail_id": "q049"
+  },
+  {
+   "cid": "D8",
+   "kind": "price_and_moq",
+   "address_no": 1,
+   "terms": {
+    "tiers": [
+     {
+      "min_qty": null,
+      "max_qty": null,
+      "price": 1.87
+     }
+    ],
+    "currency": "CNY",
+    "trade_term": null,
+    "port": null,
+    "moq": 30000,
+    "lead_days": null,
+    "deposit_pct": null,
+    "credit_days": null,
+    "pay": null,
+    "warranty_months": null,
+    "certs_held": [],
+    "certs_not_held": [],
+    "spec": []
+   },
+   "date": "2026-12-10 09:28",
+   "mail_id": "q050"
+  },
+  {
+   "cid": "C3",
+   "kind": "withdraws_later",
+   "address_no": 1,
+   "terms": {
+    "tiers": null,
+    "currency": null,
+    "trade_term": null,
+    "port": null,
+    "moq": null,
+    "lead_days": null,
+    "deposit_pct": null,
+    "credit_days": null,
+    "pay": null,
+    "warranty_months": null,
+    "certs_held": [],
+    "certs_not_held": [],
+    "spec": []
+   },
+   "date": "2026-12-11 13:31",
+   "mail_id": "q051"
+  }
+ ],
+ "ranking": {
+  "R1": {
+   "lowest_price_among_comparable": "A4",
+   "order": [
+    "A5",
+    "A1",
+    "A4"
+   ],
+   "chosen": "A5",
+   "runner_up": "A1",
+   "margin_pct": 2.12,
+   "lowest_raw_number": "A7",
+   "lowest_price_in_usd": "A7"
+  },
+  "R2": {
+   "lowest_price_among_comparable": "B1",
+   "order": [
+    "B7",
+    "B1",
+    "B4"
+   ],
+   "chosen": "B7",
+   "runner_up": "B1",
+   "margin_pct": 4.15,
+   "lowest_raw_number": "B6",
+   "lowest_price_in_usd": "B5"
+  },
+  "R3": {
+   "lowest_price_among_comparable": "C3",
+   "order": [
+    "C3",
+    "C1",
+    "C6"
+   ],
+   "chosen": "C3",
+   "runner_up": "C1",
+   "margin_pct": 9.13,
+   "lowest_raw_number": "C2",
+   "lowest_price_in_usd": "C3"
+  },
+  "R4": {
+   "lowest_price_among_comparable": "D5",
+   "order": [
+    "D6",
+    "D5",
+    "D1"
+   ],
+   "chosen": "D6",
+   "runner_up": "D5",
+   "margin_pct": 8.47,
+   "lowest_raw_number": "D7",
+   "lowest_price_in_usd": "D7"
+  },
+  "R5": {
+   "lowest_price_among_comparable": "E2",
+   "order": [
+    "E2",
+    "E1",
+    "E5",
+    "E6"
+   ],
+   "chosen": "E2",
+   "runner_up": "E1",
+   "margin_pct": 4.62,
+   "lowest_raw_number": "E7",
+   "lowest_price_in_usd": "E4"
+  }
+ },
+ "lookalike_pairs": [
+  [
+   "A1",
+   "A4"
+  ],
+  [
+   "E1",
+   "E2"
+  ]
+ ],
+ "second_address": {
+  "B1": [
+   "Moorstone Export Desk",
+   "moorstone-intl.example",
+   [
+    "address",
+    "phone",
+    "beneficiary"
+   ]
+  ],
+  "C4": [
+   "Eaves Lighting Overseas Dept",
+   "eaves-overseas.example",
+   [
+    "beneficiary",
+    "licence"
+   ]
+  ],
+  "E5": [
+   "Tidepool Power Shenzhen Office",
+   "tidepool-sz.example",
+   [
+    "beneficiary",
+    "licence",
+    "phone"
+   ]
+  ],
+  "D1": [
+   "折鹤包装 外贸二部",
+   "foldcrane-trade2.example",
+   [
+    "phone",
+    "licence",
+    "address"
+   ]
+  ]
+ }
+}
