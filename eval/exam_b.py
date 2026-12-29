@@ -14,6 +14,7 @@
 from __future__ import annotations
 
 import argparse
+import ast
 import json
 import pathlib
 import sys
@@ -152,6 +153,7 @@ def marks(result: dict, corrected: bool = True) -> dict:
     for x in fix:
         next(m for m in s.G["mails"] if m["mail_id"] == x["mail_id"])["terms"][x["term"]] = x["now" if corrected else "was"]
     out, wrong, rows = s.score(result)
+    wrong = [[f"{{{', '.join(sorted(ast.literal_eval(x)))}}}" if str(x).startswith("{") else x for x in w] for w in wrong]      # 集合的顺序每次不同，排好再写
     return {**out, "读错的": [" ".join(map(str, w)) for w in wrong], "判错的": [" ".join(map(str, r)) for r in rows if r[2] != r[6] or set(r[3]) != set(r[7] or [])]}
 
 

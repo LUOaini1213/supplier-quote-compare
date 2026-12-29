@@ -438,6 +438,18 @@
      "mail_id": "R10-16",
      "how": "只写了 $，按美元算"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 500.0,
+       "to": 4999.0,
+       "each": 3.48,
+       "currency": "USD"
+      }
+     ],
+     "quote": "For 2000 boards, we've got a special price of $3.48 each for 500-4999 boards",
+     "mail_id": "R10-16"
+    },
     "trade_term": {
      "value": "DDP",
      "quote": "DDP Felixstowe",
@@ -2176,16 +2188,19 @@
      "value": [
       {
        "from": 500.0,
+       "to": 1999.0,
        "each": 2.32,
        "currency": "EUR"
       },
       {
        "from": 2000.0,
+       "to": 4999.0,
        "each": 2.44,
        "currency": "EUR"
       },
       {
        "from": 5000.0,
+       "to": null,
        "each": 2.64,
        "currency": "EUR"
       }

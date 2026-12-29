@@ -395,16 +395,19 @@
      "value": [
       {
        "from": 1000.0,
+       "to": 2999.0,
        "each": 5.84,
        "currency": null
       },
       {
        "from": 3000.0,
+       "to": null,
        "each": 5.41,
        "currency": null
       },
       {
        "from": 6000.0,
+       "to": null,
        "each": 5.14,
        "currency": null
       }
@@ -685,16 +688,19 @@
      "value": [
       {
        "from": 1000.0,
+       "to": 2999.0,
        "each": 5.64,
        "currency": "USD"
       },
       {
        "from": 3000.0,
+       "to": null,
        "each": 5.22,
        "currency": "USD"
       },
       {
        "from": 6000.0,
+       "to": null,
        "each": 4.96,
        "currency": "USD"
       }

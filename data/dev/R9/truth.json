@@ -355,9 +355,11 @@
      "ISO 9001"
     ]
    },
-   "missing": [],
-   "verdict": "does_not_meet",
-   "rule": "certificates"
+   "missing": [
+    "certificates"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
   }
  ]
 }

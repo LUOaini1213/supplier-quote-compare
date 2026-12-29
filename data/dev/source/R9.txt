@@ -117,4 +117,4 @@ J | 何老板 | mails=J1 | price=1.02 - | term=FOB Shenzhen | moq=1000 | lead=30
 K | Oscar Lind | mails=K1 | price=1.19 USD | term=- - | moq=2000 | lead=35 | pay=30/0 | war=12 | cert=FDA | miss=trade_term,named_place | verdict=cannot_compare_yet | rule=
 L | 郭经理 | mails=L1 | price=8.1 CNY | term=EXW - | moq=2000 | lead=25 | pay=30/0 | war=6 | cert=FDA | miss=named_place | verdict=cannot_compare_yet | rule=
 M | Wendy | mails=M1 | price=1.22 USD | term=CIF - | moq=1000 | lead=25 | pay=30/0 | war=12 | cert=FDA | miss=named_place | verdict=cannot_compare_yet | rule=
-N | Raj | mails=N1 | price=0.92 USD | term=FOB Mundra | moq=3000 | lead=35 | pay=30/0 | war=12 | cert=ISO 9001 | miss= | verdict=does_not_meet | rule=certificates
+N | Raj | mails=N1 | price=0.92 USD | term=FOB Mundra | moq=3000 | lead=35 | pay=30/0 | war=12 | cert=ISO 9001 | miss=certificates | verdict=cannot_compare_yet | rule=

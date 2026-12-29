@@ -239,16 +239,19 @@
      "value": [
       {
        "from": 5000.0,
+       "to": null,
        "each": 1.15,
        "currency": "USD"
       },
       {
        "from": 10000.0,
+       "to": null,
        "each": 1.02,
        "currency": "USD"
       },
       {
        "from": 20000.0,
+       "to": null,
        "each": 0.96,
        "currency": "USD"
       }

@@ -1,8 +1,8 @@
 # 供应商报价对比：缺了条款，先问清楚再比价
 
 把几家供应商的报价邮件变成一张能比的表：本机的小模型（qwen3.5:4b）从邮件里抄原话，程序核对、换算、按到手成本排序；条款没写全的，不给价格，直接起草要问的话。
-用 {{sum.full.companies}} 家模拟供应商的邮件考它，每批都算第一次看的成绩：写明的条款读对 {{sum.full.field_accuracy|pct}}，缺的条款找出 {{sum.full.missing_found}} / {{sum.full.missing_terms}}，{{sum.full.companies_with_missing}} 家缺条款的里面有 {{sum.full.firm_price_given}} 家被错给了价格；只用关键词规则是 {{sum.rules.field_accuracy|pct}}、{{sum.rules.missing_found}} / {{sum.rules.missing_terms}} 和 {{sum.rules.firm_price_given}} 家。
-最大的局限：邮件全是编的，一部分出自写程序的同一个 AI 助手，另一部分是别的小模型写的，还没有真实的采购员用过。
+做完冻结，再用别人出的 {{b.frozen.full.verdict.of}} 家模拟报价考了一次，**三条及格线只过了一条**：写明的条款读对 {{b.frozen.full.read.n}} / {{b.frozen.full.read.of}}（{{b.frozen.full.read.pct}}，要求 95%）；缺的条款找出 {{b.frozen.full.found.n}} / {{b.frozen.full.found.of}}（{{b.frozen.full.found.pct}}，要求 90%）；{{b.frozen.full.priced.of}} 家缺条款的里面，有 {{b.frozen.full.priced.n}} 家还是给了价格（要求一家都不能有）。看完考题，错处都改了，但改完再跑的成绩不能算数。
+最大的局限：邮件全是编的，出题的、写程序的、改卷的都是 AI 助手，还没有真实的采购员用过。
 
 ![网页截图：能比的按到手成本排好，还不能比的写明缺什么](docs/img/page.png)
 
@@ -52,37 +52,51 @@
 
 ## 考了多少分
 
-一共 {{total.companies}} 家、{{total.mails}} 封模拟邮件，分成几批。及格线在写程序之前就定好了（见 `docs/design.md`）。下面都是**第一次看的成绩**：程序当时没见过这一批，看完才改。每一行只考一次。
+及格线在写程序之前就定好了（见 `docs/design.md`）。程序做完，打上标签 `frozen-before-exam`，规则和提示词都不再动，然后由另一个 AI 助手会话来考，每道题只跑一次。
 
-| 题 | 谁写的 | 看什么 | 及格线 | 大模型加程序（本方案） | 只用关键词规则 |
-|---|---|---|---|---:|---:|
-| 留出的 {{first.held_out.full.companies}} 家 | AI 助手，和写程序的是同一个 | 写明的条款读对 | 95% 以上 | {{first.held_out.full.right_fields}} / {{first.held_out.full.stated_fields}}（{{first.held_out.full.field_accuracy|pct}}） | {{first.held_out.rules.right_fields}} / {{first.held_out.rules.stated_fields}}（{{first.held_out.rules.field_accuracy|pct}}） |
-| | | 缺的条款找出 | 90% 以上 | {{first.held_out.full.missing_found}} / {{first.held_out.full.missing_terms}} | {{first.held_out.rules.missing_found}} / {{first.held_out.rules.missing_terms}} |
-| | | 缺条款却给了价格 | 不超过 2% | {{first.held_out.full.firm_price_given}} / {{first.held_out.full.companies_with_missing}} 家 | {{first.held_out.rules.firm_price_given}} / {{first.held_out.rules.companies_with_missing}} 家 |
-| 换人写的 {{first.second_author.full.companies}} 家 | 另一个本机模型 gemma3:4b，照程序出的标准表写 | 写明的条款读对 | 95% 以上 | {{first.second_author.full.right_fields}} / {{first.second_author.full.stated_fields}}（{{first.second_author.full.field_accuracy|pct}}） | {{first.second_author.rules.right_fields}} / {{first.second_author.rules.stated_fields}}（{{first.second_author.rules.field_accuracy|pct}}） |
-| | | 缺的条款找出 | 90% 以上 | {{first.second_author.full.missing_found}} / {{first.second_author.full.missing_terms}} | {{first.second_author.rules.missing_found}} / {{first.second_author.rules.missing_terms}} |
-| | | 缺条款却给了价格 | 不超过 2% | {{first.second_author.full.firm_price_given}} / {{first.second_author.full.companies_with_missing}} 家 | {{first.second_author.rules.firm_price_given}} / {{first.second_author.rules.companies_with_missing}} 家 |
-| 换口气写的 {{first.voices.full.companies}} 家 | AI 助手，故意用聊天口气、中英混写 | 写明的条款读对 | 95% 以上 | {{first.voices.full.right_fields}} / {{first.voices.full.stated_fields}}（{{first.voices.full.field_accuracy|pct}}） | {{first.voices.rules.right_fields}} / {{first.voices.rules.stated_fields}}（{{first.voices.rules.field_accuracy|pct}}） |
-| | | 缺的条款找出 | 90% 以上 | {{first.voices.full.missing_found}} / {{first.voices.full.missing_terms}} | {{first.voices.rules.missing_found}} / {{first.voices.rules.missing_terms}} |
-| | | 缺条款却给了价格 | 不超过 2% | {{first.voices.full.firm_price_given}} / {{first.voices.full.companies_with_missing}} 家 | {{first.voices.rules.firm_price_given}} / {{first.voices.rules.companies_with_missing}} 家 |
-| 设了圈套的 {{first.decoys.full.companies}} 家 | AI 助手，每封缺一项，又故意写上看着像的话 | 写明的条款读对 | 95% 以上 | {{first.decoys.full.right_fields}} / {{first.decoys.full.stated_fields}}（{{first.decoys.full.field_accuracy|pct}}） | {{first.decoys.rules.right_fields}} / {{first.decoys.rules.stated_fields}}（{{first.decoys.rules.field_accuracy|pct}}） |
-| | | 缺的条款找出 | 90% 以上 | {{first.decoys.full.missing_found}} / {{first.decoys.full.missing_terms}} | {{first.decoys.rules.missing_found}} / {{first.decoys.rules.missing_terms}} |
-| | | 缺条款却给了价格 | 不超过 2% | {{first.decoys.full.firm_price_given}} / {{first.decoys.full.companies_with_missing}} 家 | {{first.decoys.rules.firm_price_given}} / {{first.decoys.rules.companies_with_missing}} 家 |
-| 最后一批，再换人写的 {{first.third_author.full.companies}} 家 | 又一个本机模型 qwen2.5:3b，前面几批都改完以后才写 | 写明的条款读对 | 95% 以上 | {{first.third_author.full.right_fields}} / {{first.third_author.full.stated_fields}}（{{first.third_author.full.field_accuracy|pct}}） | {{first.third_author.rules.right_fields}} / {{first.third_author.rules.stated_fields}}（{{first.third_author.rules.field_accuracy|pct}}） |
-| | | 缺的条款找出 | 90% 以上 | {{first.third_author.full.missing_found}} / {{first.third_author.full.missing_terms}} | {{first.third_author.rules.missing_found}} / {{first.third_author.rules.missing_terms}} |
-| | | 缺条款却给了价格 | 不超过 2% | {{first.third_author.full.firm_price_given}} / {{first.third_author.full.companies_with_missing}} 家 | {{first.third_author.rules.firm_price_given}} / {{first.third_author.rules.companies_with_missing}} 家 |
+### 考题乙：40 家供应商，51 封信
 
-**第一次的成绩合起来看，没有全过及格线。** {{sum.full.companies}} 家里，本方案条款读对 {{sum.full.right_fields}} / {{sum.full.stated_fields}}（{{sum.full.field_accuracy|pct}}，要求 95%），缺的条款找出 {{sum.full.missing_found}} / {{sum.full.missing_terms}}（{{sum.full.missing_recall|pct}}，要求 90%），{{sum.full.companies_with_missing}} 家缺条款的里面错给价格 {{sum.full.firm_price_given}} 家（{{sum.full.firm_price_when_missing|pct}}，要求不超过 2%）。遇到没见过的写法还会读漏；多数时候它会去问，而不是猜。
+5 个采购要求，中英文都有，有聊天口气、阶梯价、改价、撤回、换邮箱再报一次的。{{b.frozen.full.priced.of}} 家缺条款。题是第三个 AI 助手会话出的，全是编的，放在 `data/exam_b/`。
 
-**大模型有用，但没有想象的那么大。** 只用关键词规则，后面的核对和计算一样，合起来是 {{sum.rules.right_fields}} / {{sum.rules.stated_fields}}（{{sum.rules.field_accuracy|pct}}），缺的条款找出 {{sum.rules.missing_found}} / {{sum.rules.missing_terms}}，错给价格 {{sum.rules.firm_price_given}} 家。大模型的好处主要在两处：一封信里报两个型号时能挑对；「去年是 1.10 美元」这种话不会当成报价。它的坏处是有时会改几个字，程序在信里找不到原话，只好当没写，最后一批就因此比关键词规则少读对 4 项。没有显卡、只想先试试的，用 `--method rules` 就行。
+| 看什么 | 及格线 | 大模型加程序（本方案） | 只用关键词规则 |
+|---|---|---:|---:|
+| 写明的条款读对 | 95% 以上 | {{b.frozen.full.read.n}} / {{b.frozen.full.read.of}}（{{b.frozen.full.read.pct}}） | {{b.frozen.rules.read.n}} / {{b.frozen.rules.read.of}}（{{b.frozen.rules.read.pct}}） |
+| 缺的条款找出 | 90% 以上 | {{b.frozen.full.found.n}} / {{b.frozen.full.found.of}}（{{b.frozen.full.found.pct}}），**没到** | {{b.frozen.rules.found.n}} / {{b.frozen.rules.found.of}}（{{b.frozen.rules.found.pct}}），没到 |
+| 缺条款却给了价格 | 不超过 2% | {{b.frozen.full.priced.n}} / {{b.frozen.full.priced.of}} 家，**没到** | {{b.frozen.rules.priced.n}} / {{b.frozen.rules.priced.of}} 家，没到 |
+| 结论判对 | 没定 | {{b.frozen.full.verdict.n}} / {{b.frozen.full.verdict.of}} 家 | {{b.frozen.rules.verdict.n}} / {{b.frozen.rules.verdict.of}} 家 |
+| 到手成本对（差 1% 以内） | 没定 | {{b.frozen.full.cost.n}} / {{b.frozen.full.cost.of}} 家 | {{b.frozen.rules.cost.n}} / {{b.frozen.rules.cost.of}} 家 |
+| 选对最便宜的那家 | 没定 | {{b.frozen.full.chosen.n}} / 5 | {{b.frozen.rules.chosen.n}} / 5 |
 
-同一个大模型一步作答（把要求、费用表和邮件都给它，让它直接说结论和到手成本），在留出的 {{onestep.held_out.companies}} 家上：条款读对 {{onestep.held_out.right_fields}} / {{onestep.held_out.stated_fields}}，缺的条款只找出 {{onestep.held_out.missing_found}} / {{onestep.held_out.missing_terms}}，结论对 {{onestep.held_out.verdict_right}} / {{onestep.held_out.companies}}，{{onestep.held_out.costs_total}} 家可以比的里面到手成本算对 {{onestep.held_out.costs_right}} 家。本方案这 {{full.held_out.costs_total}} 家算对 {{full.held_out.costs_right}} 家。让小模型自己算账是不行的。
+ONESTEP_B直接选标价最低（换成美元再比），5 个要求里选对 {{b.frozen.lowest.chosen.n}} 个。
 
-每一批看完都改了程序，改完再跑，{{full.all.companies}} 家合起来条款读对 {{full.all.right_fields}} / {{full.all.stated_fields}}，缺的条款找出 {{full.all.missing_found}} / {{full.all.missing_terms}}，缺条款却给价格的 {{full.all.firm_price_given}} 家。**这个数是看过题以后的，只能说明改对了，不能当成绩。**
+错给价格的 3 家是这样：
 
-最后选中的公司对不对，{{chosen.n}} 个要求里：本方案对 {{chosen.right.full}} 个，关键词规则对 {{chosen.right.rules}} 个，直接选标价最低对 {{chosen.right.lowest}} 个。这一行也是改完以后的。
+- 1 家是真错。对方的阶梯价只写到 9,999 件，还说「10000 件以上要问一下老板」；我们要 20,000 件，程序拿最后一档的价顶替了，还把它选成最低的一家。
+- 2 家是规矩不同。对方列了别的证书，没提要的那一张。冻结时的规矩是直接算「不符合」，考题认为没写就该去问。考题的规矩更合本意，现在改成去问。
 
-整个邮箱也试过：把 9 封台灯报价混进 {{mailbox.mails}} 封的模拟邮箱，便宜的规则挑出 {{mailbox.picked}} 封，漏 {{mailbox.lost}} 封，多拿 {{mailbox.extra}} 封；大模型读完，{{mailbox.companies}} 家的结论对 {{mailbox.verdict_right}} 家，多出别的产品 {{mailbox.extra_companies}} 家。这也是改过的成绩：第一次跑丢了 1 家（信里只写型号「Model K3」），又多收了 1 家卖螺栓的。大模型读 {{quotes.mails}} 封信时，程序丢掉它抄的 {{quotes.dropped}} 句，又用关键词补回 {{quotes.filled}} 项。
+条款读得不差，最后却只选对 {{b.frozen.full.chosen.n}} 个，因为一处读错就会换掉第一名：把撤回特价当成撤回整个报价，把「1000-4999 个这一档」改到了别的档上，把「比热镀锌便宜」当成热镀锌。
+
+考题自己也有一格标错：一封更正信写了「59.36 元」，标准答案漏标了币种。改正以后是 {{b.frozen_with_corrected_key.full.read.n}} / {{b.frozen_with_corrected_key.full.read.of}}，结论不变。
+
+### 考题甲：一道公开题目，300 封的邮箱
+
+用公开题目 CommerceAgentBench 里的 supplier-rfq-triage（作者 Accio-org，CC BY 4.0，https://github.com/Accio-org/CommerceAgentBench ）。只考了一部分：挑信、读条款、认公司、算成本、下结论。原题还要贴标签、建日程、写草稿、标出诈骗邮件，这些没做；采购要求也是考官按官方答案直接填好的。**所以这不是官方成绩，也没有上过它的榜单。**
+
+{{a.mails}} 封里有 {{a.frozen.full.quotation_mails}} 封本项目的报价，程序挑出 {{a.frozen.full.quotation_mails_found}} 封；{{a.frozen.full.suppliers}} 家里结论和原因都对的 {{a.frozen.full.verdict_and_reason_right}} 家；**该选哪一家，选错了。** 错在三处：退回原报价时退到了刚作废的那一份；阶梯价从 1 件起的那一档被丢掉；信里「收款人不变」这种套话被当成收款户名，把两家并成了一家。只用关键词规则，也是 {{a.frozen.rules.verdict_and_reason_right}} / {{a.frozen.rules.suppliers}}，也选错。另外还把 {{a.frozen.full.other_projects_listed}} 家别的项目的报价列进了「不符合」，这一条现在也没改。
+
+### 看过考题以后
+
+上面的错都改了，每种错都补了测试（`tests/test_after_the_exam.py`），清单在 `docs/design.md`。改完再跑：考题乙条款读对 {{b.after_seeing_the_exam.full.read.n}} / {{b.after_seeing_the_exam.full.read.of}}，缺的条款找出 {{b.after_seeing_the_exam.full.found.n}} / {{b.after_seeing_the_exam.full.found.of}}，缺条款却给价格的 {{b.after_seeing_the_exam.full.priced.n}} 家，5 个要求选对 {{b.after_seeing_the_exam.full.chosen.n}} 个；考题甲 {{a.after_seeing_the_exam.full.verdict_and_reason_right}} / {{a.after_seeing_the_exam.full.suppliers}}，选对了。**这些数是看过题以后的，只能说明改对了，不能当成绩。** 改过的程序还没有拿没见过的题再考。
+
+### 练习题
+
+冻结以前自己练了 {{total.companies}} 家、{{total.mails}} 封，分成几批。每批第一次看的成绩，{{sum.full.companies}} 家合起来：条款读对 {{sum.full.right_fields}} / {{sum.full.stated_fields}}（{{sum.full.field_accuracy|pct}}），缺的条款找出 {{sum.full.missing_found}} / {{sum.full.missing_terms}}，{{sum.full.companies_with_missing}} 家缺条款的里面错给价格 {{sum.full.firm_price_given}} 家。只用关键词规则是 {{sum.rules.right_fields}} / {{sum.rules.stated_fields}}（{{sum.rules.field_accuracy|pct}}）、{{sum.rules.missing_found}} / {{sum.rules.missing_terms}} 和 {{sum.rules.firm_price_given}} 家。分批的成绩见 `docs/practice.md`。
+
+### 大模型到底有没有用
+
+有一点，不大。考题乙上它比关键词规则多读对几项条款，缺项和错给价格一样多，考题甲上两种做法的成绩一样。它的好处是一封信报两个型号时能挑对，「去年是 1.10 美元」这种话不会当成报价；坏处是有时会改几个字，程序在信里找不到原话，只好当没写。没有显卡的，用 `--method rules` 就行，不用大模型。
+
+但不能让它一步答完：同一个大模型，把要求、费用表和邮件都给它，让它直接说结论和到手成本，ONESTEP_WORDS。
 
 ## 自己跑
 
@@ -90,12 +104,13 @@
 python -m pip install -r requirements.txt
 python -m pytest -q                       # 测试，不需要大模型
 python scripts/build_all.py --check       # 用存好的大模型回答重算全部结果，和仓里的对一遍
+python -m eval.exam_b --frozen            # 给冻结版在考题乙上交的卷重新打一遍分
 python -m sqc run data/dev/R2             # 跑一个文件夹；新的邮件要先装 Ollama 和 qwen3.5:4b
 ```
 
 自己的采购要求和邮件怎么写成文件、结果长什么样，见 `docs/formats.md`。整个邮箱（约 300 封）也能直接放进来。
 
-关键代码故意改坏 {{mutation.total}} 处，测试发现了 {{mutation.caught}} 处（`results/mutation.json`）。
+关键代码故意改坏 {{mutation.total}} 处，测试发现了 {{mutation.caught}} 处（`results/mutation.json`）。其中 40 处是考官另外出的，冻结版的测试只抓到 29 处，漏掉的 11 处后来补了测试。
 
 ## 不能做的
 
@@ -113,15 +128,16 @@ python -m sqc run data/dev/R2             # 跑一个文件夹；新的邮件要
 | `tables/` | 汇率、运费、税率 |
 | `data/dev/` | 模拟的采购要求、邮件、标准答案 |
 | `data/public_task_tables/` | 公开题目自带的费用表，换成了本仓的格式 |
-| `eval/score.py` | 打分 |
-| `docs/design.md`、`docs/prd.md` | 设计稿和一页产品说明 |
+| `data/exam_b/`、`results/exam/` | 考题乙、标准答案、冻结版交的卷、两道考题的成绩 |
+| `eval/` | `score.py` 给练习题打分，`exam_b.py` 给考题乙打分 |
+| `docs/design.md`、`docs/prd.md`、`docs/practice.md` | 设计稿、一页产品说明、练习题的成绩 |
 
 邮箱的文件格式沿用公开题目 CommerceAgentBench（作者 Accio-org，CC BY 4.0，https://github.com/Accio-org/CommerceAgentBench ）。`data/public_task_tables/tables.json` 由它的 `landed_cost_reference.md` 改写成表格。题目里的邮件不在本仓。
 
-代码 MIT 许可。作者 Wenjie Luo（GitHub LUOaini1213）。练习邮件、标准答案和程序由 AI 助手编写。
+代码 MIT 许可。作者 Wenjie Luo（GitHub LUOaini1213）。练习邮件、考题乙、标准答案和程序由 AI 助手编写。
 
 ## English summary
 
 This tool turns supplier quotation emails into one comparison table. A small local model (qwen3.5:4b) only copies exact phrases from each email. Plain code drops any phrase that is not in the email, converts units and price steps, applies corrections and withdrawals in date order, merges senders that share at least two company details, and adds the freight, insurance, customs and tax that the buyer still has to pay under the quoted delivery term (Incoterms 2020). If a needed term is missing, the tool gives no price. It says what is missing and drafts the question, in Chinese or English. It never sends anything.
 
-All emails and companies are simulated. Over {{sum.full.companies}} suppliers in several batches, each scored on the first look before any fix, it read {{sum.full.right_fields}} of {{sum.full.stated_fields}} stated terms correctly ({{sum.full.field_accuracy|pct}}), found {{sum.full.missing_found}} of {{sum.full.missing_terms}} missing terms, and wrongly gave a price to {{sum.full.firm_price_given}} of {{sum.full.companies_with_missing}} suppliers with a missing term. Keyword rules alone reached {{sum.rules.right_fields}} of {{sum.rules.stated_fields}} ({{sum.rules.field_accuracy|pct}}), {{sum.rules.missing_found}} of {{sum.rules.missing_terms}} and {{sum.rules.firm_price_given}}. Some emails were written by the same AI assistant that wrote the code, others by two different small models; no real buyer has used the tool. Freight and tax figures are assumptions; exchange rates are ECB reference rates of 28 December 2026.
+All emails and companies are simulated. The code was frozen and then examined once by a separate AI assistant session, on 40 suppliers written by a third session. It read {{b.frozen.full.read.n}} of {{b.frozen.full.read.of}} stated terms correctly ({{b.frozen.full.read.pct}}, pass mark 95%), found {{b.frozen.full.found.n}} of {{b.frozen.full.found.of}} missing terms ({{b.frozen.full.found.pct}}, pass mark 90%), and still gave a price to {{b.frozen.full.priced.n}} of {{b.frozen.full.priced.of}} suppliers with a missing term (pass mark 2%). So it passed one of three marks. Keyword rules without the model did almost as well ({{b.frozen.rules.read.n}} of {{b.frozen.rules.read.of}}, and the same two misses). On part of one public task from CommerceAgentBench (Accio-org, CC BY 4.0) it judged {{a.frozen.full.verdict_and_reason_right}} of {{a.frozen.full.suppliers}} suppliers correctly but chose the wrong one; this is not an official benchmark score. The errors were fixed afterwards, and scores after the fix are marked as such. No real buyer has used the tool. Freight and tax figures are assumptions; exchange rates are ECB reference rates of 28 December 2026.

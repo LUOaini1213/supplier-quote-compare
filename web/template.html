@@ -84,6 +84,11 @@ mark{background:var(--mark);padding:1px 2px}
  <p><button class="act" id="reset">恢复原来的数</button></p>
 </details>
 
+<details><summary>考得怎么样</summary>
+ <p><!--EXAM--></p>
+ <p>这个页面用的是考完以后改过的程序，上面这些邮件是练习题，不是考题。</p>
+</details>
+
 <details><summary>哪些是大模型做的，哪些是程序做的</summary>
  <p>本机大模型 qwen3.5:4b 只从邮件里抄原话。抄来的话在邮件里找不到，程序就丢掉。把话变成数字、处理改价和撤回、认出同一家公司、算成本、下结论、写追问，都是写死的规则。</p>
  <p>这个页面里没有大模型，用的是事先存好的读信结果。改上面的数量、天数、汇率、运费，会在你的浏览器里马上重算。追问只起草，不发送。</p>
@@ -172,7 +177,7 @@ function cells(c) {
     const steps = f.price_steps ? () => el("p", { className: "soft", textContent: "阶梯价：" + f.price_steps.value.map(s => `${(s.from || 0).toLocaleString("en-US")} 件起 ${short(s.each)}`).join("；") + `。这次买 ${req.quantity.toLocaleString("en-US")} 件。` }) : null;
     price.append(numBtn(`${short(unit)} ${f.currency ? cur(f.currency.value) : ""}`, "单价", `每件 ${short(unit)} ${f.currency ? long(f.currency.value) : "，没写币种"}`, f.unit_price, steps));
     if (!f.currency) price.append(" ", gap("币种没写"));
-  } else if (pf) price.append(numBtn("没写一箱几件", "单价", "按箱或按包报价，没写一箱有几件，换不成每件的价", pf)); else price.append(gap());
+  } else if (pf && (pf === f.unit_price || pf.value === "unit_price")) price.append(numBtn("这个数量没报价", "单价", `阶梯价没有写到 ${req.quantity.toLocaleString("en-US")} 件`, pf)); else if (pf) price.append(numBtn("没写一箱几件", "单价", "按箱或按包报价，没写一箱有几件，换不成每件的价", pf)); else price.append(gap());
   const term = td("交货条件");
   if (f.trade_term) { const p = f.named_place && (f.named_place.at_door ? (PLACE_ZH[f.named_place.value] || f.named_place.value) + "仓库" : PLACE_ZH[f.named_place.value] || f.named_place.value); term.append(numBtn(`${f.trade_term.value} ${p || ""}`, "交货条件", `${f.trade_term.value} ${p || "没写清楚地点"}。${DATA.terms_zh[f.trade_term.value]}`, f.named_place || f.trade_term)); if (!p) term.append(" ", gap("地点没写清")); } else term.append(gap());
   const simple = (t, k, show) => { const x = td(t); x.append(f[k] ? numBtn(show(f[k].value), t, show(f[k].value), f[k]) : gap()); return x; };

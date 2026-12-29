@@ -1445,11 +1445,13 @@
      "value": [
       {
        "from": 5000.0,
+       "to": null,
        "each": 15.5,
        "currency": "CNY"
       },
       {
        "from": 2000.0,
+       "to": 5000.0,
        "each": 16.8,
        "currency": "CNY"
       }

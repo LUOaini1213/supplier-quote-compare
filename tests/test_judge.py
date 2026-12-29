@@ -43,7 +43,8 @@ def test_complete_offer_is_comparable():
 @pytest.mark.parametrize("change,missing", [
     ({"price_lines": ["6.35 per piece"]}, "currency"), ({"trade_term": "FOB"}, "named_place"), ({"trade_term": ""}, "trade_term"), ({"moq": ""}, "moq"),
     ({"lead_time": ""}, "lead_time"), ({"payment": ""}, "payment"), ({"warranty": ""}, "warranty"), ({"certificates": ""}, "certificates"),
-    ({"price_lines": ["USD 120 per carton"]}, "pack_size"), ({"price_lines": []}, "unit_price"), ({"trade_term": "CIF Shenzhen"}, "named_place"), ({"payment": "T/T"}, "payment")])
+    ({"price_lines": ["USD 120 per carton"]}, "pack_size"), ({"price_lines": []}, "unit_price"), ({"trade_term": "CIF Shenzhen"}, "named_place"), ({"payment": "T/T"}, "payment"),
+    ({"certificates": "CE certificate"}, "certificates")])      # 只提了 CE，没提 RoHS：不当成没有，去问
 def test_one_gap_means_no_price(change, missing):
     r, _ = run(change)
     assert missing in r["missing"] and r["landed_cost"] is None and r["verdict"] == "cannot_compare_yet"
@@ -51,7 +52,7 @@ def test_one_gap_means_no_price(change, missing):
 
 @pytest.mark.parametrize("change,rule", [
     ({"moq": "MOQ 5,000 pcs"}, "moq"), ({"lead_time": "60 days"}, "lead_time"), ({"payment": "50% deposit, 50% before shipment"}, "payment"), ({"warranty": "6 months warranty"}, "warranty"),
-    ({"certificates": "CE yes, RoHS pending"}, "certificates"), ({"certificates": "CE certificate"}, "certificates"), ({"valid_until": "valid until 10 November 2026"}, "quote_valid")])
+    ({"certificates": "CE yes, RoHS pending"}, "certificates"), ({"certificates": "CE certificate, no RoHS report"}, "certificates"), ({"valid_until": "valid until 10 November 2026"}, "quote_valid")])
 def test_a_broken_rule_is_named_with_its_sentence(change, rule):
     r, _ = run(change)
     assert r["verdict"] == "does_not_meet" and [x["rule"] for x in r["reasons"]] == [rule] and r["reasons"][0]["quote"]

@@ -23,13 +23,15 @@ function priceAt(c, qty) {
   if (!steps || steps.some(s => !s.from)) return c.fields.unit_price && c.fields.unit_price.value;
   const sorted = [...steps].sort((a, b) => a.from - b.from);
   const fit = sorted.filter(s => s.from <= qty);
-  return (fit.length ? fit[fit.length - 1] : sorted[0]).each;
+  const hit = fit.length ? fit[fit.length - 1] : sorted[0];
+  return fit.length === sorted.length && hit.to && qty > hit.to ? null : hit.each;       // 超过最高一档的上限：这个数量没报价
 }
 
 // 质保要求可以在页面上打开或关掉：打开以后，没写质保的就变成“缺质保”，价格也要收回去。
 function lacking(c, req) {
   const out = c.missing.filter(k => k !== "warranty");
   if (req.rules.min_warranty_months && !c.fields.warranty_months && !c.reasons.some(r => r.rule === "withdrawn")) out.push("warranty");
+  if (c.fields.unit_price && priceAt(c, req.quantity) == null && !out.includes("unit_price")) out.push("unit_price");
   return out;
 }
 

@@ -34,6 +34,8 @@ def flat_fields(state: dict, req: dict) -> dict:
     if "price" in state:
         rows, p = state["price"]["value"], price_for(state["price"]["value"], req["quantity"])
         src = {"quote": p["quote"], "mail_id": state["price"]["mail_id"]}
+        if p["min_qty"] and p["min_qty"] > req["quantity"] and "moq" in state and state["moq"]["value"] <= req["quantity"]:
+            p = {**p, "each": None, "missing": "unit_price"}      # 起订量够了，但最低一档的起点比要买的还多：这个数量没报价
         if p["each"] is not None:
             out["unit_price"] = {"value": p["each"], **src, **({"how": p["how"]} if p["how"] else {})}
         elif p["missing"]:
@@ -42,8 +44,8 @@ def flat_fields(state: dict, req: dict) -> dict:
             out["currency"] = {"value": p["currency"], **src, **({"how": p["note"]} if p["note"] else {})}
         elif p["note"]:
             out["_currency_note"] = {"value": p["note"], **src}
-        if len(rows) > 1:
-            out["price_steps"] = {"value": [{"from": r["min_qty"], "each": r["each"], "currency": r["currency"]} for r in rows], **src}
+        if len(rows) > 1 or rows[0].get("max_qty"):
+            out["price_steps"] = {"value": [{"from": r["min_qty"], "to": r.get("max_qty"), "each": r["each"], "currency": r["currency"]} for r in rows], **src}
         if "moq" not in state and tier_floor(rows):
             out["moq"] = {"value": tier_floor(rows), **src, "how": "阶梯价的最低一档"}
     if "term" in state:
@@ -71,7 +73,7 @@ def check_specs(req: dict, texts: list[tuple[str, str]]) -> tuple[list[dict], li
         words = s.get("words") or [s["name"]]
         for mid, text in reversed(texts):
             for sent in [x for x in re.split(r"\n|(?<=[。；;!！])|(?<=[a-z)])\.\s", text) if x.strip()]:
-                n = _norm(sent)
+                n = COMPARED.sub(" ", _norm(sent))        # “比热镀锌便宜”说的不是自己
                 if any(_has(n, a) for a in s.get("reject", [])):
                     said = said or (mid, sent.strip())
                 elif any(_has(n, a) for a in s.get("accept", [])):
@@ -87,6 +89,9 @@ def check_specs(req: dict, texts: list[tuple[str, str]]) -> tuple[list[dict], li
         else:
             missing.append(f"spec:{s['name']}")
     return bad, missing
+
+
+COMPARED = re.compile(r"\b(?:than|instead of|rather than|not)\b[^,.;]{0,40}|(?:比|不是|而非)[^,。;]{0,12}", re.I)
 
 
 def _norm(s: str) -> str:
@@ -120,10 +125,11 @@ def judge(built: dict, req: dict, tables: dict, texts: list[tuple[str, str]], or
         cv = f["certificates"]["value"]
         has = lambda x, bag: any(a.strip() in cv[bag] for a in x.split("|"))
         vague = [x for x in need_cert if not has(x, "held") and has(x, "vague")]
-        lack = [x.replace("|", " 或 ") for x in need_cert if not has(x, "held") and not has(x, "vague")]
+        lack = [x.replace("|", " 或 ") for x in need_cert if not has(x, "held") and not has(x, "vague") and (has(x, "lacking") or "any" in cv["lacking"])]
+        silent = [x for x in need_cert if not has(x, "held") and not has(x, "vague") and not has(x, "lacking")]      # 只列了别的证书，没提这一张：不猜，要问
         if lack:
             broken("certificates", f"要 {'、'.join(need_cert)}，对方没有 {'、'.join(lack)}", "certificates")
-        elif vague:
+        elif vague or silent:
             missing.append("certificates")
     if "payment" in f:
         p = f["payment"]["value"]

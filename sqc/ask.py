@@ -17,7 +17,8 @@ def _questions(res: dict, req: dict, lang: str) -> list[str]:
     price = f.get("unit_price", {}).get("value")
     term = f.get("trade_term", {}).get("value")
     rules = req.get("rules", {})
-    certs = [x.replace("|", "/") for x in rules.get("required_certificates", [])]
+    held = f.get("certificates", {}).get("value", {}).get("held", [])
+    certs = [x.replace("|", "/") for x in rules.get("required_certificates", []) if not any(a.strip() in held for a in x.split("|"))]
     for k in res["missing"]:
         if k == "currency":
             note = f.get("_currency_note")
@@ -53,6 +54,12 @@ def _questions(res: dict, req: dict, lang: str) -> list[str]:
             out.append("价格是按箱（包）报的，请问一箱（包）有多少件？" if zh else f"Your price is per {w or 'pack'}. How many pieces are in one {w or 'pack'}?")
         elif k == "unit_weight":
             out.append("价格是按重量报的，请问每件净重多少公斤？" if zh else "Your price is by weight. What is the net weight of one piece?")
+        elif k == "unit_price" and f.get("price_steps") and "_missing_unit" in f:
+            top, low = max(s["to"] or 0 for s in f["price_steps"]["value"]), min(s["from"] or 0 for s in f["price_steps"]["value"])
+            if low > req["quantity"]:
+                out.append(f"您的价格从 {low:,.0f} 件起，我们要 {req['quantity']:,} 件，单价是多少？" if zh else f"Your prices start at {low:,.0f} pcs. What is your unit price for {req['quantity']:,} pcs?")
+                continue
+            out.append(f"您的价格只写到 {top:,.0f} 件，我们要 {req['quantity']:,} 件，单价是多少？" if zh else f"Your prices stop at {top:,.0f} pcs. What is your unit price for {req['quantity']:,} pcs?")
         elif k == "unit_price":
             out.append(f"{req['quantity']:,} 件的单价是多少？请写明币种和计价单位。" if zh else f"What is your unit price for {req['quantity']:,} pcs? Please state the currency and the unit.")
         elif k == "moq":

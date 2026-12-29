@@ -157,18 +157,22 @@ def _price_rows(rows: list[dict], said, country) -> list[dict]:
             cur, note = (None, "只写了 $，供应商所在地的本国货币也写成 $") if country in c.DOLLAR_COUNTRIES else ("USD", "只写了 $，按美元算")
         each = r["amount"] / r["per"] if r["per"] else None
         how = f"{r['amount']:g} ÷ {r['per']:.6g} 件" if r["per"] and abs(r["per"] - 1) > 1e-9 else ""
-        out.append({"min_qty": r["min_qty"], "each": round(each, 6) if each is not None else None, "currency": cur, "missing": r["missing"],
+        out.append({"min_qty": r["min_qty"], "max_qty": r.get("max_qty"), "each": round(each, 6) if each is not None else None, "currency": cur, "missing": r["missing"],
                     "per_word": r["per_word"], "quote": r["quote"], "how": how, "note": note})
     return out
 
 
 def price_for(rows: list[dict], qty: int) -> dict:
-    """按要买的数量取对应的一档。"""
+    """按要买的数量取对应的一档。最高一档写了上限、要买的又超过它，就是这个数量没报价，不拿上一档顶替。"""
     tiers = sorted((r for r in rows if r["min_qty"]), key=lambda r: r["min_qty"])
     if len(rows) > 1 and len(tiers) == len(rows) and len({r["min_qty"] for r in tiers}) == len(tiers):
         fit = [r for r in tiers if r["min_qty"] <= qty]
-        return (fit or tiers)[-1 if fit else 0]
-    return rows[0]
+        hit = (fit or tiers)[-1 if fit else 0]
+    else:
+        hit = rows[0]
+    if hit is (tiers[-1] if len(rows) > 1 and tiers else hit) and hit.get("max_qty") and hit["min_qty"] and qty > hit["max_qty"]:
+        return {**hit, "each": None, "missing": "unit_price"}
+    return hit
 
 
 def tier_floor(rows: list[dict]) -> int | None:
@@ -200,6 +204,8 @@ def _merge_price(old: dict | None, new: dict, qty: int, same_terms: bool) -> dic
     if len(rows) == 1 and tier_floor(was) and rows[0]["min_qty"]:
         keep = copy.deepcopy(was)
         hit = price_for(keep, int(rows[0]["min_qty"]))
+        if not any(r is hit for r in keep):           # 补报了原来没有的更高一档
+            return {**new, "value": keep + rows}
         hit.update({k: rows[0][k] for k in ("each", "currency", "quote", "how", "note", "missing")})
         return {**new, "value": keep}
     return {**new, "value": rows}
@@ -282,7 +288,10 @@ def _status_quote(it: dict) -> str:
 
 def _which_earlier(text: str, saved: list) -> tuple:
     """退回哪一份：写了日期就按日期，写了 original、最初就用第一份，否则用上一份。"""
-    day = c.read_valid_until(text, saved[-1][0]) if re.search(r"\d", text) else None
+    from .readers import UNDO, WITHDRAW
+    rank = lambda s: 0 if GO_BACK.search(s) else 2 if UNDO.search(s) or WITHDRAW.search(s) else 1      # 先看说“仍按某日报价”的那一句，最后才看说撤回的那一句
+    dated = [(rank(plain(s)), c.read_valid_until(s, saved[-1][0])) for s in sentences(text) if re.search(r"\d", s)]
+    day = next((d for _, d in sorted((x for x in dated if x[1]), key=lambda x: x[0])), None)
     hit = next((s for s in saved if day and s[0] == day), None)
     if hit:
         return hit

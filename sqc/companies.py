@@ -12,13 +12,27 @@ from .numbers import plain
 
 I = re.I | re.A              # 不分大小写；英文单词的边界只看英文字母，中文紧挨着也算边界
 
+PAYEE_CUT = r"(?:,?\s*(?:bank|a/?c|account|swift|开户行|账号)\b)|(?<!\bCo)(?<!\bSdn)(?<!\bPte)(?<!\bPvt)(?<!\bPty)\.\s+(?=[A-Z])|。"
+
+
+def payee(s: str) -> str:
+    """收款户名：有引号就取引号里的，没有就到这一句为止。"""
+    m = re.match(r'\s*"([^"]{3,80})"', s)
+    return (m.group(1) if m else re.split(PAYEE_CUT, s, flags=I)[0]).strip(" .,\"")
+
+
+def licence_no(s: str) -> str:
+    """许可证号到这一句为止；“SIM849531. Phone 0085…”里后面的电话不算。"""
+    return re.split(r"[.,;]\s*(?=[A-Za-z]{3})", s)[0]
+
+
 TRAIT_NAMES = {"address": "地址", "phone": "电话", "beneficiary": "收款户名", "licence": "出口许可证"}
 
 PHONE_LINE = re.compile(r"(?:\btel|\bphone|\bfax|\bmob|\bcell|whatsapp|\bt:|\bf:|\bm:|\bph\b|电话|手机|传真|座机|联系方式|[+(]\d{1,3}\)?[\s-]?\d|(?<!\d)0\d{2,3}-\s?\d{4}\s?\d{3,4})", I)
 PHONE = re.compile(r"\+?\(?\d[\d\s\-().]{6,20}\d")
 EXT = re.compile(r"\s*(?:ext\.?|extension|x|转|分机|#)\s*\d{1,5}\b.*$", I)
 BANK = re.compile(r"(?:beneficiary(?:\s*name)?|account (?:name|holder)|a/?c name|payee|in favou?r of|收款(?:户名|人|单位|方)|户名|开户名称?)\s*(?:is\b|为|是)?\s*[:：\-]?\s*([^\n;|]+)", I)
-LICENCE = re.compile(r"(?:export(?:er)?\s*(?:licen[cs]e|lic\.?|permit)|licen[cs]e\s*(?:no|number|#)|exp\.?\s*lic\.?|出口许可证|出口许可|许可证)\s*(?:no\.?|number|#|编?号)?\s*[:：.#]*\s*([A-Z0-9][A-Z0-9\-/. ]*\d)", I)
+LICENCE = re.compile(r"(?:export(?:er)?\s*(?:licen[cs]e|lic\.?|permit)|licen[cs]e\s*(?:no|number|#)|exp\.?\s*lic\.?|出口许可证|出口许可|许可证)\s*(?:no\.?|number|#|编?号)?\s*(?:is\b|为|是)?\s*[:：.#]*\s*([A-Z0-9][A-Z0-9\-/. ]*\d)", I)
 ADDRESS_LABEL = re.compile(r"^\W*(?:add(?:r|ress)?|factory(?: address)?|works|plant|office|registered address|地址|厂址|公司地址|工厂地址)\s*[:：.]\s*(.+)$", I)
 ROADISH = re.compile(r"\b(?:road|rd|street|st|avenue|ave|lane|highway|hwy|boulevard|estate|industrial (?:park|zone|area|estate)|zone|district|dist|building|bldg|block|blk|jalan|crescent|drive|dr|way|ul)\b|路|街道|大道|工业[区园]|园区|镇|村", I)
 LEGAL = re.compile(r"\b(?:co\.?,?\s*ltd|co\.|company|limited|ltd|inc|llc|corp(?:oration)?|gmbh|s\.?a\.?|s\.?r\.?l|b\.?v|pte|pty|sdn\s*bhd|lda|sp\.?\s*z\s*o\.?\s*o|pvt|plc|industries|manufactur\w+|"
@@ -75,15 +89,17 @@ def traits(mail: dict, text: str) -> dict[str, list[str]]:
     for line in _lines(t):
         lic = LICENCE.search(line)
         if lic:
-            out["licence"].append(re.sub(r"[^A-Z0-9]", "", lic.group(1).upper()))
+            out["licence"].append(re.sub(r"[^A-Z0-9]", "", licence_no(lic.group(1)).upper()))
         bank = BANK.search(line)
         if bank:
-            out["beneficiary"].append(re.split(r",?\s*(?:bank|a/?c|account|swift|开户行|账号)\b", bank.group(1), flags=I)[0].strip(" .,"))
+            name = payee(bank.group(1))
+            if name and (LEGAL.search(name) or name[0].isupper() or re.match(r"[\u4e00-\u9fa5]", name)) and not re.search(r"\bon file\b|\bas before\b|unchanged|一样|相同|不变|同上", name, I):
+                out["beneficiary"].append(name)       # “the same beneficiary on file”不是户名
         rest = line
         if PHONE_LINE.search(line):
             for m in PHONE.finditer(re.sub(r"\s*(?:ext\.?|extension|\bx|转|分机)\s*\d{1,5}", " ; ", line, flags=I)):
                 n = norm_phone(m.group())
-                if n and not (lic and n in re.sub(r"\D", "", lic.group(1))):
+                if n and not (lic and n in re.sub(r"\D", "", licence_no(lic.group(1)))):
                     out["phone"].append(n)
             rest = PHONE.sub(" ", line)
         lab = ADDRESS_LABEL.match(line)

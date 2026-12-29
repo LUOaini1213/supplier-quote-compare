@@ -1,8 +1,8 @@
 # 供应商报价对比：缺了条款，先问清楚再比价
 
 把几家供应商的报价邮件变成一张能比的表：本机的小模型（qwen3.5:4b）从邮件里抄原话，程序核对、换算、按到手成本排序；条款没写全的，不给价格，直接起草要问的话。
-用 96 家模拟供应商的邮件考它，每批都算第一次看的成绩：写明的条款读对 94.2%，缺的条款找出 51 / 54，47 家缺条款的里面有 1 家被错给了价格；只用关键词规则是 92.3%、47 / 54 和 4 家。
-最大的局限：邮件全是编的，一部分出自写程序的同一个 AI 助手，另一部分是别的小模型写的，还没有真实的采购员用过。
+做完冻结，再用别人出的 40 家模拟报价考了一次，**三条及格线只过了一条**：写明的条款读对 376 / 384（97.9%，要求 95%）；缺的条款找出 15 / 18（83.3%，要求 90%）；17 家缺条款的里面，有 3 家还是给了价格（要求一家都不能有）。看完考题，错处都改了，但改完再跑的成绩不能算数。
+最大的局限：邮件全是编的，出题的、写程序的、改卷的都是 AI 助手，还没有真实的采购员用过。
 
 ![网页截图：能比的按到手成本排好，还不能比的写明缺什么](docs/img/page.png)
 
@@ -52,37 +52,51 @@
 
 ## 考了多少分
 
-一共 132 家、142 封模拟邮件，分成几批。及格线在写程序之前就定好了（见 `docs/design.md`）。下面都是**第一次看的成绩**：程序当时没见过这一批，看完才改。每一行只考一次。
+及格线在写程序之前就定好了（见 `docs/design.md`）。程序做完，打上标签 `frozen-before-exam`，规则和提示词都不再动，然后由另一个 AI 助手会话来考，每道题只跑一次。
 
-| 题 | 谁写的 | 看什么 | 及格线 | 大模型加程序（本方案） | 只用关键词规则 |
-|---|---|---|---|---:|---:|
-| 留出的 17 家 | AI 助手，和写程序的是同一个 | 写明的条款读对 | 95% 以上 | 127 / 129（98.4%） | 127 / 129（98.4%） |
-| | | 缺的条款找出 | 90% 以上 | 6 / 6 | 6 / 6 |
-| | | 缺条款却给了价格 | 不超过 2% | 0 / 5 家 | 0 / 5 家 |
-| 换人写的 24 家 | 另一个本机模型 gemma3:4b，照程序出的标准表写 | 写明的条款读对 | 95% 以上 | 191 / 205（93.1%） | 180 / 205（87.8%） |
-| | | 缺的条款找出 | 90% 以上 | 11 / 11 | 11 / 11 |
-| | | 缺条款却给了价格 | 不超过 2% | 0 / 11 家 | 0 / 11 家 |
-| 换口气写的 17 家 | AI 助手，故意用聊天口气、中英混写 | 写明的条款读对 | 95% 以上 | 129 / 147（87.7%） | 121 / 147（82.3%） |
-| | | 缺的条款找出 | 90% 以上 | 5 / 5 | 4 / 5 |
-| | | 缺条款却给了价格 | 不超过 2% | 0 / 5 家 | 1 / 5 家 |
-| 设了圈套的 14 家 | AI 助手，每封缺一项，又故意写上看着像的话 | 写明的条款读对 | 95% 以上 | 109 / 110（99%） | 109 / 110（99%） |
-| | | 缺的条款找出 | 90% 以上 | 14 / 16 | 11 / 16 |
-| | | 缺条款却给了价格 | 不超过 2% | 1 / 13 家 | 3 / 13 家 |
-| 最后一批，再换人写的 24 家 | 又一个本机模型 qwen2.5:3b，前面几批都改完以后才写 | 写明的条款读对 | 95% 以上 | 188 / 198（94.9%） | 192 / 198（96.9%） |
-| | | 缺的条款找出 | 90% 以上 | 15 / 16 | 15 / 16 |
-| | | 缺条款却给了价格 | 不超过 2% | 0 / 13 家 | 0 / 13 家 |
+### 考题乙：40 家供应商，51 封信
 
-**第一次的成绩合起来看，没有全过及格线。** 96 家里，本方案条款读对 744 / 789（94.2%，要求 95%），缺的条款找出 51 / 54（94.4%，要求 90%），47 家缺条款的里面错给价格 1 家（2.1%，要求不超过 2%）。遇到没见过的写法还会读漏；多数时候它会去问，而不是猜。
+5 个采购要求，中英文都有，有聊天口气、阶梯价、改价、撤回、换邮箱再报一次的。17 家缺条款。题是第三个 AI 助手会话出的，全是编的，放在 `data/exam_b/`。
 
-**大模型有用，但没有想象的那么大。** 只用关键词规则，后面的核对和计算一样，合起来是 729 / 789（92.3%），缺的条款找出 47 / 54，错给价格 4 家。大模型的好处主要在两处：一封信里报两个型号时能挑对；「去年是 1.10 美元」这种话不会当成报价。它的坏处是有时会改几个字，程序在信里找不到原话，只好当没写，最后一批就因此比关键词规则少读对 4 项。没有显卡、只想先试试的，用 `--method rules` 就行。
+| 看什么 | 及格线 | 大模型加程序（本方案） | 只用关键词规则 |
+|---|---|---:|---:|
+| 写明的条款读对 | 95% 以上 | 376 / 384（97.9%） | 368 / 384（95.8%） |
+| 缺的条款找出 | 90% 以上 | 15 / 18（83.3%），**没到** | 15 / 18（83.3%），没到 |
+| 缺条款却给了价格 | 不超过 2% | 3 / 17 家，**没到** | 3 / 17 家，没到 |
+| 结论判对 | 没定 | 32 / 40 家 | 31 / 40 家 |
+| 到手成本对（差 1% 以内） | 没定 | 13 / 16 家 | 13 / 16 家 |
+| 选对最便宜的那家 | 没定 | 1 / 5 | 2 / 5 |
 
-同一个大模型一步作答（把要求、费用表和邮件都给它，让它直接说结论和到手成本），在留出的 17 家上：条款读对 116 / 129，缺的条款只找出 3 / 6，结论对 9 / 17，8 家可以比的里面到手成本算对 0 家。本方案这 8 家算对 8 家。让小模型自己算账是不行的。
+ONESTEP_B直接选标价最低（换成美元再比），5 个要求里选对 1 个。
 
-每一批看完都改了程序，改完再跑，132 家合起来条款读对 1,047 / 1,047，缺的条款找出 67 / 67，缺条款却给价格的 0 家。**这个数是看过题以后的，只能说明改对了，不能当成绩。**
+错给价格的 3 家是这样：
 
-最后选中的公司对不对，10 个要求里：本方案对 10 个，关键词规则对 9 个，直接选标价最低对 0 个。这一行也是改完以后的。
+- 1 家是真错。对方的阶梯价只写到 9,999 件，还说「10000 件以上要问一下老板」；我们要 20,000 件，程序拿最后一档的价顶替了，还把它选成最低的一家。
+- 2 家是规矩不同。对方列了别的证书，没提要的那一张。冻结时的规矩是直接算「不符合」，考题认为没写就该去问。考题的规矩更合本意，现在改成去问。
 
-整个邮箱也试过：把 9 封台灯报价混进 300 封的模拟邮箱，便宜的规则挑出 10 封，漏 0 封，多拿 1 封；大模型读完，9 家的结论对 9 家，多出别的产品 0 家。这也是改过的成绩：第一次跑丢了 1 家（信里只写型号「Model K3」），又多收了 1 家卖螺栓的。大模型读 142 封信时，程序丢掉它抄的 11 句，又用关键词补回 9 项。
+条款读得不差，最后却只选对 1 个，因为一处读错就会换掉第一名：把撤回特价当成撤回整个报价，把「1000-4999 个这一档」改到了别的档上，把「比热镀锌便宜」当成热镀锌。
+
+考题自己也有一格标错：一封更正信写了「59.36 元」，标准答案漏标了币种。改正以后是 377 / 385，结论不变。
+
+### 考题甲：一道公开题目，300 封的邮箱
+
+用公开题目 CommerceAgentBench 里的 supplier-rfq-triage（作者 Accio-org，CC BY 4.0，https://github.com/Accio-org/CommerceAgentBench ）。只考了一部分：挑信、读条款、认公司、算成本、下结论。原题还要贴标签、建日程、写草稿、标出诈骗邮件，这些没做；采购要求也是考官按官方答案直接填好的。**所以这不是官方成绩，也没有上过它的榜单。**
+
+300 封里有 35 封本项目的报价，程序挑出 35 封；20 家里结论和原因都对的 17 家；**该选哪一家，选错了。** 错在三处：退回原报价时退到了刚作废的那一份；阶梯价从 1 件起的那一档被丢掉；信里「收款人不变」这种套话被当成收款户名，把两家并成了一家。只用关键词规则，也是 17 / 20，也选错。另外还把 7 家别的项目的报价列进了「不符合」，这一条现在也没改。
+
+### 看过考题以后
+
+上面的错都改了，每种错都补了测试（`tests/test_after_the_exam.py`），清单在 `docs/design.md`。改完再跑：考题乙条款读对 384 / 385，缺的条款找出 18 / 18，缺条款却给价格的 0 家，5 个要求选对 5 个；考题甲 20 / 20，选对了。**这些数是看过题以后的，只能说明改对了，不能当成绩。** 改过的程序还没有拿没见过的题再考。
+
+### 练习题
+
+冻结以前自己练了 132 家、142 封，分成几批。每批第一次看的成绩，96 家合起来：条款读对 744 / 789（94.2%），缺的条款找出 51 / 54，47 家缺条款的里面错给价格 1 家。只用关键词规则是 729 / 789（92.3%）、47 / 54 和 4 家。分批的成绩见 `docs/practice.md`。
+
+### 大模型到底有没有用
+
+有一点，不大。考题乙上它比关键词规则多读对几项条款，缺项和错给价格一样多，考题甲上两种做法的成绩一样。它的好处是一封信报两个型号时能挑对，「去年是 1.10 美元」这种话不会当成报价；坏处是有时会改几个字，程序在信里找不到原话，只好当没写。没有显卡的，用 `--method rules` 就行，不用大模型。
+
+但不能让它一步答完：同一个大模型，把要求、费用表和邮件都给它，让它直接说结论和到手成本，ONESTEP_WORDS。
 
 ## 自己跑
 
@@ -90,12 +104,13 @@
 python -m pip install -r requirements.txt
 python -m pytest -q                       # 测试，不需要大模型
 python scripts/build_all.py --check       # 用存好的大模型回答重算全部结果，和仓里的对一遍
+python -m eval.exam_b --frozen            # 给冻结版在考题乙上交的卷重新打一遍分
 python -m sqc run data/dev/R2             # 跑一个文件夹；新的邮件要先装 Ollama 和 qwen3.5:4b
 ```
 
 自己的采购要求和邮件怎么写成文件、结果长什么样，见 `docs/formats.md`。整个邮箱（约 300 封）也能直接放进来。
 
-关键代码故意改坏 30 处，测试发现了 30 处（`results/mutation.json`）。
+关键代码故意改坏 30 处，测试发现了 30 处（`results/mutation.json`）。其中 40 处是考官另外出的，冻结版的测试只抓到 29 处，漏掉的 11 处后来补了测试。
 
 ## 不能做的
 
@@ -113,15 +128,16 @@ python -m sqc run data/dev/R2             # 跑一个文件夹；新的邮件要
 | `tables/` | 汇率、运费、税率 |
 | `data/dev/` | 模拟的采购要求、邮件、标准答案 |
 | `data/public_task_tables/` | 公开题目自带的费用表，换成了本仓的格式 |
-| `eval/score.py` | 打分 |
-| `docs/design.md`、`docs/prd.md` | 设计稿和一页产品说明 |
+| `data/exam_b/`、`results/exam/` | 考题乙、标准答案、冻结版交的卷、两道考题的成绩 |
+| `eval/` | `score.py` 给练习题打分，`exam_b.py` 给考题乙打分 |
+| `docs/design.md`、`docs/prd.md`、`docs/practice.md` | 设计稿、一页产品说明、练习题的成绩 |
 
 邮箱的文件格式沿用公开题目 CommerceAgentBench（作者 Accio-org，CC BY 4.0，https://github.com/Accio-org/CommerceAgentBench ）。`data/public_task_tables/tables.json` 由它的 `landed_cost_reference.md` 改写成表格。题目里的邮件不在本仓。
 
-代码 MIT 许可。作者 Wenjie Luo（GitHub LUOaini1213）。练习邮件、标准答案和程序由 AI 助手编写。
+代码 MIT 许可。作者 Wenjie Luo（GitHub LUOaini1213）。练习邮件、考题乙、标准答案和程序由 AI 助手编写。
 
 ## English summary
 
 This tool turns supplier quotation emails into one comparison table. A small local model (qwen3.5:4b) only copies exact phrases from each email. Plain code drops any phrase that is not in the email, converts units and price steps, applies corrections and withdrawals in date order, merges senders that share at least two company details, and adds the freight, insurance, customs and tax that the buyer still has to pay under the quoted delivery term (Incoterms 2020). If a needed term is missing, the tool gives no price. It says what is missing and drafts the question, in Chinese or English. It never sends anything.
 
-All emails and companies are simulated. Over 96 suppliers in several batches, each scored on the first look before any fix, it read 744 of 789 stated terms correctly (94.2%), found 51 of 54 missing terms, and wrongly gave a price to 1 of 47 suppliers with a missing term. Keyword rules alone reached 729 of 789 (92.3%), 47 of 54 and 4. Some emails were written by the same AI assistant that wrote the code, others by two different small models; no real buyer has used the tool. Freight and tax figures are assumptions; exchange rates are ECB reference rates of 28 December 2026.
+All emails and companies are simulated. The code was frozen and then examined once by a separate AI assistant session, on 40 suppliers written by a third session. It read 376 of 384 stated terms correctly (97.9%, pass mark 95%), found 15 of 18 missing terms (83.3%, pass mark 90%), and still gave a price to 3 of 17 suppliers with a missing term (pass mark 2%). So it passed one of three marks. Keyword rules without the model did almost as well (368 of 384, and the same two misses). On part of one public task from CommerceAgentBench (Accio-org, CC BY 4.0) it judged 17 of 20 suppliers correctly but chose the wrong one; this is not an official benchmark score. The errors were fixed afterwards, and scores after the fix are marked as such. No real buyer has used the tool. Freight and tax figures are assumptions; exchange rates are ECB reference rates of 28 December 2026.

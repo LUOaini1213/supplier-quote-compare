@@ -68,6 +68,24 @@ def results(llm: LLM) -> tuple[dict[str, str], dict]:
     return files, {"scores": scores, "runs": runs}
 
 
+def exam(llm: LLM) -> dict:
+    """考题乙：冻结版交的卷重新打一遍分；现在的程序再答一遍（看过考题以后，不算成绩）。考题甲只有存下来的数，不在仓里重算。"""
+    from eval.exam_b import STORED, answer, load, marks
+    names = {"read": "关键条款读对", "found": "缺项找出来", "priced": "缺条款却给了确定价格", "verdict": "结论判对", "cost": "可比的里到手成本误差1%内", "chosen": "选对供应商"}
+
+    def short(m: dict) -> dict:
+        out = {}
+        for k, zh in names.items():
+            frac, _, pct = m[zh].partition(" = ")
+            out[k] = {"n": int(frac.split("/")[0]), "of": int(frac.split("/")[1]), "pct": pct}
+        return {**out, "passed": m["及格线"], "wrong": m["读错的"], "misjudged": m["判错的"]}
+    frozen = {m: load(STORED / f"b_{m}_frozen.json") for m in METHODS if (STORED / f"b_{m}_frozen.json").exists()}
+    b = {"note": "考题乙。frozen 是正式成绩，用考前封存的标准答案打；frozen_with_corrected_key 是改正了一格漏标以后；after_seeing_the_exam 是看过考题、改过程序以后，不能当成绩",
+         "frozen": {m: short(marks(r, corrected=False)) for m, r in frozen.items()}, "frozen_with_corrected_key": {"full": short(marks(frozen["full"]))},
+         "after_seeing_the_exam": {m: short(marks(answer(m, llm))) for m in ("full", "rules")}}
+    return b
+
+
 def truth(r: str) -> dict:
     return json.loads((ROOT / "data" / "dev" / r / "truth.json").read_text(encoding="utf-8"))
 
@@ -148,7 +166,13 @@ def with_basis(res: dict, folder: pathlib.Path, method: str, llm: LLM) -> dict:
     return {**res, "companies": [{**c, "basis": cost.get(tuple(c["mail_ids"]))} for c in res["companies"]]}
 
 
-def page(runs: dict, method: str = "full", llm: LLM | None = None) -> str:
+def exam_words(b: dict) -> str:
+    f = b["frozen"]["full"]
+    return (f"程序冻结以后，用别人出的 40 家模拟报价考了一次。写明的条款读对 {f['read']['n']} / {f['read']['of']}（{f['read']['pct']}，要求 95%）；缺的条款找出 {f['found']['n']} / {f['found']['of']}（{f['found']['pct']}，要求 90%）；"
+            f"{f['priced']['of']} 家缺条款的里面，有 {f['priced']['n']} 家还是给了价格（要求不超过 2%，也就是一家都不能有）。三条及格线只过了 {sum(f['passed'].values())} 条。")
+
+
+def page(runs: dict, method: str = "full", llm: LLM | None = None, exam_text: str = "") -> str:
     t = load_tables()
     places = {k: ZH.get(k) or next((a for a in v["aliases"] if re.search("[\u4e00-\u9fa5]", a)), k) for k, v in t["places"].items()}
     lanes = {**{f"{a}>{b}": f"{x}到{y}" for a, x in REGION.items() for b, y in REGION.items()}, "port": "在港口城市", "inland": "在内地", **LAND}
@@ -164,7 +188,7 @@ def page(runs: dict, method: str = "full", llm: LLM | None = None) -> str:
     data = {"sets": sets, "fx": t["fx_to_usd"], "fx_date": t["fx_source"]["date"], "rate_note": t["note"], "places_zh": places, "terms_zh": TERMS, "lanes_zh": lanes}
     html = (ROOT / "web" / "template.html").read_text(encoding="utf-8")
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    return html.replace("/*ENGINE*/", (ROOT / "web" / "engine.js").read_text(encoding="utf-8")).replace("/*DATA*/", js)
+    return html.replace("<!--EXAM-->", exam_text).replace("/*ENGINE*/", (ROOT / "web" / "engine.js").read_text(encoding="utf-8")).replace("/*DATA*/", js)
 
 
 def fill(template: str, facts: dict) -> str:
@@ -182,9 +206,10 @@ def fill(template: str, facts: dict) -> str:
     return re.sub(r"\{\{([^}]+)\}\}", one, template)
 
 
-def readme(scores: dict) -> str:
+def readme(scores: dict, name: str = "README") -> str:
     facts = {**scores}
     facts["mutation"] = json.loads((ROOT / "results" / "mutation.json").read_text(encoding="utf-8"))
+    facts["a"] = json.loads((ROOT / "results" / "exam" / "a_scores.json").read_text(encoding="utf-8"))
     facts["first"] = json.loads((ROOT / "results" / "first_looks.json").read_text(encoding="utf-8"))
     groups = [g for g in facts["first"].values() if isinstance(g, dict)]
     keys = ("companies", "stated_fields", "right_fields", "missing_terms", "missing_found", "companies_with_missing", "firm_price_given", "verdict_right")
@@ -193,7 +218,7 @@ def readme(scores: dict) -> str:
         m["field_accuracy"] = m["right_fields"] / m["stated_fields"]
         m["missing_recall"] = m["missing_found"] / m["missing_terms"]
         m["firm_price_when_missing"] = m["firm_price_given"] / m["companies_with_missing"]
-    return fill((ROOT / "docs" / "README.template.md").read_text(encoding="utf-8"), facts)
+    return fill((ROOT / "docs" / f"{name}.template.md").read_text(encoding="utf-8"), facts)
 
 
 def save_answers(llm: LLM) -> None:
@@ -210,11 +235,12 @@ def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     llm = LLM(budget=0.001)                           # 只用存好的回答，不会去叫大模型
     files, got = results(llm)
+    b = got["scores"]["b"] = exam(llm)
+    files["results/exam/b_scores.json"] = dump(b)
     if "--save" in sys.argv:
         save_answers(llm)
-    files["docs/index.html"] = page(got["runs"])
-    if (ROOT / "docs" / "README.template.md").exists():
-        files["README.md"] = readme(got["scores"])
+    files["docs/index.html"] = page(got["runs"], exam_text=exam_words(b))
+    files["README.md"], files["docs/practice.md"] = readme(got["scores"]), readme(got["scores"], "practice")
     bad = []
     for name, text in files.items():
         p = ROOT / name

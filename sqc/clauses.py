@@ -148,7 +148,7 @@ def _tokens(line: str) -> list[dict]:
             out.append({"k": "per", "n": 1, "of": None, "u": "each", "s": m.start(), "e": m.end(), "word": "each"})
         elif g["range"]:
             mul = 1000 if g["rk"] else 1
-            out.append({"k": "qty", "v": to_number(g["r1"], True) * mul, "s": m.start(), "e": m.end(), "sure": True})
+            out.append({"k": "qty", "v": to_number(g["r1"], True) * mul, "hi": to_number(g["r2"], True) * mul, "s": m.start(), "e": m.end(), "sure": True})
         elif g["qty"]:
             below = bool(g["dn"] or re.search(r"(?:under|below|less than|fewer than|up to|不到|小于|低于)\s*$", line[:m.start()], I))
             over = bool(g["qu"]) and (g["ge"] == ">" or bool(re.search(r"(?:above|over|more than|exceeding|超过|大于|高于)\s*$", line[:m.start()], I)))
@@ -204,10 +204,10 @@ def read_prices(line: str, req: dict, packs: dict, trusted: bool = False) -> lis
             q = next((x for x in toks if x["k"] == "qty" and m["e"] <= x["s"] < hi and x.get("sure")), None)
         else:
             q = next((x for x in reversed(toks) if x["k"] in ("qty", "bare") and lo <= x["s"] < m["s"]), None)
-        if q and per and n and q["v"] == n:           # “每箱 20 个”里的 20 不是购买数量
+        if q and per and n and q["v"] == n and not q.get("hi"):      # “每箱 20 个”里的 20 不是购买数量；“1-2,999 件”是一档
             q = None
         out.append({"amount": m["v"], "currency": m["cur"], "per": n, "missing": miss, "per_word": (per or {}).get("word", ""),
-                    "min_qty": None if not q else 1 if q.get("below") else q["v"], "old": bool(OLD_AFTER.search(t[m["e"]:m["e"] + 24]) or OLD_BEFORE.search(t[max(0, m["s"] - 24):m["s"]])), "text": t[m["s"]:m["e"]].strip()})
+                    "min_qty": None if not q else 1 if q.get("below") else q["v"], "max_qty": None if not q else q["v"] if q.get("below") else q["hi"] if q.get("hi", 0) > q["v"] else None, "old": bool(OLD_AFTER.search(t[m["e"]:m["e"] + 24]) or OLD_BEFORE.search(t[max(0, m["s"] - 24):m["s"]])), "text": t[m["s"]:m["e"]].strip()})
     return out
 
 
@@ -217,7 +217,7 @@ def currency_near(line: str) -> str | None:
 
 
 BANKISH = re.compile(r"account|bank|swift|iban|beneficiary|收款|账户|账号|户名|开户|汇款路线", I)
-PRICEISH = re.compile(r"price|quot|offer|figure|amount|currency|rate|单价|报价|价格|币种|价|计价|\b(?:EXW|FCA|FOB|CFR|CIF|DAP|DDP)\b", I)
+PRICEISH = re.compile(r"\bper (?:piece|pc|pcs|unit|set|each)\b|/\s?(?:piece|pc|unit)|price|quot|offer|figure|amount|currency|rate|单价|报价|价格|币种|价|计价|\b(?:EXW|FCA|FOB|CFR|CIF|DAP|DDP)\b", I)
 
 
 def stated_currency(text: str) -> tuple[str, str] | None:
@@ -503,11 +503,12 @@ CERT_ALIASES = {
     "ISO 13485": r"\bISO\s*-?13485\b", "IATF 16949": r"\bIATF\s*-?16949\b", "GOTS": r"\bGOTS\b", "OEKO-TEX": r"\boeko[\s-]?tex\b", "GRS": r"\bGRS\b", "BSCI": r"\bBSCI\b",
     "SEDEX": r"\bSEDEX\b|\bSMETA\b", "UKCA": r"\bUKCA\b", "PSE": r"\bPSE\b", "KC": r"(?<![A-Za-z])KC(?![A-Za-z])", "CCC": r"\b(?:CCC|3C)\b", "ETL": r"\bETL\b", "SAA": r"\bSAA\b",
     "BIFMA": r"\bBIFMA\b", "EN71": r"\bEN\s*-?71\b", "CPSIA": r"\bCPSIA\b", "SGS": r"\bSGS\b", "TUV": r"\bT[UÜ]V\b", "GS": r"(?<![A-Za-z])GS(?![A-Za-z1])", "CB": r"(?<![A-Za-z])CB(?![A-Za-z])",
-    "UN38.3": r"\bUN\s*38\.3\b", "BRC": r"\bBRC(?:GS)?\b", "HACCP": r"\bHACCP\b", "BIS": r"\bBIS\b", "ENERGY STAR": r"\benergy star\b"}
+    "UN38.3": r"\bUN\s*38\.3\b", "ENEC": r"\bENEC\b", "RCM": r"\bRCM\b", "VDE": r"\bVDE\b", "SASO": r"\bSASO\b", "EAC": r"(?<![A-Za-z])EAC(?![A-Za-z])", "BRC": r"\bBRC(?:GS)?\b", "HACCP": r"\bHACCP\b", "BIS": r"\bBIS\b", "ENERGY STAR": r"\benergy star\b"}
 NO_CERT = re.compile(r"没有|还没|没做|没办|没测|没过|未做|未测|送检|暂无|尚未|未取得|未办|在做|在办|办理中|申请中|正在|需要另外|另外申请|过期|不能提供|无法提供|not possible|not available|no longer|\bnot\b|\bno\b(?!\.?\s*[:#]?\s*[A-Za-z]{0,4}[-\s]?\d)|without|pending|"
-                     r"in progress|in process|under way|underway|applying|applied for|application|expired|expected|cannot|can't|don't|do not|yet to|haven't|not yet|to be issued|planned", I)
+                     r"in progress|in process|going on|on-?going|under test|still testing|being tested|测试中|检测中|认证中|under way|underway|applying|applied for|application|expired|expected|cannot|can't|don't|do not|yet to|haven't|not yet|to be issued|planned", I)
 
 
+NOT_YET = re.compile(r"(?:do not|don't|does not|doesn't|haven't|have not|has not)\s+(?:yet\s+)?(?:have|hold|got|get|received?)[^,;。]{0,16}(?:certificate|report|approval|\bit\b)|(?:没有|还没|未)[^,;。]{0,8}(?:证书|报告|拿到|下来|出来)", I)
 ASK_CERT = re.compile(r"if (?:you )?(?:need|require)|do you (?:need|require)|if required|需要[^,;。]{0,20}的话|如需|如果要|如果需要|要不要|是否需要|需不需要|可以办|能办|可以去办|can (?:apply|be arranged|arrange|obtain|get)|"
                       r"to be confirmed|\btbc\b|will confirm|再确认|确认一下|回头", I)
 
@@ -526,13 +527,24 @@ def clause_asks(text: str, clause: str) -> bool:
     return i >= 0 and bool(re.match(r"[^.;。\n]{0,40}\?", text[i + len(clause):])) or clause.strip().endswith("?")
 
 
+def _cert_clauses(t: str) -> list[tuple[bool, str]]:
+    """切成小句；前面一个数说明这是不是新的一句。"""
+    out = []
+    for sent in re.split(r"[;。\n]|(?<!\bno)(?<!\bNo)\.\s", t):
+        out += [(i == 0, x) for i, x in enumerate(re.split(r",|\bbut\b|但是?|不过", sent))]
+    return out
+
+
 def read_certificates(text: str, req: dict) -> dict | None:
     """{held: [...], lacking: [...], vague: [...]}。同一小句里有“还没、在办、no、expired”之类，算没有。"""
     t = plain(text)
     asked = [a.strip() for x in req.get("rules", {}).get("required_certificates", []) for a in x.split("|")]      # "BSCI|SEDEX"：有一样就行
     names = list(dict.fromkeys([*asked, *CERT_ALIASES]))
-    held, lacking, vague = [], [], []
-    for clause in re.split(r"[,;。\n]|(?<!\bno)(?<!\bNo)\.\s|\bbut\b|但是?|不过", t):
+    held, lacking, vague, just = [], [], [], []
+    for end, clause in _cert_clauses(t):
+        if just and NOT_YET.search(clause) and not any(re.search(cert_pattern(n), clause, I) for n in names):
+            held, lacking = [x for x in held if x not in just], lacking + just      # “RCM 在实验室，我们还没有证书”：后半句说的是前面那张
+        fresh, just = True, [] if end else just       # just：离得最近、点了名的那一小句里的证书
         for name in names:
             if name not in asked and any(name.upper() == a.split(":")[0].strip().upper() for a in asked):
                 continue                              # 同一个证书只认一次
@@ -550,6 +562,7 @@ def read_certificates(text: str, req: dict) -> dict | None:
                 if year.group() != canon.split(":")[1].strip():
                     lacking.append(canon)
                     continue
+            just, fresh = [*([] if fresh else just), canon], False
             (lacking if NO_CERT.search(clause) else vague if ASK_CERT.search(clause) or clause_asks(t, clause) else held).append(canon)
     held = [x for x in dict.fromkeys(held) if x not in lacking]
     if not held and not lacking and not vague:

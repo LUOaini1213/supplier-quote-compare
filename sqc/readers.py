@@ -20,7 +20,8 @@ WITHDRAW = re.compile(r"\bwithdraw|\bwithdrawn\b|(?:disregard|ignore|cancel|void
                       r"作废|撤回|撤销报价|取消(?:本次|这次|之前的)?报价|无法供货|供不了货|接不了单|不能接单|不再(?:生产|供应)", I)
 GO_BACK = re.compile(r"(?:original|earlier|first|previous|prior|initial)\s+(?:\w+\s+){0,2}(?:quot\w+|offer|price|sheet|terms|proposal)[^.\n]{0,40}(?:stands?|remains?|holds?|still (?:valid|applies)|applies|is binding|in force)|"
                      r"(?:go|going) back to (?:our|the) (?:original|earlier|first|previous)|revert(?:ing)? to (?:our|the) (?:original|earlier|first|previous)|"
-                     r"(?:原来|最初|原先|第一[次份封]|之前|上[次一]?[次份封]?)的?(?:那[份封])?(?:报价|价格)[^。\n]{0,8}(?:为准|继续有效|仍然有效|还有效)|恢复原报价|(?:还是|仍)按(?:原|最初|之前|第一)", I)
+                     r"(?:原来|最初|原先|第一[次份封]|之前|上[次一]?[次份封]?)的?(?:那[份封])?(?:报价|价格)[^。\n]{0,8}(?:为准|继续有效|仍然有效|还有效)|恢复原报价|(?:还是|仍)按(?:原|最初|之前|第一)|(?:还是|仍|继续)按[^。\n]{0,16}(?:报价|价格)[^。\n]{0,6}(?:执行|为准|走)|(?:报价[函单]?|价格)[^。\n]{0,4}(?:继续|仍然?|依然|还)有效|"
+                     r"(?:quot\w+|offer|sheet)\s+(?:dated|of|from)\s+[^.\n]{0,24}(?:stands?|remains?|still (?:valid|applies|holds)|is (?:still )?valid|applies|in force)", I)
 # 收回的是后来那次改价，不是整个报价
 UNDO = re.compile(r"(?:withdraw\w*|retract\w*|scrap|cancel|disregard|ignore|void|drop|take back)\s+(?:(?:our|the|my|that|this|those)\s+)?(?:\w+\s+){0,2}?(?:revis\w+|improved|updated?|new|second|latest|last|amended|reduced)\b|"
                   r"(?:revis\w+|improved|updated|new|second|latest|amended|reduced)\s+(?:\w+\s+){0,2}(?:is|are|was|were)\s+(?:withdrawn|cancelled|void|no longer valid|retracted)|"
@@ -84,7 +85,7 @@ NOT_LEAD = re.compile(r"warrant|guarantee|质保|保修|保用|[保包](?:[一�
 MUST_NOT = re.compile(r"warrant|guarantee|质保|保修|保用|valid|有效|(?:sample|样品|打样)(?![^,;。]{0,12}(?:approv|confirm|确认|封样|ok))", I)
 TIME = re.compile(r"\d+(?:\s*(?:-|to|~|至|到)\s*\d+)?[\s-]*(?:working |calendar |business |个)?(?:days?|weeks?|wks?|months?|天|日(?!期)|工作日|周|星期|礼拜|个月)", I)
 PAY = re.compile(r"payment|deposit|advance|\bt/?t\b|\bl/?c\b|letter of credit|net \d+|up\s?front|\bdown\b|days credit|付款|定金|订金|预付|月结|款到|先付|尾款|余款|信用证|账期|三七|四六|五五开|\d\s*%[^\n]{0,24}(?:before|on order|with order|发货前|出货前)", I)
-MOQ = re.compile(r"(?<![A-Za-z])moq(?![A-Za-z])|minimum|\bmin\.?\s|at least|起订|订货量|订单量|订购数量|订购量|起做|最少|最低|最小|起批|in lots of|smallest|(?:start|begin) (?:from|at)|(?:won't|don't|do not|cannot|can't) (?:run|make|take|accept|go) (?:fewer|less|below|under)|fewer than|就不接|we (?:need|require|ask for)\b[^.;,]{0,14}\d[^.;]{0,16}(?:or more|minimum|at least)|(?<=[张个只台支把件万套条包\d])\s?起(?![来初])", I)
+MOQ = re.compile(r"(?<![A-Za-z])moq(?![A-Za-z])|minimum|\bmin\.?\s|at least|起订|订货量|订单量|订购数量|订购量|起做|最少|最低|最小|起批|in lots of|smallest|(?:start|begin) (?:from|at)|(?:won't|don't|do not|cannot|can't) (?:run|make|take|accept|go) (?:fewer|less|below|under)|fewer than|就不接|接单|\bfrom \d[\d,]* ?(?:pcs|pieces|units|sets) (?:up )?we (?:can )?(?:accept|take)|accept (?:the |an |your )?orders?|we (?:need|require|ask for)\b[^.;,]{0,14}\d[^.;]{0,16}(?:or more|minimum|at least)|(?<=[张个只台支把件万套条包\d])\s?起(?![来初])", I)
 WARRANTY = re.compile(r"warrant|guarantee|\bcover\b|we (?:will )?replace|质保|保修|保用|质量保证|包换|保固|[保包](?:[一二两三四五六\d]+|半)\s*(?:年|个月)", I)
 VALID = re.compile(r"valid|expir|有效期|有效至|天内有效", I)
 EXTRA = re.compile(r"mould|mold|tooling|plate charge|setup|set-up|surcharge|handling fee|document(?:ation)? fee|模具费|刀模费|开模费|制版费|版费|附加费|手续费", I)
@@ -250,6 +251,10 @@ def read_by_model(mail: dict, text: str, req: dict, llm) -> dict:
             q[f].append(found)
     # 大模型没抄到的，用关键词再找一遍。单价不补：别的型号、样品的价容易混进来
     again = read_by_rules(mail, text, req, loose=False)["quotes"]
+    said = lambda xs: {n for x in xs for bag in (c.read_certificates(x, req) or {}).values() for n in bag}
+    known = said(q["certificates"])
+    more = [x for x in again["certificates"] if q["certificates"] and said([x]) - known]      # 证书分两句写、它只抄了一句的，把另一句也拿来
+    q["certificates"] += more
     filled = [f for f in FIELDS if f not in ("price_lines", "extra_costs") and not q[f] and again[f]]
     for f in filled:
         q[f] = [x for x in again[f] if fits(f, x, whole)]
@@ -260,4 +265,4 @@ def read_by_model(mail: dict, text: str, req: dict, llm) -> dict:
     product = clean_find(raw.get("product", ""), whole) if raw.get("product") else None
     kind = kind_by_rules(text, q["price_lines"], bool(q["trade_term"]))
     return {"kind": kind, "quotes": q, "dropped": dropped, "by": "model", "company": company, "status": status, "product": product,
-            "filled": [f for f in filled if q[f]]}
+            "filled": [f for f in filled if q[f]] + (["certificates"] if more else [])}

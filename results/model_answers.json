@@ -48,6 +48,52 @@
 "status": ""
 }
 },
+"0321ed95669fa7b717fc669c": {
+"model": "qwen3.5:4b",
+"seconds": 10.0,
+"prompt_tokens": 711,
+"answer_tokens": 205,
+"answer": {
+"product": "mailer box",
+"price_lines": [
+"5,000 to 9,999      0.376",
+"10,000 to 49,999    0.345",
+"50,000 and above    0.324"
+],
+"trade_term": "FOB Yantian, Shenzhen",
+"moq": "5,000 pcs",
+"lead_time": "21 days after artwork approval",
+"payment": "net 30 days",
+"warranty": "12 months against print fading",
+"certificates": "FSC",
+"valid_until": "",
+"extra_costs": [],
+"company": "Dongguan Foldcrane Packaging Co., Ltd",
+"status": ""
+}
+},
+"03e12bf07fa2917c7e4093fa": {
+"model": "qwen3.5:4b",
+"seconds": 17.8,
+"prompt_tokens": 635,
+"answer_tokens": 184,
+"answer": {
+"product": "90 degree wall to glass hinge in SUS304",
+"price_lines": [
+"US$6.32/pc FOB Ningbo"
+],
+"trade_term": "FOB Ningbo",
+"moq": "MOQ 2000 pcs",
+"lead_time": "Delivery time 45-50 days",
+"payment": "Payment: 20% deposit by T/T, balance 80% before shipment",
+"warranty": "Warranty 2 years",
+"certificates": "We are ISO 9001 certified factory",
+"valid_until": "",
+"extra_costs": [],
+"company": "Wenzhou Oudi Hardware Co., Ltd",
+"status": ""
+}
+},
 "0415f9fc19db1b107e6b2255": {
 "model": "qwen3.5:4b",
 "seconds": 7.7,
@@ -201,6 +247,30 @@
 "valid_until": "",
 "extra_costs": [],
 "company": "Oakline Trading",
+"status": ""
+}
+},
+"0b614da6900ce29672a1af79": {
+"model": "qwen3.5:4b",
+"seconds": 7.4,
+"prompt_tokens": 622,
+"answer_tokens": 177,
+"answer": {
+"product": "L bracket 200 x 150 x 3 mm",
+"price_lines": [
+"USD 0.857 per piece FOB Shanghai"
+],
+"trade_term": "FOB Shanghai",
+"moq": "20,000 pieces per size",
+"lead_time": "4 weeks",
+"payment": "30% deposit, 70% on copy B/L",
+"warranty": "",
+"certificates": "ISO9001, BSCI",
+"valid_until": "",
+"extra_costs": [
+"because we have to book a full zinc bath"
+],
+"company": "Shanghai Featherstone Fixings Co., Ltd",
 "status": ""
 }
 },
@@ -391,6 +461,30 @@
 "status": ""
 }
 },
+"1ec7bde2d48e0e269089063e": {
+"model": "qwen3.5:4b",
+"seconds": 9.9,
+"prompt_tokens": 663,
+"answer_tokens": 213,
+"answer": {
+"product": "LED Panel Light 600x600mm 40W 4000K",
+"price_lines": [
+"300–999 pcs      US$15.05",
+"1000–2999 pcs    US$13.81",
+"≥3000 pcs        US$12.98"
+],
+"trade_term": "FOB Shenzhen",
+"moq": "300 pcs",
+"lead_time": "20 days / 20天",
+"payment": "L/C at sight",
+"warranty": "3 years / 三年",
+"certificates": "CE, RoHS",
+"valid_until": "",
+"extra_costs": [],
+"company": "Shenzhen Glowgravel Lighting Co., Ltd",
+"status": ""
+}
+},
 "20e145c66c8446d519d5a3a4": {
 "model": "qwen3.5:4b",
 "seconds": 7.8,
@@ -463,6 +557,28 @@
 "landed_cost_per_unit": null
 }
 },
+"2871c477f2b1049d379bf2d5": {
+"model": "qwen3.5:4b",
+"seconds": 7.0,
+"prompt_tokens": 560,
+"answer_tokens": 145,
+"answer": {
+"product": "淋浴房合页",
+"price_lines": [
+"44.93元一个"
+],
+"trade_term": "",
+"moq": "1000个",
+"lead_time": "4周",
+"payment": "先付20%，出货前付80%",
+"warranty": "保修三年",
+"certificates": "ISO9001、SGS盐雾报告都可以提供",
+"valid_until": "",
+"extra_costs": [],
+"company": "中山橘灯五金",
+"status": ""
+}
+},
 "29de12d4a0e224d3d1a939e1": {
 "model": "qwen3.5:4b",
 "seconds": 6.8,
@@ -529,6 +645,28 @@
 "status": ""
 }
 },
+"2ab623f8f2688b0c952780b3": {
+"model": "qwen3.5:4b",
+"seconds": 7.8,
+"prompt_tokens": 575,
+"answer_tokens": 154,
+"answer": {
+"product": "飞机盒 250*180*80 双色印",
+"price_lines": [
+"228元/百个"
+],
+"trade_term": "EXW Yiwu",
+"moq": "三千个",
+"lead_time": "20天交货",
+"payment": "定金两成，提货前付清",
+"warranty": "",
+"certificates": "FSC有的，ISO9001也有",
+"valid_until": "",
+"extra_costs": [],
+"company": "义乌麦垛纸箱厂",
+"status": ""
+}
+},
 "2aca0f5432710408af3e93a0": {
 "model": "qwen3.5:4b",
 "seconds": 19.5,
@@ -570,6 +708,120 @@
 "valid_until": "",
 "extra_costs": [],
 "company": "远途户外用品有限公司",
+"status": ""
+}
+},
+"2f35c91e2b1553cf78a879af": {
+"model": "qwen3.5:4b",
+"seconds": 9.7,
+"prompt_tokens": 706,
+"answer_tokens": 201,
+"answer": {
+"product": "90° wall-to-glass shower hinge",
+"price_lines": [
+"500 - 999 | 8.73",
+"1,000 - 4,999 | 8.01",
+"5,000 + | 7.53"
+],
+"trade_term": "FOB Shenzhen",
+"moq": "500 pieces",
+"lead_time": "28 days",
+"payment": "30% deposit, balance against copy of bill of lading",
+"warranty": "24 months",
+"certificates": "ISO 9001",
+"valid_until": "",
+"extra_costs": [],
+"company": "Foshan Moorstone Glass Hardware Co., Ltd",
+"status": ""
+}
+},
+"307ef4284d7dd35d1bfecd26": {
+"model": "qwen3.5:4b",
+"seconds": 19.6,
+"prompt_tokens": 614,
+"answer_tokens": 215,
+"answer": {
+"product": "12V 2A 电源适配器（澳规插头）/ power adapter, AU plug",
+"price_lines": [
+"1000-2999pcs   USD2.20",
+"3000-9999pcs   USD2.02",
+"10000pcs+      USD1.90"
+],
+"trade_term": "",
+"moq": "MOQ 1000pcs",
+"lead_time": "lead time 3 weeks",
+"payment": "付款可以 Net 30，我们有做信保",
+"warranty": "warranty 36 months",
+"certificates": "RCM、CE 证书都齐",
+"valid_until": "",
+"extra_costs": [],
+"company": "Zhongshan Starraft Electric",
+"status": ""
+}
+},
+"30e6e4bebde21d3501546261": {
+"model": "qwen3.5:4b",
+"seconds": 6.4,
+"prompt_tokens": 532,
+"answer_tokens": 160,
+"answer": {
+"product": "L型钢支架 200*150*3",
+"price_lines": [
+"7.19/个 FOB天津新港"
+],
+"trade_term": "FOB天津新港",
+"moq": "3000个起订",
+"lead_time": "25天出货",
+"payment": "30%订金 70%见提单copy",
+"warranty": "",
+"certificates": "有ISO9001",
+"valid_until": "",
+"extra_costs": [],
+"company": "天津榫月五金厂",
+"status": ""
+}
+},
+"30ed7ccb50736482cfa3ff8d": {
+"model": "qwen3.5:4b",
+"seconds": 6.8,
+"prompt_tokens": 535,
+"answer_tokens": 131,
+"answer": {
+"product": "澳规适配器 12V 2A",
+"price_lines": [
+"单价改成 USD 2.52/pc"
+],
+"trade_term": "FOB 宁波",
+"moq": "",
+"lead_time": "",
+"payment": "",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "宁波灰雁电源有限公司",
+"status": "前面的 2.65 作废"
+}
+},
+"320a9f970e19808aa25f4952": {
+"model": "qwen3.5:4b",
+"seconds": 7.9,
+"prompt_tokens": 606,
+"answer_tokens": 158,
+"answer": {
+"product": "glass hinge 90 degree",
+"price_lines": [
+"FOB Guangzhou USD 7.14 each"
+],
+"trade_term": "FOB Guangzhou",
+"moq": "500 pcs",
+"lead_time": "25 days",
+"payment": "T/T 20% deposit and 80% before shipping",
+"warranty": "",
+"certificates": "ISO9001 and SGS salt spray test report",
+"valid_until": "",
+"extra_costs": [],
+"company": "Zhaoqing Reedbank Hardware Co., Ltd",
 "status": ""
 }
 },
@@ -734,6 +986,30 @@
 "status": ""
 }
 },
+"3c868fb071e5060cc0ee606c": {
+"model": "qwen3.5:4b",
+"seconds": 10.9,
+"prompt_tokens": 695,
+"answer_tokens": 230,
+"answer": {
+"product": "BH-24W-AU adapter (12V 2A, SAA plug)",
+"price_lines": [
+"1,000 - 2,999 pcs: USD 2.53",
+"3,000 - 9,999 pcs: USD 2.32",
+"from 10,000 pcs: USD 2.18"
+],
+"trade_term": "FOB Shenzhen",
+"moq": "1,000 pcs",
+"lead_time": "25-28 days",
+"payment": "20% deposit, 80% before delivery",
+"warranty": "3 years warranty",
+"certificates": "RCM approved, ISO9001 factory",
+"valid_until": "",
+"extra_costs": [],
+"company": "Shenzhen Blueherring Power Technology Co., Ltd",
+"status": ""
+}
+},
 "3d3d8a875ff80c2d22c28ae7": {
 "model": "qwen3.5:4b",
 "seconds": 27.5,
@@ -843,6 +1119,26 @@
 "extra_costs": [],
 "company": "Mercer & Cole Promotions Ltd",
 "status": ""
+}
+},
+"42dbb7a39ec2b337ec3676a1": {
+"model": "qwen3.5:4b",
+"seconds": 6.2,
+"prompt_tokens": 542,
+"answer_tokens": 92,
+"answer": {
+"product": "",
+"price_lines": [],
+"trade_term": "",
+"moq": "",
+"lead_time": "",
+"payment": "",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "宁波极昼光电有限公司",
+"status": "撤回"
 }
 },
 "4314783e6b9d81a797968148": {
@@ -982,6 +1278,28 @@
 "status": ""
 }
 },
+"48f2a9ae29b80e5f0facc322": {
+"model": "qwen3.5:4b",
+"seconds": 7.2,
+"prompt_tokens": 584,
+"answer_tokens": 183,
+"answer": {
+"product": "L 型支架 200×150×3",
+"price_lines": [
+"单价 RMB 6.47"
+],
+"trade_term": "FOB 天津",
+"moq": "最低 3000 件",
+"lead_time": "要看排产，年前单子比较多，定了再跟您确认",
+"payment": "预付 30%，余款 70% 凭提单复印件",
+"warranty": "质保 12 个月",
+"certificates": "ISO9001 证书齐全",
+"valid_until": "",
+"extra_costs": [],
+"company": "沧州铎山钢构配件有限公司",
+"status": ""
+}
+},
 "493e04fea6117ddfbb5c1b12": {
 "model": "qwen3.5:4b",
 "seconds": 7.9,
@@ -1024,6 +1342,28 @@
 "extra_costs": [],
 "company": "宁波舒展运动用品有限公司",
 "status": ""
+}
+},
+"4a7751a1b3fb46435a42c4a9": {
+"model": "qwen3.5:4b",
+"seconds": 6.7,
+"prompt_tokens": 549,
+"answer_tokens": 128,
+"answer": {
+"product": "淋浴房玻璃门合页",
+"price_lines": [
+"1000-4999个这一档应该是 59.36 元"
+],
+"trade_term": "",
+"moq": "",
+"lead_time": "",
+"payment": "",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "广州栈桥卫浴配件有限公司",
+"status": "更正"
 }
 },
 "4c8b064e0f23dbed7528462d": {
@@ -1158,6 +1498,52 @@
 "status": ""
 }
 },
+"56b3d55bee53eb89e5f44724": {
+"model": "qwen3.5:4b",
+"seconds": 9.3,
+"prompt_tokens": 657,
+"answer_tokens": 210,
+"answer": {
+"product": "淋浴房玻璃门合页（90度，墙对玻璃）",
+"price_lines": [
+"500-999\t64.70",
+"1000-4999\t52.24",
+"5000以上\t55.80"
+],
+"trade_term": "EXW Guangzhou",
+"moq": "最少500个起订",
+"lead_time": "生产周期：40天",
+"payment": "订金20%，提货前付清80%",
+"warranty": "质保：两年",
+"certificates": "体系认证：ISO9001",
+"valid_until": "报价15天内有效",
+"extra_costs": [],
+"company": "广州栈桥卫浴配件有限公司",
+"status": ""
+}
+},
+"56e977bda733066b3333f143": {
+"model": "qwen3.5:4b",
+"seconds": 8.4,
+"prompt_tokens": 650,
+"answer_tokens": 168,
+"answer": {
+"product": "LED panel 600x600, 40W, 4000K",
+"price_lines": [
+"Unit price ........ USD 14.35"
+],
+"trade_term": "FOB Shenzhen",
+"moq": "200 pcs",
+"lead_time": "30 days",
+"payment": "30% deposit, 70% before shipment",
+"warranty": "24 months",
+"certificates": "CE, RoHS",
+"valid_until": "",
+"extra_costs": [],
+"company": "Dongguan Clear Eaves Lighting Co., Ltd",
+"status": ""
+}
+},
 "57bd663362aab41823c49f39": {
 "model": "qwen3.5:4b",
 "seconds": 7.1,
@@ -1177,6 +1563,28 @@
 "valid_until": "",
 "extra_costs": [],
 "company": "",
+"status": ""
+}
+},
+"5b075560eb9f35d7b348b3d1": {
+"model": "qwen3.5:4b",
+"seconds": 8.3,
+"prompt_tokens": 593,
+"answer_tokens": 167,
+"answer": {
+"product": "mailer box 250x180x80mm with two color printing",
+"price_lines": [
+"USD 0.253/pc FOB Qingdao"
+],
+"trade_term": "FOB Qingdao",
+"moq": "3,000 pcs",
+"lead_time": "20 days delivery",
+"payment": "30% deposit, 70% before shipment",
+"warranty": "",
+"certificates": "ISO9001 certified",
+"valid_until": "",
+"extra_costs": [],
+"company": "Qingdao Reefstone Packaging Co., Ltd",
 "status": ""
 }
 },
@@ -1340,6 +1748,30 @@
 "landed_cost_per_unit": 30.45
 }
 },
+"67b4c16a8b5bac8f89b0d862": {
+"model": "qwen3.5:4b",
+"seconds": 10.0,
+"prompt_tokens": 722,
+"answer_tokens": 240,
+"answer": {
+"product": "L shelf bracket 200 x 150 x 3 mm, hot-dip galvanized",
+"price_lines": [
+"2,000-4,999 pcs     USD 0.924 / pc",
+"5,000-19,999 pcs    USD 0.848 / pc",
+"20,000 pcs up       USD 0.796 / pc"
+],
+"trade_term": "FOB Ningbo",
+"moq": "2,000 pcs",
+"lead_time": "20 days after deposit",
+"payment": "30% T/T deposit, 70% against copy of B/L",
+"warranty": "",
+"certificates": "ISO 9001, BSCI",
+"valid_until": "",
+"extra_costs": [],
+"company": "Ningbo Whaletail Hardware Co., Ltd",
+"status": ""
+}
+},
 "681c79f9c098a56bf99a4579": {
 "model": "qwen3.5:4b",
 "seconds": 7.7,
@@ -1425,6 +1857,28 @@
 "valid_until": "",
 "extra_costs": [],
 "company": "",
+"status": ""
+}
+},
+"69cafccfe24f013654b85931": {
+"model": "qwen3.5:4b",
+"seconds": 19.5,
+"prompt_tokens": 583,
+"answer_tokens": 173,
+"answer": {
+"product": "600x600 40W 4000K",
+"price_lines": [
+"105.78 一个，人民币"
+],
+"trade_term": "EXW",
+"moq": "200 个起做",
+"lead_time": "25 天左右",
+"payment": "定金 30%，剩下 70% 见提单复印件付",
+"warranty": "按行业惯例来",
+"certificates": "CE、RoHS、ENEC 全套都有",
+"valid_until": "",
+"extra_costs": [],
+"company": "江门芒月照明",
 "status": ""
 }
 },
@@ -1586,6 +2040,28 @@
 "status": ""
 }
 },
+"743fb83c5711e457bd6e601e": {
+"model": "qwen3.5:4b",
+"seconds": 5.2,
+"prompt_tokens": 511,
+"answer_tokens": 113,
+"answer": {
+"product": "L 型钢支架",
+"price_lines": [
+"6.78"
+],
+"trade_term": "",
+"moq": "",
+"lead_time": "量定了就给你排",
+"payment": "",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "天津榫月五金厂",
+"status": ""
+}
+},
 "744bc8eaf69d525003034c8e": {
 "model": "qwen3.5:4b",
 "seconds": 6.9,
@@ -1734,6 +2210,94 @@
 "landed_cost_per_unit": null
 }
 },
+"7aae3f1d7a6781a266d0f558": {
+"model": "qwen3.5:4b",
+"seconds": 8.9,
+"prompt_tokens": 634,
+"answer_tokens": 177,
+"answer": {
+"product": "LED panel 600*600, 40W, 4000K",
+"price_lines": [
+"Unit price: 15.40 USD"
+],
+"trade_term": "CIF Rotterdam",
+"moq": "1,000 pcs",
+"lead_time": "5 weeks after deposit",
+"payment": "T/T 20% in advance, 80% against copy of B/L",
+"warranty": "36 months",
+"certificates": "CE, RoHS, ENEC",
+"valid_until": "",
+"extra_costs": [],
+"company": "Sao Dem Lighting JSC",
+"status": ""
+}
+},
+"7afefac6a9649b7f8da2b39a": {
+"model": "qwen3.5:4b",
+"seconds": 9.6,
+"prompt_tokens": 662,
+"answer_tokens": 181,
+"answer": {
+"product": "TP2412-AU, 12V 2A power adapter, Australian plug",
+"price_lines": [
+"HKD 20.26 per unit"
+],
+"trade_term": "CIF Sydney",
+"moq": "1,000 units",
+"lead_time": "40 days",
+"payment": "30% deposit with order, 70% against copy of bill of lading",
+"warranty": "two years",
+"certificates": "Approvals: RCM. Factory ISO 9001.",
+"valid_until": "",
+"extra_costs": [],
+"company": "Tidepool Power (HK) Ltd",
+"status": ""
+}
+},
+"7c3d8f6199c2e1fa6464b778": {
+"model": "qwen3.5:4b",
+"seconds": 7.6,
+"prompt_tokens": 562,
+"answer_tokens": 156,
+"answer": {
+"product": "250×180×80 双色飞机盒",
+"price_lines": [
+"¥2.06/个"
+],
+"trade_term": "FOB 深圳",
+"moq": "最少 1 万个",
+"lead_time": "大货 28 天",
+"payment": "即期信用证 L/C",
+"warranty": "",
+"certificates": "FSC、ISO9001 齐全",
+"valid_until": "",
+"extra_costs": [],
+"company": "中山棉田纸品有限公司",
+"status": ""
+}
+},
+"7d86c207072df00f300c4d2a": {
+"model": "qwen3.5:4b",
+"seconds": 7.7,
+"prompt_tokens": 566,
+"answer_tokens": 168,
+"answer": {
+"product": "90 deg wall-glass hinge, SS304",
+"price_lines": [
+"7.26 per pc FOB Guangzhou (Nansha)"
+],
+"trade_term": "FOB Guangzhou (Nansha)",
+"moq": "1000 pcs",
+"lead_time": "40 days",
+"payment": "Net 30 is fine for us",
+"warranty": "2 year warranty",
+"certificates": "ISO9001 + SGS report",
+"valid_until": "",
+"extra_costs": [],
+"company": "Jiangmen Saltmaple Hardware Co., Ltd",
+"status": ""
+}
+},
 "7e528602d780bed899cf1af9": {
 "model": "qwen3.5:4b",
 "seconds": 6.7,
@@ -1778,6 +2342,28 @@
 "status": ""
 }
 },
+"7f1c70c34b96d828d85f35a9": {
+"model": "qwen3.5:4b",
+"seconds": 8.2,
+"prompt_tokens": 553,
+"answer_tokens": 162,
+"answer": {
+"product": "12V 2A 澳规",
+"price_lines": [
+"FOB USD 2.65/pc"
+],
+"trade_term": "FOB",
+"moq": "MOQ 2000",
+"lead_time": "lead time 35 天",
+"payment": "30% deposit，70% 见提单 copy",
+"warranty": "质保两年",
+"certificates": "RCM、ISO9001 都有",
+"valid_until": "",
+"extra_costs": [],
+"company": "宁波灰雁电源有限公司",
+"status": ""
+}
+},
 "7f934df3ae3ff2b08dca9b27": {
 "model": "qwen3.5:4b",
 "seconds": 7.4,
@@ -1817,6 +2403,30 @@
 "valid_until": "",
 "extra_costs": [],
 "company": "苏州柔伽新材料有限公司",
+"status": ""
+}
+},
+"81136594228a387e68d9158d": {
+"model": "qwen3.5:4b",
+"seconds": 10.2,
+"prompt_tokens": 681,
+"answer_tokens": 223,
+"answer": {
+"product": "600x600 40W 4000K panel",
+"price_lines": [
+"300-999        15.52",
+"1000-2999      14.24",
+"3000 and up    13.39"
+],
+"trade_term": "FOB China main port",
+"moq": "300 pcs",
+"lead_time": "30-35 days",
+"payment": "30% deposit, 70% balance on copy of BL",
+"warranty": "5 years warranty",
+"certificates": "CE / RoHS / ISO9001 available",
+"valid_until": "",
+"extra_costs": [],
+"company": "Xiamen Egretlamp Optoelectronics Co., Ltd",
 "status": ""
 }
 },
@@ -1864,6 +2474,50 @@
 "status": ""
 }
 },
+"8271a3376cc0ccc6390a72ac": {
+"model": "qwen3.5:4b",
+"seconds": 7.4,
+"prompt_tokens": 599,
+"answer_tokens": 155,
+"answer": {
+"product": "L 型支架",
+"price_lines": [
+"FOB 价 1.01 美金/个"
+],
+"trade_term": "FOB",
+"moq": "3000 个",
+"lead_time": "38 天",
+"payment": "30% 定金，70% 见提单副本",
+"warranty": "产品保一年",
+"certificates": "ISO9001 有效期内",
+"valid_until": "",
+"extra_costs": [],
+"company": "青岛苔原金属制品有限公司",
+"status": ""
+}
+},
+"827a95d4d8bf7c0efb93b6cf": {
+"model": "qwen3.5:4b",
+"seconds": 6.4,
+"prompt_tokens": 548,
+"answer_tokens": 114,
+"answer": {
+"product": "飞机盒",
+"price_lines": [
+"¥1.87/个"
+],
+"trade_term": "",
+"moq": "3 万个",
+"lead_time": "",
+"payment": "",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "中山棉田纸品有限公司",
+"status": "取消"
+}
+},
 "83fe86e1a60ddc21293a2e0f": {
 "model": "qwen3.5:4b",
 "seconds": 7.3,
@@ -1883,6 +2537,30 @@
 "valid_until": "",
 "extra_costs": [],
 "company": "East Coast MHE Pte Ltd",
+"status": ""
+}
+},
+"84937785be0ca64938cf4573": {
+"model": "qwen3.5:4b",
+"seconds": 20.2,
+"prompt_tokens": 656,
+"answer_tokens": 228,
+"answer": {
+"product": "L bracket 200 x 150 x 3 mm",
+"price_lines": [
+"2,000 - 4,999 pcs: USD 0.882",
+"5,000 - 19,999 pcs: USD 0.809",
+"20,000 pcs or more: USD 0.760"
+],
+"trade_term": "FOB Shenzhen",
+"moq": "MOQ 2,000 pcs",
+"lead_time": "Lead time 38 days",
+"payment": "Payment 30% deposit, 70% against B/L copy",
+"warranty": "",
+"certificates": "Factory has ISO9001",
+"valid_until": "",
+"extra_costs": [],
+"company": "Foshan Claydeer Metalware Factory",
 "status": ""
 }
 },
@@ -1934,6 +2612,28 @@
 "verdict": "cannot_compare_yet",
 "reason": "none",
 "landed_cost_per_unit": null
+}
+},
+"888e27edb1cf4afe230e930a": {
+"model": "qwen3.5:4b",
+"seconds": 8.9,
+"prompt_tokens": 668,
+"answer_tokens": 176,
+"answer": {
+"product": "250 x 180 x 80 mm, E flute, two colours outside",
+"price_lines": [
+"£0.283 each"
+],
+"trade_term": "DDP to your address in Felixstowe",
+"moq": "10,000 boxes",
+"lead_time": "20 days from artwork sign-off",
+"payment": "payment by letter of credit at sight",
+"warranty": "",
+"certificates": "FSC chain of custody and ISO 9001, both current",
+"valid_until": "",
+"extra_costs": [],
+"company": "Brackenfold Cartons Ltd",
+"status": ""
 }
 },
 "88e72694264b0791a5207445": {
@@ -2087,6 +2787,28 @@
 "valid_until": "",
 "extra_costs": [],
 "company": "河北永年冀中紧固件厂",
+"status": ""
+}
+},
+"8cf6ede3cfed44f7b41028d8": {
+"model": "qwen3.5:4b",
+"seconds": 7.0,
+"prompt_tokens": 596,
+"answer_tokens": 160,
+"answer": {
+"product": "L型支架",
+"price_lines": [
+"200*150*3 热浸镀锌 6块5毛3一个"
+],
+"trade_term": "EXW 宁波",
+"moq": "5000个",
+"lead_time": "40天",
+"payment": "定金三成，尾款见提单复印件",
+"warranty": "保一年",
+"certificates": "ISO9001 BSCI 都过了",
+"valid_until": "",
+"extra_costs": [],
+"company": "宁波鲸尾钣金有限公司",
 "status": ""
 }
 },
@@ -2479,6 +3201,52 @@
 "status": ""
 }
 },
+"a3a409af2bb52c350c4f3ddc": {
+"model": "qwen3.5:4b",
+"seconds": 7.9,
+"prompt_tokens": 560,
+"answer_tokens": 165,
+"answer": {
+"product": "12V 2A 适配器",
+"price_lines": [
+"USD 2.11 /pc"
+],
+"trade_term": "FOB Shenzhen",
+"moq": "3000 pcs",
+"lead_time": "三周出货",
+"payment": "30% 定金，70% 出货前",
+"warranty": "质保 24 个月",
+"certificates": "CE、FCC 证书可以提供",
+"valid_until": "",
+"extra_costs": [
+"彩盒另加 0.08"
+],
+"company": "东莞犀桥电源有限公司",
+"status": ""
+}
+},
+"a597dd7df2148ed39fdd057a": {
+"model": "qwen3.5:4b",
+"seconds": 8.3,
+"prompt_tokens": 653,
+"answer_tokens": 174,
+"answer": {
+"product": "PK-90 hinge (wall to glass, 90 degree, 304 stainless steel)",
+"price_lines": [
+"HK$62.94 per piece"
+],
+"trade_term": "CIF Los Angeles",
+"moq": "500 pieces",
+"lead_time": "18 days from order",
+"payment": "L/C at sight",
+"warranty": "24-month warranty",
+"certificates": "ISO 9001 certified and we have an SGS salt spray report on file",
+"valid_until": "",
+"extra_costs": [],
+"company": "Paperkite Fittings (HK) Ltd",
+"status": ""
+}
+},
 "a59b000217abc3db6f4c0c3b": {
 "model": "qwen3.5:4b",
 "seconds": 7.3,
@@ -2624,6 +3392,28 @@
 "valid_until": "",
 "extra_costs": [],
 "company": "义乌市千步工艺品厂",
+"status": ""
+}
+},
+"b3219146bf4deda9564fac4a": {
+"model": "qwen3.5:4b",
+"seconds": 7.8,
+"prompt_tokens": 571,
+"answer_tokens": 156,
+"answer": {
+"product": "90度玻璃门合页",
+"price_lines": [
+"单价￥44.23"
+],
+"trade_term": "FOB深圳蛇口",
+"moq": "起订2000个",
+"lead_time": "交期４０天",
+"payment": "合同签订付50%，发货前付50%",
+"warranty": "",
+"certificates": "我厂已通过ISO9001，另有SGS盐雾报告",
+"valid_until": "",
+"extra_costs": [],
+"company": "揭阳鹤砂不锈钢制品厂",
 "status": ""
 }
 },
@@ -2870,6 +3660,50 @@
 "status": ""
 }
 },
+"c092322d95db3e64b6a2c8ad": {
+"model": "qwen3.5:4b",
+"seconds": 17.4,
+"prompt_tokens": 630,
+"answer_tokens": 158,
+"answer": {
+"product": "飞机盒",
+"price_lines": [
+"USD 0.29/个"
+],
+"trade_term": "FOB 宁波",
+"moq": "",
+"lead_time": "收到定金、稿件确认后4周",
+"payment": "50%定金，余下50%发货前付",
+"warranty": "保12个月",
+"certificates": "FSC 和 ISO9001 都有，需要可以发扫描件",
+"valid_until": "",
+"extra_costs": [],
+"company": "温州麦舟彩印包装有限公司",
+"status": ""
+}
+},
+"c1ade5654603752e29c9041a": {
+"model": "qwen3.5:4b",
+"seconds": 7.9,
+"prompt_tokens": 593,
+"answer_tokens": 147,
+"answer": {
+"product": "12V 2A 澳规适配器",
+"price_lines": [
+"15.85元/只"
+],
+"trade_term": "FOB深圳",
+"moq": "1000只",
+"lead_time": "三周",
+"payment": "30%定金，见提单副本付70%",
+"warranty": "2年",
+"certificates": "RCM",
+"valid_until": "",
+"extra_costs": [],
+"company": "深圳蓝鲱电子有限公司",
+"status": ""
+}
+},
 "c51f3783f7498951a0b5ca62": {
 "model": "qwen3.5:4b",
 "seconds": 7.1,
@@ -2914,6 +3748,28 @@
 "status": ""
 }
 },
+"c96398f54cba4814586f2beb": {
+"model": "qwen3.5:4b",
+"seconds": 8.3,
+"prompt_tokens": 612,
+"answer_tokens": 175,
+"answer": {
+"product": "600x600 / 40W / 4000K panel",
+"price_lines": [
+"USD 14.01 per pc"
+],
+"trade_term": "FOB Shanghai",
+"moq": "500 pcs",
+"lead_time": "20 days",
+"payment": "30% TT deposit and 70% against BL copy",
+"warranty": "60 months",
+"certificates": "The RoHS report has expired in October and we have not renewed it",
+"valid_until": "",
+"extra_costs": [],
+"company": "Hangzhou Tungshade Lighting Co., Ltd",
+"status": ""
+}
+},
 "ca1cf3668ac9ef8affd4c0f1": {
 "model": "qwen3.5:4b",
 "seconds": 7.5,
@@ -2939,6 +3795,28 @@
 "verdict": "comparable",
 "reason": "none",
 "landed_cost_per_unit": null
+}
+},
+"ca39968668959614028e1898": {
+"model": "qwen3.5:4b",
+"seconds": 8.8,
+"prompt_tokens": 609,
+"answer_tokens": 171,
+"answer": {
+"product": "12V 2A with AU plug",
+"price_lines": [
+"FOB price USD1.91/pc"
+],
+"trade_term": "FOB",
+"moq": "2000pcs",
+"lead_time": "18 days only",
+"payment": "30% deposit, 70% before shipment",
+"warranty": "24 months",
+"certificates": "the test is still going on in the lab, we do not have the certificate yet, expected next quarter",
+"valid_until": "",
+"extra_costs": [],
+"company": "Xiamen Inkstone Electronics Co., Ltd",
+"status": ""
 }
 },
 "cc6dc704a189ee6661417dfd": {
@@ -3030,6 +3908,28 @@
 "status": ""
 }
 },
+"cf1b6bca08542bd6b399012e": {
+"model": "qwen3.5:4b",
+"seconds": 7.7,
+"prompt_tokens": 627,
+"answer_tokens": 178,
+"answer": {
+"product": "L bracket 200x150x3 mm hot dip galvanised",
+"price_lines": [
+"Price : 0,864 EUR / pc"
+],
+"trade_term": "FOB Izmir",
+"moq": "Minimum quantity : 3.000 pcs",
+"lead_time": "Production : 40 days",
+"payment": "Payment : 20% advance, 80% before loading",
+"warranty": "",
+"certificates": "Documents : ISO 9001, BSCI",
+"valid_until": "",
+"extra_costs": [],
+"company": "Kuzeytas Metal San. Ltd",
+"status": ""
+}
+},
 "d0f6d69f1fcf204450da3235": {
 "model": "qwen3.5:4b",
 "seconds": 34.7,
@@ -3052,6 +3952,50 @@
 "status": ""
 }
 },
+"d32caffca5ff328a092432b3": {
+"model": "qwen3.5:4b",
+"seconds": 9.0,
+"prompt_tokens": 655,
+"answer_tokens": 172,
+"answer": {
+"product": "TP2412-AU (12V 2A adapter, AU plug)",
+"price_lines": [
+"HK$18.93 per unit"
+],
+"trade_term": "CIF Sydney",
+"moq": "1,000 units",
+"lead_time": "40 days",
+"payment": "30% deposit, 70% against B/L copy",
+"warranty": "Two years warranty",
+"certificates": "RCM approved, ISO 9001 factory",
+"valid_until": "",
+"extra_costs": [],
+"company": "Tidepool Power (HK) Ltd.",
+"status": ""
+}
+},
+"d455dd5e2f6c6b1e9994ef06": {
+"model": "qwen3.5:4b",
+"seconds": 7.7,
+"prompt_tokens": 551,
+"answer_tokens": 147,
+"answer": {
+"product": "12V2A 澳规适配器",
+"price_lines": [
+"单价 13.67 元"
+],
+"trade_term": "EXW",
+"moq": "2000 只",
+"lead_time": "25 天",
+"payment": "付款方式好商量",
+"warranty": "质宝 3 年",
+"certificates": "RCM 证书有",
+"valid_until": "",
+"extra_costs": [],
+"company": "惠州竹哨电子",
+"status": ""
+}
+},
 "d49839d01f5d7174f13a1c88": {
 "model": "qwen3.5:4b",
 "seconds": 6.8,
@@ -3071,6 +4015,28 @@
 "valid_until": "",
 "extra_costs": [],
 "company": "",
+"status": ""
+}
+},
+"d4ecb6f2642235045431323e": {
+"model": "qwen3.5:4b",
+"seconds": 8.2,
+"prompt_tokens": 613,
+"answer_tokens": 167,
+"answer": {
+"product": "600×600 面板灯",
+"price_lines": [
+"2000 套的价格是 USD13.40"
+],
+"trade_term": "FOB 深圳",
+"moq": "500 套",
+"lead_time": "28 天",
+"payment": "T/T 30% 定金，70% 见提单复印件",
+"warranty": "3 年",
+"certificates": "产品有 CE 证书",
+"valid_until": "",
+"extra_costs": [],
+"company": "中山灯芯草照明电器厂",
 "status": ""
 }
 },
@@ -3149,6 +4115,28 @@
 "verdict": "cannot_compare_yet",
 "reason": "quote_valid",
 "landed_cost_per_unit": null
+}
+},
+"d8f1543d8325245a488716e4": {
+"model": "qwen3.5:4b",
+"seconds": 8.9,
+"prompt_tokens": 643,
+"answer_tokens": 176,
+"answer": {
+"product": "LED panel 600x600 40W",
+"price_lines": [
+"14.35 US dollars FOB Shenzhen"
+],
+"trade_term": "FOB Shenzhen",
+"moq": "From 200 pcs",
+"lead_time": "Goods ready in 30 days",
+"payment": "We need 30% down payment and the remaining 70% before the goods leave",
+"warranty": "Two years warranty",
+"certificates": "CE and RoHS are both ok",
+"valid_until": "",
+"extra_costs": [],
+"company": "Dongguan Clear Eaves Lighting Co., Ltd",
+"status": ""
 }
 },
 "d97eb417897ef973244a0254": {
@@ -3239,6 +4227,51 @@
 "status": "corrected"
 }
 },
+"dbaa6991f89e0e19274f4d95": {
+"model": "qwen3.5:4b",
+"seconds": 8.9,
+"prompt_tokens": 601,
+"answer_tokens": 190,
+"answer": {
+"product": "Mailer box 250*180*80, 2C print",
+"price_lines": [
+"1000-4999 pcs: $0.316 USD",
+"5000-9999 pcs: $0.284 USD"
+],
+"trade_term": "FOB 盐田",
+"moq": "MOQ 1000 pcs",
+"lead_time": "21 days delivery",
+"payment": "L/C at sight ok",
+"warranty": "",
+"certificates": "FSC paper, certificate can be provided",
+"valid_until": "",
+"extra_costs": [],
+"company": "深圳方野包装设计有限公司",
+"status": ""
+}
+},
+"dd87c0377a9c3f768948ef08": {
+"model": "qwen3.5:4b",
+"seconds": 8.4,
+"prompt_tokens": 632,
+"answer_tokens": 166,
+"answer": {
+"product": "600×600 mm、40W、4000K 面板灯",
+"price_lines": [
+"人民币 90.23 元/台"
+],
+"trade_term": "FOB 宁波",
+"moq": "200 台",
+"lead_time": "合同生效后 25 天",
+"payment": "即期信用证",
+"warranty": "五年",
+"certificates": "CE、RoHS、ISO9001",
+"valid_until": "",
+"extra_costs": [],
+"company": "宁波极昼光电有限公司",
+"status": ""
+}
+},
 "e161e7de2dfaa885531b1ead": {
 "model": "qwen3.5:4b",
 "seconds": 8.3,
@@ -3260,6 +4293,28 @@
 "valid_until": "",
 "extra_costs": [],
 "company": "东莞市展悦橡塑制品厂",
+"status": ""
+}
+},
+"e1f40ad422a4e8f8e4ec1256": {
+"model": "qwen3.5:4b",
+"seconds": 6.5,
+"prompt_tokens": 530,
+"answer_tokens": 130,
+"answer": {
+"product": "飞机盒",
+"price_lines": [
+"0.269 一个"
+],
+"trade_term": "",
+"moq": "3000",
+"lead_time": "3 个星期",
+"payment": "先付一半，发货前付另一半",
+"warranty": "",
+"certificates": "纸是 FSC 的，证书有",
+"valid_until": "",
+"extra_costs": [],
+"company": "",
 "status": ""
 }
 },
@@ -3423,6 +4478,28 @@
 "status": ""
 }
 },
+"e9df65ae15c47a5b023c64e2": {
+"model": "qwen3.5:4b",
+"seconds": 15.4,
+"prompt_tokens": 547,
+"answer_tokens": 117,
+"answer": {
+"product": "600×600 面板灯",
+"price_lines": [
+"81.21 元/台"
+],
+"trade_term": "",
+"moq": "",
+"lead_time": "",
+"payment": "",
+"warranty": "",
+"certificates": "",
+"valid_until": "",
+"extra_costs": [],
+"company": "宁波极昼光电有限公司",
+"status": ""
+}
+},
 "ea025047635b059e14c0e02a": {
 "model": "qwen3.5:4b",
 "seconds": 5.7,
@@ -3506,6 +4583,30 @@
 "valid_until": "",
 "extra_costs": [],
 "company": "",
+"status": ""
+}
+},
+"ef381f3490a40174e97f0fcf": {
+"model": "qwen3.5:4b",
+"seconds": 9.5,
+"prompt_tokens": 647,
+"answer_tokens": 211,
+"answer": {
+"product": "飞机盒 250*180*80 双色印刷",
+"price_lines": [
+"5000-9999 个：0.376",
+"10000-49999 个：0.345",
+"50000 个以上：0.324"
+],
+"trade_term": "FOB 深圳盐田",
+"moq": "5000 个起订",
+"lead_time": "21 天交货",
+"payment": "付款 Net 30",
+"warranty": "印刷保一年不掉色",
+"certificates": "FSC 认证齐",
+"valid_until": "",
+"extra_costs": [],
+"company": "折鹤包装外贸二部",
 "status": ""
 }
 },
@@ -3624,6 +4725,30 @@
 "status": ""
 }
 },
+"fabcf9a3a209fffeef86b1cb": {
+"model": "qwen3.5:4b",
+"seconds": 19.8,
+"prompt_tokens": 643,
+"answer_tokens": 197,
+"answer": {
+"product": "shower hinge",
+"price_lines": [
+"500-999 pcs 8.73 USD",
+"1000-4999 pcs 8.01 USD",
+"5000 pcs and more 7.53 USD"
+],
+"trade_term": "FOB Shenzhen",
+"moq": "min qty 500",
+"lead_time": "delivry 4 weeks",
+"payment": "30% deposit rest against BL copy",
+"warranty": "24 months warranty",
+"certificates": "ISO9001 ok",
+"valid_until": "",
+"extra_costs": [],
+"company": "FOSHAN MOORSTONE GLASS HARDWARE CO LTD",
+"status": ""
+}
+},
 "fb002e2d52feb81bf742be21": {
 "model": "qwen3.5:4b",
 "seconds": 20.6,
@@ -3686,6 +4811,30 @@
 "extra_costs": [],
 "company": "",
 "status": ""
+}
+},
+"fe1c5c3724dce39087979034": {
+"model": "qwen3.5:4b",
+"seconds": 9.8,
+"prompt_tokens": 749,
+"answer_tokens": 243,
+"answer": {
+"product": "L shelf bracket 200 x 150 x 3 mm, hot-dip galvanized",
+"price_lines": [
+"2,000-4,999 pcs     USD 1.027 / pc",
+"5,000-19,999 pcs    USD 0.942 / pc",
+"20,000 pcs up       USD 0.885 / pc"
+],
+"trade_term": "FOB Ningbo",
+"moq": "2,000 pcs",
+"lead_time": "20 days after deposit",
+"payment": "30% T/T deposit, 70% against copy of B/L",
+"warranty": "",
+"certificates": "ISO 9001, BSCI",
+"valid_until": "",
+"extra_costs": [],
+"company": "Ningbo Whaletail Hardware Co., Ltd",
+"status": "corrected"
 }
 }
 }

@@ -70,7 +70,7 @@ python -m eval.score <文件夹> <结果文件> [<文件夹2> <结果文件2> ..
 | `rules.lead_time_counts` | 写 `to_warehouse` 时，生产和运输分开写的天数会加起来 |
 | `rules.max_deposit_percent`、`min_credit_days`、`allow_lc` | 定金上限；账期下限；`allow_lc: false` 表示不接受信用证 |
 | `rules.min_warranty_months` | 质保下限，月 |
-| `rules.required_certificates` | 要的证书。`"ISO 9001:2015"` 要求版本一致；`"BSCI\|SEDEX"` 表示有一样就行 |
+| `rules.required_certificates` | 要的证书。写明没有、过期、在办的，算不符合；没提到的，算缺，要问。`"ISO 9001:2015"` 要求版本一致；`"BSCI\|SEDEX"` 表示有一样就行 |
 | `rules.specs` | 规格，见下 |
 | `rules.allowed_terms`、`max_landed_cost` | 只收哪几种交货条件；到手成本上限 |
 
@@ -125,10 +125,10 @@ UTF-8 的 JSON 列表，每封信一项，和公开题目 CommerceAgentBench 的
 - `verdict`：`comparable` 可以比；`does_not_meet` 不符合；`cannot_compare_yet` 还不能比。
 - `rule` 有这些：`withdrawn` 撤回、`quote_valid` 过期、`spec` 规格、`certificates` 证书、`payment` 付款、`lead_time` 交期、`moq` 起订量、`warranty` 质保、`price_limit` 到手成本上限、`trade_term` 交货条件。有几条就列几条，按这个顺序排。
 - 和公开题目 supplier-rfq-triage 的原因代码对应：`spec`、`lead_time`、`moq`、`warranty` 同名，`certificates` 对 `certification`，`payment` 对 `payment_terms`。
-- `missing`：需要而没写的条款。除 `must_state` 里的名字以外，还有 `pack_size`（按箱报价，没写一箱几件）、`unit_weight`（按重量报价，不知道每件多重）、`spec:<名字>`。只要这里有东西，`landed_cost` 一定是空。
+- `missing`：需要而没写的条款。除 `must_state` 里的名字以外，还有 `pack_size`（按箱报价，没写一箱几件）、`unit_weight`（按重量报价，不知道每件多重）、`spec:<名字>`。阶梯价没写到要买的数量，算缺 `unit_price`。只要这里有东西，`landed_cost` 一定是空。
 - `not_stated`：九项常用条款里没写的，不管这次需不需要。
 - `table_gaps`：供应商写全了，但自己的费用表缺一格，所以算不出。这不算供应商的错。
-- `fields` 里的值：`unit_price` 是每件的价（已经按要买的数量取了那一档，按打、按千支报的也换成了每件）；`moq` 是件数；`lead_time_days` 是日历天，取上限；`payment` 是 `{"deposit_percent": 30, "credit_days": 0, "lc": false}`；`warranty_months` 是月；`certificates` 是 `{"held": [], "lacking": [], "vague": []}`。
+- `fields` 里的值：`unit_price` 是每件的价（已经按要买的数量取了那一档，按打、按千支报的也换成了每件）；`price_steps` 是阶梯价，`from` 是这一档的起点，`to` 是对方写明的上限，没写上限就是空；`moq` 是件数；`lead_time_days` 是日历天，取上限；`payment` 是 `{"deposit_percent": 30, "credit_days": 0, "lc": false}`；`warranty_months` 是月；`certificates` 是 `{"held": [], "lacking": [], "vague": []}`。
 
 ## truth.json
 

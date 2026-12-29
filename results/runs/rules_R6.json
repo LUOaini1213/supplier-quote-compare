@@ -181,21 +181,25 @@
      "value": [
       {
        "from": 5000.0,
+       "to": null,
        "each": 1.45,
        "currency": "CNY"
       },
       {
        "from": 10000.0,
+       "to": null,
        "each": 1.28,
        "currency": "CNY"
       },
       {
        "from": 20000.0,
+       "to": null,
        "each": 1.15,
        "currency": "CNY"
       },
       {
        "from": 50000.0,
+       "to": null,
        "each": 1.02,
        "currency": "CNY"
       }

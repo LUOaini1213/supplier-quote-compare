@@ -44,7 +44,7 @@ def cn_number(s: str) -> float | None:
 
 
 _SEQ = re.compile("[零〇一二两三四五六七八九十百千万]+")
-_NOT_NUMBER = re.compile("一般|一起|一定|一直|统一|万一|一下|一些|一样|第一|唯一|一次性|一切|一旦|进一步|千万|百分之|一封")
+_NOT_NUMBER = re.compile("一般|一起|一定|一直|统一|万一|一下|一些|一样|第一|唯一|这一|那一|哪一|同一|另一|某一|一档|一次性|一切|一旦|进一步|千万|百分之|一封")
 
 
 def digits(text: str) -> str:
@@ -62,6 +62,7 @@ def digits(text: str) -> str:
     t = re.sub(r"(?<=\d)(?=[零一二两三四五六七八九十百])", " ", t)          # 26块5一把：别连成 51
     t = _SEQ.sub(lambda m: str(int(cn_number(m.group()))), t)
     t = re.sub(r"(\d+)\s*(?:又)?半(?=[年])", lambda m: f"{int(m.group(1))}.5", t)
+    t = re.sub(r"(\d+)\s*块\s*(\d)\s*毛\s*(\d)(?!\d)分?", lambda m: f"{m.group(1)}.{m.group(2)}{m.group(3)}元", t)       # 6块5毛3 -> 6.53元
     t = re.sub(r"(\d+)\s*块\s*(\d{1,2})(?=\s|$|[,;/毛。])毛?", lambda m: f"{m.group(1)}.{m.group(2)}元", t)   # 26块5 -> 26.5元
     for w in sorted(WORDS, key=len, reverse=True):
         t = re.sub(rf"\b{w}\b", str(WORDS[w]), t, flags=re.I)

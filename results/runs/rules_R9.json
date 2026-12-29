@@ -51,6 +51,7 @@
   "Ivy",
   "Marek",
   "Oscar Lind",
+  "Raj",
   "Tara",
   "Wendy",
   "何老板",
@@ -499,6 +500,99 @@
     "language": "en",
     "subject": "Your quotation: 2 points to confirm (ceramic coffee mug, 4,000 pcs)",
     "body": "Hello Oscar Lind,\n\nThank you for your quotation of 2026-11-10. Before we can compare it with the other offers, please confirm:\n\n1. Which delivery term is your price based on? Please name the term and the place, for example FOB plus the port of loading.\n2. Which port of loading is your FOB price based on?\n\nPlease reply to this email. We will hold your offer out of the comparison until then.\n"
+   }
+  },
+  {
+   "company": "Raj",
+   "other_names": [],
+   "senders": [
+    "raj@khurjaware.example"
+   ],
+   "mail_ids": [
+    "R9-N1"
+   ],
+   "binding_mail_id": "R9-N1",
+   "binding_sender": "raj@khurjaware.example",
+   "merged_because": [],
+   "verdict": "cannot_compare_yet",
+   "reasons": [],
+   "missing": [
+    "certificates"
+   ],
+   "not_stated": [],
+   "table_gaps": [],
+   "fields": {
+    "unit_price": {
+     "value": 0.92,
+     "quote": "Dear Sir, $0.92/pc FOB Mundra, MOQ 3000 pcs, 35 days, payment 30% advance 70% before shipment, one year warranty.",
+     "mail_id": "R9-N1"
+    },
+    "currency": {
+     "value": "USD",
+     "quote": "Dear Sir, $0.92/pc FOB Mundra, MOQ 3000 pcs, 35 days, payment 30% advance 70% before shipment, one year warranty.",
+     "mail_id": "R9-N1",
+     "how": "只写了 $，按美元算"
+    },
+    "trade_term": {
+     "value": "FOB",
+     "quote": "Dear Sir, $0.92/pc FOB Mundra, MOQ 3000 pcs, 35 days, payment 30% advance 70% before shipment, one year warranty.",
+     "mail_id": "R9-N1"
+    },
+    "named_place": {
+     "value": "Mundra",
+     "at_door": false,
+     "quote": "Dear Sir, $0.92/pc FOB Mundra, MOQ 3000 pcs, 35 days, payment 30% advance 70% before shipment, one year warranty.",
+     "mail_id": "R9-N1"
+    },
+    "moq": {
+     "value": 3000,
+     "quote": "MOQ 3000 pcs",
+     "mail_id": "R9-N1"
+    },
+    "lead_time_days": {
+     "value": 35,
+     "quote": "35 days",
+     "mail_id": "R9-N1"
+    },
+    "payment": {
+     "value": {
+      "deposit_percent": 30.0,
+      "credit_days": 0,
+      "lc": false
+     },
+     "quote": "Dear Sir, $0.92/pc FOB Mundra, MOQ 3000 pcs, 35 days, payment 30% advance 70% before shipment, one year warranty.",
+     "mail_id": "R9-N1"
+    },
+    "warranty_months": {
+     "value": 12,
+     "quote": "one year warranty",
+     "mail_id": "R9-N1"
+    },
+    "certificates": {
+     "value": {
+      "held": [
+       "ISO 9001"
+      ],
+      "lacking": [],
+      "vague": []
+     },
+     "quote": "We are ISO 9001 factory and all goods are inspected before shipment.",
+     "mail_id": "R9-N1"
+    }
+   },
+   "landed_cost": null,
+   "history": [
+    {
+     "mail_id": "R9-N1",
+     "date": "2026-11-10",
+     "what": "第一次报价"
+    }
+   ],
+   "warnings": [],
+   "follow_up": {
+    "language": "en",
+    "subject": "Your quotation: 1 point to confirm (ceramic coffee mug, 4,000 pcs)",
+    "body": "Hello Raj,\n\nThank you for your quotation of 2026-11-10. Before we can compare it with the other offers, please confirm:\n\n1. Do you hold FDA? Please attach a copy that shows the validity date.\n\nPlease reply to this email. We will hold your offer out of the comparison until then.\n"
    }
   },
   {
@@ -1209,198 +1303,6 @@
     "subject": "报价还差 2 项，请补充（陶瓷马克杯，4,000 件）",
     "body": "您好，阿峰：\n\n谢谢您 2026-11-10 的报价。我们要把几家放在一起比，还差下面 2 项：\n\n1. 价格是按箱（包）报的，请问一箱（包）有多少件？\n2. 起订量是多少？我们这次要 4,000 件。\n\n麻烦直接回复这封邮件。收到之前，这份报价先不参加比较。\n"
    }
-  },
-  {
-   "company": "Raj",
-   "other_names": [],
-   "senders": [
-    "raj@khurjaware.example"
-   ],
-   "mail_ids": [
-    "R9-N1"
-   ],
-   "binding_mail_id": "R9-N1",
-   "binding_sender": "raj@khurjaware.example",
-   "merged_because": [],
-   "verdict": "does_not_meet",
-   "reasons": [
-    {
-     "rule": "certificates",
-     "text": "要 FDA，对方没有 FDA",
-     "mail_id": "R9-N1",
-     "quote": "We are ISO 9001 factory and all goods are inspected before shipment."
-    }
-   ],
-   "missing": [],
-   "not_stated": [],
-   "table_gaps": [],
-   "fields": {
-    "unit_price": {
-     "value": 0.92,
-     "quote": "Dear Sir, $0.92/pc FOB Mundra, MOQ 3000 pcs, 35 days, payment 30% advance 70% before shipment, one year warranty.",
-     "mail_id": "R9-N1"
-    },
-    "currency": {
-     "value": "USD",
-     "quote": "Dear Sir, $0.92/pc FOB Mundra, MOQ 3000 pcs, 35 days, payment 30% advance 70% before shipment, one year warranty.",
-     "mail_id": "R9-N1",
-     "how": "只写了 $，按美元算"
-    },
-    "trade_term": {
-     "value": "FOB",
-     "quote": "Dear Sir, $0.92/pc FOB Mundra, MOQ 3000 pcs, 35 days, payment 30% advance 70% before shipment, one year warranty.",
-     "mail_id": "R9-N1"
-    },
-    "named_place": {
-     "value": "Mundra",
-     "at_door": false,
-     "quote": "Dear Sir, $0.92/pc FOB Mundra, MOQ 3000 pcs, 35 days, payment 30% advance 70% before shipment, one year warranty.",
-     "mail_id": "R9-N1"
-    },
-    "moq": {
-     "value": 3000,
-     "quote": "MOQ 3000 pcs",
-     "mail_id": "R9-N1"
-    },
-    "lead_time_days": {
-     "value": 35,
-     "quote": "35 days",
-     "mail_id": "R9-N1"
-    },
-    "payment": {
-     "value": {
-      "deposit_percent": 30.0,
-      "credit_days": 0,
-      "lc": false
-     },
-     "quote": "Dear Sir, $0.92/pc FOB Mundra, MOQ 3000 pcs, 35 days, payment 30% advance 70% before shipment, one year warranty.",
-     "mail_id": "R9-N1"
-    },
-    "warranty_months": {
-     "value": 12,
-     "quote": "one year warranty",
-     "mail_id": "R9-N1"
-    },
-    "certificates": {
-     "value": {
-      "held": [
-       "ISO 9001"
-      ],
-      "lacking": [],
-      "vague": []
-     },
-     "quote": "We are ISO 9001 factory and all goods are inspected before shipment.",
-     "mail_id": "R9-N1"
-    }
-   },
-   "landed_cost": {
-    "currency": "USD",
-    "per_unit": 1.2522,
-    "total": 5008.76,
-    "quantity": 4000,
-    "lines": [
-     {
-      "leg": "goods",
-      "name": "货款",
-      "formula": "0.92 USD × 1（1 USD 换多少美元） × 4,000 件",
-      "total": 3680.0,
-      "per_unit": 0.92
-     },
-     {
-      "leg": "main_freight",
-      "name": "海运",
-      "formula": "每立方米 90 × 6 立方米",
-      "rate_key": "main_freight|asia_south>europe",
-      "rate": {
-       "per_m3": 90
-      },
-      "total": 540.0,
-      "per_unit": 0.135
-     },
-     {
-      "leg": "insurance",
-      "name": "货运保险",
-      "formula": "货款 3,680.00 × 0.3%",
-      "rate_key": "insurance|default",
-      "rate": {
-       "percent_of_goods": 0.3
-      },
-      "total": 11.04,
-      "per_unit": 0.00276
-     },
-     {
-      "leg": "dest_port",
-      "name": "目的港卸货",
-      "formula": "每立方米 18 × 6 立方米",
-      "rate_key": "dest_port|default",
-      "rate": {
-       "per_m3": 18
-      },
-      "total": 108.0,
-      "per_unit": 0.027
-     },
-     {
-      "leg": "import_clearance",
-      "name": "进口报关",
-      "formula": "每票 90",
-      "rate_key": "import_clearance|default",
-      "rate": {
-       "per_shipment": 90
-      },
-      "total": 90.0,
-      "per_unit": 0.0225
-     },
-     {
-      "leg": "duty",
-      "name": "关税",
-      "formula": "计税基数 4,231.04 × 12%",
-      "rate_key": "duty|request",
-      "rate": {
-       "percent_of_customs_value": 12
-      },
-      "total": 507.7248,
-      "per_unit": 0.126931
-     },
-     {
-      "leg": "import_tax",
-      "name": "进口环节税",
-      "formula": "0",
-      "rate_key": "import_tax|default",
-      "rate": {
-       "percent_of_customs_value_and_duty": 0
-      },
-      "total": 0.0,
-      "per_unit": 0.0
-     },
-     {
-      "leg": "dest_inland",
-      "name": "目的港到仓库",
-      "formula": "每立方米 12 × 6 立方米",
-      "rate_key": "dest_inland|port",
-      "rate": {
-       "per_m3": 12
-      },
-      "total": 72.0,
-      "per_unit": 0.018
-     }
-    ],
-    "seller_pays": [
-     "工厂到装货港",
-     "出口报关",
-     "装船"
-    ],
-    "customs_value_basis": "CIF",
-    "notes": []
-   },
-   "history": [
-    {
-     "mail_id": "R9-N1",
-     "date": "2026-11-10",
-     "what": "第一次报价"
-    }
-   ],
-   "warnings": [],
-   "follow_up": null
   }
  ],
  "dropped_quotes": 0
