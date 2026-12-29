@@ -65,14 +65,14 @@
 
 用来写规则的 4 个要求，{{full.dev.companies}} 家：
 
-| | 大模型加程序（本方案） | 只用关键词规则 | 同一个大模型一步作答 |
-|---|---:|---:|---:|
-| 写明的条款读对 | {{full.dev.right_fields}} / {{full.dev.stated_fields}} | {{rules.dev.right_fields}} / {{rules.dev.stated_fields}} | {{onestep.dev.right_fields}} / {{onestep.dev.stated_fields}} |
-| 缺的条款找出 | {{full.dev.missing_found}} / {{full.dev.missing_terms}} | {{rules.dev.missing_found}} / {{rules.dev.missing_terms}} | {{onestep.dev.missing_found}} / {{onestep.dev.missing_terms}} |
-| 缺条款却给了价格 | {{full.dev.firm_price_given}} / {{full.dev.companies_with_missing}} 家 | {{rules.dev.firm_price_given}} / {{rules.dev.companies_with_missing}} 家 | {{onestep.dev.firm_price_given}} / {{onestep.dev.companies_with_missing}} 家 |
-| 结论对 | {{full.dev.verdict_right}} / {{full.dev.companies}} 家 | {{rules.dev.verdict_right}} / {{rules.dev.companies}} 家 | {{onestep.dev.verdict_right}} / {{onestep.dev.companies}} 家 |
+| | 大模型加程序（本方案） | 只用关键词规则 |
+|---|---:|---:|
+| 写明的条款读对 | {{full.dev.right_fields}} / {{full.dev.stated_fields}} | {{rules.dev.right_fields}} / {{rules.dev.stated_fields}} |
+| 缺的条款找出 | {{full.dev.missing_found}} / {{full.dev.missing_terms}} | {{rules.dev.missing_found}} / {{rules.dev.missing_terms}} |
+| 缺条款却给了价格 | {{full.dev.firm_price_given}} / {{full.dev.companies_with_missing}} 家 | {{rules.dev.firm_price_given}} / {{rules.dev.companies_with_missing}} 家 |
+| 结论对 | {{full.dev.verdict_right}} / {{full.dev.companies}} 家 | {{rules.dev.verdict_right}} / {{rules.dev.companies}} 家 |
 
-6 个要求里，最后选中的公司对了几个：本方案 {{chosen.all.full}}，关键词规则 {{chosen.all.rules}}，一步作答 {{chosen.all.onestep}}，直接选标价最低 {{chosen.all.lowest}}。
+最后选中的公司对不对，6 个要求里：本方案对 {{chosen.all.full}} 个，关键词规则对 {{chosen.all.rules}} 个，直接选标价最低对 {{chosen.all.lowest}} 个。一步作答只在留出的 2 个要求上跑（每家要半分钟以上），对 {{chosen.right.onestep.held_out}} 个。
 
 {{HONEST}}
 

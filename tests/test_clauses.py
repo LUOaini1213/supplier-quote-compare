@@ -374,3 +374,4 @@ def test_lead_time_needs_the_right_neighbours():
                               ("offer valid 30 days", "30 days", False), ("net 30 days", "30 days", False), ("delivery 30 days after deposit", "30 days", True), ("质保 365 天", "365 天", False),
                               ("price is firm, 30 days, sea freight extra", "30 days", True)):
         assert fits("lead_time", quote, text) is want, text
+    assert fits("moq", "5k", "5k    1.15\n10k   1.02\nMOQ 就按 5k 起。") and not fits("moq", "5k", "5k    1.15\n10k   1.02")

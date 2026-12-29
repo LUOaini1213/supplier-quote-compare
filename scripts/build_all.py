@@ -23,6 +23,7 @@ from sqc.pipeline import load_request, run   # noqa: E402
 
 DEV, HELD = ["R1", "R2", "R3", "R4"], ["R5", "R6"]
 METHODS = ["full", "rules", "onestep", "lowest"]
+ONLY_HELD = {"onestep"}      # 一步作答每家要花半分钟以上，只在留出的题上跑
 TITLES = {"R1": "折叠椅", "R2": "可调光 LED 台灯", "R3": "帆布购物袋", "R4": "M12×80 螺栓", "R5": "手动液压搬运车", "R6": "飞机盒（纸盒）"}
 
 
@@ -33,23 +34,26 @@ def dump(v) -> str:
 def results(llm: LLM) -> tuple[dict[str, str], dict]:
     files, scores, runs = {}, {}, {}
     for method in METHODS:
-        for r in DEV + HELD:
+        for r in HELD if method in ONLY_HELD else DEV + HELD:
             res = run(ROOT / "data" / "dev" / r, method, llm)
             files[f"results/runs/{method}_{r}.json"] = dump(res)
             runs[(method, r)] = res
         if method == "lowest":
             continue
         for name, group in (("dev", DEV), ("held_out", HELD)):
+            if name == "dev" and method in ONLY_HELD:
+                continue
             parts = [score(json.loads((ROOT / "data" / "dev" / r / "truth.json").read_text(encoding="utf-8")), runs[(method, r)], load_tables()) for r in group]
             scores.setdefault(method, {})[name] = {**total(parts), "detail": [{"set": r, "problems": [x for x in p["rows"] if x["wrong"] or x["invented"] or not x["verdict_ok"] or not x["merged_ok"]
                                                                                 or x["missing_extra"] or len(x["missing_found"]) < len(x["missing"])]} for r, p in zip(group, parts)]}
     picks = {}
     for r in DEV + HELD:                              # 选中的公司：标准答案按写对的条款算一遍到手成本
         best = best_by_truth(r)
-        picks[r] = {"should_be": best["company"], "cost": best["per_unit"], **{m: chosen_ok(runs[(m, r)], best) for m in METHODS},
-                    **{f"{m}_company": runs[(m, r)].get("chosen_company") for m in METHODS}}
-    scores["chosen"] = {"sets": picks, "right": {m: {"dev": sum(picks[r][m] for r in DEV), "held_out": sum(picks[r][m] for r in HELD)} for m in METHODS},
-                        "all": {m: f"{sum(picks[r][m] for r in DEV + HELD)} 个" for m in METHODS}}
+        have = [m for m in METHODS if (m, r) in runs]
+        picks[r] = {"should_be": best["company"], "cost": best["per_unit"], **{m: chosen_ok(runs[(m, r)], best) for m in have},
+                    **{f"{m}_company": runs[(m, r)].get("chosen_company") for m in have}}
+    scores["chosen"] = {"sets": picks, "right": {m: {"dev": None if m in ONLY_HELD else sum(picks[r][m] for r in DEV), "held_out": sum(picks[r][m] for r in HELD)} for m in METHODS},
+                        "all": {m: sum(picks[r][m] for r in DEV + HELD) for m in METHODS if m not in ONLY_HELD}}
     scores["total"] = {"companies": scores["full"]["dev"]["companies"] + scores["full"]["held_out"]["companies"], "mails": sum(len(load_mails(ROOT / "data" / "dev" / r)) for r in DEV + HELD)}
     scores["mailbox"] = mailbox_score()
     scores["quotes"] = {m: {"read": sum(len(runs[(m, r)]["mailbox"]["picked"]) for r in DEV + HELD), "dropped": sum(runs[(m, r)].get("dropped_quotes", 0) for r in DEV + HELD)} for m in ("full",)}

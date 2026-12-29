@@ -75,9 +75,13 @@ CLASH = {"lead_time": NOT_LEAD}
 
 def fits(field: str, quote: str, text: str) -> bool:
     """原话所在的小句（以及前面不带数字的小句）里，有没有该有的字、有没有不该有的字。"""
-    t, i = plain(text), text.find(quote)
-    if i < 0 or field not in SHOWS and field not in CLASH:
+    if quote not in text or field not in SHOWS and field not in CLASH:
         return True
+    spots = [m.start() for m in re.finditer(re.escape(quote), text)]      # 同样的字可能出现几次，有一处对得上就行
+    return any(_fits_at(field, quote, plain(text), i) for i in spots)
+
+
+def _fits_at(field: str, quote: str, t: str, i: int) -> bool:
     cut = [m.end() for m in re.finditer(r"[;。\n]|,(?!\d{3})|\.\s", t[:i])]
     a = cut[-1] if cut else 0
     end = re.search(r"[;。\n]|,(?!\d{3})|\.\s", t[i + len(quote):])
