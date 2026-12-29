@@ -40,10 +40,22 @@ def clean_find(quote: str, text: str) -> str | None:
     chars = [(ch.lower(), i) for i, ch in enumerate(t) if not ch.isspace()]
     if any(len(ch) != 1 for ch, _ in chars):
         chars = [(ch[0], i) for ch, i in chars]
-    k = "".join(ch for ch, _ in chars).find(q)
-    if k < 0:
-        return None
-    return text[chars[k][1]:chars[k + len(q) - 1][1] + 1]
+    joined, k, hits = "".join(ch for ch, _ in chars), -1, []
+    while (k := joined.find(q, k + 1)) >= 0:
+        a, b = chars[k][1], chars[k + len(q) - 1][1] + 1
+        if not _cuts(t, a) and not _cuts(t, b):       # “CE”不能是 reference 里的 ce，“30 天”不能是 130 天里的一截
+            hits.append(text[a:b])
+    same_case = plain(quote).strip("\"' \n")
+    return next((h for h in hits if plain(h) == same_case), hits[0] if hits else None)
+
+
+def _cuts(t: str, i: int) -> bool:
+    """在第 i 个字前面切一刀，会不会把一个英文单词或一个数字切断。"""
+    if not 0 < i < len(t):
+        return False
+    a, b = t[i - 1], t[i]
+    return a.isascii() and b.isascii() and (a.isalpha() and b.isalpha() or a.isdigit() and b.isdigit() or a in ".," and b.isdigit() and i > 1 and t[i - 2].isdigit()
+                                            or a.isdigit() and b in ".," and i + 1 < len(t) and t[i + 1].isdigit())
 
 
 def sentences(text: str) -> list[str]:

@@ -91,6 +91,14 @@ def test_quotes_are_found_despite_spacing_but_not_despite_changes():
     assert clean_find("MOQ 1000 pcs", text) is None and clean_find("", text) is None
 
 
+def test_a_quote_must_be_whole_words_and_whole_numbers():
+    text = "With reference to your enquiry: ready in 130 days, USD 14.20. CE, 30 days credit"
+    assert clean_find("CE", text) == "CE" and text.index("CE, 30") > 0
+    assert clean_find("ce", "With reference to your enquiry") is None
+    assert clean_find("30 days", "ready in 130 days") is None and clean_find("4.20", "USD 14.20") is None and clean_find("14", "USD 14.20") is None
+    assert clean_find("30 days", text) == "30 days" and clean_find("起订500", "起订500只") == "起订500"
+
+
 def test_specs():
     req = {**REQ, "rules": {"specs": [{"name": "finish", "accept": ["matte black"], "reject": ["glossy"], "words": ["finish", "painted"]}]}, "must_state": ["unit_price", "currency", "trade_term"]}
     base = "desk lamp. USD 6.35 per piece. FOB Shenzhen. "

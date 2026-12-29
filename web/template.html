@@ -126,7 +126,8 @@ function evidence(title, value, f, extra) {
 function mailBox(m, quote) {
   const body = el("div", { className: "mail" }, el("div", { className: "head", textContent: `${m.from}，${m.date}，标题：${m.subject}` }));
   let rest = m.body; const parts = (quote || "").split(" … ").filter(Boolean), spots = [];
-  for (const q of parts) { const i = m.body.indexOf(q); if (i >= 0) spots.push([i, i + q.length]); }
+  const word = /[A-Za-z0-9]/, whole = (i, q) => !(word.test(m.body[i - 1] || "") && word.test(q[0])) && !(word.test(m.body[i + q.length] || "") && word.test(q[q.length - 1]));
+  for (const q of parts) { let i = m.body.indexOf(q); while (i >= 0 && !whole(i, q)) i = m.body.indexOf(q, i + 1); if (i >= 0) spots.push([i, i + q.length]); }
   spots.sort((a, b) => a[0] - b[0]); let at = 0;
   for (const [a, b] of spots) { if (a < at) continue; body.append(m.body.slice(at, a), el("mark", { textContent: m.body.slice(a, b) })); at = b; }
   body.append(m.body.slice(at));

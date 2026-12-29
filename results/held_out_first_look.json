@@ -1,0 +1,116 @@
+{
+ "note": "留出的 2 个采购要求第一次看的成绩，程序是标签 dev-done-before-held-out 的版本。这份记录不会重算；看完以后改了什么，写在 docs/design.md。",
+ "commit": "d7cc7020e5d02c7574f4cb9c9f8fba9fde58ab81",
+ "date": "2026-12-29",
+ "full": {
+  "companies": 17,
+  "stated_fields": 129,
+  "right_fields": 127,
+  "invented_fields": 0,
+  "missing_terms": 6,
+  "missing_found": 6,
+  "missing_extra": 2,
+  "companies_with_missing": 5,
+  "firm_price_given": 0,
+  "verdict_right": 16,
+  "rules_broken": 4,
+  "rules_right": 4,
+  "grouping_right": 17,
+  "extra_companies": 0,
+  "field_accuracy": 0.9845,
+  "missing_recall": 1.0,
+  "firm_price_when_missing": 0.0,
+  "gates": {
+   "field_accuracy": true,
+   "missing_recall": true,
+   "firm_price_when_missing": true
+  },
+  "problems": [
+   {
+    "company": "Forkmate Machinery Co., Ltd.",
+    "wrong": [
+     {
+      "field": "certificates",
+      "want": [
+       "CE"
+      ],
+      "got": null
+     }
+    ],
+    "missing_extra": [
+     "certificates"
+    ],
+    "verdict_ok": false
+   },
+   {
+    "company": "Hubwagenwerk GmbH",
+    "wrong": [
+     {
+      "field": "certificates",
+      "want": [
+       "CE"
+      ],
+      "got": null
+     }
+    ],
+    "missing_extra": [
+     "certificates"
+    ],
+    "verdict_ok": true
+   }
+  ],
+  "chosen": {
+   "R5": "台州力升机械有限公司",
+   "R6": "Harbourside Packaging Pty Ltd"
+  }
+ },
+ "rules": {
+  "companies": 17,
+  "stated_fields": 129,
+  "right_fields": 127,
+  "invented_fields": 0,
+  "missing_terms": 6,
+  "missing_found": 6,
+  "missing_extra": 1,
+  "companies_with_missing": 5,
+  "firm_price_given": 0,
+  "verdict_right": 16,
+  "rules_broken": 4,
+  "rules_right": 4,
+  "grouping_right": 17,
+  "extra_companies": 0,
+  "field_accuracy": 0.9845,
+  "missing_recall": 1.0,
+  "firm_price_when_missing": 0.0,
+  "gates": {
+   "field_accuracy": true,
+   "missing_recall": true,
+   "firm_price_when_missing": true
+  },
+  "problems": [
+   {
+    "company": "Forkmate Machinery Co., Ltd.",
+    "wrong": [
+     {
+      "field": "unit_price",
+      "want": 165.0,
+      "got": 2.5
+     },
+     {
+      "field": "currency",
+      "want": "USD",
+      "got": null
+     }
+    ],
+    "missing_extra": [
+     "currency"
+    ],
+    "verdict_ok": false
+   }
+  ],
+  "chosen": {
+   "R5": "台州力升机械有限公司",
+   "R6": "Harbourside Packaging Pty Ltd"
+  }
+ }
+}
