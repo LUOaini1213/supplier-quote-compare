@@ -75,7 +75,7 @@ M = [  # (说明, 文件, 原来的, 改成)
     ("电话只比最后 4 位", "sqc/companies.py", 'EXT.sub("", s))[-8:]', 'EXT.sub("", s))[-4:]'),
     ("许可证号的横线和空格也要一样", "sqc/companies.py", 're.sub(r"[^A-Z0-9]", "", licence_no(lic.group(1)).upper())', 'licence_no(lic.group(1)).upper()'),
     ("代理写的信算代理自己的", "sqc/companies.py", "    p = principal(text)\n    if p:", "    p = principal(text)\n    if False:"),
-    ("自己公司的信也当报价", "sqc/mailbox.py", 'if own and (domain(m) == own or domain(m).endswith("." + own)):', "if False:"),
+    ("自己公司的邮件当成报价", "sqc/mailbox.py", 'if own and (domain(m) == own or domain(m).endswith("." + own)):', "if False:"),
     ("大邮箱里别的产品的报价也收", "sqc/pipeline.py", "if len(mails) > SMALL: ", "if False: "),
     ("短词可以从别的单词中间抠出来", "sqc/readers.py", "if not _cuts(t, a) and not _cuts(t, b):", "if True:"),
     ("大模型漏抄的不再补找", "sqc/readers.py", "q[f] = [x for x in again[f] if fits(f, x, whole)]", "q[f] = []"),

@@ -363,7 +363,7 @@
    "by": "tests/test_companies.py::test_agent_writes_for_two_principals"
   },
   {
-   "broken": "自己公司的信也当报价",
+   "broken": "自己公司的邮件当成报价",
    "file": "sqc/mailbox.py",
    "caught": true,
    "by": "tests/test_atlas_like.py::test_only_the_right_mails_are_read"
