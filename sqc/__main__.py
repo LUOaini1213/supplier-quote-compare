@@ -6,7 +6,7 @@ import json
 import pathlib
 import sys
 
-from .llm import LLM, LLMDown
+from .llm import LLM, LLMDown, preload
 from .pipeline import METHODS, run
 
 
@@ -19,10 +19,13 @@ def main() -> int:
     ap.add_argument("--out", help="默认写到 <文件夹>/result_<做法>.json")
     ap.add_argument("--budget", type=float, help="大模型最多用多少秒，到点停，下次接着跑")
     ap.add_argument("--model", default="qwen3.5:4b")
+    ap.add_argument("--gpu-layers", type=int, help="先装好模型，并指定放几层到显卡；显卡有别人在用时写 8 到 12")
     a = ap.parse_args()
     out = pathlib.Path(a.out) if a.out else pathlib.Path(a.folder) / f"result_{a.method}.json"
     llm = LLM(a.model, budget=a.budget)
     try:
+        if a.gpu_layers is not None and a.method in ("full", "onestep"):
+            preload(a.model, a.gpu_layers)
         res = run(a.folder, a.method, llm)
     except TimeoutError as e:
         print(e, f"（本次新读 {llm.calls} 封，已存 {llm.hits} 封）", file=sys.stderr)

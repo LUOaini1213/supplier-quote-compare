@@ -21,8 +21,19 @@ class LLMDown(RuntimeError):
     pass
 
 
+def _post(path: str, body: dict, timeout: float) -> dict:
+    r = urllib.request.urlopen(urllib.request.Request(BASE + path, json.dumps(body).encode(), {"Content-Type": "application/json"}), timeout=timeout)
+    return json.loads(r.read())
+
+
+def preload(model: str, gpu_layers: int) -> None:
+    """先把模型装进内存，指定放几层到显卡。显卡被别人占着时放少一点，放多了两边抢显存会卡死。只影响快慢。"""
+    _post("/api/generate", {"model": model, "keep_alive": 0}, 60)
+    _post("/api/generate", {"model": model, "keep_alive": "5m", "options": {**OPTIONS, "num_gpu": gpu_layers}}, 180)
+
+
 class LLM:
-    def __init__(self, model: str = "qwen3.5:4b", timeout: float = 180, budget: float | None = None, max_tokens: int = 700):
+    def __init__(self, model: str = "qwen3.5:4b", timeout: float = 150, budget: float | None = None, max_tokens: int = 700):
         self.model, self.timeout, self.max_tokens = model, timeout, max_tokens
         self.used: set[str] = set()                                 # 这次用到了哪几条，存档时用
         self.stop_at = time.time() + budget if budget else None      # 到点就停，下次接着跑
@@ -47,8 +58,7 @@ class LLM:
         t = time.time()
         for left in (2, 1, 0):                         # 换模型、抢显存时会超时，等一下再试，最多三次
             try:
-                r = urllib.request.urlopen(urllib.request.Request(BASE + "/api/chat", json.dumps(body).encode(), {"Content-Type": "application/json"}), timeout=self.timeout)
-                msg = json.loads(r.read())
+                msg = _post("/api/chat", body, self.timeout)
                 break
             except (urllib.error.URLError, OSError, ValueError) as e:
                 if not left:
