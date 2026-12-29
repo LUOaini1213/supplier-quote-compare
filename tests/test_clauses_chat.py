@@ -252,3 +252,13 @@ def test_abbreviated_minimum():
     from test_clauses import R
     text = "Terms: FOB Mundra\nMin. Qty: 10,000 pcs\nWe won't run fewer than 2,500 of the red ones."
     assert Q(read_by_rules({"id": "1"}, text, R)["quotes"]["moq"][0]) == 10000
+
+
+def test_third_batch_of_voices():
+    assert [(x[0]) for x in P("The price for 12 units (1 dozen) is 40.80 euros.")] == [3.4]
+    assert P("单价：32.34元/块（因之前的报价有误，正确价格应为29.40元/块）") == [(29.4, "CNY", None)]
+    assert P("Unit Price: 2.50 Euros (This unit price was a mistake and should now be stated as 2.27 Euros)") == [(2.27, "EUR", None)]
+    assert P("USD 4.35 is the correct price, USD 0.20 more than before")[0][0] == 4.35 and P("USD 4.35 is correct") == [(4.35, "USD", None)]
+    assert read_months("12mo warranty") == 12 and read_days("with a 30-day lead time") == 30
+    assert Q("最小订单量为2000块") == 2000 and Q("we only ship in lots of 1000 or more") == 1000 and Q("最低订购数量：800块") == 800
+    assert Y("在预付款之后，您需要在发货前支付剩余款项") is None and Y("payment before shipment") == (100, 0)

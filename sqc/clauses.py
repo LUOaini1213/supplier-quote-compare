@@ -41,7 +41,7 @@ def as_pieces(t: str, req: dict) -> str:
     """把“3000 mats”“3000 块瑜伽垫”里的单位换成“件”。t 是 digits() 处理过的文字。"""
     noun = (re.findall(r"[a-z]{3,}", req.get("product", "").lower().split(",")[0]) or ["\0"])[-1].rstrip("s")
     t = re.sub(rf"(?<=\d)\s*{noun}(?:e?s)?(?![A-Za-z])", " pcs", t, flags=I)
-    t = re.sub(r"((?:起订|订货量|订单量)[^\d]{0,6}\d[\d,]*)\s*块(?!钱)", r"\1件", t)
+    t = re.sub(r"((?:起订|订货量|订单量|订购数量|订购量)[^\d]{0,6}\d[\d,]*)\s*块(?!钱)", r"\1件", t)
     names = "|".join(re.escape(digits(k)) for k in req.get("product_keywords", []) if not k.isascii()) if "块" in t else ""
     if names:                                         # 3000 块 TPE 瑜伽垫
         t = re.sub(rf"(\d)\s*块(?=[\sA-Za-z]{{0,8}}(?:{names}))", r"\1件", t)
@@ -109,7 +109,7 @@ TOKEN = re.compile(rf"""
  |(?P<ratio>\b\d0\s*[/:]\s*\d0\b)
  |(?P<date>20\d\d\s*[-/.年]\s*\d{{1,2}}\s*[-/.月]\s*\d{{1,2}})
  |(?P<time>{NUM}(?:\s*(?:-|to|~|至|到)\s*{NUM})?\s*{TIME}(?![A-Za-z]))
- |(?P<per>(?:/|\bper\b|\bevery\b|\bfor\b(?=\s*1\s)|每|\ba\b|\ban\b|(?<![\d.,])1(?=\s*(?:个|個|只|件|台|张|把|支|条|套|盏|辆|根|颗|打|箱|双|对|公斤|吨|千克|包|盒|捆|卷)))\s*
+ |(?P<per>\(?1\s*dozen\b\)?|(?:/|\bper\b|\bevery\b|\bfor\b(?=\s*1\s)|每|\ba\b|\ban\b|(?<![\d.,])1(?=\s*(?:个|個|只|件|台|张|把|支|条|套|盏|辆|根|颗|打|箱|双|对|公斤|吨|千克|包|盒|捆|卷)))\s*
      (?P<pn>{NUM})?\s*(?P<pu>{_U}(?:\s+of\s+(?P<pof>\d+))?|[a-z]+(?=\b)))
  |(?P<each>\beach\b|\bapiece\b|\bea\b)
  |(?P<range>(?P<r1>{NUM})\s*(?P<rk>k)?\s*(?:-|~|to|至|到)\s*(?P<r2>{NUM})\s*k?\s*(?:{_UQ})?)
@@ -125,6 +125,7 @@ SIDE_COST = re.compile(r"^\s*(?:for (?:the |all |a )*(?:lot|whole|order|total|fu
 # 去年的价、上次的价、别家的价、对方的目标价：不管旁边有没有新价，都不是这次的报价
 HISTORIC = re.compile(r"(?:last (?:year|month|time|season|order)|used to|in the past|previous order|market price|competitor|your target|target price|去年|上次|上回|以前|往年|同行|市场价|别家|目标价|您说的|你说的)[^;。\n]{0,46}$", I)
 OLD_AFTER = re.compile(r"^[^\d,;。\n]{0,10}(?:作废|不算数?|取消|报错|写错|打错|算错|is void|(?:is|was) (?:wrong|a typo|a mistake|cancelled|withdrawn)|no longer)", I)
+SWAPPED = re.compile(r"有误|错误|错了|正确|应为|应该是|改成|改为|更正|mistake|error|typo|wrong|oops|should (?:now )?be|correct[^,;.]{0,20}(?:\bis\b|:)|instead", I)      # 出现在两个价中间：前一个作废
 PRICE_WORD = re.compile(r"price|quote|quotation|offer|rate|cost|单价|报价|价格|价|报|@|\bat\b|\bdo\b|\bis\b|给你|算|:|：", I)
 
 
@@ -136,6 +137,8 @@ def _tokens(line: str) -> list[dict]:
         if g["m1"] or g["m2"] or g["m3"]:
             i = "1" if g["m1"] else "2" if g["m2"] else "3"
             out.append({"k": "money", "v": to_number(g["n" + i]), "cur": _cur(m, i), "s": m.start(), "e": m.end()})
+        elif g["per"] and g["pu"] is None:            # “12 units (1 dozen)”
+            out.append({"k": "per", "n": 1, "of": None, "u": "dozen", "s": m.start(), "e": m.end(), "word": "dozen"})
         elif g["per"]:
             word = re.sub(r"\s+of\s+\d+$", "", g["pu"], flags=I)
             known = re.fullmatch(UNIT, word, I)
@@ -163,7 +166,8 @@ def read_prices(line: str, req: dict, packs: dict, trusted: bool = False) -> lis
     money = [x for x in toks if x["k"] == "money" and not (NOT_UNIT_PRICE.search(t[max(0, x["s"] - 16):x["s"]]) or SIDE_COST.search(t[x["e"]:x["e"] + 14])
                                                          or TOTAL.search(t[max(0, x["s"] - 14):x["s"]]) or HISTORIC.search(t[:x["s"]]))]      # 样品价、总价、去年的价都不是单价
     if len(money) > 1:
-        keep = [x for x in money if not OLD_BEFORE.search(t[max(0, x["s"] - 24):x["s"]]) and not OLD_AFTER.search(t[x["e"]:x["e"] + 24])]
+        keep = [x for i, x in enumerate(money) if not OLD_BEFORE.search(t[max(0, x["s"] - 24):x["s"]]) and not OLD_AFTER.search(t[x["e"]:x["e"] + 24])
+                and not (i + 1 < len(money) and SWAPPED.search(t[x["e"]:money[i + 1]["s"]]))]
         money = keep or money
     if not money:
         bare = [x for x in toks if x["k"] == "bare" and x["v"] > 0 and not HISTORIC.search(t[:x["s"]])]
@@ -352,11 +356,11 @@ def read_quantity(text: str, req: dict, packs: dict, price: tuple[float, str] | 
         return 1
     if re.search(r"container|集装箱|货柜|小柜|大柜|高柜|\b(?:fcl|20gp|40gp|40hq|40hc)\b", t, I) and not re.search(rf"{NUM}\s*(?:pcs|pieces|units|个|件|台|把|张|只|支|套)", t, I):
         return None                                   # 只写了一个柜，不知道是多少件
-    m = re.search(r"(?<![A-Za-z])moq(?![A-Za-z])|smallest|start from|minimum|\bmin\b\.?|at least|起订量|订货量|起订|最少|最低|至少|起做|起批|起|below|under|less than|smaller than|fewer than", t, I)
+    m = re.search(r"(?<![A-Za-z])moq(?![A-Za-z])|smallest|start from|minimum|\bmin\b\.?|at least|起订量|订货量|订单量|订购数量|订购量|起订|in lots of|最小|最少|最低|至少|起做|起批|起|below|under|less than|smaller than|fewer than", t, I)
     toks = _tokens(t)
     q = [x for x in toks if x["k"] in ("qty", "bare")]
     val = [x for x in toks if x["k"] == "money"]
-    strict = re.search(r"(?<![A-Za-z])moq(?![A-Za-z])|minimum (?:order|qty|quantity|run|lot|value|purchase)|\bmin\.? ?(?:order|qty)|起订|订货量|起做|起批|order of|\bmin\.? ?qty|smallest|fewer than", t, I)
+    strict = re.search(r"(?<![A-Za-z])moq(?![A-Za-z])|minimum (?:order|qty|quantity|run|lot|value|purchase)|\bmin\.? ?(?:order|qty)|起订|订货量|订单量|订购数量|订购量|in lots of|起做|起批|order of|\bmin\.? ?qty|smallest|fewer than", t, I)
     if not q and val and strict and price and price[0] and price[1] == val[0]["cur"]:
         return int(-(-val[0]["v"] // price[0]))       # 起订金额换成件数，向上取整
     if not q:
@@ -367,7 +371,7 @@ def read_quantity(text: str, req: dict, packs: dict, price: tuple[float, str] | 
     if m and len(q) > 1:
         after = [x for x in q if x["s"] >= m.end() and x["s"] - m.end() <= 25]
         before = [x for x in q if x["e"] <= m.start() + 3 and m.start() - x["e"] <= 6]
-        zh_after = re.match(r"起订量|订货量|最少|最低|至少", m.group()) or (after and after[0]["s"] - m.end() <= 3)
+        zh_after = re.match(r"起订量|订货量|订单量|订购数量|订购量|最少|最低|最小|至少", m.group()) or (after and after[0]["s"] - m.end() <= 3)
         q = ([*after, *before] if zh_after or m.group()[0].isascii() else [*before, *after]) or q
     q = [x for x in q if x["v"] == int(x["v"]) and x["v"] >= 1 and (x.get("u") or x.get("sure") or strict or sure or (m and 0 <= x["s"] - m.end() <= 4))]
     if not q:                                         # “最低 4.2”说的是价钱
@@ -388,7 +392,7 @@ def _durations(t: str) -> list[tuple[float, str]]:
     """文字里的每个时间长度，换成日历天，连同它周围的字。"""
     out = []
     unit = r"(calendar|working|business|个)?\s*(days?|weeks?|wks?|months?|天|日|工作日|周|星期|礼拜|月)"
-    for m in re.finditer(rf"({NUM})(?:\s*(?:-|to|~|至|到|or)\s*({NUM}))?\s*{unit}(?![A-Za-z份])", t, I):
+    for m in re.finditer(rf"({NUM})(?:\s*(?:-|to|~|至|到|or)\s*({NUM}))?[\s-]*{unit}(?![A-Za-z份])", t, I):
         word = m.group(4).lower()
         if word in ("日", "月") and (m.group(3) != "个" or re.match(r"\s*\d", t[m.end():])):
             if word == "月" or re.search(r"月\s*$|年\s*$", t[:m.start()]):
@@ -429,7 +433,7 @@ def read_months(text: str) -> int | None:
     t = digits(text)
     if re.search(r"no warranty|without warranty|不保修|无质保|没有质保", t, I):
         return 0
-    m = re.search(rf"({NUM})\s*-?\s*(个)?\s*(months?|mths?|years?|yrs?|月|年|days?|天)", t, I)
+    m = re.search(rf"({NUM})\s*-?\s*(个)?\s*(months?|mths?|mos?|years?|yrs?|月|年|days?|天)", t, I)
     if not m:
         return 12 if re.search(r"\b(?:a|full|per) year\b", t, I) else None
     n, u = to_number(m.group(1)), m.group(3).lower()
@@ -483,6 +487,8 @@ def read_payment(text: str) -> dict | None:
             dep = int(r.group(1))
         elif credit is not None or lc or re.search(r"on delivery|货到付款|\bD/?P\b|\bD/?A\b|against documents|\bCOD\b|见提单副本付款|月结|open account", t, I):
             dep = 0
+        elif re.search(r"剩余|余款|尾款|余下|balance|\brest\b|remain|预付款|deposit|advance|定金|订金", t, I) and not re.search(FULL_BEFORE, t, I):
+            dep = None                                # 说了有定金和尾款，没说各多少：不猜
         elif re.search(FULL_BEFORE, t, I) or re.search(r"(?:payment|pay|paid|付款|结清|付清)\D{0,20}(?:before (?:shipment|dispatch|delivery|loading)|发货前|出货前|提货前)", t, I):
             dep = 100
     if dep is None and credit is None:

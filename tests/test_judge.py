@@ -180,3 +180,20 @@ def test_short_quotes_are_read_with_their_sentence():
     assert "certificates" in r["missing"] and r["landed_cost"] is None
     r, _ = run({"trade_term": "FOB"}, body="We can do FOB or CIF, as you like. CE and RoHS certificates." + rest)
     assert "trade_term" in r["missing"] and r["landed_cost"] is None
+
+
+def test_bold_marks_and_small_rewordings():
+    assert clean_find("Unit Price: 3.63 Euros", "- **Unit Price:** 3.63 Euros per board") == "Unit Price:** 3.63 Euros"
+    rest = " FOB Shenzhen. MOQ 1,000 pcs. 35 days. 30% deposit, 70% before shipment. 2 years warranty. CE and RoHS certificates"
+    r, reading = run({"price_lines": ["每台6.35美元"]}, body="台灯报价 6.60 美元有误，实际单价应该是6.35美元。" + rest)
+    assert r["fields"]["unit_price"]["value"] == 6.35 and "实际单价" in r["fields"]["unit_price"]["quote"]
+    r, _ = run({"price_lines": ["每台6.45美元"]}, body="台灯实际单价应该是6.35美元。" + rest)
+    assert "unit_price" in r["missing"]                # 数字不在邮件里，就是编的
+
+
+def test_a_bare_number_is_read_with_its_sentence():
+    rest = " FOB Shenzhen. MOQ 1,000 pcs. 35 days. 30% deposit, 70% before shipment. 2 years warranty. CE and RoHS certificates"
+    r, _ = run({"price_lines": ["76.20"]}, body="The price per dozen lamps is USD 76.20, desk lamp model A." + rest)
+    assert r["fields"]["unit_price"]["value"] == 6.35 and r["fields"]["currency"]["value"] == "USD"
+    r, _ = run({"price_lines": ["76.20"]}, body="The price per dozen lamps is 76.20, desk lamp model A." + rest)
+    assert r["fields"]["unit_price"]["value"] == 6.35 and r["missing"] == ["currency"]

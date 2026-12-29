@@ -27,7 +27,11 @@ def read_fields(reading: dict, mail: dict, text: str, req: dict, tables: dict, c
         i = text.find(line)
         before, after = (plain(text[max(0, i - 24):i]), plain(text[i + len(line):i + len(line) + 24])) if i >= 0 else ("", "")
         gone = bool(c.OLD_BEFORE.search(before) or c.OLD_AFTER.search(after))      # “不是 8.60”“4.50 作废”
-        for p in c.read_prices(line, req, packs, trusted=True):
+        got = c.read_prices(line, req, packs, trusted=True)
+        if len(got) == 1 and (got[0]["currency"] is None or not got[0]["per_word"]):      # 只抄了“44.28”：连整句一起读，补上币种和“每打”
+            whole_line = c.read_prices(_sentence_of(line, text), req, packs, trusted=True)
+            got = [{**p, "min_qty": got[0]["min_qty"] or p["min_qty"]} for p in whole_line if p["amount"] == got[0]["amount"]][:1] or got
+        for p in got:
             rows.append({**p, "old": p["old"] or gone, "quote": line})
     if rows:
         rows = _settle(rows, text)
