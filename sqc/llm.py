@@ -22,7 +22,7 @@ class LLMDown(RuntimeError):
 
 
 class LLM:
-    def __init__(self, model: str = "qwen3.5:4b", timeout: float = 280, budget: float | None = None, max_tokens: int = 700):
+    def __init__(self, model: str = "qwen3.5:4b", timeout: float = 180, budget: float | None = None, max_tokens: int = 700):
         self.model, self.timeout, self.max_tokens = model, timeout, max_tokens
         self.used: set[str] = set()                                 # 这次用到了哪几条，存档时用
         self.stop_at = time.time() + budget if budget else None      # 到点就停，下次接着跑
@@ -45,11 +45,15 @@ class LLM:
         if self.stop_at and time.time() > self.stop_at:
             raise TimeoutError("这一批的时间用完了，已读的都存好了，再跑一次会接着来")
         t = time.time()
-        try:
-            r = urllib.request.urlopen(urllib.request.Request(BASE + "/api/chat", json.dumps(body).encode(), {"Content-Type": "application/json"}), timeout=self.timeout)
-            msg = json.loads(r.read())
-        except (urllib.error.URLError, OSError, ValueError) as e:
-            raise LLMDown(f"本机大模型没有回应：{e}") from e
+        for left in (2, 1, 0):                         # 换模型、抢显存时会超时，等一下再试，最多三次
+            try:
+                r = urllib.request.urlopen(urllib.request.Request(BASE + "/api/chat", json.dumps(body).encode(), {"Content-Type": "application/json"}), timeout=self.timeout)
+                msg = json.loads(r.read())
+                break
+            except (urllib.error.URLError, OSError, ValueError) as e:
+                if not left:
+                    raise LLMDown(f"本机大模型没有回应：{e}") from e
+                time.sleep(5)
         text = msg["message"]["content"]
         try:
             answer = json.loads(text)

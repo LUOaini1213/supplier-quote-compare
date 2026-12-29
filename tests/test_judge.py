@@ -142,3 +142,11 @@ def test_label_on_the_line_above():
     body = "Desk lamp USD 6.35 per piece. FOB Shenzhen.\nMinimum order quantity\n1,000 pcs\nLead time: 35 days\nPayment: 30% deposit, 70% before shipment\nWarranty: 2 years\nCE and RoHS certificates"
     r, _ = run({"moq": "1,000 pcs", "warranty": "2 years"}, body=body)
     assert r["fields"]["moq"]["value"] == 1000 and r["fields"]["warranty_months"]["value"] == 24 and r["missing"] == []
+
+
+def test_wrong_place_after_the_term_gets_the_right_question():
+    r, _ = run({"trade_term": "CIF Shenzhen"})
+    assert "Shenzhen is where the goods are loaded" in ask.draft(r, REQ, "X", "Amy", "en", "2026-11-10")["body"]
+    assert "深圳 是装货的地方" in ask.draft(r, REQ, "X", "Amy", "zh", "2026-11-10")["body"]
+    r, _ = run({"trade_term": "CIF Rotterdam"})
+    assert "What is your price to Hamburg?" in ask.draft(r, REQ, "X", "Amy", "en", "2026-11-10")["body"]

@@ -186,15 +186,16 @@ def _merge_price(old: dict | None, new: dict, qty: int, same_terms: bool) -> dic
 def build(items: list[dict], req: dict) -> dict:
     """items 按时间排好：[{mail, reading, fields, text, sender_key}]。返回最后有效的一份报价和经过。"""
     state: dict = {}
-    saved: list[tuple[str, str, dict]] = []           # (日期, 邮件号, 当时的状态)
+    alive: list[str] = []                             # 现在这份报价由哪几封信组成
+    saved: list[tuple[str, str, dict, list]] = []     # (日期, 邮件号, 当时的状态, 当时的 alive)
     status, history, sender = "none", [], None
     for it in items:
         kind, f, mid, date = it["reading"]["kind"], dict(it["fields"]), it["mail"]["id"], it["mail"]["date"][:10]
         full = "price" in f and "term" in f and len(set(f) & {"moq", "lead_time", "payment", "warranty"}) >= 2
         if kind == "go_back" and saved and not full:
             back = _which_earlier(it["text"], saved)
-            state, status = copy.deepcopy(back[2]), "live"
-            saved.append((date, mid, copy.deepcopy(state)))
+            state, status, alive = copy.deepcopy(back[2]), "live", list(back[3])
+            saved.append((date, mid, copy.deepcopy(state), list(alive)))
             history.append({"mail_id": mid, "date": date, "what": f"退回 {back[0]} 的报价（{back[1]}）"})
             continue
         if kind == "withdrawal":
@@ -209,7 +210,7 @@ def build(items: list[dict], req: dict) -> dict:
         same = kind == "change" or bool(SAME_REST.search(plain(it["text"])))
         if fresh and not (kind == "replace" and same):
             what = "第一次报价" if not saved else "重新报价，前面的作废" if kind == "replace" or status == "withdrawn" else "同一家公司换了发件人报价，用这一份"
-            state = {}
+            state, alive = {}, []
         else:
             what = "改了：" + "、".join(_NAMES[k] for k in f if k in _NAMES)
         if "port_only" in f:
@@ -236,10 +237,10 @@ def build(items: list[dict], req: dict) -> dict:
                                            "vague": [x for x in dict.fromkeys(a["vague"] + b["vague"]) if x not in held]}}
             else:
                 state[k] = v
-        status, sender = "live", it["sender_key"]
-        saved.append((date, mid, copy.deepcopy(state)))
+        status, sender, alive = "live", it["sender_key"], [*alive, mid]
+        saved.append((date, mid, copy.deepcopy(state), list(alive)))
         history.append({"mail_id": mid, "date": date, "what": what})
-    return {"status": status, "fields": state, "history": history}
+    return {"status": status, "fields": state, "history": history, "alive": alive}
 
 
 _NAMES = {"price": "单价", "term": "交货条件", "moq": "起订量", "lead_time": "交期", "payment": "付款", "warranty": "质保", "certificates": "证书",

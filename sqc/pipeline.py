@@ -65,7 +65,7 @@ def run(folder: str | pathlib.Path, method: str = "full", llm: LLM | None = None
         if not any(it["fields"].get("price") or it["fields"].get("term") for it in items) and not any(it["reading"]["kind"] in ("withdrawal", "go_back") for it in items):
             continue                                  # 问问题、寄样品之类，没有报价
         built = build(items, req)
-        res = judge(built, req, tables, [(m["id"], texts[m["id"]]) for m in gm], country)
+        res = judge(built, req, tables, [(m["id"], texts[m["id"]]) for m in gm if m["id"] in built["alive"]], country)
         rows.append(_company_row(g, gm, readings, built, res, req, texts))
     rows = _same_names(rows)
     return {**_head(req, method, mailbox), **_choose(rows), "companies": rows,

@@ -30,7 +30,10 @@ def _questions(res: dict, req: dict, lang: str) -> list[str]:
         elif k == "named_place":
             bad = f.get("_place_conflict", {}).get("zh" if zh else "value")
             t = term or "FOB"
-            if bad and t not in ORIGIN_TERMS:
+            if bad and t not in ORIGIN_TERMS and f["_place_conflict"]["near_us"]:
+                to = req["destination"]["place"]
+                out.append(f"您报的是 {t} {bad}，我们要送到 {to}。到 {to} 的价格是多少？" if zh else f"Your price is {t} {bad}, but we need the goods in {to}. What is your price to {to}?")
+            elif bad and t not in ORIGIN_TERMS:
                 out.append(f"您写的是 {t} {bad}，{bad} 是装货的地方。{t} 后面应该写目的港，请问是到哪个港？还是想报 FOB {bad}？" if zh
                            else f"You wrote {t} {bad}, but {bad} is where the goods are loaded. {t} needs the port of destination. Which port did you mean, or is this FOB {bad}?")
             elif bad:

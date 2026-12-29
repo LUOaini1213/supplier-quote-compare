@@ -124,6 +124,7 @@ UTF-8 的 JSON 列表，每封信一项，和公开题目 CommerceAgentBench 的
 
 - `verdict`：`comparable` 可以比；`does_not_meet` 不符合；`cannot_compare_yet` 还不能比。
 - `rule` 有这些：`withdrawn` 撤回、`quote_valid` 过期、`spec` 规格、`certificates` 证书、`payment` 付款、`lead_time` 交期、`moq` 起订量、`warranty` 质保、`price_limit` 到手成本上限、`trade_term` 交货条件。有几条就列几条，按这个顺序排。
+- 和公开题目 supplier-rfq-triage 的原因代码对应：`spec`、`lead_time`、`moq`、`warranty` 同名，`certificates` 对 `certification`，`payment` 对 `payment_terms`。
 - `missing`：需要而没写的条款。除 `must_state` 里的名字以外，还有 `pack_size`（按箱报价，没写一箱几件）、`unit_weight`（按重量报价，不知道每件多重）、`spec:<名字>`。只要这里有东西，`landed_cost` 一定是空。
 - `not_stated`：九项常用条款里没写的，不管这次需不需要。
 - `table_gaps`：供应商写全了，但自己的费用表缺一格，所以算不出。这不算供应商的错。

@@ -304,9 +304,9 @@ def read_place(text: str, term: str, req: dict, tables: dict, whole: str = "") -
     p = tables["places"][found]
     # 装货条件后面写了目的地，或者到货条件后面写了装货地：这个条款没写清楚
     if term in DEST_TERMS and dest["country"] and p["country"] != dest["country"]:
-        return {"place": found, "at_door": False, "conflict": True, "zh": next((a for a in p["aliases"] if not a.isascii()), found)}
+        return {"place": found, "at_door": False, "conflict": True, "near_us": tables["regions"].get(p["country"]) == tables["regions"].get(dest["country"]), "zh": next((a for a in p["aliases"] if not a.isascii()), found)}
     if term in ORIGIN_TERMS and found in (dest["place"], dest["port"]):
-        return {"place": found, "at_door": False, "conflict": True, "zh": next((a for a in p["aliases"] if not a.isascii()), found)}
+        return {"place": found, "at_door": False, "conflict": True, "near_us": tables["regions"].get(p["country"]) == tables["regions"].get(dest["country"]), "zh": next((a for a in p["aliases"] if not a.isascii()), found)}
     says_port = bool(re.search(rf"port of {re.escape(found)}|{re.escape(found)} (?:sea)?port|{re.escape(found)}港", t, I)) or "港" in t
     to_door = bool(DOOR.search(t))
     door = to_door if term in ("CPT", "CIP") else term in ("DAP", "DPU", "DDP") and not (says_port and not to_door) and (found == dest["place"] or to_door)

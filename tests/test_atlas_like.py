@@ -45,6 +45,14 @@ def test_the_agent_is_not_the_supplier(res):
     assert res["chosen_company"] == c["company"]
 
 
+def test_specs_are_checked_on_the_offer_that_is_still_valid(tmp_path):
+    """收回的那封改了颜色，不能拿它来判规格。"""
+    for f in D.iterdir():
+        (tmp_path / f.name).write_text(f.read_text(encoding="utf-8").replace("Matte space gray anodized finish.", "Finish: glossy red."), encoding="utf-8")
+    c = row(run(tmp_path, "rules"), "Orchid Forge Metalworks")
+    assert c["verdict"] == "comparable" and c["reasons"] == []
+
+
 def test_reasons(res):
     assert [r["rule"] for r in row(res, "Nippon")["reasons"]] == ["payment", "moq"]
     assert [r["rule"] for r in row(res, "Britstand")["reasons"]] == ["spec"]
