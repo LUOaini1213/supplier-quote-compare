@@ -1,0 +1,209 @@
+{
+ "note": "模拟数据，AI 助手编写",
+ "companies": [
+  {
+   "company": "东莞市纸禾包装有限公司",
+   "mail_ids": [
+    "R6-A1"
+   ],
+   "fields": {
+    "unit_price": 1.15,
+    "moq": 5000,
+    "lead_time_days": 15,
+    "currency": "CNY",
+    "trade_term": "EXW",
+    "named_place": "Dongguan",
+    "payment": {
+     "deposit_percent": 50.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FSC"
+    ],
+    "extras": {
+     "amount": 800.0,
+     "currency": "CNY"
+    }
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "Packright Packaging (HK) Ltd",
+   "mail_ids": [
+    "R6-B1"
+   ],
+   "fields": {
+    "unit_price": 0.215,
+    "moq": 10000,
+    "lead_time_days": 21,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Shenzhen",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FSC"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "Harbourside Packaging Pty Ltd",
+   "mail_ids": [
+    "R6-C1"
+   ],
+   "fields": {
+    "unit_price": 0.42,
+    "moq": 5000,
+    "lead_time_days": 14,
+    "currency": "AUD",
+    "trade_term": "DDP",
+    "named_place": "Sydney",
+    "payment": {
+     "deposit_percent": 0.0,
+     "credit_days": 14
+    },
+    "certificates": [
+     "FSC"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "温州彩印",
+   "mail_ids": [
+    "R6-D1"
+   ],
+   "fields": {
+    "unit_price": 0.17,
+    "moq": 10000,
+    "lead_time_days": 18,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Ningbo",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "certificates"
+  },
+  {
+   "company": "Western Board Converters",
+   "mail_ids": [
+    "R6-E1"
+   ],
+   "fields": {
+    "moq": 10000,
+    "lead_time_days": 24,
+    "currency": "USD",
+    "trade_term": "CFR",
+    "named_place": "Sydney",
+    "payment": {
+     "deposit_percent": 40.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FSC"
+    ]
+   },
+   "missing": [
+    "pack_size"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "阿芳",
+   "mail_ids": [
+    "R6-F1"
+   ],
+   "fields": {
+    "unit_price": 1.2,
+    "moq": 10000,
+    "currency": "CNY",
+    "trade_term": "EXW",
+    "named_place": "Yiwu",
+    "certificates": [
+     "FSC"
+    ]
+   },
+   "missing": [
+    "lead_time",
+    "payment"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Orchid Print & Pack Sdn Bhd",
+   "mail_ids": [
+    "R6-G1",
+    "R6-G2"
+   ],
+   "fields": {},
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "withdrawn"
+  },
+  {
+   "company": "佛山南海志祥纸箱厂",
+   "mail_ids": [
+    "R6-H1"
+   ],
+   "fields": {
+    "unit_price": 0.16,
+    "moq": 30000,
+    "lead_time_days": 14,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Guangzhou",
+    "payment": {
+     "deposit_percent": 40.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FSC"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "moq"
+  },
+  {
+   "company": "Boxly",
+   "mail_ids": [
+    "R6-I1"
+   ],
+   "fields": {
+    "unit_price": 0.23,
+    "moq": 5000,
+    "lead_time_days": 21,
+    "trade_term": "CIF",
+    "named_place": "Sydney",
+    "payment": {
+     "deposit_percent": 50.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "FSC"
+    ]
+   },
+   "missing": [
+    "currency"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  }
+ ]
+}

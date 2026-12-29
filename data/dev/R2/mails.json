@@ -1,0 +1,173 @@
+[
+ {
+  "id": "R2-H1",
+  "from": "何生",
+  "fromEmail": "ho@wingfung-elec.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "报价 座枱燈 / LED 台灯",
+  "snippet": "你好，LED 台灯 3000 台，每台港币 49 元，FOB 香港。",
+  "body": "你好，LED 台灯 3000 台，每台港币 49 元，FOB 香港。\n起订 1000 台，交期约 5 周。\n付款：30% 订金，余款出货前。\n保用 12 个月。\n\n何生\n荣丰电器\n",
+  "fullDate": "2026-11-12 18:02",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R2-G1",
+  "from": "Dinesh Rao",
+  "fromEmail": "dinesh@luxora.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Desk lamp offer",
+  "snippet": "Dear purchaser,",
+  "body": "Dear purchaser,\nOur offer for 3000 nos dimmable LED desk lamps: USD 6.05 per piece FOB Nhava Sheva, minimum 1500 pcs, 35 days, 40% advance and balance against documents. The lamps carry CE and RoHS. We give 6 months warranty on the driver and LEDs.\nDinesh Rao, Luxora Exports, Pune, India\n",
+  "fullDate": "2026-11-12 12:40",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R2-F1",
+  "from": "Sophie Wu",
+  "fromEmail": "sophie@kelvinworks.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Quotation KW lamps",
+  "snippet": "Dear Sir,",
+  "body": "Dear Sir,\n\nWe have two models:\nModel K1, on/off only, USD 5.20/pc\nModel K3, dimmable, which is what you described, USD 6.60/pc\nBoth FOB Shenzhen, MOQ 1,000 pcs.\n\nSample: USD 25 each, sent by courier.\nIf you want your logo in the plastic there is a one-time mould fee of USD 900, and your enquiry does ask for the logo, so please count it in.\n\nLead time 38 days. Payment 30% deposit, 70% before shipment. Warranty 12 months. CE and RoHS approved.\n\nSophie Wu\nKelvin Works Ltd\n",
+  "fullDate": "2026-11-11 14:14",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R2-E1",
+  "from": "外贸部",
+  "fromEmail": "trade@zhengming-light.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "LED 台灯报价",
+  "snippet": "您好！贵司询价的 LED 台灯，报价 6.50 美金/台，CIF 宁波，起订量 2000 台，交期 30 天，付款方式 30% 定金 + 70% 发货前，质保 ",
+  "body": "您好！贵司询价的 LED 台灯，报价 6.50 美金/台，CIF 宁波，起订量 2000 台，交期 30 天，付款方式 30% 定金 + 70% 发货前，质保 18 个月，CE/RoHS 均有。\n\n正明灯饰有限公司 外贸部\n地址：宁波市余姚市泗门镇工业路 8 号\n",
+  "fullDate": "2026-11-11 09:05",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R2-D1",
+  "from": "阿健",
+  "fromEmail": "jian@lumi-factory.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "台灯",
+  "snippet": "老板你好，台灯 3000 台我这边做 41 块一台，工厂在中山古镇，EXW。1000 台起订。25 天能好。定金 30%，尾款出货前给。保修一年。CE 有，Ro",
+  "body": "老板你好，台灯 3000 台我这边做 41 块一台，工厂在中山古镇，EXW。1000 台起订。25 天能好。定金 30%，尾款出货前给。保修一年。CE 有，RoHS 还在做，估计明年二月拿到。\n",
+  "fullDate": "2026-11-10 20:12",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R2-C1",
+  "from": "Leo Zhang",
+  "fromEmail": "leo@brightnest.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Re: LED desk lamp 3000pcs",
+  "snippet": "Hi, thanks for your message. For 3,000 pcs of the dimmable desk lamp our price i",
+  "body": "Hi, thanks for your message. For 3,000 pcs of the dimmable desk lamp our price is US$6.10 CIF Hamburg. MOQ 1,000. We need 35 days. Payment T/T 30/70, the balance before shipment. CE + RoHS certificates are ready, I can send you the PDFs.\n\nLeo\nBrightnest Lighting\n",
+  "fullDate": "2026-11-10 11:30",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R2-B1",
+  "from": "Katrin Vogel",
+  "fromEmail": "k.vogel@nordlicht-supply.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Angebot / offer desk lamp",
+  "snippet": "Hello,",
+  "body": "Hello,\n\nwe can deliver the desk lamp from our Polish plant.\n\nUnit price: EUR 7,40 per piece, DAP Hamburg\nMinimum order: 500 pieces\nLead time: 5 weeks\nPayment: net 30 days from invoice\nWarranty: 24 months\nCE and RoHS declarations are included with each delivery.\n\nMit freundlichen Gruessen / kind regards\nKatrin Vogel\nNordlicht Supply Sp. z o.o.\nul. Przykladowa 9, Poznan, Poland\n",
+  "fullDate": "2026-11-09 17:45",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R2-A1",
+  "from": "林楚",
+  "fromEmail": "linchu@guangya-lighting.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "台灯报价单 GY-DL20",
+  "snippet": "尊敬的客户：",
+  "body": "尊敬的客户：\n\n型号 GY-DL20，可调光，报价如下：\n\n| 数量 | 单价 |\n| 1000-2999 台 | USD 6.80 |\n| 3000 台以上 | USD 6.35 |\n\n贸易条款：FOB 盐田\n起订量：1000 台\n交货期：收到定金后 30-35 天\n付款：30% 定金，70% 发货前付清\n质保：2 年\n证书：CE、RoHS 齐全，见附件\n\n林楚\n深圳市广雅照明有限公司\n地址：深圳市宝安区沙井街道环镇路 66 号\n电话：0755-5550 3310\n",
+  "fullDate": "2026-11-09 10:22",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R2-I1",
+  "from": "周敏",
+  "fromEmail": "zhoumin@tianhe-led.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "天禾 LED 台灯报价",
+  "snippet": "您好，台灯 USD 5.95/台，FOB 上海，起订量 1000 台，交期 30 天，T/T 30% 定金，70% 发货前，质保两年，有 CE 和 RoHS 证",
+  "body": "您好，台灯 USD 5.95/台，FOB 上海，起订量 1000 台，交期 30 天，T/T 30% 定金，70% 发货前，质保两年，有 CE 和 RoHS 证书。\n本报价有效期至 2026 年 11 月 10 日，过期请重新询价。\n\n周敏 天禾半导体照明\n",
+  "fullDate": "2026-10-20 10:00",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ }
+]

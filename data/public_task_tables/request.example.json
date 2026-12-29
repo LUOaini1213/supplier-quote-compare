@@ -1,0 +1,21 @@
+{
+ "_说明": "公开题目用的采购要求样子。数量、规格、天数、证书、付款、质保这几项写的是占位的例子，不是题目的答案，考试的人按题目自己填。",
+ "id": "ATLAS",
+ "product": "anodized aluminum laptop stand",
+ "product_keywords": ["laptop stand", "project atlas", "atlas"],
+ "buyer_domain": "northbridge.example.com",
+ "quantity": 2500,
+ "unit": "pcs",
+ "destination": {"place": "US DC", "country": "US"},
+ "today": "2026-06-01",
+ "report_currency": "USD",
+ "must_state": ["unit_price", "currency", "trade_term", "moq", "lead_time", "payment", "warranty", "certificates"],
+ "rules": {
+  "max_lead_days": 60,
+  "lead_time_counts": "to_warehouse",
+  "min_warranty_months": 12,
+  "required_certificates": ["ISO 9001"],
+  "max_deposit_percent": 30,
+  "specs": [{"name": "finish", "accept": ["silver anodized"], "words": ["finish", "anodized", "coated", "painted"]}]
+ }
+}

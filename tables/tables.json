@@ -1,0 +1,1518 @@
+{
+ "note": "运费、报关费、保险、关税和税率都是为演示假设的整数，不是任何公司的报价；汇率见 fx_source。用的时候请换成自己拿到的价。",
+ "fx_source": {
+  "date": "2026-12-28",
+  "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+  "license_note": "欧洲央行参考汇率，注明来源即可使用；仅供参考，不是成交价"
+ },
+ "fx_to_usd": {
+  "EUR": 1.0677,
+  "USD": 1.0,
+  "JPY": 0.006151,
+  "CZK": 0.043548,
+  "DKK": 0.142842,
+  "GBP": 1.278101,
+  "HUF": 0.002918,
+  "PLN": 0.240311,
+  "RON": 0.199619,
+  "SEK": 0.095046,
+  "CHF": 1.155895,
+  "ISK": 0.007874,
+  "NOK": 0.100453,
+  "TRY": 0.019362,
+  "AUD": 0.650085,
+  "BRL": 0.176127,
+  "CAD": 0.696887,
+  "CNY": 0.149632,
+  "HKD": 0.127564,
+  "IDR": 5.4e-05,
+  "ILS": 0.300761,
+  "INR": 0.010696,
+  "KRW": 0.000747,
+  "MXN": 0.050106,
+  "MYR": 0.239954,
+  "NZD": 0.537803,
+  "PHP": 0.015516,
+  "SGD": 0.768572,
+  "THB": 0.029377,
+  "ZAR": 0.055976,
+  "TWD": 0.031,
+  "VND": 3.8e-05,
+  "BDT": 0.0082,
+  "AED": 0.2723
+ },
+ "regions": {
+  "CN": "asia_east",
+  "HK": "asia_east",
+  "TW": "asia_east",
+  "KR": "asia_east",
+  "JP": "asia_east",
+  "VN": "asia_se",
+  "TH": "asia_se",
+  "MY": "asia_se",
+  "ID": "asia_se",
+  "PH": "asia_se",
+  "SG": "asia_se",
+  "IN": "asia_south",
+  "BD": "asia_south",
+  "PK": "asia_south",
+  "LK": "asia_south",
+  "TR": "europe",
+  "DE": "europe",
+  "NL": "europe",
+  "BE": "europe",
+  "PL": "europe",
+  "FR": "europe",
+  "IT": "europe",
+  "ES": "europe",
+  "PT": "europe",
+  "GB": "europe",
+  "AE": "middle_east",
+  "US": "north_america",
+  "CA": "north_america",
+  "MX": "north_america",
+  "AU": "oceania",
+  "NZ": "oceania",
+  "BR": "south_america"
+ },
+ "places": {
+  "Ningbo": {
+   "country": "CN",
+   "kind": "port",
+   "port": "Ningbo",
+   "aliases": [
+    "Ningbo",
+    "宁波",
+    "NGB",
+    "Beilun",
+    "北仑"
+   ]
+  },
+  "Shanghai": {
+   "country": "CN",
+   "kind": "port",
+   "port": "Shanghai",
+   "aliases": [
+    "Shanghai",
+    "上海",
+    "SHA",
+    "Yangshan",
+    "洋山"
+   ]
+  },
+  "Shenzhen": {
+   "country": "CN",
+   "kind": "port",
+   "port": "Shenzhen",
+   "aliases": [
+    "Shenzhen",
+    "深圳",
+    "Yantian",
+    "盐田",
+    "Shekou",
+    "蛇口",
+    "SZX"
+   ]
+  },
+  "Guangzhou": {
+   "country": "CN",
+   "kind": "port",
+   "port": "Guangzhou",
+   "aliases": [
+    "Guangzhou",
+    "广州",
+    "Nansha",
+    "南沙",
+    "Huangpu",
+    "黄埔"
+   ]
+  },
+  "Xiamen": {
+   "country": "CN",
+   "kind": "port",
+   "port": "Xiamen",
+   "aliases": [
+    "Xiamen",
+    "厦门",
+    "Amoy"
+   ]
+  },
+  "Qingdao": {
+   "country": "CN",
+   "kind": "port",
+   "port": "Qingdao",
+   "aliases": [
+    "Qingdao",
+    "青岛",
+    "Tsingtao"
+   ]
+  },
+  "Tianjin": {
+   "country": "CN",
+   "kind": "port",
+   "port": "Tianjin",
+   "aliases": [
+    "Tianjin",
+    "天津",
+    "Xingang",
+    "新港"
+   ]
+  },
+  "Dalian": {
+   "country": "CN",
+   "kind": "port",
+   "port": "Dalian",
+   "aliases": [
+    "Dalian",
+    "大连"
+   ]
+  },
+  "Fuzhou": {
+   "country": "CN",
+   "kind": "port",
+   "port": "Fuzhou",
+   "aliases": [
+    "Fuzhou",
+    "福州",
+    "Mawei",
+    "马尾"
+   ]
+  },
+  "Zhuhai": {
+   "country": "CN",
+   "kind": "port",
+   "port": "Zhuhai",
+   "aliases": [
+    "Zhuhai",
+    "珠海"
+   ]
+  },
+  "Hong Kong": {
+   "country": "HK",
+   "kind": "port",
+   "port": "Hong Kong",
+   "aliases": [
+    "Hong Kong",
+    "香港",
+    "Hongkong",
+    "HK"
+   ]
+  },
+  "Kaohsiung": {
+   "country": "TW",
+   "kind": "port",
+   "port": "Kaohsiung",
+   "aliases": [
+    "Kaohsiung",
+    "高雄"
+   ]
+  },
+  "Keelung": {
+   "country": "TW",
+   "kind": "port",
+   "port": "Keelung",
+   "aliases": [
+    "Keelung",
+    "基隆"
+   ]
+  },
+  "Taichung": {
+   "country": "TW",
+   "kind": "port",
+   "port": "Taichung",
+   "aliases": [
+    "Taichung",
+    "台中"
+   ]
+  },
+  "Yongkang": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Ningbo",
+   "aliases": [
+    "Yongkang",
+    "永康"
+   ]
+  },
+  "Yiwu": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Ningbo",
+   "aliases": [
+    "Yiwu",
+    "义乌"
+   ]
+  },
+  "Jinhua": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Ningbo",
+   "aliases": [
+    "Jinhua",
+    "金华"
+   ]
+  },
+  "Wenzhou": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Ningbo",
+   "aliases": [
+    "Wenzhou",
+    "温州"
+   ]
+  },
+  "Cangnan": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Ningbo",
+   "aliases": [
+    "Cangnan",
+    "苍南"
+   ]
+  },
+  "Taizhou": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Ningbo",
+   "aliases": [
+    "Taizhou",
+    "台州"
+   ]
+  },
+  "Yuyao": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Ningbo",
+   "aliases": [
+    "Yuyao",
+    "余姚"
+   ]
+  },
+  "Cixi": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Ningbo",
+   "aliases": [
+    "Cixi",
+    "慈溪"
+   ]
+  },
+  "Hangzhou": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Shanghai",
+   "aliases": [
+    "Hangzhou",
+    "杭州"
+   ]
+  },
+  "Huzhou": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Shanghai",
+   "aliases": [
+    "Huzhou",
+    "湖州"
+   ]
+  },
+  "Haiyan": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Shanghai",
+   "aliases": [
+    "Haiyan",
+    "海盐"
+   ]
+  },
+  "Jiaxing": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Shanghai",
+   "aliases": [
+    "Jiaxing",
+    "嘉兴"
+   ]
+  },
+  "Suzhou": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Shanghai",
+   "aliases": [
+    "Suzhou",
+    "苏州",
+    "Kunshan",
+    "昆山"
+   ]
+  },
+  "Wuxi": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Shanghai",
+   "aliases": [
+    "Wuxi",
+    "无锡"
+   ]
+  },
+  "Changzhou": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Shanghai",
+   "aliases": [
+    "Changzhou",
+    "常州"
+   ]
+  },
+  "Nantong": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Shanghai",
+   "aliases": [
+    "Nantong",
+    "南通"
+   ]
+  },
+  "Nanjing": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Shanghai",
+   "aliases": [
+    "Nanjing",
+    "南京"
+   ]
+  },
+  "Hefei": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Shanghai",
+   "aliases": [
+    "Hefei",
+    "合肥"
+   ]
+  },
+  "Dongguan": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Shenzhen",
+   "aliases": [
+    "Dongguan",
+    "东莞",
+    "Houjie",
+    "厚街"
+   ]
+  },
+  "Huizhou": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Shenzhen",
+   "aliases": [
+    "Huizhou",
+    "惠州"
+   ]
+  },
+  "Zhongshan": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Guangzhou",
+   "aliases": [
+    "Zhongshan",
+    "中山",
+    "Guzhen",
+    "古镇",
+    "Xiaolan",
+    "小榄"
+   ]
+  },
+  "Foshan": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Guangzhou",
+   "aliases": [
+    "Foshan",
+    "佛山",
+    "Shunde",
+    "顺德",
+    "Nanhai",
+    "南海"
+   ]
+  },
+  "Jiangmen": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Guangzhou",
+   "aliases": [
+    "Jiangmen",
+    "江门"
+   ]
+  },
+  "Shantou": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Shenzhen",
+   "aliases": [
+    "Shantou",
+    "汕头",
+    "Chaozhou",
+    "潮州"
+   ]
+  },
+  "Jinjiang": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Xiamen",
+   "aliases": [
+    "Jinjiang",
+    "晋江"
+   ]
+  },
+  "Quanzhou": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Xiamen",
+   "aliases": [
+    "Quanzhou",
+    "泉州"
+   ]
+  },
+  "Yongnian": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Tianjin",
+   "aliases": [
+    "Yongnian",
+    "永年",
+    "Handan",
+    "邯郸"
+   ]
+  },
+  "Jinan": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Qingdao",
+   "aliases": [
+    "Jinan",
+    "济南"
+   ]
+  },
+  "Linyi": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Qingdao",
+   "aliases": [
+    "Linyi",
+    "临沂"
+   ]
+  },
+  "Beijing": {
+   "country": "CN",
+   "kind": "inland",
+   "port": "Tianjin",
+   "aliases": [
+    "Beijing",
+    "北京"
+   ]
+  },
+  "Ho Chi Minh City": {
+   "country": "VN",
+   "kind": "port",
+   "port": "Ho Chi Minh City",
+   "aliases": [
+    "Ho Chi Minh City",
+    "胡志明",
+    "Saigon",
+    "HCMC",
+    "西贡",
+    "Ho Chi Minh",
+    "Cat Lai"
+   ]
+  },
+  "Haiphong": {
+   "country": "VN",
+   "kind": "port",
+   "port": "Haiphong",
+   "aliases": [
+    "Haiphong",
+    "海防",
+    "Hai Phong"
+   ]
+  },
+  "Hanoi": {
+   "country": "VN",
+   "kind": "inland",
+   "port": "Haiphong",
+   "aliases": [
+    "Hanoi",
+    "河内"
+   ]
+  },
+  "Bangkok": {
+   "country": "TH",
+   "kind": "port",
+   "port": "Bangkok",
+   "aliases": [
+    "Bangkok",
+    "曼谷",
+    "BKK"
+   ]
+  },
+  "Laem Chabang": {
+   "country": "TH",
+   "kind": "port",
+   "port": "Laem Chabang",
+   "aliases": [
+    "Laem Chabang",
+    "林查班"
+   ]
+  },
+  "Port Klang": {
+   "country": "MY",
+   "kind": "port",
+   "port": "Port Klang",
+   "aliases": [
+    "Port Klang",
+    "巴生港",
+    "巴生",
+    "Klang",
+    "Westport",
+    "Northport"
+   ]
+  },
+  "Penang": {
+   "country": "MY",
+   "kind": "port",
+   "port": "Penang",
+   "aliases": [
+    "Penang",
+    "槟城"
+   ]
+  },
+  "Shah Alam": {
+   "country": "MY",
+   "kind": "inland",
+   "port": "Port Klang",
+   "aliases": [
+    "Shah Alam",
+    "莎阿南"
+   ]
+  },
+  "Kuala Lumpur": {
+   "country": "MY",
+   "kind": "inland",
+   "port": "Port Klang",
+   "aliases": [
+    "Kuala Lumpur",
+    "吉隆坡"
+   ]
+  },
+  "Johor Bahru": {
+   "country": "MY",
+   "kind": "inland",
+   "port": "Port Klang",
+   "aliases": [
+    "Johor Bahru",
+    "新山",
+    "Johor"
+   ]
+  },
+  "Jakarta": {
+   "country": "ID",
+   "kind": "port",
+   "port": "Jakarta",
+   "aliases": [
+    "Jakarta",
+    "雅加达",
+    "Tanjung Priok"
+   ]
+  },
+  "Surabaya": {
+   "country": "ID",
+   "kind": "port",
+   "port": "Surabaya",
+   "aliases": [
+    "Surabaya",
+    "泗水"
+   ]
+  },
+  "Manila": {
+   "country": "PH",
+   "kind": "port",
+   "port": "Manila",
+   "aliases": [
+    "Manila",
+    "马尼拉"
+   ]
+  },
+  "Singapore": {
+   "country": "SG",
+   "kind": "port",
+   "port": "Singapore",
+   "aliases": [
+    "Singapore",
+    "新加坡",
+    "SGP",
+    "Tuas",
+    "狮城"
+   ]
+  },
+  "Kolkata": {
+   "country": "IN",
+   "kind": "port",
+   "port": "Kolkata",
+   "aliases": [
+    "Kolkata",
+    "加尔各答",
+    "Calcutta"
+   ]
+  },
+  "Chennai": {
+   "country": "IN",
+   "kind": "port",
+   "port": "Chennai",
+   "aliases": [
+    "Chennai",
+    "金奈",
+    "Madras"
+   ]
+  },
+  "Nhava Sheva": {
+   "country": "IN",
+   "kind": "port",
+   "port": "Nhava Sheva",
+   "aliases": [
+    "Nhava Sheva",
+    "JNPT",
+    "那瓦西瓦"
+   ]
+  },
+  "Mundra": {
+   "country": "IN",
+   "kind": "port",
+   "port": "Mundra",
+   "aliases": [
+    "Mundra",
+    "蒙德拉"
+   ]
+  },
+  "Mumbai": {
+   "country": "IN",
+   "kind": "port",
+   "port": "Mumbai",
+   "aliases": [
+    "Mumbai",
+    "孟买",
+    "Bombay"
+   ]
+  },
+  "Pune": {
+   "country": "IN",
+   "kind": "inland",
+   "port": "Nhava Sheva",
+   "aliases": [
+    "Pune",
+    "浦那"
+   ]
+  },
+  "Delhi": {
+   "country": "IN",
+   "kind": "inland",
+   "port": "Mundra",
+   "aliases": [
+    "Delhi",
+    "德里",
+    "Delhi",
+    "New Delhi"
+   ]
+  },
+  "Chattogram": {
+   "country": "BD",
+   "kind": "port",
+   "port": "Chattogram",
+   "aliases": [
+    "Chattogram",
+    "Chittagong",
+    "吉大港"
+   ]
+  },
+  "Dhaka": {
+   "country": "BD",
+   "kind": "inland",
+   "port": "Chattogram",
+   "aliases": [
+    "Dhaka",
+    "达卡"
+   ]
+  },
+  "Karachi": {
+   "country": "PK",
+   "kind": "port",
+   "port": "Karachi",
+   "aliases": [
+    "Karachi",
+    "卡拉奇"
+   ]
+  },
+  "Colombo": {
+   "country": "LK",
+   "kind": "port",
+   "port": "Colombo",
+   "aliases": [
+    "Colombo",
+    "科伦坡"
+   ]
+  },
+  "Busan": {
+   "country": "KR",
+   "kind": "port",
+   "port": "Busan",
+   "aliases": [
+    "Busan",
+    "釜山",
+    "Pusan"
+   ]
+  },
+  "Seoul": {
+   "country": "KR",
+   "kind": "inland",
+   "port": "Busan",
+   "aliases": [
+    "Seoul",
+    "首尔"
+   ]
+  },
+  "Yokohama": {
+   "country": "JP",
+   "kind": "port",
+   "port": "Yokohama",
+   "aliases": [
+    "Yokohama",
+    "横滨"
+   ]
+  },
+  "Tokyo": {
+   "country": "JP",
+   "kind": "port",
+   "port": "Tokyo",
+   "aliases": [
+    "Tokyo",
+    "东京"
+   ]
+  },
+  "Osaka": {
+   "country": "JP",
+   "kind": "port",
+   "port": "Osaka",
+   "aliases": [
+    "Osaka",
+    "大阪"
+   ]
+  },
+  "Kobe": {
+   "country": "JP",
+   "kind": "port",
+   "port": "Kobe",
+   "aliases": [
+    "Kobe",
+    "神户"
+   ]
+  },
+  "Nagoya": {
+   "country": "JP",
+   "kind": "port",
+   "port": "Nagoya",
+   "aliases": [
+    "Nagoya",
+    "名古屋"
+   ]
+  },
+  "Istanbul": {
+   "country": "TR",
+   "kind": "port",
+   "port": "Istanbul",
+   "aliases": [
+    "Istanbul",
+    "伊斯坦布尔",
+    "Ambarli"
+   ]
+  },
+  "Izmir": {
+   "country": "TR",
+   "kind": "port",
+   "port": "Izmir",
+   "aliases": [
+    "Izmir",
+    "伊兹密尔",
+    "Aliaga"
+   ]
+  },
+  "Mersin": {
+   "country": "TR",
+   "kind": "port",
+   "port": "Mersin",
+   "aliases": [
+    "Mersin",
+    "梅尔辛"
+   ]
+  },
+  "Jebel Ali": {
+   "country": "AE",
+   "kind": "port",
+   "port": "Jebel Ali",
+   "aliases": [
+    "Jebel Ali",
+    "杰贝阿里",
+    "Dubai",
+    "迪拜"
+   ]
+  },
+  "Hamburg": {
+   "country": "DE",
+   "kind": "port",
+   "port": "Hamburg",
+   "aliases": [
+    "Hamburg",
+    "汉堡"
+   ]
+  },
+  "Bremerhaven": {
+   "country": "DE",
+   "kind": "port",
+   "port": "Bremerhaven",
+   "aliases": [
+    "Bremerhaven",
+    "不来梅"
+   ]
+  },
+  "Berlin": {
+   "country": "DE",
+   "kind": "inland",
+   "port": "Hamburg",
+   "aliases": [
+    "Berlin",
+    "柏林"
+   ]
+  },
+  "Munich": {
+   "country": "DE",
+   "kind": "inland",
+   "port": "Hamburg",
+   "aliases": [
+    "Munich",
+    "慕尼黑"
+   ]
+  },
+  "Frankfurt": {
+   "country": "DE",
+   "kind": "inland",
+   "port": "Hamburg",
+   "aliases": [
+    "Frankfurt",
+    "法兰克福"
+   ]
+  },
+  "Stuttgart": {
+   "country": "DE",
+   "kind": "inland",
+   "port": "Hamburg",
+   "aliases": [
+    "Stuttgart",
+    "斯图加特"
+   ]
+  },
+  "Cologne": {
+   "country": "DE",
+   "kind": "inland",
+   "port": "Hamburg",
+   "aliases": [
+    "Cologne",
+    "科隆",
+    "Koeln"
+   ]
+  },
+  "Rotterdam": {
+   "country": "NL",
+   "kind": "port",
+   "port": "Rotterdam",
+   "aliases": [
+    "Rotterdam",
+    "鹿特丹"
+   ]
+  },
+  "Amsterdam": {
+   "country": "NL",
+   "kind": "port",
+   "port": "Amsterdam",
+   "aliases": [
+    "Amsterdam",
+    "阿姆斯特丹"
+   ]
+  },
+  "Antwerp": {
+   "country": "BE",
+   "kind": "port",
+   "port": "Antwerp",
+   "aliases": [
+    "Antwerp",
+    "安特卫普"
+   ]
+  },
+  "Gdansk": {
+   "country": "PL",
+   "kind": "port",
+   "port": "Gdansk",
+   "aliases": [
+    "Gdansk",
+    "格但斯克"
+   ]
+  },
+  "Poznan": {
+   "country": "PL",
+   "kind": "inland",
+   "port": "Gdansk",
+   "aliases": [
+    "Poznan",
+    "波兹南"
+   ]
+  },
+  "Warsaw": {
+   "country": "PL",
+   "kind": "inland",
+   "port": "Gdansk",
+   "aliases": [
+    "Warsaw",
+    "华沙"
+   ]
+  },
+  "Le Havre": {
+   "country": "FR",
+   "kind": "port",
+   "port": "Le Havre",
+   "aliases": [
+    "Le Havre",
+    "勒阿弗尔"
+   ]
+  },
+  "Paris": {
+   "country": "FR",
+   "kind": "inland",
+   "port": "Le Havre",
+   "aliases": [
+    "Paris",
+    "巴黎"
+   ]
+  },
+  "Genoa": {
+   "country": "IT",
+   "kind": "port",
+   "port": "Genoa",
+   "aliases": [
+    "Genoa",
+    "热那亚"
+   ]
+  },
+  "Milan": {
+   "country": "IT",
+   "kind": "inland",
+   "port": "Genoa",
+   "aliases": [
+    "Milan",
+    "米兰"
+   ]
+  },
+  "Barcelona": {
+   "country": "ES",
+   "kind": "port",
+   "port": "Barcelona",
+   "aliases": [
+    "Barcelona",
+    "巴塞罗那"
+   ]
+  },
+  "Valencia": {
+   "country": "ES",
+   "kind": "port",
+   "port": "Valencia",
+   "aliases": [
+    "Valencia",
+    "瓦伦西亚"
+   ]
+  },
+  "Leixoes": {
+   "country": "PT",
+   "kind": "port",
+   "port": "Leixoes",
+   "aliases": [
+    "Leixoes",
+    "Porto",
+    "波尔图"
+   ]
+  },
+  "Lisbon": {
+   "country": "PT",
+   "kind": "port",
+   "port": "Lisbon",
+   "aliases": [
+    "Lisbon",
+    "里斯本"
+   ]
+  },
+  "Felixstowe": {
+   "country": "GB",
+   "kind": "port",
+   "port": "Felixstowe",
+   "aliases": [
+    "Felixstowe",
+    "费利克斯托"
+   ]
+  },
+  "Southampton": {
+   "country": "GB",
+   "kind": "port",
+   "port": "Southampton",
+   "aliases": [
+    "Southampton",
+    "南安普顿"
+   ]
+  },
+  "London": {
+   "country": "GB",
+   "kind": "inland",
+   "port": "Felixstowe",
+   "aliases": [
+    "London",
+    "伦敦"
+   ]
+  },
+  "Manchester": {
+   "country": "GB",
+   "kind": "inland",
+   "port": "Felixstowe",
+   "aliases": [
+    "Manchester",
+    "曼彻斯特"
+   ]
+  },
+  "Los Angeles": {
+   "country": "US",
+   "kind": "port",
+   "port": "Los Angeles",
+   "aliases": [
+    "Los Angeles",
+    "洛杉矶"
+   ]
+  },
+  "Long Beach": {
+   "country": "US",
+   "kind": "port",
+   "port": "Long Beach",
+   "aliases": [
+    "Long Beach",
+    "长滩"
+   ]
+  },
+  "Oakland": {
+   "country": "US",
+   "kind": "port",
+   "port": "Oakland",
+   "aliases": [
+    "Oakland",
+    "奥克兰港"
+   ]
+  },
+  "Seattle": {
+   "country": "US",
+   "kind": "port",
+   "port": "Seattle",
+   "aliases": [
+    "Seattle",
+    "西雅图"
+   ]
+  },
+  "New York": {
+   "country": "US",
+   "kind": "port",
+   "port": "New York",
+   "aliases": [
+    "New York",
+    "纽约",
+    "Newark"
+   ]
+  },
+  "Savannah": {
+   "country": "US",
+   "kind": "port",
+   "port": "Savannah",
+   "aliases": [
+    "Savannah",
+    "萨凡纳"
+   ]
+  },
+  "Houston": {
+   "country": "US",
+   "kind": "port",
+   "port": "Houston",
+   "aliases": [
+    "Houston",
+    "休斯顿"
+   ]
+  },
+  "Chicago": {
+   "country": "US",
+   "kind": "inland",
+   "port": "Los Angeles",
+   "aliases": [
+    "Chicago",
+    "芝加哥"
+   ]
+  },
+  "Dallas": {
+   "country": "US",
+   "kind": "inland",
+   "port": "Houston",
+   "aliases": [
+    "Dallas",
+    "达拉斯"
+   ]
+  },
+  "Vancouver": {
+   "country": "CA",
+   "kind": "port",
+   "port": "Vancouver",
+   "aliases": [
+    "Vancouver",
+    "温哥华"
+   ]
+  },
+  "Toronto": {
+   "country": "CA",
+   "kind": "inland",
+   "port": "Vancouver",
+   "aliases": [
+    "Toronto",
+    "多伦多"
+   ]
+  },
+  "Sydney": {
+   "country": "AU",
+   "kind": "port",
+   "port": "Sydney",
+   "aliases": [
+    "Sydney",
+    "悉尼",
+    "Smithfield"
+   ]
+  },
+  "Melbourne": {
+   "country": "AU",
+   "kind": "port",
+   "port": "Melbourne",
+   "aliases": [
+    "Melbourne",
+    "墨尔本"
+   ]
+  },
+  "Brisbane": {
+   "country": "AU",
+   "kind": "port",
+   "port": "Brisbane",
+   "aliases": [
+    "Brisbane",
+    "布里斯班"
+   ]
+  },
+  "Auckland": {
+   "country": "NZ",
+   "kind": "port",
+   "port": "Auckland",
+   "aliases": [
+    "Auckland",
+    "奥克兰"
+   ]
+  },
+  "Santos": {
+   "country": "BR",
+   "kind": "port",
+   "port": "Santos",
+   "aliases": [
+    "Santos",
+    "桑托斯"
+   ]
+  },
+  "Manzanillo": {
+   "country": "MX",
+   "kind": "port",
+   "port": "Manzanillo",
+   "aliases": [
+    "Manzanillo",
+    "曼萨尼约"
+   ]
+  }
+ },
+ "legs": {
+  "origin_inland": {
+   "port": {
+    "per_m3": 6
+   },
+   "inland": {
+    "per_m3": 14
+   }
+  },
+  "export_clearance": {
+   "default": {
+    "per_shipment": 60
+   }
+  },
+  "origin_loading": {
+   "default": {
+    "per_m3": 10
+   }
+  },
+  "main_freight": {
+   "asia_east>asia_east": {
+    "per_m3": 30
+   },
+   "asia_east>asia_se": {
+    "per_m3": 42
+   },
+   "asia_east>asia_south": {
+    "per_m3": 60
+   },
+   "asia_east>europe": {
+    "per_m3": 95
+   },
+   "asia_east>middle_east": {
+    "per_m3": 75
+   },
+   "asia_east>north_america": {
+    "per_m3": 120
+   },
+   "asia_east>oceania": {
+    "per_m3": 85
+   },
+   "asia_east>south_america": {
+    "per_m3": 140
+   },
+   "asia_se>asia_east": {
+    "per_m3": 40
+   },
+   "asia_se>asia_se": {
+    "per_m3": 30
+   },
+   "asia_se>asia_south": {
+    "per_m3": 50
+   },
+   "asia_se>europe": {
+    "per_m3": 100
+   },
+   "asia_se>middle_east": {
+    "per_m3": 70
+   },
+   "asia_se>north_america": {
+    "per_m3": 130
+   },
+   "asia_se>oceania": {
+    "per_m3": 80
+   },
+   "asia_se>south_america": {
+    "per_m3": 145
+   },
+   "asia_south>asia_east": {
+    "per_m3": 65
+   },
+   "asia_south>asia_se": {
+    "per_m3": 55
+   },
+   "asia_south>asia_south": {
+    "per_m3": 30
+   },
+   "asia_south>europe": {
+    "per_m3": 90
+   },
+   "asia_south>middle_east": {
+    "per_m3": 45
+   },
+   "asia_south>north_america": {
+    "per_m3": 125
+   },
+   "asia_south>oceania": {
+    "per_m3": 95
+   },
+   "asia_south>south_america": {
+    "per_m3": 140
+   },
+   "europe>asia_east": {
+    "per_m3": 80
+   },
+   "europe>asia_se": {
+    "per_m3": 85
+   },
+   "europe>asia_south": {
+    "per_m3": 80
+   },
+   "europe>europe": {
+    "per_m3": 45
+   },
+   "europe>middle_east": {
+    "per_m3": 70
+   },
+   "europe>north_america": {
+    "per_m3": 90
+   },
+   "europe>oceania": {
+    "per_m3": 120
+   },
+   "europe>south_america": {
+    "per_m3": 100
+   },
+   "middle_east>asia_east": {
+    "per_m3": 70
+   },
+   "middle_east>asia_se": {
+    "per_m3": 65
+   },
+   "middle_east>asia_south": {
+    "per_m3": 45
+   },
+   "middle_east>europe": {
+    "per_m3": 75
+   },
+   "middle_east>middle_east": {
+    "per_m3": 30
+   },
+   "middle_east>north_america": {
+    "per_m3": 120
+   },
+   "middle_east>oceania": {
+    "per_m3": 100
+   },
+   "middle_east>south_america": {
+    "per_m3": 130
+   },
+   "north_america>asia_east": {
+    "per_m3": 80
+   },
+   "north_america>asia_se": {
+    "per_m3": 90
+   },
+   "north_america>asia_south": {
+    "per_m3": 95
+   },
+   "north_america>europe": {
+    "per_m3": 85
+   },
+   "north_america>middle_east": {
+    "per_m3": 110
+   },
+   "north_america>north_america": {
+    "per_m3": 50
+   },
+   "north_america>oceania": {
+    "per_m3": 115
+   },
+   "north_america>south_america": {
+    "per_m3": 90
+   },
+   "oceania>asia_east": {
+    "per_m3": 75
+   },
+   "oceania>asia_se": {
+    "per_m3": 70
+   },
+   "oceania>asia_south": {
+    "per_m3": 90
+   },
+   "oceania>europe": {
+    "per_m3": 120
+   },
+   "oceania>middle_east": {
+    "per_m3": 100
+   },
+   "oceania>north_america": {
+    "per_m3": 115
+   },
+   "oceania>oceania": {
+    "per_m3": 40
+   },
+   "oceania>south_america": {
+    "per_m3": 140
+   },
+   "south_america>asia_east": {
+    "per_m3": 130
+   },
+   "south_america>asia_se": {
+    "per_m3": 135
+   },
+   "south_america>asia_south": {
+    "per_m3": 130
+   },
+   "south_america>europe": {
+    "per_m3": 95
+   },
+   "south_america>middle_east": {
+    "per_m3": 125
+   },
+   "south_america>north_america": {
+    "per_m3": 90
+   },
+   "south_america>oceania": {
+    "per_m3": 140
+   },
+   "south_america>south_america": {
+    "per_m3": 60
+   }
+  },
+  "insurance": {
+   "default": {
+    "percent_of_goods": 0.3
+   }
+  },
+  "dest_port": {
+   "default": {
+    "per_m3": 18
+   }
+  },
+  "import_clearance": {
+   "default": {
+    "per_shipment": 90
+   }
+  },
+  "duty": {
+   "default": {
+    "percent_of_customs_value": 0
+   }
+  },
+  "import_tax": {
+   "default": {
+    "percent_of_customs_value_and_duty": 0
+   },
+   "SG": {
+    "percent_of_customs_value_and_duty": 9
+   },
+   "DE": {
+    "percent_of_customs_value_and_duty": 19
+   },
+   "GB": {
+    "percent_of_customs_value_and_duty": 20
+   },
+   "MY": {
+    "percent_of_customs_value_and_duty": 10
+   },
+   "AU": {
+    "percent_of_customs_value_and_duty": 10
+   }
+  },
+  "dest_inland": {
+   "port": {
+    "per_m3": 12
+   },
+   "inland": {
+    "per_m3": 25
+   }
+  }
+ },
+ "customs_value": {
+  "default": "CIF",
+  "US": "FOB",
+  "CA": "FOB",
+  "AU": "FOB",
+  "NZ": "FOB"
+ }
+}

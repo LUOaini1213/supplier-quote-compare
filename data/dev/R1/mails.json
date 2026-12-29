@@ -1,0 +1,230 @@
+[
+ {
+  "id": "R1-H2",
+  "from": "Olga Petrenko",
+  "fromEmail": "olga@alpine-seat.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "RE: Quotation AS-2207 folding chair",
+  "snippet": "Dear Customer,",
+  "body": "Dear Customer,\n\nI am sorry, our tube supplier has stopped deliveries and we must withdraw our quotation AS-2207. We cannot take new orders before spring.\n\nOlga\n\n> Folding chair AS-2207: USD 7.60 per piece, FOB Xiamen, MOQ 1,000 pcs, delivery 30 days after deposit\n",
+  "fullDate": "2026-11-16 09:41",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R1-I1",
+  "from": "Jason",
+  "fromEmail": "jason@hubin-leisure.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Camping chair offer",
+  "snippet": "Good day,",
+  "body": "Good day,\n\nWe are Hubin Leisure Trading and we heard you are looking for camping chairs. Our best price for 1,200 pcs is USD 9.05 per piece CIF Singapore. Minimum quantity 300 pcs. 35 days after deposit. T/T 30% deposit, 70% before shipment.\n\nJason\nHubin Leisure Trading\nNo.18 Hubin Rd., Yinzhou Dist., Ningbo\nPhone: 0574-55500132\n",
+  "fullDate": "2026-11-15 10:10",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R1-J1",
+  "from": "Export Desk",
+  "fromEmail": "export@twinpine.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Twin Pine - chairs, set of 2",
+  "snippet": "Hello,",
+  "body": "Hello,\n\nour chairs are packed in pairs. USD 15.80 per set of 2 chairs, FOB Qingdao. MOQ 300 sets. Lead time 60 days, we are quite full until January. 30% T/T deposit, balance against B/L copy.\n\nBest,\nTwin Pine Export Desk\n",
+  "fullDate": "2026-11-13 17:25",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R1-G2",
+  "from": "王经理",
+  "fromEmail": "wang@haosen.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "更正：折叠椅报价",
+  "snippet": "不好意思，昨天那封价格打错了，应该是 8.06 美元一张，不是 8.60。其他条件不变。",
+  "body": "不好意思，昨天那封价格打错了，应该是 8.06 美元一张，不是 8.60。其他条件不变。\n\n王经理\n",
+  "fullDate": "2026-11-13 08:50",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R1-G1",
+  "from": "王经理",
+  "fromEmail": "wang@haosen.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "沙滩椅/折叠椅 报价单",
+  "snippet": "你好，按你要的 1200 张：",
+  "body": "你好，按你要的 1200 张：\nUSD 8.60/张，CIF 新加坡。\n起订量 500 张，交期 38 天，付款 T/T 30% 定金，发货前付 70%。\n报价 30 天内有效。\n\n浩森户外 王经理\n手机 +86 138 5550 9021\n",
+  "fullDate": "2026-11-12 15:18",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R1-F1",
+  "from": "Marcus Tan",
+  "fromEmail": "marcus@islandgear.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Offer - camping chairs delivered to you",
+  "snippet": "Dear Sir/Madam,",
+  "body": "Dear Sir/Madam,\n\nWe can offer the folding chair at USD 11.20 each, DDP Singapore, delivered to your warehouse with duties and GST included. MOQ 200 pieces. Goods reach you within 28 days.\nPayment terms: 50% with order, 50% on delivery.\n\nMarcus Tan\nIsland Gear Trading Pte Ltd\n31 Fictional Avenue 5, Singapore\nTel +65 5550 7741\n",
+  "fullDate": "2026-11-12 11:02",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R1-E1",
+  "from": "陈小姐",
+  "fromEmail": "sales@yuantu-outdoor.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "回复：露营折叠椅询价",
+  "snippet": "您好，",
+  "body": "您好，\n\n产品：露营折叠椅（600D 牛津布，钢管 16mm）\n单价：7.85 美元/张（FOB）\n起订量：800 张\n交期：35 天\n付款方式：30% 定金，70% 见提单副本付款\n\n顺祝商祺\n陈小姐\n远途户外用品有限公司\n地址：福建省晋江市五里工业区 7 号\n电话：+86 595 5550 2266\n",
+  "fullDate": "2026-11-12 09:33",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R1-D1",
+  "from": "Kevin",
+  "fromEmail": "kevin@sunnycamp.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "camping chairs",
+  "snippet": "Hi there, Kevin from Sunnycamp here. For 1200 chairs I can do 8.10 a chair, FOB ",
+  "body": "Hi there, Kevin from Sunnycamp here. For 1200 chairs I can do 8.10 a chair, FOB Shenzhen. MOQ 600. 40 days from order, 30% down and the rest before loading. We ship to Singapore every week so no worries about packing.\n\nLet me know quick, the fabric price is moving.\n\nKevin\n",
+  "fullDate": "2026-11-11 16:21",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R1-H1",
+  "from": "Olga Petrenko",
+  "fromEmail": "olga@alpine-seat.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Quotation AS-2207 folding chair",
+  "snippet": "Dear Customer,",
+  "body": "Dear Customer,\n\nFolding chair AS-2207: USD 7.60 per piece, FOB Xiamen, MOQ 1,000 pcs, delivery 30 days after deposit, payment 30% deposit and 70% before shipment.\n\nKind regards\nOlga Petrenko\nAlpine Seat Industries\n",
+  "fullDate": "2026-11-11 13:00",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R1-C1",
+  "from": "Nguyen Thi Hoa",
+  "fromEmail": "hoa.nguyen@viettrail.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "RE: RFQ folding chairs 1200 pcs",
+  "snippet": "Hello,",
+  "body": "Hello,\n\nPrice for the folding camping chair with carry bag: USD 7.90/pc FOB Ho Chi Minh City.\nPlease note our MOQ is 2,000 pcs per colour because of the fabric dyeing.\nLead time 40 days. Payment 30% deposit, balance before shipment.\n\nRegards,\nHoa Nguyen\nViet Trail Co., Ltd\n12 Road No. 4, Tan Thuan Zone, District 7, Ho Chi Minh City, Vietnam\nPhone +84 28 5550 0199\n",
+  "fullDate": "2026-11-11 10:05",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R1-B1",
+  "from": "岭南休闲 老周",
+  "fromEmail": "zhou@lingnan-leisure.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "折叠椅报价",
+  "snippet": "你好，折叠椅我们做得多，每个月出两三个柜。",
+  "body": "你好，折叠椅我们做得多，每个月出两三个柜。\n\n1200 把的话给你 52.8 元一把，工厂交货，我们厂在永康。最少 300 把起做。\n定金三成，剩下的提货前付清。交期 30 天左右，旺季可能会慢几天，我尽量给你压在 35 天以内。\n\n老周\n永康市岭南休闲用品厂\n电话 0579-5550 1188\n",
+  "fullDate": "2026-11-10 14:40",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R1-A1",
+  "from": "Amy Lin",
+  "fromEmail": "amy.lin@lakeside-outdoor.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Quotation for folding camping chairs",
+  "snippet": "Dear buyer,",
+  "body": "Dear buyer,\n\nThank you for the enquiry about the folding camping chair. Please find our offer below.\n\nQuantity            Unit price\n500 - 999 pcs       USD 8.90\n1,000 - 1,999 pcs   USD 8.35\n2,000 pcs and up    USD 7.95\n\nTerms: FOB Ningbo. Minimum order 500 pcs.\nProduction takes 35 days after we receive the deposit.\nPayment by T/T, 30% in advance and 70% against copy of bill of lading.\nOffer valid until 31 December 2026.\n\nBest regards,\nAmy Lin\nLakeside Outdoor (Ningbo) Co., Ltd.\nAdd: No. 18 Hubin Road, Yinzhou District, Ningbo, China\nTel: +86 574 5550 0132\nExport licence no. 3302-556701\n",
+  "fullDate": "2026-11-10 09:12",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ }
+]

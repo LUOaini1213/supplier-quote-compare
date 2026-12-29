@@ -1,0 +1,29 @@
+{
+ "id": "R6",
+ "product": "corrugated mailer box, printed one colour",
+ "product_keywords": [
+  "mailer box",
+  "carton",
+  "corrugated",
+  "飞机盒",
+  "纸盒",
+  "纸箱"
+ ],
+ "quantity": 20000,
+ "unit": "pcs",
+ "destination": {
+  "place": "Sydney"
+ },
+ "today": "2026-11-20",
+ "report_currency": "USD",
+ "volume_m3_per_unit": 0.0008,
+ "weight_kg_per_unit": 0.12,
+ "duty_percent": 5,
+ "rules": {
+  "max_lead_days": 25,
+  "max_deposit_percent": 50,
+  "required_certificates": [
+   "FSC"
+  ]
+ }
+}

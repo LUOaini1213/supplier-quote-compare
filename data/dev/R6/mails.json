@@ -1,0 +1,192 @@
+[
+ {
+  "id": "R6-G2",
+  "from": "Daniel Ho",
+  "fromEmail": "daniel@orchidprint.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "RE: Offer for mailer boxes",
+  "snippet": "Dear Ms,",
+  "body": "Dear Ms,\nOur machines are fully booked until February. Please disregard our offer of 10 November. We hope to work with you next year.\nDaniel Ho\n",
+  "fullDate": "2026-11-18 09:00",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R6-I1",
+  "from": "Hannah",
+  "fromEmail": "hannah@boxly.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "mailer boxes 20k",
+  "snippet": "Hi! For 20k mailer boxes we can do 0.23/box, CIF Sydney. MOQ is 5k boxes. 3 week",
+  "body": "Hi! For 20k mailer boxes we can do 0.23/box, CIF Sydney. MOQ is 5k boxes. 3 weeks. 50% upfront, 50% before it ships. FSC paper yes.\n\nHannah\nBoxly\n",
+  "fullDate": "2026-11-13 12:00",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R6-F1",
+  "from": "阿芳",
+  "fromEmail": "fang@yiwu-hezi.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "飞机盒子",
+  "snippet": "亲，飞机盒两万个的话 1.2 元一个，义乌工厂自提，1 万个起做。FSC 的纸我们有证的。",
+  "body": "亲，飞机盒两万个的话 1.2 元一个，义乌工厂自提，1 万个起做。FSC 的纸我们有证的。\n\n阿芳\n",
+  "fullDate": "2026-11-12 20:33",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R6-H1",
+  "from": "汤先生",
+  "fromEmail": "tang@foshan-zhixiang.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "纸箱厂报价",
+  "snippet": "飞机盒 FOB 广州 0.16 美金一个，我们机器大，3 万个起订。两周交货，定金四成，其余出货前付。FSC 有。",
+  "body": "飞机盒 FOB 广州 0.16 美金一个，我们机器大，3 万个起订。两周交货，定金四成，其余出货前付。FSC 有。\n\n佛山南海志祥纸箱厂 汤先生\n",
+  "fullDate": "2026-11-12 09:09",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R6-E1",
+  "from": "Arjun Mehta",
+  "fromEmail": "arjun@westernboard.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Corrugated mailers",
+  "snippet": "Dear Sir,",
+  "body": "Dear Sir,\nWe supply mailers in bundles. USD 4.60 per bundle CFR Sydney. MOQ 10,000 boxes. Lead time 24 days. 40% advance, 60% against documents. FSC certificate available and valid to 2028.\nArjun Mehta\nWestern Board Converters\n",
+  "fullDate": "2026-11-11 16:35",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R6-D1",
+  "from": "丁经理",
+  "fromEmail": "ding@wenzhou-caiyin.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "纸盒报价",
+  "snippet": "您好，飞机盒 20000 个，0.17 美元/个，FOB 宁波，起订 10000 个，18 天交货，30% 定金 70% 发货前。FSC 认证目前没有，如果一定",
+  "body": "您好，飞机盒 20000 个，0.17 美元/个，FOB 宁波，起订 10000 个，18 天交货，30% 定金 70% 发货前。FSC 认证目前没有，如果一定要，需要另外申请，大概三个月。\n\n温州彩印 丁经理\n",
+  "fullDate": "2026-11-11 11:11",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R6-C1",
+  "from": "Megan Doyle",
+  "fromEmail": "megan@harboursidepack.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Boxes made in Sydney",
+  "snippet": "Hi there,",
+  "body": "Hi there,\n\nWe make these in Smithfield. AUD 0.42 per box, DDP Sydney, GST included. Minimum run 5,000 boxes, ready in 10 working days. Payment is 14 days from invoice, no deposit needed. All our board is FSC Mix.\n\nMegan Doyle\nHarbourside Packaging Pty Ltd\n",
+  "fullDate": "2026-11-11 08:15",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R6-B1",
+  "from": "Raymond Fok",
+  "fromEmail": "raymond@packright.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Mailer boxes - quotation",
+  "snippet": "Dear Purchasing,",
+  "body": "Dear Purchasing,\n\nMailer box, one colour print: USD 215.00 per 1,000 pcs, FOB Shenzhen.\nMOQ 10,000 pcs, production three weeks, payment 30% deposit / 70% before shipment. FSC certified board.\n\nRaymond Fok\nPackright Packaging (HK) Ltd\n",
+  "fullDate": "2026-11-10 14:05",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R6-A1",
+  "from": "黎小姐",
+  "fromEmail": "li@dongguan-zhihe.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "飞机盒报价",
+  "snippet": "您好，飞机盒单色印刷报价：",
+  "body": "您好，飞机盒单色印刷报价：\n\n5000 个：1.45 元\n10000 个：1.28 元\n20000 个：1.15 元\n50000 个：1.02 元\n\n以上为 EXW 价，工厂在东莞厚街，不含税。首次做需要刀模费 800 元。\n起订 5000 个，交期 12-15 天，定金 50%，出货前付清。纸张有 FSC 认证。\n\n东莞市纸禾包装有限公司 黎小姐\n0769-5550 4418\n",
+  "fullDate": "2026-11-10 10:40",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R6-G1",
+  "from": "Daniel Ho",
+  "fromEmail": "daniel@orchidprint.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Offer for mailer boxes",
+  "snippet": "Dear Ms,",
+  "body": "Dear Ms,\nUSD 0.19 per box, FOB Port Klang, MOQ 10,000, 20 days, 30% deposit and balance before shipment, FSC.\nDaniel Ho, Orchid Print & Pack Sdn Bhd\n",
+  "fullDate": "2026-11-10 09:00",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ }
+]

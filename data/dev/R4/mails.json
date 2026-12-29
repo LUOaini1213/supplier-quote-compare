@@ -1,0 +1,192 @@
+[
+ {
+  "id": "R4-F2",
+  "from": "邵总",
+  "fromEmail": "shao@haiyan-std.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "新报价（之前的作废）",
+  "snippet": "您好，原材料涨价，11 月 9 日的报价作废，以这封为准：",
+  "body": "您好，原材料涨价，11 月 9 日的报价作废，以这封为准：\nM12*80 8.8 级 USD 98/千支，FOB 宁波，起订 30000 支，交期 28 天，付款 30% 定金、70% 发货前。随货附 EN10204 3.1 证书。\n邵总\n",
+  "fullDate": "2026-11-17 10:00",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R4-I1",
+  "from": "Tom Becker",
+  "fromEmail": "tom@rheinschraube.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Offer M12x80",
+  "snippet": "Hello,",
+  "body": "Hello,\n0,14 EUR per piece, CIF Port Klang, minimum quantity 10.000 pieces, delivery time 3 weeks, certificate 3.1 according to EN 10204 included.\nRegards\nTom Becker\nRheinschraube GmbH\n",
+  "fullDate": "2026-11-13 15:00",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R4-H1",
+  "from": "潘经理",
+  "fromEmail": "pan@tengda-screw.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "8.8级螺栓报价",
+  "snippet": "潘经理这边，M12×80 报 0.108 美元/支，CFR 巴生港，15 个工作日交货。30% 定金，发货前付 70%。EN10204-3.1 有的。",
+  "body": "潘经理这边，M12×80 报 0.108 美元/支，CFR 巴生港，15 个工作日交货。30% 定金，发货前付 70%。EN10204-3.1 有的。\n\n腾达紧固件\n",
+  "fullDate": "2026-11-12 11:48",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R4-G1",
+  "from": "Paulo Neves",
+  "fromEmail": "paulo@iberfix.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Hex bolts - quotation 4471",
+  "snippet": "Good morning,",
+  "body": "Good morning,\nM12 x 80, 8.8: EUR 0.12 per piece, FOB Leixoes, MOQ 25,000 pieces, lead time 4 weeks, 30% on order and 70% before shipment.\nWe can only give a 2.2 test report. A 3.1 certificate is not possible for this lot.\nPaulo Neves, Iberfix Lda\n",
+  "fullDate": "2026-11-12 10:10",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R4-D1",
+  "from": "小郑",
+  "fromEmail": "zheng@bolt-king.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "螺栓",
+  "snippet": "老板，M12*80 的 0.71 一支，FOB，3 万支起。二十天出货。3.1 证书可以给。订金三成，尾款发货前。",
+  "body": "老板，M12*80 的 0.71 一支，FOB，3 万支起。二十天出货。3.1 证书可以给。订金三成，尾款发货前。\n",
+  "fullDate": "2026-11-11 21:06",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R4-E1",
+  "from": "Farid Hassan",
+  "fromEmail": "farid@selangorhardware.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "M12 bolts from our Klang stock",
+  "snippet": "Hi,",
+  "body": "Hi,\n\nWe keep M12x80 8.8 in stock. RM 0.55 each, DAP your warehouse in Shah Alam, minimum 5,000 pcs. Delivered within 3 days after your PO.\nPayment 30 days credit. EN 10204 type 3.1 certs come with the goods.\n\nFarid Hassan\nSelangor Hardware Supply Sdn Bhd\nLot 12, Jalan Contoh 3, Klang, Malaysia\n",
+  "fullDate": "2026-11-11 09:20",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R4-C1",
+  "from": "James Hsu",
+  "fromEmail": "james@sunrise-fasteners.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "M12 hex bolts",
+  "snippet": "Dear customer,",
+  "body": "Dear customer,\nUSD 102 per 1,000 pcs, FOB Kaohsiung.\nOur MOQ for this size is 100,000 pcs, sorry, the heading machine needs a long run.\nDelivery 28 days. T/T 30% deposit, balance before shipment. Inspection certificate 3.1 to EN 10204.\nJames Hsu\nSunrise Fasteners Co., Taiwan\n",
+  "fullDate": "2026-11-10 16:30",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R4-B1",
+  "from": "Meera Pillai",
+  "fromEmail": "meera@coromandelbolts.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "Quote: hex bolts M12x80 gr 8.8",
+  "snippet": "Dear Sir,",
+  "body": "Dear Sir,\nPrice USD 1.18 per kg CIF Port Klang. Minimum 2,000 kg. Ready in 21 days.\nPayment 100% T/T before shipment. EN 10204 3.1 mill certificate is supplied with every lot.\nMeera Pillai\nCoromandel Bolts Pvt Ltd, Chennai\n",
+  "fullDate": "2026-11-10 12:15",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R4-A1",
+  "from": "高建国",
+  "fromEmail": "gao@jizhong-fastener.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "六角螺栓 M12*80 8.8级 报价",
+  "snippet": "您好：",
+  "body": "您好：\nM12×80 8.8 级六角螺栓，发黑，每千支 620 元人民币，FOB 天津。\n起订量 1 吨。交期 25 天。\n付款：预付 30%，余款发货前结清。\n随货提供 EN 10204 3.1 材质证明。\n\n高建国\n河北永年冀中紧固件厂\n",
+  "fullDate": "2026-11-10 08:45",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ },
+ {
+  "id": "R4-F1",
+  "from": "邵总",
+  "fromEmail": "shao@haiyan-std.example",
+  "to": "buyer@our-company.example",
+  "cc": "",
+  "bcc": "",
+  "subject": "海盐标准件 报价",
+  "snippet": "M12*80 8.8级 USD 92/千支，FOB 上海，起订 20000 支，交期 25 天，30% 定金 70% 发货前，3.1 证书。",
+  "body": "M12*80 8.8级 USD 92/千支，FOB 上海，起订 20000 支，交期 25 天，30% 定金 70% 发货前，3.1 证书。\n邵总 海盐县宏达标准件有限公司\n",
+  "fullDate": "2026-11-09 10:00",
+  "category": "primary",
+  "labels": [
+   "inbox"
+  ],
+  "unread": true,
+  "hasAttachment": false,
+  "attachments": []
+ }
+]

@@ -1,0 +1,27 @@
+{
+ "id": "R4",
+ "product": "M12 x 80 hex bolt, grade 8.8",
+ "product_keywords": [
+  "bolt",
+  "m12",
+  "螺栓",
+  "螺丝"
+ ],
+ "quantity": 50000,
+ "unit": "pcs",
+ "destination": {
+  "place": "Shah Alam",
+  "port": "Port Klang"
+ },
+ "today": "2026-11-20",
+ "report_currency": "USD",
+ "volume_m3_per_unit": 3e-05,
+ "weight_kg_per_unit": 0.095,
+ "duty_percent": 5,
+ "rules": {
+  "max_lead_days": 30,
+  "required_certificates": [
+   "EN 10204 3.1"
+  ]
+ }
+}

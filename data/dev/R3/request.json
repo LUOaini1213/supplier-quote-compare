@@ -1,0 +1,26 @@
+{
+ "id": "R3",
+ "product": "cotton canvas tote bag",
+ "product_keywords": [
+  "tote",
+  "canvas bag",
+  "帆布袋",
+  "帆布包",
+  "购物袋"
+ ],
+ "quantity": 10000,
+ "unit": "pcs",
+ "destination": {
+  "place": "London",
+  "port": "Felixstowe"
+ },
+ "today": "2026-11-20",
+ "report_currency": "USD",
+ "volume_m3_per_unit": 0.0012,
+ "weight_kg_per_unit": 0.18,
+ "duty_percent": 3.7,
+ "rules": {
+  "max_lead_days": 35,
+  "max_deposit_percent": 30
+ }
+}

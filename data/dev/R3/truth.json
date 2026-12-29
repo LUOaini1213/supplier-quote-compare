@@ -1,0 +1,195 @@
+{
+ "note": "模拟数据，AI 助手编写",
+ "companies": [
+  {
+   "company": "Hooghly Textile Mills",
+   "mail_ids": [
+    "R3-A1"
+   ],
+   "fields": {
+    "unit_price": 1.2,
+    "moq": 6000,
+    "lead_time_days": 30,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Kolkata",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "苍南县金乡镇兴旺制袋厂",
+   "mail_ids": [
+    "R3-B1"
+   ],
+   "fields": {
+    "unit_price": 7.8,
+    "moq": 5000,
+    "lead_time_days": 20,
+    "currency": "CNY",
+    "trade_term": "EXW",
+    "named_place": "Cangnan",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "Anadolu Bag & Textile",
+   "mail_ids": [
+    "R3-C1"
+   ],
+   "fields": {
+    "unit_price": 1.05,
+    "moq": 8000,
+    "lead_time_days": 28,
+    "currency": "EUR",
+    "trade_term": "CFR",
+    "named_place": "Felixstowe",
+    "payment": {
+     "deposit_percent": 0.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "青松包装",
+   "mail_ids": [
+    "R3-D1"
+   ],
+   "fields": {
+    "moq": 5000,
+    "lead_time_days": 25,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Shanghai",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [
+    "pack_size"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Mercer & Cole Promotions Ltd",
+   "mail_ids": [
+    "R3-E1"
+   ],
+   "fields": {
+    "unit_price": 1.1,
+    "moq": 1000,
+    "currency": "GBP",
+    "trade_term": "DDP",
+    "named_place": "London"
+   },
+   "missing": [
+    "lead_time",
+    "payment"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "厦门布艺工贸",
+   "mail_ids": [
+    "R3-F1"
+   ],
+   "fields": {
+    "unit_price": 1.02,
+    "moq": 5000,
+    "lead_time_days": 30,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Xiamen",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "Padma Bags Ltd",
+   "mail_ids": [
+    "R3-G1"
+   ],
+   "fields": {
+    "unit_price": 0.98,
+    "moq": 10000,
+    "lead_time_days": 75,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Chattogram",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "lead_time"
+  },
+  {
+   "company": "和美纺织品有限公司",
+   "mail_ids": [
+    "R3-H1",
+    "R3-H2"
+   ],
+   "fields": {
+    "unit_price": 1.08,
+    "moq": 3000,
+    "lead_time_days": 28,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Shanghai",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "easybagz",
+   "mail_ids": [
+    "R3-I1"
+   ],
+   "fields": {
+    "unit_price": 0.99,
+    "moq": 2000,
+    "lead_time_days": 20,
+    "trade_term": "FOB",
+    "named_place": "Guangzhou",
+    "payment": {
+     "deposit_percent": 50.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [
+    "currency"
+   ],
+   "verdict": "does_not_meet",
+   "rule": "payment"
+  }
+ ]
+}

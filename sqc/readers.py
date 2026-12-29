@@ -1,0 +1,166 @@
+"""两种读法，交出来的东西一样：每个条款对应邮件里的一句原话。
+
+read_by_rules：只用关键词。
+read_by_model：本机大模型抄原话；程序在邮件里找不到的，丢掉。
+原话变成数字，两种读法用同一套程序（clauses.py）。
+"""
+from __future__ import annotations
+
+import re
+
+from . import clauses as c
+from .numbers import digits, plain
+
+I = re.I | re.A              # 不分大小写；英文单词的边界只看英文字母，中文紧挨着也算边界
+
+FIELDS = ["price_lines", "trade_term", "moq", "lead_time", "payment", "warranty", "certificates", "valid_until", "extra_costs"]
+
+WITHDRAW = re.compile(r"\bwithdraw|\bwithdrawn\b|(?:disregard|ignore|cancel|void)\s+(?:our|my|the|this|that)\s+(?:\w+\s+){0,3}(?:offer|quot\w+|price|proposal|e?mail|sheet)|no longer (?:able to )?(?:offer|supply|produce)|"
+                      r"(?:can ?not|can't|unable to|not able to) (?:supply|take (?:new |any )?orders|accept (?:new |any )?orders|fulfil)|(?:are|is) withdrawn|"
+                      r"作废|撤回|撤销报价|取消(?:本次|这次|之前的)?报价|无法供货|供不了货|接不了单|不能接单|不再(?:生产|供应)", I)
+GO_BACK = re.compile(r"(?:original|earlier|first|previous|prior|initial)\s+(?:\w+\s+){0,2}(?:quot\w+|offer|price|sheet|terms|proposal)[^.\n]{0,40}(?:stands?|remains?|holds?|still (?:valid|applies)|applies|is binding|in force)|"
+                     r"(?:go|going) back to (?:our|the) (?:original|earlier|first|previous)|revert(?:ing)? to (?:our|the) (?:original|earlier|first|previous)|"
+                     r"(?:原来|最初|原先|第一[次份封]|之前|上[次一]?[次份封]?)的?(?:那[份封])?(?:报价|价格)[^。\n]{0,8}(?:为准|继续有效|仍然有效|还有效)|恢复原报价|(?:还是|仍)按(?:原|最初|之前|第一)", I)
+SAME_REST = re.compile(r"unchanged|(?:other|remaining|rest|all)[^.\n]{0,30}(?:remain|stay|as before|the same|same as)|as (?:previously )?quoted before|其他[^。\n]{0,8}不变|其余[^。\n]{0,8}不变|(?:价格|条件|条款)[^。\n]{0,4}不变", I)
+CHANGE = re.compile(r"revis|correct(?:ion|ed)|amend|typo|mistake|updated? (?:price|quot|offer)|instead of|forgot|更正|改成|改为|改从|调整|补充|写错|打错|新价|忘了|调价", I)
+SUPERSEDE = re.compile(r"supersed|replaces? (?:our|the|my)|instead of (?:our|the) (?:earlier|previous)|以(?:这|本|此)[封份次]?[^。\n]{0,6}为准", I)
+
+
+def clean_find(quote: str, text: str) -> str | None:
+    """在原文里找这句话。空格、全角半角、大小写可以不同，其他都要一样。返回原文里的那一段。"""
+    q = re.sub(r"\s+", "", plain(quote)).lower().strip("\"'")
+    if len(q) < 2:
+        return None
+    t = plain(text)
+    chars = [(ch.lower(), i) for i, ch in enumerate(t) if not ch.isspace()]
+    if any(len(ch) != 1 for ch, _ in chars):
+        chars = [(ch[0], i) for ch, i in chars]
+    k = "".join(ch for ch, _ in chars).find(q)
+    if k < 0:
+        return None
+    return text[chars[k][1]:chars[k + len(q) - 1][1] + 1]
+
+
+def sentences(text: str) -> list[str]:
+    """按行，再按句号、分号切开。小数点和千分号不切。"""
+    out = []
+    for line in text.split("\n"):
+        out += [x.strip() for x in re.split(r"(?<=[。；;!！])|(?<=[.?])\s+(?=[A-Z\u4e00-\u9fa5])", line) if x.strip()]
+    return out
+
+
+def small_clauses(s: str) -> list[str]:
+    return [x.strip() for x in re.split(r"[，；。]|,(?!\d{3}\b)|;|\.\s|(?<=\D)\.$", s) if x.strip()]
+
+
+LEAD = re.compile(r"lead[\s-]?time|deliver|production|ready in|ship(?:ment|ped)?\b|from order|after (?:deposit|order|po)|from (?:receipt|po)|交期|交货|出货|货期|能好|可以出|生产|发货|大货|排产", I)
+NOT_LEAD = re.compile(r"warrant|guarantee|质保|保修|保用|valid|有效|credit|net \d|invoice|月结|账期", I)
+TIME = re.compile(r"\d+(?:\s*(?:-|to|~|至|到)\s*\d+)?\s*(?:working |calendar |business |个)?(?:days?|weeks?|months?|天|工作日|周|星期|个月)", I)
+PAY = re.compile(r"payment|deposit|advance|\bt/?t\b|\bl/?c\b|letter of credit|net \d+|up\s?front|\bdown\b|days credit|付款|定金|订金|预付|月结|款到|先付|尾款|余款|信用证|账期|三七开|\d\s*%[^\n]{0,24}(?:before|on order|with order|发货前|出货前)", I)
+MOQ = re.compile(r"\bmoq\b|minimum|\bmin\.?\s|at least|起订|起做|最少|最低|起批|(?<=[张个只台支把件万])起", I)
+WARRANTY = re.compile(r"warrant|guarantee|质保|保修|保用|保[一二两三四五\d]+年", I)
+VALID = re.compile(r"valid|expir|有效期|有效至|天内有效", I)
+EXTRA = re.compile(r"mould|mold|tooling|plate charge|setup|set-up|surcharge|handling fee|document(?:ation)? fee|模具费|刀模费|开模费|制版费|版费|附加费|手续费", I)
+
+
+def read_by_rules(mail: dict, text: str, req: dict) -> dict:
+    """只用关键词。"""
+    q: dict = {f: [] for f in FIELDS}
+    packs = c.pack_sizes(text)
+    tierish = []
+    for s in sentences(text):
+        if EXTRA.search(s) and c.currency_near(s):
+            q["extra_costs"].append(s)
+        elif c.read_prices(s, req, packs):
+            q["price_lines"].append(s)
+        elif re.fullmatch(r"[|\s]*[\d,.]+\s*k?\s*(?:pcs|个|件|只|台)?[+\s以上起|:：]*\d+[.,]\d+[|\s元]*", plain(s), I):
+            tierish.append(s)
+        if c.read_term(s):
+            q["trade_term"].append(s)
+        for x in small_clauses(s):
+            d = digits(x)
+            if MOQ.search(x) and re.search(r"\d", d):
+                q["moq"].append(x)
+            if TIME.search(d) and LEAD.search(x) and not NOT_LEAD.search(x):
+                q["lead_time"].append(x)
+            if WARRANTY.search(x) and re.search(r"\d|year", d):
+                q["warranty"].append(x)
+            if VALID.search(x) and re.search(r"\d", d):
+                q["valid_until"].append(x)
+        if PAY.search(s) and c.read_payment(s):
+            q["payment"].append(s)
+        if c.read_certificates(s, req):
+            q["certificates"].append(s)
+    if not q["lead_time"]:                            # 没有交期字样，但有一个天数，也不是质保、有效期、账期
+        q["lead_time"] = [x for s in sentences(text) for x in small_clauses(s) if TIME.search(digits(x)) and not NOT_LEAD.search(x)][:1]
+    if len(tierish) >= 2:
+        q["price_lines"] = tierish
+    return {"kind": kind_by_rules(text, bool(q["price_lines"]), bool(q["trade_term"])), "quotes": q, "dropped": [], "by": "rules"}
+
+
+def kind_by_rules(text: str, has_price: bool, has_term: bool) -> str:
+    t = plain(text)
+    if GO_BACK.search(t) and not (has_price and has_term):
+        return "go_back"
+    if WITHDRAW.search(t):
+        return "replace" if has_price and has_term else "withdrawal"
+    if SUPERSEDE.search(t) and has_price and has_term and not SAME_REST.search(t):
+        return "replace"
+    if CHANGE.search(t) or SAME_REST.search(t):
+        return "change"
+    return "quotation"
+
+
+# ---------- 大模型 ----------
+INSTRUCTIONS = """You help a buyer read one supplier email. The email may be in English, Chinese or both.
+Copy the exact words from the email. Never translate, correct, calculate or explain. If the email does not say it, return an empty string "" or an empty list [].
+
+What to copy:
+- price_lines: the full line or sentence that gives the unit price of the product the buyer wants. If there is a price table with quantity steps, copy every row, one item per row, with quantity and price together. Leave out sample prices, mould fees, old prices that were replaced, and prices of other models.
+- trade_term: the words that give the delivery term together with its place, for example "FOB Ningbo", "工厂交货，工厂在永康", "delivered duty paid to your door". 
+- moq: the words that give the minimum order quantity.
+- lead_time: the words that say how long until the goods are ready or delivered.
+- payment: the words that say when and how the buyer pays, both deposit and balance.
+- warranty: the words that give the warranty or guarantee period.
+- certificates: the words about certificates or test reports, also when one is missing or still in progress.
+- valid_until: the words that say how long this offer is valid.
+- extra_costs: words about an extra one-time charge the buyer must pay, such as a mould fee.
+- company: the full name of the supplier company. If the writer is an agent writing on behalf of another company, copy the name of that other company.
+- status: the words that say an earlier offer is withdrawn, corrected or replaced. Empty if this is simply a first offer.
+"""
+STR, LST = {"type": "string"}, {"type": "array", "items": {"type": "string"}, "maxItems": 8}
+SCHEMA = {"type": "object", "properties": {"price_lines": LST, "trade_term": STR, "moq": STR, "lead_time": STR, "payment": STR, "warranty": STR,
+                                           "certificates": STR, "valid_until": STR, "extra_costs": {**LST, "maxItems": 3}, "company": STR, "status": STR},
+          "required": ["price_lines", "trade_term", "moq", "lead_time", "payment", "warranty", "certificates", "valid_until", "extra_costs", "company", "status"]}
+
+
+def prompt_for(mail: dict, text: str, req: dict) -> str:
+    return (f"{INSTRUCTIONS}\nThe buyer wants: {req['product']}\n\nSubject: {mail['subject']}\n--- email starts ---\n{text}\n--- email ends ---\n"
+            "Return the JSON.")
+
+
+def read_by_model(mail: dict, text: str, req: dict, llm) -> dict:
+    raw = llm.json(prompt_for(mail, text, req), SCHEMA)
+    q: dict = {f: [] for f in FIELDS}
+    dropped = []
+    whole = mail["subject"] + "\n" + text
+    for f in FIELDS:
+        items = raw.get(f) or []
+        for item in items if isinstance(items, list) else [items]:
+            if not isinstance(item, str) or not item.strip():
+                continue
+            found = clean_find(item, whole)
+            if found is None:                         # 整段对不上，就一行一行、一句一句地找
+                parts = [clean_find(p, whole) for p in re.split(r"\n|(?<=[。；;])|(?<=\.)\s", item) if p.strip()]
+                if parts and all(parts):
+                    q[f] += parts
+                    continue
+                dropped.append({"field": f, "text": item})
+                continue
+            q[f].append(found)
+    company = clean_find(raw.get("company", ""), mail["from"] + "\n" + whole) if raw.get("company") else None
+    status = clean_find(raw.get("status", ""), whole) if raw.get("status") else None
+    if raw.get("company") and not company:
+        dropped.append({"field": "company", "text": raw["company"]})
+    kind = kind_by_rules(text, bool(q["price_lines"]), bool(q["trade_term"]))
+    return {"kind": kind, "quotes": q, "dropped": dropped, "by": "model", "company": company, "status": status}

@@ -1,0 +1,188 @@
+{
+ "note": "模拟数据，AI 助手编写",
+ "companies": [
+  {
+   "company": "Lakeside Outdoor (Ningbo) Co., Ltd.",
+   "mail_ids": [
+    "R1-A1",
+    "R1-I1"
+   ],
+   "fields": {
+    "unit_price": 9.05,
+    "moq": 300,
+    "lead_time_days": 35,
+    "currency": "USD",
+    "trade_term": "CIF",
+    "named_place": "Singapore",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "永康市岭南休闲用品厂",
+   "mail_ids": [
+    "R1-B1"
+   ],
+   "fields": {
+    "unit_price": 52.8,
+    "moq": 300,
+    "lead_time_days": 35,
+    "currency": "CNY",
+    "trade_term": "EXW",
+    "named_place": "Yongkang",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "Viet Trail Co., Ltd",
+   "mail_ids": [
+    "R1-C1"
+   ],
+   "fields": {
+    "unit_price": 7.9,
+    "moq": 2000,
+    "lead_time_days": 40,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Ho Chi Minh City",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "moq"
+  },
+  {
+   "company": "Sunnycamp",
+   "mail_ids": [
+    "R1-D1"
+   ],
+   "fields": {
+    "unit_price": 8.1,
+    "moq": 600,
+    "lead_time_days": 40,
+    "trade_term": "FOB",
+    "named_place": "Shenzhen",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [
+    "currency"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "远途户外用品有限公司",
+   "mail_ids": [
+    "R1-E1"
+   ],
+   "fields": {
+    "unit_price": 7.85,
+    "moq": 800,
+    "lead_time_days": 35,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [
+    "named_place"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Island Gear Trading Pte Ltd",
+   "mail_ids": [
+    "R1-F1"
+   ],
+   "fields": {
+    "unit_price": 11.2,
+    "moq": 200,
+    "lead_time_days": 28,
+    "currency": "USD",
+    "trade_term": "DDP",
+    "named_place": "Singapore",
+    "payment": {
+     "deposit_percent": 50.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "payment"
+  },
+  {
+   "company": "浩森户外",
+   "mail_ids": [
+    "R1-G1",
+    "R1-G2"
+   ],
+   "fields": {
+    "unit_price": 8.06,
+    "moq": 500,
+    "lead_time_days": 38,
+    "currency": "USD",
+    "trade_term": "CIF",
+    "named_place": "Singapore",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "Alpine Seat Industries",
+   "mail_ids": [
+    "R1-H1",
+    "R1-H2"
+   ],
+   "fields": {},
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "withdrawn"
+  },
+  {
+   "company": "Twin Pine",
+   "mail_ids": [
+    "R1-J1"
+   ],
+   "fields": {
+    "unit_price": 7.9,
+    "moq": 600,
+    "lead_time_days": 60,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Qingdao",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    }
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "lead_time"
+  }
+ ]
+}

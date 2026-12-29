@@ -1,0 +1,210 @@
+{
+ "note": "模拟数据，AI 助手编写",
+ "companies": [
+  {
+   "company": "Forkmate Machinery Co., Ltd.",
+   "mail_ids": [
+    "R5-A1"
+   ],
+   "fields": {
+    "unit_price": 165.0,
+    "moq": 20,
+    "lead_time_days": 25,
+    "warranty_months": 18,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Shanghai",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "CE"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "台州力升机械有限公司",
+   "mail_ids": [
+    "R5-B1",
+    "R5-I1"
+   ],
+   "fields": {
+    "unit_price": 148.0,
+    "moq": 10,
+    "lead_time_days": 20,
+    "warranty_months": 12,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Ningbo",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "CE"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "Harbour Lift Equipment Pte Ltd",
+   "mail_ids": [
+    "R5-C1"
+   ],
+   "fields": {
+    "unit_price": 268.0,
+    "moq": 5,
+    "lead_time_days": 6,
+    "warranty_months": 12,
+    "currency": "SGD",
+    "trade_term": "DDP",
+    "named_place": "Singapore",
+    "payment": {
+     "deposit_percent": 0.0,
+     "credit_days": 30
+    },
+    "certificates": [
+     "CE"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "湖州顺力搬运设备",
+   "mail_ids": [
+    "R5-D1"
+   ],
+   "fields": {
+    "unit_price": 175.0,
+    "moq": 15,
+    "lead_time_days": 28,
+    "warranty_months": 12,
+    "currency": "USD",
+    "trade_term": "CIF",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "CE"
+    ]
+   },
+   "missing": [
+    "named_place"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "恒力液压",
+   "mail_ids": [
+    "R5-E1",
+    "R5-E2"
+   ],
+   "fields": {
+    "unit_price": 158.0,
+    "moq": 30,
+    "lead_time_days": 25,
+    "warranty_months": 24,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Ningbo",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "CE"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  },
+  {
+   "company": "East Coast MHE Pte Ltd",
+   "mail_ids": [
+    "R5-F1"
+   ],
+   "fields": {
+    "unit_price": 240.0,
+    "moq": 5,
+    "lead_time_days": 14,
+    "warranty_months": 12,
+    "trade_term": "DAP",
+    "named_place": "Singapore",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "CE"
+    ]
+   },
+   "missing": [
+    "currency"
+   ],
+   "verdict": "cannot_compare_yet",
+   "rule": null
+  },
+  {
+   "company": "Hubwagenwerk GmbH",
+   "mail_ids": [
+    "R5-G1"
+   ],
+   "fields": {
+    "unit_price": 210.0,
+    "moq": 10,
+    "lead_time_days": 56,
+    "warranty_months": 24,
+    "currency": "EUR",
+    "trade_term": "EXW",
+    "named_place": "Stuttgart",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "CE"
+    ]
+   },
+   "missing": [],
+   "verdict": "does_not_meet",
+   "rule": "lead_time"
+  },
+  {
+   "company": "Greatwall Handling",
+   "mail_ids": [
+    "R5-H1",
+    "R5-H2"
+   ],
+   "fields": {
+    "unit_price": 158.0,
+    "moq": 30,
+    "lead_time_days": 30,
+    "warranty_months": 12,
+    "currency": "USD",
+    "trade_term": "FOB",
+    "named_place": "Qingdao",
+    "payment": {
+     "deposit_percent": 30.0,
+     "credit_days": 0
+    },
+    "certificates": [
+     "CE"
+    ]
+   },
+   "missing": [],
+   "verdict": "comparable",
+   "rule": null
+  }
+ ]
+}

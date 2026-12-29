@@ -1,0 +1,54 @@
+"""本机 Ollama 的最小客户端。温度 0，不开思考，用 JSON Schema 约束输出。
+
+每条回答存进 .cache/，同样的问题不问第二遍，所以断了能接着跑。只用标准库。
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import pathlib
+import time
+import urllib.error
+import urllib.request
+
+BASE = "http://127.0.0.1:11434"
+CACHE = pathlib.Path(__file__).resolve().parent.parent / ".cache"
+OPTIONS = {"temperature": 0, "seed": 7, "num_ctx": 4096}
+
+
+class LLMDown(RuntimeError):
+    pass
+
+
+class LLM:
+    def __init__(self, model: str = "qwen3.5:4b", timeout: float = 280, budget: float | None = None, max_tokens: int = 700):
+        self.model, self.timeout, self.max_tokens = model, timeout, max_tokens
+        self.stop_at = time.time() + budget if budget else None      # 到点就停，下次接着跑
+        self.calls = self.hits = 0
+
+    def json(self, prompt: str, schema: dict) -> dict:
+        body = {"model": self.model, "messages": [{"role": "user", "content": prompt}], "stream": False, "think": False, "keep_alive": "5m",
+                "format": schema, "options": {**OPTIONS, "num_predict": self.max_tokens}}
+        key = hashlib.sha256(json.dumps(body, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:24]
+        f = CACHE / f"{key}.json"
+        if f.exists():
+            self.hits += 1
+            return json.loads(f.read_text(encoding="utf-8"))["answer"]
+        if self.stop_at and time.time() > self.stop_at:
+            raise TimeoutError("这一批的时间用完了，已读的都存好了，再跑一次会接着来")
+        t = time.time()
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(BASE + "/api/chat", json.dumps(body).encode(), {"Content-Type": "application/json"}), timeout=self.timeout)
+            msg = json.loads(r.read())
+        except (urllib.error.URLError, OSError, ValueError) as e:
+            raise LLMDown(f"本机大模型没有回应：{e}") from e
+        text = msg["message"]["content"]
+        try:
+            answer = json.loads(text)
+        except ValueError:                             # 写到一半被截断：当作什么也没读到
+            answer = {}
+        self.calls += 1
+        CACHE.mkdir(exist_ok=True)
+        f.write_text(json.dumps({"model": self.model, "seconds": round(time.time() - t, 1), "prompt_tokens": msg.get("prompt_eval_count"),
+                                 "answer_tokens": msg.get("eval_count"), "answer": answer}, ensure_ascii=False, indent=1), encoding="utf-8")
+        return answer
