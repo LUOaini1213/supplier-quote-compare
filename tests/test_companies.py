@@ -30,6 +30,10 @@ def test_phones(a, b):
     assert norm_phone(a) == norm_phone(b) != ""
 
 
+def test_placeholder_phones_prove_nothing():
+    assert [norm_phone(x) for x in ("+86 138 8888 8888", "010-12345678", "+86 21 0000 0000")] == ["", "", ""]
+
+
 def test_traits_from_a_footer():
     t = traits(mail("1", "a@x.example", ""), "Lotus Metal Co., Ltd\nWorks: Bldg 7, Jinhai Rd, Pudong, Shanghai\nTel: +86 21 5550 0101  Fax: +86 21 5550 0102\n"
                "Settlement: beneficiary Shanghai Lotus Metal Products Co., Ltd, account 6222 0000 1111 2222\nExport licence: SH-3100-7788")

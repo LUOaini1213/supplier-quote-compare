@@ -92,7 +92,7 @@ P = {
     "Istanbul": ("TR", "port", "", "伊斯坦布尔 Ambarli"),
     "Izmir": ("TR", "port", "", "伊兹密尔 Aliaga"),
     "Mersin": ("TR", "port", "", "梅尔辛"),
-    "Jebel Ali": ("AE", "port", "", "杰贝阿里 Dubai 迪拜"),
+    "Jebel Ali": ("AE", "port", "", "Dubai 迪拜"),
     "Hamburg": ("DE", "port", "", "汉堡"),
     "Bremerhaven": ("DE", "port", "", "不来梅"),
     "Berlin": ("DE", "inland", "Hamburg", "柏林"),

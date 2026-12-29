@@ -32,8 +32,9 @@ def _lines(text: str) -> list[str]:
 
 
 def norm_phone(s: str) -> str:
-    d = re.sub(r"\D", "", EXT.sub("", s))
-    return d[-8:] if len(d) >= 8 else ""
+    """最后 8 位，去掉国家码、区号和分机。12345678、88888888 这种占位号码不算。"""
+    d = re.sub(r"\D", "", EXT.sub("", s))[-8:]
+    return "" if len(d) < 8 or len(set(d)) <= 2 or d in "0123456789012345" or d in "9876543210" else d
 
 
 def norm_name(s: str) -> str:

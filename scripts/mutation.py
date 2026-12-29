@@ -39,7 +39,7 @@ M = [  # (说明, 文件, 原来的, 改成)
     ("一样特征相同就合并公司", "sqc/companies.py", "join = len(same) >= 2 or ((same_box", "join = len(same) >= 1 or ((same_box"),
     ("地址不看门牌号", "sqc/companies.py", "if not na or not nb or not (na <= nb or nb <= na):", "if not na or not nb:"),
     ("邮件里没有的话也收下", "sqc/readers.py", '                dropped.append({"field": f, "text": item})\n                continue', '                q[f].append(item)\n                continue'),
-    ("回复里引用的旧信也读", "sqc/mailbox.py", 'if not line.lstrip().startswith(">"):', "if True:"),
+    ("回复里引用的旧信照读", "sqc/mailbox.py", 'if not line.lstrip().startswith(">"):', "if True:"),
     ("报过价的人的后续信不要了", "sqc/mailbox.py", "same = m[\"email\"] in chosen_addr or domain(m) in chosen_dom", "same = False"),
     ("追问漏掉最后一项", "sqc/ask.py", 'for i, q in enumerate(qs, 1))', "for i, q in enumerate(qs[:-1], 1))"),
     ("网页里定金上限不起作用", "web/engine.js", "f.payment.value.deposit_percent > r.max_deposit_percent", "false"),
