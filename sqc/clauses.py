@@ -42,6 +42,9 @@ def as_pieces(t: str, req: dict) -> str:
     noun = (re.findall(r"[a-z]{3,}", req.get("product", "").lower().split(",")[0]) or ["\0"])[-1].rstrip("s")
     t = re.sub(rf"(?<=\d)\s*{noun}(?:e?s)?(?![A-Za-z])", " pcs", t, flags=I)
     t = re.sub(r"((?:起订|订货量|订单量)[^\d]{0,6}\d[\d,]*)\s*块(?!钱)", r"\1件", t)
+    names = "|".join(re.escape(digits(k)) for k in req.get("product_keywords", []) if not k.isascii()) if "块" in t else ""
+    if names:                                         # 3000 块 TPE 瑜伽垫
+        t = re.sub(rf"(\d)\s*块(?=[\sA-Za-z]{{0,8}}(?:{names}))", r"\1件", t)
     # “块”既是钱也是量词：同一句另写了币种，或者数字正好是购买数量，就当量词
     other_money = re.search(r"[$€£]|\b(?:USD|EUR|GBP|RMB|CNY|HKD)|美元|美金|欧元|英镑|人民币|港币|(?<!\d)元|\d\s*元", t, I)
     return re.sub(r"(\d[\d,]*)\s*块(?!钱)", lambda m: m.group(1) + "件" if other_money or to_number(m.group(1), True) == req.get("quantity") else m.group(), t)

@@ -219,6 +219,7 @@ def test_the_product_itself_as_a_unit():
 
 def test_kuai_is_money_or_a_counting_word():
     assert P("41 块一台") == [(41.0, "CNY", None)] and P("3000 块的话每块 4.2 美元") == [(4.2, "USD", 3000)]
+    assert P("关于您这 5000 块折叠椅的需求") == []
     assert P("您要的 3000 块，单价 4.2 欧元") == [(4.2, "EUR", 3000)]
     assert P("最低起订量为1000块。") == [] and Q("最低起订1500块") == 1500 and Q("满 2000 块起订") == 2000
 
