@@ -97,12 +97,13 @@ TOKEN = re.compile(rf"""
  |(?P<each>\beach\b|\bapiece\b|\bea\b)
  |(?P<range>(?P<r1>{NUM})\s*(?P<rk>k)?\s*(?:-|~|to|至|到)\s*(?P<r2>{NUM})\s*k?\s*(?:{_UQ})?)
  |(?P<dim>(?:\bm|\bdn|\bphi|x|\*|×)\s*\d+(?:\.\d+)?(?:\s*[x*×]\s*\d+(?:\.\d+)?)*|{NUM}\s*(?:[x*×]\s*{NUM}\s*)+(?:mm|cm|m)?|{NUM}\s*{DIMS})
- |(?P<qty>(?P<q>{NUM})\s*(?P<qk>k(?![A-Za-z]))?\s*(?P<qu>{_UQ})?\s*(?P<up>\+|以上|起|and\s+up|and\s+above|or\s+more|up\b)?)
+ |(?P<qty>(?P<q>{NUM})\s*(?P<qk>k(?![A-Za-z]))?\s*(?P<qu>{_UQ})?\s*(?P<dn>以下|以内|or\s+less|or\s+fewer|and\s+below)?(?P<up>\+|以上|起|and\s+up|and\s+above|or\s+more|up\b)?)
 """, I | re.X)
 
 NOT_UNIT_PRICE = re.compile(r"sample|mould|mold|tooling|courier|setup|set-up|plate charge|样品|样板|打样|模具|刀模|开模|版费|制版|快递|"
                             r"deposit of|minimum order value|discount of|sea freight|ocean freight|海运费约", I)
 OLD_BEFORE = re.compile(r"(?:不是|并非|而不是|instead of|rather than|\bnot\b|\bfrom\b|\bwas\b|\bwere\b|previously|原价|原来|原先|原为|由|(?<!不)从|超过|above your target of)[^\d]{0,14}$", I)
+OLD_AFTER = re.compile(r"^[^\d,;。\n]{0,10}(?:作废|不算数?|取消|报错|写错|打错|算错|is void|(?:is|was) (?:wrong|a typo|a mistake|cancelled|withdrawn)|no longer)", I)
 PRICE_WORD = re.compile(r"price|quote|quotation|offer|rate|cost|单价|报价|价格|价|报|@|\bat\b|\bdo\b|\bis\b|给你|算|:|：", I)
 
 
@@ -126,8 +127,9 @@ def _tokens(line: str) -> list[dict]:
             mul = 1000 if g["rk"] else 1
             out.append({"k": "qty", "v": to_number(g["r1"], True) * mul, "s": m.start(), "e": m.end(), "sure": True})
         elif g["qty"]:
-            out.append({"k": "qty" if g["qu"] or g["qk"] or g["up"] else "bare", "v": to_number(g["q"], bool(g["qu"] or g["qk"])) * (1000 if g["qk"] else 1),
-                        "raw": g["q"], "u": g["qu"] or "", "s": m.start(), "e": m.end(), "sure": bool(g["qk"] or g["up"] or g["qu"])})
+            below = bool(g["dn"] or re.search(r"(?:under|below|less than|fewer than|up to|不到|小于|低于)\s*$", line[:m.start()], I))
+            out.append({"k": "qty" if g["qu"] or g["qk"] or g["up"] or g["dn"] else "bare", "v": to_number(g["q"], bool(g["qu"] or g["qk"])) * (1000 if g["qk"] else 1),
+                        "raw": g["q"], "u": g["qu"] or "", "s": m.start(), "e": m.end(), "below": below, "sure": bool(g["qk"] or g["up"] or g["dn"] or g["qu"])})
         else:
             out.append({"k": k or "other", "s": m.start(), "e": m.end()})
     return out
@@ -139,7 +141,7 @@ def read_prices(line: str, req: dict, packs: dict, trusted: bool = False) -> lis
     toks = _tokens(t)
     money = [x for x in toks if x["k"] == "money"]
     if len(money) > 1:
-        keep = [x for x in money if not OLD_BEFORE.search(t[max(0, x["s"] - 24):x["s"]])]
+        keep = [x for x in money if not OLD_BEFORE.search(t[max(0, x["s"] - 24):x["s"]]) and not OLD_AFTER.search(t[x["e"]:x["e"] + 24])]
         money = keep or money
     if not money:
         bare = [x for x in toks if x["k"] == "bare" and x["v"] > 0]
@@ -175,7 +177,7 @@ def read_prices(line: str, req: dict, packs: dict, trusted: bool = False) -> lis
         if q and per and n and q["v"] == n:           # “每箱 20 个”里的 20 不是购买数量
             q = None
         out.append({"amount": m["v"], "currency": m["cur"], "per": n, "missing": miss, "per_word": (per or {}).get("word", ""),
-                    "min_qty": q["v"] if q else None, "text": t[m["s"]:m["e"]].strip()})
+                    "min_qty": None if not q else 1 if q.get("below") else q["v"], "old": bool(OLD_AFTER.search(t[m["e"]:m["e"] + 24])), "text": t[m["s"]:m["e"]].strip()})
     return out
 
 

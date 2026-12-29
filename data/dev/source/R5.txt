@@ -1,5 +1,5 @@
 #request
-{"id":"R5","product":"hydraulic hand pallet truck 2.5 t","product_keywords":["pallet truck","pallet jack","搬运车","地牛","液压车"],
+{"id":"R5","product":"hydraulic hand pallet truck 2.5 t","product_zh":"手动液压搬运车","product_keywords":["pallet truck","pallet jack","搬运车","地牛","液压车"],
  "quantity":60,"unit":"pcs","destination":{"place":"Singapore"},"today":"2026-11-20","report_currency":"USD",
  "volume_m3_per_unit":0.25,"weight_kg_per_unit":70,"duty_percent":0,
  "rules":{"max_lead_days":30,"max_deposit_percent":30,"min_warranty_months":12,"required_certificates":["CE"]}}

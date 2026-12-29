@@ -27,6 +27,7 @@ def read_fields(reading: dict, mail: dict, text: str, req: dict, tables: dict, c
         for p in c.read_prices(line, req, packs, trusted=True):
             rows.append({**p, "quote": line})
     if rows:
+        rows = _settle(rows, text)
         out["price"] = _field(_price_rows(rows, said, country), rows[0]["quote"], mid)
 
     # 交货条件和地点
@@ -103,6 +104,24 @@ def _line_of(s: str, text: str) -> str:
     return text[a:b if b >= 0 else len(text)]
 
 
+FINAL = re.compile(r"改成|改为|最终|最后|特价|申请|可以做到|更正|应该是|新价|作废|\bps\b|p\.s|correct|revis|final|best (?:price|we can)|instead|now\b|special", I)
+
+
+def _settle(rows: list[dict], text: str) -> list[dict]:
+    """同一封信里写了几个价：去掉已经作废的；同一档写了两次，后写的算；另写了一个最终价，就用最终价。"""
+    rows = [r for r in rows if not r["old"]] or rows
+    steps, single = [r for r in rows if r["min_qty"]], [r for r in rows if not r["min_qty"]]
+    if single and len(rows) > 1:
+        last = rows[-1]
+        if not last["min_qty"] and FINAL.search(_line_of(last["quote"], text)):
+            return [last]
+        if len({r["min_qty"] for r in steps}) < 2:
+            return rows[:1]
+        rows = steps
+    by_step = {r["min_qty"]: r for r in rows}           # 同一档，后写的盖住前面的
+    return list(by_step.values()) if len(steps) == len(rows) else rows
+
+
 def _price_rows(rows: list[dict], said, country) -> list[dict]:
     """每一行：从多少件起、每件多少钱、什么币种，以及换算算式。"""
     out = []
@@ -133,6 +152,8 @@ def price_for(rows: list[dict], qty: int) -> dict:
 def tier_floor(rows: list[dict]) -> int | None:
     """有阶梯价时，最低一档的起点就是起订量。"""
     q = [r["min_qty"] for r in rows if r["min_qty"]]
+    if q and min(q) <= 1:                             # 最低一档写的是“500 件以下”，看不出起订量
+        return None
     return int(min(q)) if len(rows) > 1 and len(q) == len(rows) and len(set(q)) == len(q) else None
 
 

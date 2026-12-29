@@ -1,5 +1,5 @@
 #request
-{"id":"R2","product":"dimmable LED desk lamp","product_keywords":["desk lamp","table lamp","led lamp","台灯"],
+{"id":"R2","product":"dimmable LED desk lamp","product_zh":"可调光 LED 台灯","product_keywords":["desk lamp","table lamp","led lamp","台灯"],
  "quantity":3000,"unit":"pcs","destination":{"place":"Hamburg"},"today":"2026-11-20","report_currency":"USD",
  "volume_m3_per_unit":0.006,"weight_kg_per_unit":0.9,"duty_percent":3.7,
  "rules":{"max_lead_days":40,"min_warranty_months":12,"required_certificates":["CE","RoHS"]}}

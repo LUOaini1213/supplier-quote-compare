@@ -1,5 +1,5 @@
 #request
-{"id":"R1","product":"folding camping chair","product_keywords":["camping chair","folding chair","折叠椅","露营椅","沙滩椅"],
+{"id":"R1","product":"folding camping chair","product_zh":"折叠椅","product_keywords":["camping chair","folding chair","折叠椅","露营椅","沙滩椅"],
  "quantity":1200,"unit":"pcs","destination":{"place":"Singapore"},"today":"2026-11-20","report_currency":"USD",
  "volume_m3_per_unit":0.02,"weight_kg_per_unit":2.6,"duty_percent":0,
  "rules":{"max_lead_days":45,"max_deposit_percent":40}}

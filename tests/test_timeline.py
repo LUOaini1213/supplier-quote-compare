@@ -102,3 +102,30 @@ def test_facts_keep_their_sentence():
     for k in ("unit_price", "currency", "trade_term", "moq", "lead_time_days", "payment"):
         assert r["fields"][k]["quote"] in FIRST
     assert flat_fields(b["fields"], REQ)["payment"]["value"]["deposit_percent"] == 30
+
+
+def one(body, qty=3000):
+    return after(body, req={**REQ, "quantity": qty})[1]
+
+
+REST = " MOQ 500 pcs. Lead time 30 days. Payment 30% deposit, 70% before shipment."
+
+
+def test_two_prices_in_one_mail():
+    assert price(one("折叠椅 4.50 美元/张，FOB 宁波。\nPS：刚跟老板申请，单价可以做到 4.20 美元，上面的 4.50 美元作废。" + REST)) == 4.2
+    assert price(one("Camping chair USD 4.50 per piece FOB Ningbo.\nPS: my boss agreed to a special price of USD 4.20 per piece." + REST)) == 4.2
+    assert price(one("1000-2999 pcs USD 4.50\n3000 pcs and up USD 4.30\nFOB Ningbo. For 3000 pcs we can now do USD 4.20." + REST)) == 4.2
+
+
+def test_steps_written_as_below_and_above():
+    body = "5000 张以下 4.50 美元，5000 张以上 4.20 美元，FOB 宁波。交期 30 天，30% 定金。"
+    r = one(body)
+    assert price(r) == 4.5 and r["missing"] == ["moq"]
+    assert price(one(body, 5000)) == 4.2
+
+
+def test_void_price_with_a_new_one_is_not_a_withdrawal():
+    _, r = after(FIRST, "刚才 8.60 美元的价格作废，新价 8.20 美元一张。")
+    assert price(r) == 8.2 and r["fields"]["moq"]["value"] == 500 and r["verdict"] == "comparable"
+    _, r = after(FIRST, "We withdraw our offer of USD 8.60 per piece.")
+    assert r["reasons"][0]["rule"] == "withdrawn"

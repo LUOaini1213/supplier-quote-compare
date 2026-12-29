@@ -70,11 +70,12 @@ def destination(req: dict, tables: dict) -> dict:
             "country": country, "kind": p.get("kind", "inland")}
 
 
-def _rate(tables: dict, leg: str, keys: list[str]) -> dict:
+def _rate(tables: dict, leg: str, keys: list[str]) -> tuple[str, dict]:
+    """找到适用的那一格，返回（格子的名字，价格）。先找具体的，再找默认的。"""
     table = tables["legs"].get(leg, {})
     for k in [*keys, "default"]:
         if k in table:
-            return table[k]
+            return f"{leg}|{k}", table[k]
     raise TableGap(f"费用表里没有「{LEG_NAMES[leg]}」的价（{'，'.join(k for k in keys if k) or '默认'}）")
 
 
@@ -159,20 +160,21 @@ def landed_cost(quote: dict, req: dict, tables: dict) -> dict:
               "FOB": ["origin_inland", "export_clearance", "origin_loading"], "unit_price": []}[basis]
     customs, duty = goods, 0.0
     for leg in legs:
-        rate = _rate(tables, leg, keys[leg])
         if leg == "duty" and req.get("duty_percent") is not None:
-            rate = {"percent_of_customs_value": req["duty_percent"]}
+            key, rate = "duty|request", {"percent_of_customs_value": req["duty_percent"]}
+        else:
+            key, rate = _rate(tables, leg, keys[leg])
         base = customs + duty if leg == "import_tax" else customs
         usd, how = _amount(rate, req, goods, base)
         if leg in before:
             customs += usd
         if leg == "duty":
             duty = usd
-        lines.append({"leg": leg, "name": LEG_NAMES[leg], "total_usd": usd, "formula": how})
+        lines.append({"leg": leg, "name": LEG_NAMES[leg], "total_usd": usd, "formula": how, "rate_key": key, "rate": rate})
     if domestic and term != "DDP" and not quote.get("tax_included"):
-        tax = _rate(tables, "import_tax", [dest["country"]])
+        key, tax = _rate(tables, "import_tax", [dest["country"]])
         usd, how = _amount(tax, req, goods, goods)
-        lines.append({"leg": "local_tax", "name": LEG_NAMES["local_tax"], "total_usd": usd, "formula": how})
+        lines.append({"leg": "local_tax", "name": LEG_NAMES["local_tax"], "total_usd": usd, "formula": how, "rate_key": key, "rate": tax})
 
     k = 1 / fx[cur]
     for x in lines:

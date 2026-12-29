@@ -1,5 +1,5 @@
 {
- "note": "运费、报关费、保险、关税和税率都是为演示假设的整数，不是任何公司的报价；汇率见 fx_source。用的时候请换成自己拿到的价。",
+ "note": "运费、报关费、保险、关税和税率都是为演示假设的整数，不是任何公司的报价；汇率是欧洲央行公布的参考汇率。用的时候请换成自己拿到的价。",
  "fx_source": {
   "date": "2026-12-28",
   "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",

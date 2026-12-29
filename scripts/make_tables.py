@@ -164,7 +164,7 @@ F = {"asia_east": dict(asia_east=30, asia_se=42, asia_south=60, europe=95, middl
 freight = {f"{a}>{b}": {"per_m3": v} for a, row in F.items() for b, v in row.items()}
 
 tables = {
-    "note": "运费、报关费、保险、关税和税率都是为演示假设的整数，不是任何公司的报价；汇率见 fx_source。用的时候请换成自己拿到的价。",
+    "note": "运费、报关费、保险、关税和税率都是为演示假设的整数，不是任何公司的报价；汇率是欧洲央行公布的参考汇率。用的时候请换成自己拿到的价。",
     "fx_source": {k: ecb[k] for k in ("date", "source", "license_note")},
     "fx_to_usd": fx,
     "regions": REGION,

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>供应商报价对比</title>
+<style>
+:root{--ink:#1c2321;--soft:#5c6763;--line:#d9dfdc;--paper:#fff;--ground:#f3f5f4;--go:#0f6b4f;--go-bg:#e4f2ec;--ask:#8a5300;--ask-bg:#fbefd9;--no:#6a6f6d;--no-bg:#eceeed;--mark:#ffe58a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:16px/1.6 "PingFang SC","Microsoft YaHei",system-ui,sans-serif;color-scheme:light}
+main{max-width:1180px;margin:0 auto;padding:20px 20px 60px}
+h1{font-size:26px;line-height:1.3;margin:0}
+h2{font-size:18px;margin:34px 0 10px}
+p{margin:6px 0}
+.top{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.fake{background:#7a1f1f;color:#fff;padding:2px 10px;border-radius:4px;font-size:14px}
+.soft{color:var(--soft)} .small{font-size:14px}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-top:14px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px 16px}
+.form .wide{grid-column:1/-1}
+label{display:block;font-size:14px;color:var(--soft)}
+input,select{width:100%;font:inherit;color:var(--ink);padding:7px 9px;border:1px solid #b6bfbb;border-radius:6px;background:#fff}
+button{font:inherit;cursor:pointer}
+button.act{border:1px solid var(--go);color:var(--go);background:#fff;border-radius:6px;padding:6px 12px;min-height:36px}
+button.num{border:0;background:none;padding:2px 0;color:inherit;text-align:left;border-bottom:1px dashed #7d8a85;font-variant-numeric:tabular-nums;line-height:1.35}
+button.num:hover{color:var(--go);border-color:var(--go)}
+:focus-visible{outline:3px solid #7db7ff;outline-offset:2px}
+.say{font-size:18px;margin-top:16px}
+table{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line)}
+th,td{padding:10px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{font-size:14px;font-weight:600;color:var(--soft);background:#fafbfa;white-space:nowrap}
+tr.group td{font-weight:600;padding:8px 10px}
+tr.group.comparable td{background:var(--go-bg);color:var(--go)} tr.group.cannot_compare_yet td{background:var(--ask-bg);color:var(--ask)} tr.group.does_not_meet td{background:var(--no-bg);color:var(--no)}
+.list td{white-space:nowrap} .list td.first,.list tr.group td{white-space:normal} td.cost button.num{font-size:19px;font-weight:600}
+tr.best td.cost button.num{color:var(--go)} tr.does_not_meet td.cost button.num{font-weight:400;font-size:16px;color:var(--no)}
+.gap{color:var(--ask);white-space:nowrap} .why{color:var(--ink)}
+.name{font-weight:600} .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+details{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin-top:14px} summary{cursor:pointer;font-weight:600}
+.rates{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px 16px;margin-top:10px}
+dialog{border:0;border-radius:10px;padding:0;width:min(760px,94vw);max-height:88vh;box-shadow:0 12px 50px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(20,30,26,.45)}
+.dlg{padding:18px 20px 22px;overflow:auto;max-height:88vh}
+.dlg h3{margin:0 0 6px;font-size:19px;padding-right:80px} .close{position:absolute;right:16px;top:14px}
+.mail{white-space:pre-wrap;overflow-wrap:anywhere;background:#f8f9f8;border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-top:10px;font-size:15px}
+.mail .head{color:var(--soft);font-size:14px;margin-bottom:8px}
+mark{background:var(--mark);padding:1px 2px}
+.sum td,.sum th{border:0;border-bottom:1px solid var(--line);padding:6px 6px} .sum td.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sum tr.total td{font-weight:600}
+@media (max-width:800px){
+ main{padding:14px 12px 50px} h1{font-size:22px} .say{font-size:17px}
+ .list,.list tbody,.list tr,.list td{display:block;width:100%} .list thead{display:none} .list{border:0;background:none}
+ .list tr:not(.group){background:var(--paper);border:1px solid var(--line);border-radius:8px;margin:10px 0;padding:8px 12px}
+ .list tr.group td{border-radius:6px;margin-top:16px;border:0}
+ .list tr:not(.group) td{border:0;padding:4px 0;display:grid;grid-template-columns:84px 1fr;gap:8px} .list tr:not(.group) td::before{content:attr(data-t);color:var(--soft);font-size:14px}
+ .list td{white-space:normal} button.num{justify-self:start} .list td.first{display:block!important} .list td.first::before{display:none}
+ button.num{padding:5px 0}
+}
+</style>
+</head>
+<body>
+<main>
+<div class="top"><h1>供应商报价对比</h1><span class="fake">模拟数据：公司、人名和报价全是编的</span></div>
+<p class="soft">把几封报价邮件变成一张能比的表。缺了条款的，不给价格，先写好要问的话。点任何数字，能看到邮件原话和算式。</p>
+
+<div class="panel">
+ <div class="form" id="form">
+  <label class="wide">采购要求<select id="pick"></select></label>
+  <label>数量（件）<input id="quantity" type="number" min="1" step="1"></label>
+  <label>最晚多少天交货<input id="max_lead_days" type="number" min="1" step="1"></label>
+  <label>定金最多百分之几<input id="max_deposit_percent" type="number" min="0" max="100" step="5" placeholder="不限"></label>
+  <label>质保至少几个月<input id="min_warranty_months" type="number" min="0" step="1" placeholder="不限"></label>
+  <label>关税，百分之几<input id="duty_percent" type="number" min="0" step="0.1"></label>
+ </div>
+ <p class="small soft" id="fixed"></p>
+</div>
+
+<p class="say" id="say" aria-live="polite"></p>
+<table class="list"><thead><tr><th>公司</th><th>单价</th><th>交货条件</th><th>起订量</th><th>交期</th><th>付款</th><th>质保和证书</th><th>到手成本，每件</th></tr></thead><tbody id="rows"></tbody></table>
+<p class="small soft">到手成本是货到仓库每件一共花多少钱：单价，加上这种交货条件下还要自己付的运费、保险、报关和税。</p>
+
+<details><summary>费用表：汇率、运费、报关和税，可以改</summary>
+ <p class="small soft" id="ratenote"></p>
+ <div class="rates" id="rates"></div>
+ <p><button class="act" id="reset">恢复原来的数</button></p>
+</details>
+
+<details><summary>哪些是大模型做的，哪些是程序做的</summary>
+ <p>本机大模型 qwen3.5:4b 只从邮件里抄原话。抄来的话在邮件里找不到，程序就丢掉。把话变成数字、处理改价和撤回、认出同一家公司、算成本、下结论、写追问，都是写死的规则。</p>
+ <p>这个页面里没有大模型，用的是事先存好的读信结果。改上面的数量、天数、汇率、运费，会在你的浏览器里马上重算。追问只起草，不发送。</p>
+</details>
+<p class="small soft">作者 Wenjie Luo（GitHub LUOaini1213）。邮件由 AI 助手编写。汇率：欧洲央行参考汇率 <span id="fxdate"></span>，来源 www.ecb.europa.eu。运费和税率是为演示假设的。</p>
+</main>
+<dialog id="dlg"><div class="dlg"><button class="act close" id="close">关闭</button><div id="dlgbody"></div></div></dialog>
+<script>
+/*ENGINE*/
+</script>
+<script>
+const DATA = /*DATA*/;
+const $ = id => document.getElementById(id);
+const el = (tag, props, ...kids) => { const e = Object.assign(document.createElement(tag), props || {}); kids.flat().forEach(k => k != null && e.append(k)); return e; };
+const CUR = { USD: "美元", CNY: "元", EUR: "欧元", GBP: "英镑", HKD: "港元", SGD: "新加坡元", MYR: "马币", AUD: "澳元", JPY: "日元", INR: "卢比" };
+const cur = c => CUR[c] || c, long = c => c === "CNY" ? "元人民币" : cur(c);
+const n = (x, d = 2) => Number(x).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+const short = x => Number(Number(x).toPrecision(5)).toLocaleString("en-US", { maximumFractionDigits: 5 });
+const MISS = { unit_price: "单价", currency: "币种", pack_size: "一箱有几件", unit_weight: "每件多重", trade_term: "交货条件", named_place: "港口或地点", moq: "起订量", lead_time: "交期", payment: "付款方式", warranty: "质保", certificates: "证书" };
+const PLACE_ZH = DATA.places_zh;
+let set, req, fx, rates;
+
+function load(i) {
+  set = DATA.sets[i]; req = structuredClone(set.request); fx = { ...DATA.fx }; rates = {};
+  for (const k of ["quantity", "duty_percent"]) $(k).value = req[k] ?? "";
+  for (const k of ["max_lead_days", "max_deposit_percent", "min_warranty_months"]) $(k).value = req.rules[k] ?? "";
+  $("fixed").textContent = `送到 ${PLACE_ZH[req.destination.place] || req.destination.place}` + (req.rules.required_certificates ? `；要有 ${req.rules.required_certificates.join("、")} 证书` : "") + `；今天按 ${req.today} 算。换目的地或证书要重新读信，这里不能改。`;
+  drawRates(); draw();
+}
+
+function evidence(title, value, f, extra) {
+  const m = set.mails.find(x => x.id === f.mail_id), box = $("dlgbody");
+  box.replaceChildren(el("h3", { textContent: title }), el("p", { textContent: value }));
+  if (f.how) box.append(el("p", { className: "soft", textContent: "怎么来的：" + f.how }));
+  if (extra) box.append(extra);
+  if (m) box.append(mailBox(m, f.quote));
+  $("dlg").showModal(); $("dlgbody").parentNode.scrollTop = 0;
+}
+
+function mailBox(m, quote) {
+  const body = el("div", { className: "mail" }, el("div", { className: "head", textContent: `${m.from}，${m.date}，标题：${m.subject}` }));
+  let rest = m.body; const parts = (quote || "").split(" … ").filter(Boolean), spots = [];
+  for (const q of parts) { const i = m.body.indexOf(q); if (i >= 0) spots.push([i, i + q.length]); }
+  spots.sort((a, b) => a[0] - b[0]); let at = 0;
+  for (const [a, b] of spots) { if (a < at) continue; body.append(m.body.slice(at, a), el("mark", { textContent: m.body.slice(a, b) })); at = b; }
+  body.append(m.body.slice(at));
+  if (parts.length && !spots.length && m.subject.includes(parts[0])) body.append(el("p", { className: "soft", textContent: `依据在标题里：${parts[0]}` }));
+  return body;
+}
+
+function numBtn(text, title, value, f, extra) { return el("button", { className: "num", type: "button", textContent: text, onclick: () => evidence(title, value, f, extra && extra()) }); }
+const gap = t => el("span", { className: "gap", textContent: t || "没写" });
+
+function costTable(lc) {
+  const t = el("table", { className: "sum" }, el("tr", null, el("th", { textContent: "哪一段" }), el("th", { textContent: "怎么算（美元，整票）" }), el("th", { textContent: "每件" })));
+  for (const x of lc.lines) t.append(el("tr", null, el("td", { textContent: x.name }), el("td", { className: "small", textContent: how(x, lc) }), el("td", { className: "r", textContent: n(x.per_unit, 4) })));
+  t.append(el("tr", { className: "total" }, el("td", { textContent: "合计" }), el("td", { textContent: `整票 ${n(lc.total)} ${cur(lc.currency)}，共 ${lc.quantity.toLocaleString("en-US")} 件` }), el("td", { className: "r", textContent: n(lc.per_unit, 4) })));
+  return t;
+}
+function how(x, lc) {
+  if (!x.rate) return `${x.leg === "goods" ? "" : x.name + "："}${x.formula.split("，再除以")[0].replace(/× [\d,]+ 件$/, "× " + lc.quantity.toLocaleString("en-US") + " 件")} = ${n(x.total * fx[lc.currency])}`;
+  const r = x.rate.tiers ? x.rate.tiers.find(t => t.up_to == null || lc.quantity <= t.up_to) : x.rate, p = [], m3 = (req.volume_m3_per_unit || 0) * lc.quantity;
+  if (r.per_shipment) p.push(`每票 ${short(r.per_shipment)}`);
+  if (r.per_m3) p.push(`每立方米 ${short(r.per_m3)} × ${short(m3)} 立方米`);
+  if (r.per_unit) p.push(`每件 ${short(r.per_unit)} × ${lc.quantity.toLocaleString("en-US")} 件`);
+  if (r.percent_of_goods) p.push(`货款 × ${short(r.percent_of_goods)}%`);
+  const pct = r.percent_of_customs_value ?? r.percent_of_customs_value_and_duty;
+  if (pct) p.push(`${x.leg === "import_tax" ? "货到目的港的价值加关税" : x.leg === "local_tax" ? "货款" : "货到目的港的价值"} × ${short(pct)}%`);
+  return !p.length ? "0" : p.join(" + ") + ` = ${n(x.total * fx[lc.currency])}`;
+}
+
+function cells(c) {
+  const f = c.fields, td = (t, ...k) => { const x = el("td", null, ...k); x.dataset.t = t; return x; };
+  const unit = f.unit_price ? priceAt(c, req.quantity) : null;
+  const first = el("td", { className: "first" }, el("div", { className: "name", textContent: c.company }));
+  if (c.other_names.length && c.merged_because.length) first.append(el("div", { className: "small soft", textContent: `也用名字：${c.other_names.join("、")}；${c.merged_because.join("、")}相同，算同一家` }));
+  for (const r of c.reasons) first.append(el("div", { className: "small why" }, r.quote ? numBtn(r.text, "为什么不符合", r.text, r) : r.text));
+  if (c.missing.length && c.verdict !== "comparable") first.append(el("div", { className: "small gap", textContent: "缺：" + c.missing.map(k => MISS[k] || k).join("、") }));
+  const acts = el("div", { className: "acts" });
+  if (c.follow_up && c.verdict === "cannot_compare_yet") acts.append(el("button", { className: "act", type: "button", textContent: "看追问", onclick: () => followUp(c) }));
+  acts.append(el("button", { className: "act", type: "button", textContent: c.mail_ids.length > 1 ? `看 ${c.mail_ids.length} 封信` : "看原信", onclick: () => story(c) }));
+  first.append(acts);
+  const price = td("单价"), pf = f.unit_price || f._missing_unit;
+  if (unit != null) {
+    const steps = f.price_steps ? () => el("p", { className: "soft", textContent: "阶梯价：" + f.price_steps.value.map(s => `${(s.from || 0).toLocaleString("en-US")} 件起 ${short(s.each)}`).join("；") + `。这次买 ${req.quantity.toLocaleString("en-US")} 件。` }) : null;
+    price.append(numBtn(`${short(unit)} ${f.currency ? cur(f.currency.value) : ""}`, "单价", `每件 ${short(unit)} ${f.currency ? long(f.currency.value) : "，没写币种"}`, f.unit_price, steps));
+    if (!f.currency) price.append(" ", gap("币种没写"));
+  } else if (pf) price.append(numBtn("没写一箱几件", "单价", "按箱或按包报价，没写一箱有几件，换不成每件的价", pf)); else price.append(gap());
+  const term = td("交货条件");
+  if (f.trade_term) { const p = f.named_place && (f.named_place.at_door ? (PLACE_ZH[f.named_place.value] || f.named_place.value) + "仓库" : PLACE_ZH[f.named_place.value] || f.named_place.value); term.append(numBtn(`${f.trade_term.value} ${p || ""}`, "交货条件", `${f.trade_term.value} ${p || "没写清楚地点"}。${DATA.terms_zh[f.trade_term.value]}`, f.named_place || f.trade_term)); if (!p) term.append(" ", gap("地点没写清")); } else term.append(gap());
+  const simple = (t, k, show) => { const x = td(t); x.append(f[k] ? numBtn(show(f[k].value), t, show(f[k].value), f[k]) : gap()); return x; };
+  const pay = v => v.credit_days && !v.deposit_percent ? `${v.credit_days} 天账期` : v.lc && !v.deposit_percent ? "信用证" : v.deposit_percent >= 100 ? "发货前付全款" : v.deposit_percent ? `先付 ${v.deposit_percent}%` : "不用定金";
+  const wc = td("质保和证书");
+  if (f.warranty_months) wc.append(numBtn(`${f.warranty_months.value} 个月`, "质保", `质保 ${f.warranty_months.value} 个月`, f.warranty_months), " ");
+  else if (req.rules.min_warranty_months) wc.append(el("span", { className: "gap", textContent: "质保没写 " }));
+  if (f.certificates) wc.append(numBtn(f.certificates.value.held.join("、") || "没有证书", "证书", `有：${f.certificates.value.held.join("、") || "无"}` + (f.certificates.value.lacking.length ? `；没有：${f.certificates.value.lacking.join("、")}` : ""), f.certificates));
+  else if (req.rules.required_certificates) wc.append(el("span", { className: "gap", textContent: "证书没写" }));
+  if (!wc.childNodes.length) wc.append(el("span", { className: "soft", textContent: "不要求" }));
+  const cost = td("到手成本"); cost.className = "cost";
+  if (c.landed_cost) cost.append(numBtn(`${n(c.landed_cost.per_unit, c.landed_cost.per_unit < 10 ? 3 : 2)} ${cur(c.landed_cost.currency)}`, "到手成本，每件", c.company, f.unit_price, () => costTable(c.landed_cost)));
+  else cost.append(el("span", { className: c.missing.length ? "gap" : "soft", textContent: c.missing.length ? "不给价" : "—" }));
+  if (c.reasons.some(r => r.rule === "withdrawn")) return [first, ...["单价", "交货条件", "起订量", "交期", "付款", "质保和证书"].map(t => td(t, el("span", { className: "soft", textContent: "—" }))), cost];
+  return [first, price, term, simple("起订量", "moq", v => v.toLocaleString("en-US") + " 件"), simple("交期", "lead_time_days", v => v + " 天"), simple("付款", "payment", pay), wc, cost];
+}
+
+function draw() {
+  const rows = recompute(set.result, req, fx, rates), box = $("rows"); box.replaceChildren();
+  const names = { comparable: "可以比，按到手成本从低到高", cannot_compare_yet: "还不能比，先问清楚", does_not_meet: "不符合要求" };
+  const count = k => rows.filter(r => r.verdict === k).length;
+  for (const k of Object.keys(names)) {
+    if (!count(k)) continue;
+    const g = el("tr", { className: "group " + k }, el("td", { colSpan: 8, textContent: `${names[k]}（${count(k)} 家）` })); box.append(g);
+    rows.filter(r => r.verdict === k).forEach((c, i) => box.append(el("tr", { className: k + (k === "comparable" && i === 0 ? " best" : "") }, cells(c))));
+  }
+  const best = rows.find(r => r.verdict === "comparable"), open = count("cannot_compare_yet");
+  $("say").textContent = (best ? `现在最低的是 ${best.company}，到仓库每件 ${n(best.landed_cost.per_unit, 3)} ${cur(best.landed_cost.currency)}。` : "现在没有一家可以直接定。") + (open ? `还有 ${open} 家条款没写全，问清楚以后名次可能会变。` : "");
+}
+
+function drawRates() {
+  const box = $("rates"), used = new Map(), curs = new Set(["USD", req.report_currency || "USD"]); box.replaceChildren();
+  for (const c of set.result.companies) { if (c.fields.currency) curs.add(c.fields.currency.value); for (const x of (c.landed_cost ? c.landed_cost.lines : [])) if (x.rate_key && x.rate_key !== "duty|request") used.set(x.rate_key, x); }
+  for (const c of curs) if (c !== "USD") { const i = el("input", { type: "number", step: "any", min: "0", value: fx[c], oninput: () => { if (+i.value > 0) { fx[c] = +i.value; draw(); } } }); box.append(el("label", null, `1 ${long(c)}等于多少美元`, i)); }
+  const unit = { per_shipment: "每票", per_m3: "每立方米", per_unit: "每件", percent_of_goods: "占货款 %", percent_of_customs_value: "%", percent_of_customs_value_and_duty: "%" };
+  for (const [key, x] of [...used].sort((a, b) => a[0] < b[0] ? -1 : 1)) for (const [f, v] of Object.entries(x.rate)) {
+    if (typeof v !== "number") continue;
+    const lane = key.split("|")[1], i = el("input", { type: "number", step: "any", min: "0", value: v, oninput: () => { rates[key] = { ...(rates[key] || x.rate), [f]: +i.value || 0 }; draw(); } });
+    box.append(el("label", null, `${x.leg === "local_tax" ? "进口环节税" : x.name}${DATA.lanes_zh[lane] ? "，" + DATA.lanes_zh[lane] : ""}，${unit[f]}${f.startsWith("per_") ? "美元" : ""}`, i));
+  }
+  $("ratenote").textContent = DATA.rate_note; $("fxdate").textContent = DATA.fx_date;
+}
+
+function followUp(c) {
+  const t = `${c.follow_up.subject}\n\n${c.follow_up.body}`, b = el("button", { className: "act", type: "button", textContent: "复制" });
+  b.onclick = async () => { try { await navigator.clipboard.writeText(t); b.textContent = "已复制"; } catch { const r = document.createRange(); r.selectNodeContents(box); getSelection().removeAllRanges(); getSelection().addRange(r); b.textContent = "已选中，请按 Ctrl+C"; } };
+  const box = el("div", { className: "mail", textContent: t });
+  $("dlgbody").replaceChildren(el("h3", { textContent: `问 ${c.company} 的话` }), el("p", { className: "soft", textContent: "只是草稿，不会发出去。" }), b, box); $("dlg").showModal();
+}
+function story(c) {
+  const box = $("dlgbody"); box.replaceChildren(el("h3", { textContent: c.company }));
+  if (c.history.length > 1) box.append(el("p", { textContent: "经过：" + c.history.map(h => `${h.date} ${h.what}`).join("；") }));
+  for (const w of c.warnings) box.append(el("p", { className: "gap", textContent: "请留意：" + w }));
+  for (const id of [...c.mail_ids].reverse()) { const m = set.mails.find(x => x.id === id); box.append(mailBox(m, "")); }
+  $("dlg").showModal(); box.parentNode.scrollTop = 0;
+}
+
+DATA.sets.forEach((s, i) => $("pick").append(el("option", { value: i, textContent: `${s.title}，${s.request.quantity.toLocaleString("en-US")} 件，送到${PLACE_ZH[s.request.destination.place] || s.request.destination.place}` })));
+$("pick").onchange = e => load(+e.target.value);
+$("reset").onclick = () => load(+$("pick").value);
+for (const k of ["quantity", "duty_percent"]) $(k).oninput = e => { const v = +e.target.value; if (k === "duty_percent" ? v >= 0 : v >= 1) { req[k] = k === "quantity" ? Math.floor(v) : v; draw(); } };
+for (const k of ["max_lead_days", "max_deposit_percent", "min_warranty_months"]) $(k).oninput = e => { req.rules[k] = e.target.value === "" ? null : +e.target.value; draw(); };
+$("close").onclick = () => $("dlg").close();
+$("dlg").onclick = e => { if (e.target === $("dlg")) $("dlg").close(); };
+load(0);
+</script>
+</body>
+</html>

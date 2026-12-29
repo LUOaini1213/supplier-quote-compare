@@ -1,0 +1,162 @@
+{
+ "total": 26,
+ "caught": 26,
+ "list": [
+  {
+   "broken": "FOB 的海运算成卖家付",
+   "file": "sqc/cost.py",
+   "caught": true,
+   "by": "tests/test_cost.py::test_each_term_by_hand[FOB-Shenzhen-1313.71]"
+  },
+  {
+   "broken": "CIF 的保险又加一次",
+   "file": "sqc/cost.py",
+   "caught": true,
+   "by": "tests/test_cost.py::test_each_term_by_hand[CIF-Hamburg-1264.5]"
+  },
+  {
+   "broken": "汇率用反了",
+   "file": "sqc/cost.py",
+   "caught": true,
+   "by": "tests/test_cost.py::test_currency_is_converted_once"
+  },
+  {
+   "broken": "进口税没把关税算进基数",
+   "file": "sqc/cost.py",
+   "caught": true,
+   "by": "tests/test_cost.py::test_each_term_by_hand[EXW-Dongguan-1409.85]"
+  },
+  {
+   "broken": "海运分档的边界差一",
+   "file": "sqc/cost.py",
+   "caught": true,
+   "by": "tests/test_cost.py::test_flat_rate_table_from_the_public_task[2000-FOB-14.5]"
+  },
+  {
+   "broken": "一次性费用当成每件都收",
+   "file": "sqc/cost.py",
+   "caught": true,
+   "by": "tests/test_cost.py::test_one_time_charge_is_spread_over_the_order"
+  },
+  {
+   "broken": "缺条款也照样算价格",
+   "file": "sqc/judge.py",
+   "caught": true,
+   "by": "tests/test_judge.py::test_one_gap_means_no_price[change1-named_place]"
+  },
+  {
+   "broken": "起订量刚好相等也判不符合",
+   "file": "sqc/judge.py",
+   "caught": true,
+   "by": "tests/test_judge.py::test_exact_limits_pass"
+  },
+  {
+   "broken": "过期的报价照收",
+   "file": "sqc/judge.py",
+   "caught": true,
+   "by": "tests/test_judge.py::test_a_broken_rule_is_named_with_its_sentence[change6-quote_valid]"
+  },
+  {
+   "broken": "在办的证书当成已有",
+   "file": "sqc/clauses.py",
+   "caught": true,
+   "by": "tests/test_clauses.py::test_certificates"
+  },
+  {
+   "broken": "CIF 后面写装货港也放行",
+   "file": "sqc/clauses.py",
+   "caught": true,
+   "by": "tests/test_clauses.py::test_term_and_place"
+  },
+  {
+   "broken": "一打当 10 件",
+   "file": "sqc/clauses.py",
+   "caught": true,
+   "by": "tests/test_clauses.py::test_price"
+  },
+  {
+   "broken": "没写一箱几件也当 1 件",
+   "file": "sqc/clauses.py",
+   "caught": true,
+   "by": "tests/test_clauses.py::test_price"
+  },
+  {
+   "broken": "工作日当日历天",
+   "file": "sqc/clauses.py",
+   "caught": true,
+   "by": "tests/test_clauses.py::test_lead_time"
+  },
+  {
+   "broken": "交期取下限",
+   "file": "sqc/clauses.py",
+   "caught": true,
+   "by": "tests/test_clauses.py::test_lead_time"
+  },
+  {
+   "broken": "新加坡供应商只写 $ 也当美元",
+   "file": "sqc/timeline.py",
+   "caught": true,
+   "by": "tests/test_judge.py::test_dollar_sign_alone"
+  },
+  {
+   "broken": "阶梯价总取最便宜的一档",
+   "file": "sqc/timeline.py",
+   "caught": true,
+   "by": "tests/test_timeline.py::test_price_steps"
+  },
+  {
+   "broken": "撤回信不起作用",
+   "file": "sqc/timeline.py",
+   "caught": true,
+   "by": "tests/test_timeline.py::test_withdrawn"
+  },
+  {
+   "broken": "改价以后把其他条款清空",
+   "file": "sqc/timeline.py",
+   "caught": true,
+   "by": "tests/test_timeline.py::test_a_correction_keeps_the_other_terms"
+  },
+  {
+   "broken": "退回原报价时退到最近一份",
+   "file": "sqc/timeline.py",
+   "caught": true,
+   "by": "tests/test_timeline.py::test_back_to_the_original"
+  },
+  {
+   "broken": "一样特征相同就合并公司",
+   "file": "sqc/companies.py",
+   "caught": true,
+   "by": "tests/test_companies.py::test_one_trait_does_not_merge_but_is_reported"
+  },
+  {
+   "broken": "地址不看门牌号",
+   "file": "sqc/companies.py",
+   "caught": true,
+   "by": "tests/test_companies.py::test_addresses[Bldg 7, Lotus Industrial Park, Dongguan-Bldg 12, Lotus Industrial Park, Dongguan-False]"
+  },
+  {
+   "broken": "邮件里没有的话也收下",
+   "file": "sqc/readers.py",
+   "caught": true,
+   "by": "tests/test_judge.py::test_invented_words_are_dropped"
+  },
+  {
+   "broken": "回复里引用的旧信也读",
+   "file": "sqc/mailbox.py",
+   "caught": true,
+   "by": "tests/test_timeline.py::test_quoted_history_is_not_read"
+  },
+  {
+   "broken": "报过价的人的后续信不要了",
+   "file": "sqc/mailbox.py",
+   "caught": true,
+   "by": "tests/test_mailbox.py::test_follow_ups_come_along"
+  },
+  {
+   "broken": "追问漏掉最后一项",
+   "file": "sqc/ask.py",
+   "caught": true,
+   "by": "tests/test_judge.py::test_follow_up_asks_exactly_what_is_missing"
+  }
+ ]
+}

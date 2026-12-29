@@ -78,7 +78,8 @@ def draft(res: dict, req: dict, company: str, contact: str, lang: str, first_dat
     qs = _questions(res, req, lang)
     numbered = "\n".join(f"{i}. {q}" for i, q in enumerate(qs, 1))
     if lang == "zh":
-        return {"language": "zh", "subject": f"报价还差 {len(qs)} 项，请补充（{req['product']}，{req['quantity']:,} 件）",
+        name = req.get("product_zh", req["product"])
+        return {"language": "zh", "subject": f"报价还差 {len(qs)} 项，请补充（{name}，{req['quantity']:,} 件）",
                 "body": f"您好，{contact}：\n\n谢谢您 {first_date} 的报价。我们要把几家放在一起比，还差下面 {len(qs)} 项：\n\n{numbered}\n\n麻烦直接回复这封邮件。收到之前，这份报价先不参加比较。\n"}
     s = "" if len(qs) == 1 else "s"
     return {"language": "en", "subject": f"Your quotation: {len(qs)} point{s} to confirm ({req['product']}, {req['quantity']:,} pcs)",

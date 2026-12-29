@@ -95,15 +95,22 @@ def read_by_rules(mail: dict, text: str, req: dict) -> dict:
         q["lead_time"] = [x for s in sentences(text) for x in small_clauses(s) if TIME.search(digits(x)) and not NOT_LEAD.search(x)][:1]
     if len(tierish) >= 2:
         q["price_lines"] = tierish
-    return {"kind": kind_by_rules(text, bool(q["price_lines"]), bool(q["trade_term"])), "quotes": q, "dropped": [], "by": "rules"}
+    return {"kind": kind_by_rules(text, q["price_lines"], bool(q["trade_term"])), "quotes": q, "dropped": [], "by": "rules"}
 
 
-def kind_by_rules(text: str, has_price: bool, has_term: bool) -> str:
+NEW_PRICE = re.compile(r"新价|新的?报价|改成|改为|现在|以这|以此|为准|重新报|\bnew\b|\bnow\b|revised|instead|replace|below|following", I)
+
+
+def kind_by_rules(text: str, price_lines: list[str], has_term: bool) -> str:
+    """这封信是第一次报价、改价、重报、撤回，还是退回原报价。"""
     t = plain(text)
+    # 撤回信里常提到旧价（“撤回 7.60 美元的报价”），那不是新价
+    around = lambda line: next((s for s in sentences(text) if line in s or s in line), line)
+    has_price = any(not WITHDRAW.search(plain(around(x))) or NEW_PRICE.search(plain(around(x))) for x in price_lines)
     if GO_BACK.search(t) and not (has_price and has_term):
         return "go_back"
     if WITHDRAW.search(t):
-        return "replace" if has_price and has_term else "withdrawal"
+        return "replace" if has_price and has_term else "change" if has_price else "withdrawal"
     if SUPERSEDE.search(t) and has_price and has_term and not SAME_REST.search(t):
         return "replace"
     if CHANGE.search(t) or SAME_REST.search(t):
@@ -164,5 +171,5 @@ def read_by_model(mail: dict, text: str, req: dict, llm) -> dict:
     if raw.get("company") and not company:
         dropped.append({"field": "company", "text": raw["company"]})
     product = clean_find(raw.get("product", ""), whole) if raw.get("product") else None
-    kind = kind_by_rules(text, bool(q["price_lines"]), bool(q["trade_term"]))
+    kind = kind_by_rules(text, q["price_lines"], bool(q["trade_term"]))
     return {"kind": kind, "quotes": q, "dropped": dropped, "by": "model", "company": company, "status": status, "product": product}

@@ -13,6 +13,7 @@ import urllib.request
 
 BASE = "http://127.0.0.1:11434"
 CACHE = pathlib.Path(__file__).resolve().parent.parent / ".cache"
+SAVED = pathlib.Path(__file__).resolve().parent.parent / "results" / "model_answers.json"    # 练习题的回答，随仓保存
 OPTIONS = {"temperature": 0, "seed": 7, "num_ctx": 4096}
 
 
@@ -23,15 +24,22 @@ class LLMDown(RuntimeError):
 class LLM:
     def __init__(self, model: str = "qwen3.5:4b", timeout: float = 280, budget: float | None = None, max_tokens: int = 700):
         self.model, self.timeout, self.max_tokens = model, timeout, max_tokens
+        self.used: set[str] = set()                                 # 这次用到了哪几条，存档时用
         self.stop_at = time.time() + budget if budget else None      # 到点就停，下次接着跑
         self.calls = self.hits = 0
+        self.saved = json.loads(SAVED.read_text(encoding="utf-8")) if SAVED.exists() else {}
 
     def json(self, prompt: str, schema: dict) -> dict:
         body = {"model": self.model, "messages": [{"role": "user", "content": prompt}], "stream": False, "think": False, "keep_alive": "5m",
                 "format": schema, "options": {**OPTIONS, "num_predict": self.max_tokens}}
         key = hashlib.sha256(json.dumps(body, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:24]
         f = CACHE / f"{key}.json"
+        if key in self.saved:
+            self.hits += 1
+            self.used.add(key)
+            return self.saved[key]["answer"]
         if f.exists():
+            self.used.add(key)
             self.hits += 1
             return json.loads(f.read_text(encoding="utf-8"))["answer"]
         if self.stop_at and time.time() > self.stop_at:
@@ -48,6 +56,7 @@ class LLM:
         except ValueError:                             # 写到一半被截断：当作什么也没读到
             answer = {}
         self.calls += 1
+        self.used.add(key)
         CACHE.mkdir(exist_ok=True)
         f.write_text(json.dumps({"model": self.model, "seconds": round(time.time() - t, 1), "prompt_tokens": msg.get("prompt_eval_count"),
                                  "answer_tokens": msg.get("eval_count"), "answer": answer}, ensure_ascii=False, indent=1), encoding="utf-8")
