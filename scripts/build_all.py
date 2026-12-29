@@ -61,7 +61,8 @@ def results(llm: LLM) -> tuple[dict[str, str], dict]:
     return files, {"scores": scores, "runs": runs}
 
 
-def best_by_truth(r: str) -> dict:
+def costs_by_truth(r: str) -> list[dict]:
+    """用标准答案里的条款算出每家可以比的公司的到手成本。"""
     from sqc.companies import country_of
     from sqc.cost import landed_cost
     d = ROOT / "data" / "dev" / r
@@ -74,7 +75,21 @@ def best_by_truth(r: str) -> dict:
         cost = landed_cost({"unit_price": f["unit_price"], "currency": f["currency"], "trade_term": f["trade_term"], "named_place": f["named_place"],
                             "extras": [{**f["extras"], "per_unit": False}] if "extras" in f else [], "origin_country": country_of(text, [], tables)}, req, tables)
         rows.append({"company": c["company"], "mail_ids": c["mail_ids"], "per_unit": cost["per_unit"]})
-    return min(rows, key=lambda x: x["per_unit"])
+    return rows
+
+
+def best_by_truth(r: str) -> dict:
+    return min(costs_by_truth(r), key=lambda x: x["per_unit"])
+
+
+def costs_right(res: dict, r: str) -> tuple[int, int]:
+    """可以比的公司里，到手成本算对的有几家（差 1% 以内）。"""
+    ok = 0
+    want = costs_by_truth(r)
+    for w in want:
+        c = next((c for c in res["companies"] if w["mail_ids"][-1] in c["mail_ids"]), None)
+        ok += bool(c and c["landed_cost"] and abs(c["landed_cost"]["per_unit"] - w["per_unit"]) <= 0.01 * w["per_unit"])
+    return ok, len(want)
 
 
 def chosen_ok(res: dict, best: dict) -> bool:

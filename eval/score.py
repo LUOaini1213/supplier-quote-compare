@@ -33,8 +33,8 @@ def same(key: str, want, got, tables: dict) -> bool:
         held = {x.upper().replace(" ", "") for x in got["held"]}
         return all(any(w.upper().replace(" ", "") in h or h in w.upper().replace(" ", "") for h in held) for w in want)
     if key == "named_place":
-        a, b = find_place(str(want), tables), find_place(str(got), tables)
-        return (a or {}).get("name", str(want).lower()) == (b or {}).get("name", str(got).lower())
+        a = find_place(str(want), tables)              # 写得更细也算对，比如 "Dongguan, China"
+        return any(x.lower() in str(got).lower() for x in (a["aliases"] if a else [str(want)]))
     return str(got).upper() == str(want).upper()
 
 
