@@ -11,7 +11,7 @@ I = re.I | re.A              # 不分大小写；英文单词的边界只看英�
 # ---------- 币种 ----------
 CUR = [("USD", r"US\s?\$|\bUSD|U\.S\.\s?dollars?|US\s?dollars?|美元|美金|美刀"), ("HKD", r"HK\s?\$|\bHKD|港币|港元|港幣"),
        ("SGD", r"S\s?\$|\bSGD|新币|新元|坡币"), ("AUD", r"\bAU?\s?\$|\bAUD|澳元|澳币"), ("CAD", r"\bCA?\s?\$|\bCAD|加元"), ("NZD", r"\bNZ\s?\$|\bNZD|纽元"),
-       ("TWD", r"\bNT\s?\$|\bTWD|\bNTD|新台币|台币"), ("EUR", r"€|\bEUR|\beuros?\b|欧元"), ("GBP", r"£|\bGBP|pounds? sterling|英镑"),
+       ("TWD", r"\bNT\s?\$|\bTWD|\bNTD|新台币|台币"), ("EUR", r"€|\bEUR|\beuros?\b|欧元|欧(?![洲盟美])"), ("GBP", r"£|\bGBP|pounds? sterling|英镑"),
        ("JPY", r"\bJPY|\byen\b|日元|日圆|円"), ("MYR", r"\bRM(?=\s?\d)|\bMYR|马币|令吉|ringgit"), ("INR", r"\bINR|\bRs\.?(?=\s?\d)|₹|卢比"),
        ("THB", r"\bTHB|฿|\bbaht\b|泰铢"), ("VND", r"\bVND|₫|越南盾"), ("KRW", r"\bKRW|₩|韩元"), ("TRY", r"\bTRY\b|₺|里拉"), ("IDR", r"\bIDR|印尼盾"),
        ("PHP", r"\bPHP\b|₱|比索"), ("BDT", r"\bBDT|塔卡"), ("AED", r"\bAED|迪拉姆"), ("CHF", r"\bCHF|瑞郎"), ("PLN", r"\bPLN"), ("SEK", r"\bSEK"),
@@ -97,12 +97,13 @@ TOKEN = re.compile(rf"""
  |(?P<each>\beach\b|\bapiece\b|\bea\b)
  |(?P<range>(?P<r1>{NUM})\s*(?P<rk>k)?\s*(?:-|~|to|至|到)\s*(?P<r2>{NUM})\s*k?\s*(?:{_UQ})?)
  |(?P<dim>(?:\bm|\bdn|\bphi|x|\*|×)\s*\d+(?:\.\d+)?(?:\s*[x*×]\s*\d+(?:\.\d+)?)*|{NUM}\s*(?:[x*×]\s*{NUM}\s*)+(?:mm|cm|m)?|{NUM}\s*{DIMS})
- |(?P<qty>(?P<q>{NUM})\s*(?P<qk>k(?![A-Za-z]))?\s*(?P<qu>{_UQ})?\s*(?P<dn>以下|以内|or\s+less|or\s+fewer|and\s+below)?(?P<up>\+|以上|起|and\s+up|and\s+above|or\s+more|up\b)?)
+ |(?P<qty>(?:(?P<ge>[≥≧>]=?)\s*)?(?P<q>{NUM})\s*(?P<qk>k(?![A-Za-z]))?\s*(?P<qu>{_UQ})?\s*(?P<dn>以下|以内|or\s+less|or\s+fewer|and\s+below)?(?P<up>\+|以上|起|and\s+up|and\s+above|or\s+more|up\b)?)
 """, I | re.X)
 
 NOT_UNIT_PRICE = re.compile(r"sample|mould|mold|tooling|courier|setup|set-up|plate charge|样品|样板|打样|模具|刀模|开模|版费|制版|快递|"
                             r"deposit of|minimum order value|discount of|sea freight|ocean freight|海运费约", I)
 OLD_BEFORE = re.compile(r"(?:不是|并非|而不是|instead of|rather than|\bnot\b|\bfrom\b|\bwas\b|\bwere\b|previously|原价|原来|原先|原为|由|(?<!不)从|超过|above your target of)[^\d]{0,14}$", I)
+TOTAL = re.compile(r"(?:total|amount|sum|in all|合计|总价|总计|总额|共计|一共|=)\s*(?:is|of|约|是|为)?\s*:?\s*$", I)
 SIDE_COST = re.compile(r"^[^\d,;。]{0,8}(?:for (?:a |the |one )?(?:sample|mould|mold|tooling)|sample|mould|样品|模具|刀模)", I)
 OLD_AFTER = re.compile(r"^[^\d,;。\n]{0,10}(?:作废|不算数?|取消|报错|写错|打错|算错|is void|(?:is|was) (?:wrong|a typo|a mistake|cancelled|withdrawn)|no longer)", I)
 PRICE_WORD = re.compile(r"price|quote|quotation|offer|rate|cost|单价|报价|价格|价|报|@|\bat\b|\bdo\b|\bis\b|给你|算|:|：", I)
@@ -129,9 +130,9 @@ def _tokens(line: str) -> list[dict]:
             out.append({"k": "qty", "v": to_number(g["r1"], True) * mul, "s": m.start(), "e": m.end(), "sure": True})
         elif g["qty"]:
             below = bool(g["dn"] or re.search(r"(?:under|below|less than|fewer than|up to|不到|小于|低于)\s*$", line[:m.start()], I))
-            over = bool(re.search(r"(?:above|over|more than|exceeding|超过|大于|高于)\s*$", line[:m.start()], I)) and bool(g["qu"])
-            out.append({"k": "qty" if g["qu"] or g["qk"] or g["up"] or g["dn"] else "bare", "v": to_number(g["q"], bool(g["qu"] or g["qk"])) * (1000 if g["qk"] else 1) + over,
-                        "raw": g["q"], "u": g["qu"] or "", "s": m.start(), "e": m.end(), "below": below, "sure": bool(g["qk"] or g["up"] or g["dn"] or g["qu"])})
+            over = bool(g["qu"]) and (g["ge"] == ">" or bool(re.search(r"(?:above|over|more than|exceeding|超过|大于|高于)\s*$", line[:m.start()], I)))
+            out.append({"k": "qty" if g["qu"] or g["qk"] or g["up"] or g["dn"] or g["ge"] else "bare", "v": to_number(g["q"], bool(g["qu"] or g["qk"])) * (1000 if g["qk"] else 1) + over,
+                        "raw": g["q"], "u": g["qu"] or "", "s": m.start(), "e": m.end(), "below": below, "sure": bool(g["qk"] or g["up"] or g["dn"] or g["ge"] or g["qu"])})
         else:
             out.append({"k": k or "other", "s": m.start(), "e": m.end()})
     return out
@@ -141,7 +142,8 @@ def read_prices(line: str, req: dict, packs: dict, trusted: bool = False) -> lis
     """一行里的价格。trusted：这行已经由大模型认定是单价行，没写币种的数字也收。"""
     t = digits(line)
     toks = _tokens(t)
-    money = [x for x in toks if x["k"] == "money" and not (NOT_UNIT_PRICE.search(t[max(0, x["s"] - 16):x["s"]]) or SIDE_COST.search(t[x["e"]:x["e"] + 14]))]
+    money = [x for x in toks if x["k"] == "money" and not (NOT_UNIT_PRICE.search(t[max(0, x["s"] - 16):x["s"]]) or SIDE_COST.search(t[x["e"]:x["e"] + 14])
+                                                         or TOTAL.search(t[max(0, x["s"] - 14):x["s"]]))]      # 样品价、总价都不是单价
     if len(money) > 1:
         keep = [x for x in money if not OLD_BEFORE.search(t[max(0, x["s"] - 24):x["s"]]) and not OLD_AFTER.search(t[x["e"]:x["e"] + 24])]
         money = keep or money
@@ -155,7 +157,7 @@ def read_prices(line: str, req: dict, packs: dict, trusted: bool = False) -> lis
         money = after_per or [x for x in dec if trusted or PRICE_WORD.search(t[:x["s"]]) or tier] or tier[-1:] or said[-1:]
         money = [{**x, "cur": None} for x in money]
     out = []
-    qtys = [q for q in toks if q["k"] == "qty"]
+    qtys = [q for q in toks if q["k"] == "qty" or q["k"] == "bare" and q["v"] >= 10 and any(0 <= m["s"] - q["e"] <= 3 for m in money)]
     before = sum(any(0 <= m["s"] - q["e"] <= 8 for q in qtys) for m in money)      # 数量写在价格前面的有几处
     behind = sum(any(0 <= q["s"] - m["e"] <= 8 for q in qtys) for m in money)      # 写在后面的有几处
     first_is_money = bool(money) and behind > before or not any(q["e"] <= m["s"] for m in money[:1] for q in qtys) and before == 0
@@ -210,15 +212,15 @@ def stated_currency(text: str) -> tuple[str, str] | None:
 
 
 # ---------- 交货条件和地点 ----------
-TERM_WORDS = [("DDP", r"\bDDP\b|delivered,? duty paid|完税后交货|双清包税|包税到门"), ("DAP", r"\bDAP\b|\bDDU\b|delivered at place|目的地交货"),
+TERM_WORDS = [("DDP", r"\bDDP(?![A-Za-z])|delivered,? duty paid|完税后交货|双清包税|包税到门"), ("DAP", r"\bDAP(?![A-Za-z])|\bDDU(?![A-Za-z])|delivered at place|目的地交货"),
               ("DPU", r"\bDPU\b|\bDAT\b|delivered at place unloaded"), ("CIP", r"\bCIP\b|carriage and insurance paid"), ("CPT", r"\bCPT\b|carriage paid to"),
-              ("CIF", r"\bCIF\b|到岸价|cost,? insurance,?(?: and|&)? freight"), ("CFR", r"\bCFR\b|\bCNF\b|\bC\s?&\s?F\b|\bC\+F\b|成本加运费|cost and freight"),
-              ("FAS", r"\bFAS\b|free alongside"), ("FOB", r"\bFOB\b|离岸价|free on board"), ("FCA", r"\bFCA\b|free carrier|货交承运人"),
-              ("EXW", r"\bEXW\b|\bex[\s-]?works?\b|\bex[\s-]?factory\b|出厂价|工厂交货|工厂自提|到厂自提|自提价|厂价")]
+              ("CIF", r"\bC\.?I\.?F(?![A-Za-z])\.?|到岸价|cost,? insurance,?(?: and|&)? freight"), ("CFR", r"\bC\.?F\.?R(?![A-Za-z])\.?|\bCNF(?![A-Za-z])|\bC\s?&\s?F\b|\bC\+F\b|成本加运费|cost and freight"),
+              ("FAS", r"\bFAS\b|free alongside"), ("FOB", r"\bF\.?O\.?B(?![A-Za-z])\.?|离岸价|free on board"), ("FCA", r"\bFCA\b|free carrier|货交承运人"),
+              ("EXW", r"\bEXW(?![A-Za-z])|\bex[\s-]?works?\b|\bex[\s-]?factory\b|出厂价|工厂交货|工厂自提|到厂自提|自提价|厂价")]
 DOOR = re.compile(r"your (?:own )?(?:\w+ )?(?:door|warehouse|address|site|premises|dc|distribution cent\w+|facility)|to (?:the )?door|你们?(?:仓库|公司|指定)|贵司(?:仓库|指定)|您(?:的|们)?仓库|送到门|到门|送货上门|到仓", I)
 NOT_A_PLACE = re.compile(r"^(?:price|prices|terms?|basis|value|and|with|per|usd|eur|cny|rmb|gbp|sgd|hkd|aud|myr|jpy|moq|china|vietnam|india|malaysia|taiwan|thailand|"
                          r"turkey|germany|main|any|port|ports|our|your|the|for|at|to|is|as|or|incoterms?|offer|quotation|unit|each|only|by|sea|air|in|on|from|"
-                         r"minimum|lead|delivery|payment|t/t|warranty|dear|regards|best|sorry|tbc|tbd|tba|cost|shipment|freight|both|all)$", I)
+                         r"minimum|lead|delivery|payment|t/t|warranty|dear|regards|best|sorry|tbc|tbd|tba|cost|shipment|freight|both|all|europe|european|eu|usa?|uk|asia|asian|africa|south|north|east|west|chinese|nearest|own|main)$", I)
 
 
 def read_term(text: str) -> tuple[str, int, int] | None:
@@ -256,7 +258,7 @@ def read_place(text: str, term: str, req: dict, tables: dict, whole: str = "") -
         after = re.split(r"[;。\n]|\.\s", t[e:e + 60])[0]
         near = places_in(after, tables)
         if near:
-            gap = after[:near[0][0]]
+            gap = after[:near[0][0]] if term != "EXW" else re.sub(r"factory|works|工厂|厂", "", after[:near[0][0]], flags=I)
             # 条件和地名中间只能有虚词、逗号、括号、价钱，不能隔着另一句话
             if len(gap) <= 26 and not re.search(r"we |ship|every|usually|起订|交期|付款|moq|lead|payment|发货|从|货|工厂|factory|for (?:your|the)", gap, I):
                 if not re.match(r"[^,;。]{0,12}?\d+\s*(?:天|周|days?|weeks?)", after[near[0][1]:]):       # “CIF，到汉堡大概 30 天”说的是航程
@@ -319,11 +321,11 @@ def read_quantity(text: str, req: dict, packs: dict, price: tuple[float, str] | 
         return 1
     if re.search(r"container|集装箱|货柜|小柜|大柜|高柜|\b(?:fcl|20gp|40gp|40hq|40hc)\b", t, I) and not re.search(rf"{NUM}\s*(?:pcs|pieces|units|个|件|台|把|张|只|支|套)", t, I):
         return None                                   # 只写了一个柜，不知道是多少件
-    m = re.search(r"\bmoq\b|minimum|\bmin\b\.?|at least|起订量|起订|最少|最低|至少|起做|起批|起|below|under|less than|smaller than|fewer than", t, I)
+    m = re.search(r"(?<![A-Za-z])moq(?![A-Za-z])|minimum|\bmin\b\.?|at least|起订量|起订|最少|最低|至少|起做|起批|起|below|under|less than|smaller than|fewer than", t, I)
     toks = _tokens(t)
     q = [x for x in toks if x["k"] in ("qty", "bare")]
     val = [x for x in toks if x["k"] == "money"]
-    strict = re.search(r"\bmoq\b|minimum (?:order|qty|quantity|run|lot|value|purchase)|\bmin\.? ?(?:order|qty)|起订|起做|起批|order of", t, I)
+    strict = re.search(r"(?<![A-Za-z])moq(?![A-Za-z])|minimum (?:order|qty|quantity|run|lot|value|purchase)|\bmin\.? ?(?:order|qty)|起订|起做|起批|order of", t, I)
     if not q and val and strict and price and price[0] and price[1] == val[0]["cur"]:
         return int(-(-val[0]["v"] // price[0]))       # 起订金额换成件数，向上取整
     if not q:
@@ -375,6 +377,7 @@ def read_days(text: str, whole_trip: bool = False) -> int | None:
     whole_trip：交期要算到货进仓库。生产和运输分开写的，加起来；已经写了总数的，用总数。
     """
     t = re.sub(r"\b(?:a )?fortnight\b", "14 days", digits(text), flags=I)
+    t = re.sub(r"(?<![\d%] )\b(?:a|1) month\b", "30 days", t, flags=I)
     found = _durations(t)
     if not found:
         return 0 if re.search(r"ex[- ]stock|in stock|ready stock|off the shelf|现货", t, I) else None
@@ -404,7 +407,7 @@ def read_months(text: str) -> int | None:
 
 # ---------- 付款 ----------
 UPFRONT = r"deposit|advance|down(?:\s?payment)?|up\s?front|with (?:the )?order|on order|with po|against po|on confirmation|prepa\w+|to start|定金|订金|预付|首付|先付|下单"
-FULL_BEFORE = r"100\s*%|\bfull(?:y)? (?:payment|amount|prepa\w+|paid)|payment in full|全款|全额|款到发货|先款后货|付清再发|cash in advance|paid in full"
+FULL_BEFORE = r"100\s*%|\bfull(?:y)? (?:payment|amount|prepa\w+|paid)|payment in full|全款|全额|款到(?:发货|生产|排产|安排)|先款后货|付清再发|cash in advance|paid in full"
 
 
 def read_payment(text: str) -> dict | None:
@@ -469,7 +472,7 @@ NO_CERT = re.compile(r"没有|还没|暂无|尚未|未取得|未办|在做|在�
                      r"in progress|in process|under way|underway|applying|applied for|application|expired|expected|cannot|can't|don't|do not|yet to|haven't|not yet|to be issued|planned", I)
 
 
-ASK_CERT = re.compile(r"if (?:you )?(?:need|require)|do you (?:need|require)|if required|需要的话|如需|如果要|如果需要|要不要|是否需要|需不需要|可以办|能办|可以去办|can (?:apply|be arranged|arrange|obtain|get)|"
+ASK_CERT = re.compile(r"if (?:you )?(?:need|require)|do you (?:need|require)|if required|需要[^,;。]{0,20}的话|如需|如果要|如果需要|要不要|是否需要|需不需要|可以办|能办|可以去办|can (?:apply|be arranged|arrange|obtain|get)|"
                       r"to be confirmed|\btbc\b|will confirm|再确认|确认一下|回头", I)
 
 

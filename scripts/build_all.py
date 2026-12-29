@@ -48,7 +48,9 @@ def results(llm: LLM) -> tuple[dict[str, str], dict]:
         best = best_by_truth(r)
         picks[r] = {"should_be": best["company"], "cost": best["per_unit"], **{m: chosen_ok(runs[(m, r)], best) for m in METHODS},
                     **{f"{m}_company": runs[(m, r)].get("chosen_company") for m in METHODS}}
-    scores["chosen"] = {"sets": picks, "right": {m: {"dev": sum(picks[r][m] for r in DEV), "held_out": sum(picks[r][m] for r in HELD)} for m in METHODS}}
+    scores["chosen"] = {"sets": picks, "right": {m: {"dev": sum(picks[r][m] for r in DEV), "held_out": sum(picks[r][m] for r in HELD)} for m in METHODS},
+                        "all": {m: f"{sum(picks[r][m] for r in DEV + HELD)} 个" for m in METHODS}}
+    scores["total"] = {"companies": scores["full"]["dev"]["companies"] + scores["full"]["held_out"]["companies"], "mails": sum(len(load_mails(ROOT / "data" / "dev" / r)) for r in DEV + HELD)}
     scores["mailbox"] = mailbox_score()
     scores["quotes"] = {m: {"read": sum(len(runs[(m, r)]["mailbox"]["picked"]) for r in DEV + HELD), "dropped": sum(runs[(m, r)].get("dropped_quotes", 0) for r in DEV + HELD)} for m in ("full",)}
     files["results/scores.json"] = dump(scores)
