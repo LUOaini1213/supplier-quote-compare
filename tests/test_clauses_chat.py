@@ -134,6 +134,9 @@ def test_payment():
         ('分三次付：30% 定金，40% 发货前，30% 到货', (30, 0)),
         ('three tenths up front', None),
         ('30天月结', (0, 30)),
+        ('L/C 60 days usance', (0, 60)),
+        ('Net 45, no deposit', (0, 45)),
+        ('EOM + 30', None),
         ('cash against documents', (0, 0)),
         ('首付 30%，余款 70% 见提单复印件', (30, 0)),
     ], Y)

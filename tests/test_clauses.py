@@ -51,6 +51,8 @@ def test_price():
         ('3,000 pcs | 4.35', [(4.35, None, 3000)]),
         ('Unit price EUR 9.80, tiered: 1-2,000 units EUR 10.20; 2,001-5,000 units EUR 9.80; above 5,000 units EUR 9.40', [(9.8, 'EUR', None), (10.2, 'EUR', 1), (9.8, 'EUR', 2001), (9.4, 'EUR', 5001)]),
         ('EUR 10.20 (1-2,000 units), EUR 9.80 (2,001+ units)', [(10.2, 'EUR', 1), (9.8, 'EUR', 2001)]),
+        ('Volume pricing (USD, FOB Shenzhen): 1–999 pcs $12.40 · 1,000–2,499 pcs $11.60 · 2,500+ pcs $10.90', [(12.4, '$', 1), (11.6, '$', 1000), (10.9, '$', 2500)]),
+        ('USD 11.40/unit for 2,001–5,000 units; USD 11.90/unit for up to 2,000 units', [(11.4, 'USD', 2001), (11.9, 'USD', 1)]),
         ('500个以下 4.6美元，500个以上 4.2美元', [(4.6, 'USD', 1), (4.2, 'USD', 500)]),
         ('USD 52.20/dozen', [(4.35, 'USD', None)]),
         ('每打 52.2 美元', [(4.35, 'USD', None)]),

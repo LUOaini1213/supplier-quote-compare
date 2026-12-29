@@ -10,7 +10,7 @@ I = re.I | re.A              # 不分大小写；英文单词的边界只看英�
 
 # ---------- 币种 ----------
 CUR = [("USD", r"US\s?\$|\bUSD|U\.S\.\s?dollars?|US\s?dollars?|美元|美金|美刀"), ("HKD", r"HK\s?\$|\bHKD|港币|港元|港幣"),
-       ("SGD", r"S\s?\$|\bSGD|新币|新元|坡币"), ("AUD", r"\bAU?\s?\$|\bAUD|澳元|澳币"), ("CAD", r"\bCA?\s?\$|\bCAD|加元"), ("NZD", r"\bNZ\s?\$|\bNZD|纽元"),
+       ("SGD", r"(?<![A-Za-z])S\$|\bSGD|新币|新元|坡币"), ("AUD", r"\bAU?\$|\bAUD|澳元|澳币"), ("CAD", r"\bCA?\$|\bCAD|加元"), ("NZD", r"\bNZ\$|\bNZD|纽元"),
        ("TWD", r"\bNT\s?\$|\bTWD|\bNTD|新台币|台币"), ("EUR", r"€|\bEUR|\beuros?\b|欧元|欧(?![洲盟美])"), ("GBP", r"£|\bGBP|pounds? sterling|英镑"),
        ("JPY", r"\bJPY|\byen\b|日元|日圆|円"), ("MYR", r"\bRM(?=\s?\d)|\bMYR|马币|令吉|ringgit"), ("INR", r"\bINR|\bRs\.?(?=\s?\d)|₹|卢比"),
        ("THB", r"\bTHB|฿|\bbaht\b|泰铢"), ("VND", r"\bVND|₫|越南盾"), ("KRW", r"\bKRW|₩|韩元"), ("TRY", r"\bTRY\b|₺|里拉"), ("IDR", r"\bIDR|印尼盾"),
@@ -157,8 +157,9 @@ def read_prices(line: str, req: dict, packs: dict, trusted: bool = False) -> lis
         money = [{**x, "cur": None} for x in money]
     out = []
     qtys = [q for q in toks if q["k"] == "qty" or q["k"] == "bare" and q["v"] >= 10 and any(0 <= m["s"] - q["e"] <= 3 for m in money)]
-    before = sum(any(0 <= m["s"] - q["e"] <= 8 for q in qtys) for m in money)      # 数量写在价格前面的有几处
-    behind = sum(any(0 <= q["s"] - m["e"] <= 8 for q in qtys) for m in money)      # 写在后面的有几处
+    close = lambda a, b: 0 <= b - a <= 20 and not re.search(r"[,;。|/·•]\s", t[a:b])
+    before = sum(any(close(q["e"], m["s"]) for q in qtys) for m in money)          # 数量写在价格前面的有几处
+    behind = sum(any(close(m["e"], q["s"]) for q in qtys) for m in money)          # 写在后面的有几处
     first_is_money = bool(money) and behind > before or not any(q["e"] <= m["s"] for m in money[:1] for q in qtys) and before == 0
     for i, m in enumerate(money):
         if not trusted and NOT_UNIT_PRICE.search(t[max(0, m["s"] - 40):m["e"] + 25]):
@@ -419,10 +420,10 @@ def read_payment(text: str) -> dict | None:
     dep = None
     pct = [(m.start(), m.end(), to_number(m.group(1))) for m in re.finditer(rf"({NUM})\s*(?:%|percent)", t, I)]
     credit = None
-    for pat in (r"net\s*-?\s*(\d+)", r"(\d+)\s*days?\s*of\s*(?:the\s*)?(?:invoice|delivery|b/?l|shipment)", r"(\d+)\s*(?:calendar )?days?'?\s*(?:net|credit|after|from|end of|eom|o/?a\b|open)", r"(?:credit|terms|account|o/?a|open account)\D{0,14}(\d+)\s*days?",
+    for pat in (r"net\s*-?\s*(\d+)", r"(\d+)\s*days?\s*(?:usance|after sight)", r"usance\D{0,8}(\d+)\s*days?", r"(\d+)\s*days?\s*of\s*(?:the\s*)?(?:invoice|delivery|b/?l|shipment)", r"(\d+)\s*(?:calendar )?days?'?\s*(?:net|credit|after|from|end of|eom|o/?a\b|open)", r"(?:credit|terms|account|o/?a|open account)\D{0,14}(\d+)\s*days?",
                 r"(?:月结|账期|票到|货到|见票|收货后|开票后)\D{0,4}(\d+)\s*天", r"(\d+)\s*天\s*(?:账期|月结|信用)"):
         m = re.search(pat, t, I)
-        if m and not re.search(r"deposit|advance|定金|订金|\bpo\b|order", t[m.end():m.end() + 26], I) and not re.search(r"ship|deliver|production|lead|交期|交货", t[max(0, m.start() - 14):m.start()], I):
+        if m and not re.match(r"[^\w,;。]{0,3}(?:days?)?\s*(?:after|from|upon|on|since)?\s*(?:the |your |our |receipt of |receiving |收到|签)*(?:deposit|advance|定金|订金|po\b|order)", t[m.end():], I) and not re.search(r"ship|deliver|production|lead|交期|交货", t[max(0, m.start() - 14):m.start()], I):
             credit = int(m.group(1))
             break
     lc = bool(re.search(r"\bL\s?/?\s?C\b|letter of credit|信用证", t, I))
