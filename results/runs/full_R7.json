@@ -1283,6 +1283,18 @@
      "quote": "4.39美元/块",
      "mail_id": "R7-21"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 3000.0,
+       "to": null,
+       "each": 4.39,
+       "currency": "USD"
+      }
+     ],
+     "quote": "4.39美元/块",
+     "mail_id": "R7-21"
+    },
     "trade_term": {
      "value": "DDP",
      "quote": "DDP Rotterdam",

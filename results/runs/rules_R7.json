@@ -798,6 +798,18 @@
      "quote": "针对您需要的3000块瑜伽垫（TPE材质，6毫米厚度），我们这边报价为每打41.16美元，总共计1544.4美元。",
      "mail_id": "R7-05"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 6.0,
+       "to": null,
+       "each": 3.43,
+       "currency": "USD"
+      }
+     ],
+     "quote": "针对您需要的3000块瑜伽垫（TPE材质，6毫米厚度），我们这边报价为每打41.16美元，总共计1544.4美元。",
+     "mail_id": "R7-05"
+    },
     "trade_term": {
      "value": "CIF",
      "quote": "我们的默认交货方式为CIF Rotterdam，满2000块起订，付款方式为30%的定金，剩余款项在发货前支付，并且我们提供18个月的质保，同时我们持有REACH和ISO 9001两大认证。",
@@ -1283,6 +1295,18 @@
      "quote": "关于3000块瑜伽垫（TPE，6mm）的报价：原价是4.83美元/块，不过好像有点错误，现在应该是4.39美元/块啦！",
      "mail_id": "R7-21"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 3000.0,
+       "to": null,
+       "each": 4.39,
+       "currency": "USD"
+      }
+     ],
+     "quote": "关于3000块瑜伽垫（TPE，6mm）的报价：原价是4.83美元/块，不过好像有点错误，现在应该是4.39美元/块啦！",
+     "mail_id": "R7-21"
+    },
     "trade_term": {
      "value": "DDP",
      "quote": "DDP Rotterdam 运输，最低起订1500块。",
@@ -1596,6 +1620,18 @@
      "quote": "The price is $43.20 per dozen, and to fulfill your order of that size, the minimum we can offer is 1500 mats.",
      "mail_id": "R7-15",
      "how": "只写了 $，按美元算"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 1500.0,
+       "to": null,
+       "each": 3.6,
+       "currency": "USD"
+      }
+     ],
+     "quote": "The price is $43.20 per dozen, and to fulfill your order of that size, the minimum we can offer is 1500 mats.",
+     "mail_id": "R7-15"
     },
     "trade_term": {
      "value": "FOB",
@@ -2206,6 +2242,18 @@
      "quote": "Following up on your request for 3000 TPE yoga mats (6mm), we’re happy to offer a quotation at $5.31 per mat for your order, with a minimum order of 1000 mats.",
      "mail_id": "R7-20",
      "how": "只写了 $，按美元算"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 1000.0,
+       "to": null,
+       "each": 5.31,
+       "currency": "USD"
+      }
+     ],
+     "quote": "Following up on your request for 3000 TPE yoga mats (6mm), we’re happy to offer a quotation at $5.31 per mat for your order, with a minimum order of 1000 mats.",
+     "mail_id": "R7-20"
     },
     "trade_term": {
      "value": "DAP",

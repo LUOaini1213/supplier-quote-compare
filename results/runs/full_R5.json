@@ -272,6 +272,18 @@
      "quote": "USD 158",
      "mail_id": "R5-H2"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 60.0,
+       "to": null,
+       "each": 158.0,
+       "currency": "USD"
+      }
+     ],
+     "quote": "USD 158",
+     "mail_id": "R5-H2"
+    },
     "trade_term": {
      "value": "FOB",
      "quote": "FOB Qingdao",

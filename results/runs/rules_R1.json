@@ -243,6 +243,18 @@
      "quote": "Our best price for 1,200 pcs is USD 9.05 per piece CIF Singapore.",
      "mail_id": "R1-I1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 1200.0,
+       "to": null,
+       "each": 9.05,
+       "currency": "USD"
+      }
+     ],
+     "quote": "Our best price for 1,200 pcs is USD 9.05 per piece CIF Singapore.",
+     "mail_id": "R1-I1"
+    },
     "trade_term": {
      "value": "CIF",
      "quote": "Our best price for 1,200 pcs is USD 9.05 per piece CIF Singapore.",
@@ -396,6 +408,18 @@
     },
     "currency": {
      "value": "CNY",
+     "quote": "1200 把的话给你 52.8 元一把，工厂交货，我们厂在永康。",
+     "mail_id": "R1-B1"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 1200.0,
+       "to": null,
+       "each": 52.8,
+       "currency": "CNY"
+      }
+     ],
      "quote": "1200 把的话给你 52.8 元一把，工厂交货，我们厂在永康。",
      "mail_id": "R1-B1"
     },
@@ -594,6 +618,18 @@
    "fields": {
     "unit_price": {
      "value": 8.1,
+     "quote": "For 1200 chairs I can do 8.10 a chair, FOB Shenzhen.",
+     "mail_id": "R1-D1"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 1200.0,
+       "to": null,
+       "each": 8.1,
+       "currency": null
+      }
+     ],
      "quote": "For 1200 chairs I can do 8.10 a chair, FOB Shenzhen.",
      "mail_id": "R1-D1"
     },

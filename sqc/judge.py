@@ -44,7 +44,7 @@ def flat_fields(state: dict, req: dict) -> dict:
             out["currency"] = {"value": p["currency"], **src, **({"how": p["note"]} if p["note"] else {})}
         elif p["note"]:
             out["_currency_note"] = {"value": p["note"], **src}
-        if len(rows) > 1 or rows[0].get("max_qty"):
+        if len(rows) > 1 or rows[0]["min_qty"]:
             out["price_steps"] = {"value": [{"from": r["min_qty"], "to": r.get("max_qty"), "each": r["each"], "currency": r["currency"]} for r in rows], **src}
         if "moq" not in state and tier_floor(rows):
             out["moq"] = {"value": tier_floor(rows), **src, "how": "阶梯价的最低一档"}

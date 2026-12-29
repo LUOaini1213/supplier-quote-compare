@@ -94,6 +94,18 @@
      "quote": "Hello, for your 4,000 mugs the price is EUR 1.32 each, FOB Leixoes.",
      "mail_id": "R9-C1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 4000.0,
+       "to": null,
+       "each": 1.32,
+       "currency": "EUR"
+      }
+     ],
+     "quote": "Hello, for your 4,000 mugs the price is EUR 1.32 each, FOB Leixoes.",
+     "mail_id": "R9-C1"
+    },
     "trade_term": {
      "value": "FOB",
      "quote": "Hello, for your 4,000 mugs the price is EUR 1.32 each, FOB Leixoes.",
@@ -451,6 +463,18 @@
      "quote": "Our offer: USD 1.19 per piece, minimum 2000 pieces, 5 weeks after deposit, 30% deposit and 70% before shipment, FDA ok, 12 months warranty.",
      "mail_id": "R9-K1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 2000.0,
+       "to": null,
+       "each": 1.19,
+       "currency": "USD"
+      }
+     ],
+     "quote": "Our offer: USD 1.19 per piece, minimum 2000 pieces, 5 weeks after deposit, 30% deposit and 70% before shipment, FDA ok, 12 months warranty.",
+     "mail_id": "R9-K1"
+    },
     "moq": {
      "value": 2000,
      "quote": "minimum 2000 pieces",
@@ -532,6 +556,18 @@
      "quote": "Dear Sir, $0.92/pc FOB Mundra, MOQ 3000 pcs, 35 days, payment 30% advance 70% before shipment, one year warranty.",
      "mail_id": "R9-N1",
      "how": "只写了 $，按美元算"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 3000.0,
+       "to": null,
+       "each": 0.92,
+       "currency": "USD"
+      }
+     ],
+     "quote": "Dear Sir, $0.92/pc FOB Mundra, MOQ 3000 pcs, 35 days, payment 30% advance 70% before shipment, one year warranty.",
+     "mail_id": "R9-N1"
     },
     "trade_term": {
      "value": "FOB",
@@ -978,6 +1014,18 @@
      "quote": "咖啡杯 USD 1.05/个，FOB 上海，起订 1500 个，30 天交货，30% 定金，70% 发货前。",
      "mail_id": "R9-F1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 1500.0,
+       "to": null,
+       "each": 1.05,
+       "currency": "USD"
+      }
+     ],
+     "quote": "咖啡杯 USD 1.05/个，FOB 上海，起订 1500 个，30 天交货，30% 定金，70% 发货前。",
+     "mail_id": "R9-F1"
+    },
     "trade_term": {
      "value": "FOB",
      "quote": "咖啡杯 USD 1.05/个，FOB 上海，起订 1500 个，30 天交货，30% 定金，70% 发货前。",
@@ -1067,6 +1115,18 @@
      "quote": "老板好，陶瓷杯 7.2 元一个，FOB 青岛，3000 个起订。",
      "mail_id": "R9-D1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 3000.0,
+       "to": null,
+       "each": 7.2,
+       "currency": "CNY"
+      }
+     ],
+     "quote": "老板好，陶瓷杯 7.2 元一个，FOB 青岛，3000 个起订。",
+     "mail_id": "R9-D1"
+    },
     "trade_term": {
      "value": "FOB",
      "quote": "老板好，陶瓷杯 7.2 元一个，FOB 青岛，3000 个起订。",
@@ -1153,6 +1213,18 @@
     },
     "currency": {
      "value": "CNY",
+     "quote": "马克杯报价：8.1 元/个（不含税），EXW，起订 2000 个，25 天出货，付款 30% 定金、提货前付清，FDA 检测报告齐全，质保 6 个月。",
+     "mail_id": "R9-L1"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 2000.0,
+       "to": null,
+       "each": 8.1,
+       "currency": "CNY"
+      }
+     ],
      "quote": "马克杯报价：8.1 元/个（不含税），EXW，起订 2000 个，25 天出货，付款 30% 定金、提货前付清，FDA 检测报告齐全，质保 6 个月。",
      "mail_id": "R9-L1"
     },

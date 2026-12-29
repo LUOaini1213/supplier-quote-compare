@@ -615,6 +615,18 @@
      "quote": "0.23/box",
      "mail_id": "R6-I1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 20000.0,
+       "to": null,
+       "each": 0.23,
+       "currency": null
+      }
+     ],
+     "quote": "0.23/box",
+     "mail_id": "R6-I1"
+    },
     "trade_term": {
      "value": "CIF",
      "quote": "CIF Sydney",
@@ -795,6 +807,18 @@
     },
     "currency": {
      "value": "CNY",
+     "quote": "两万个的话 1.2 元一个",
+     "mail_id": "R6-F1"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 20000.0,
+       "to": null,
+       "each": 1.2,
+       "currency": "CNY"
+      }
+     ],
      "quote": "两万个的话 1.2 元一个",
      "mail_id": "R6-F1"
     },

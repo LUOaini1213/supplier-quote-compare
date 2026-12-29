@@ -1547,6 +1547,18 @@
      "quote": "We are pleased to offer you a quote for your order of 2000 units at a unit price of 3.42.",
      "mail_id": "R10-02"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 2000.0,
+       "to": null,
+       "each": 3.42,
+       "currency": null
+      }
+     ],
+     "quote": "We are pleased to offer you a quote for your order of 2000 units at a unit price of 3.42.",
+     "mail_id": "R10-02"
+    },
     "trade_term": {
      "value": "CFR",
      "quote": "Delivery terms are CFR Felixstowe.",
@@ -1916,6 +1928,18 @@
      "quote": "根据您的要求，订购2000块竹制切割板（尺寸：38 x 25 cm），每块竹制切割板的单价为2.85欧元。",
      "mail_id": "R10-17"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 2000.0,
+       "to": null,
+       "each": 2.85,
+       "currency": "EUR"
+      }
+     ],
+     "quote": "根据您的要求，订购2000块竹制切割板（尺寸：38 x 25 cm），每块竹制切割板的单价为2.85欧元。",
+     "mail_id": "R10-17"
+    },
     "trade_term": {
      "value": "FOB",
      "quote": "我们采用FOB Shanghai的交货条款，并且需要您支付1000块竹制切割板的预付款。",
@@ -1988,6 +2012,18 @@
     },
     "currency": {
      "value": "CNY",
+     "quote": "您好，针对您要购买2000块38x25厘米的竹制切割板的需求，我们现为您提供单价17.10元人民币每块的报价，FOB上海成交。",
+     "mail_id": "R10-05"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 2000.0,
+       "to": null,
+       "each": 17.1,
+       "currency": "CNY"
+      }
+     ],
      "quote": "您好，针对您要购买2000块38x25厘米的竹制切割板的需求，我们现为您提供单价17.10元人民币每块的报价，FOB上海成交。",
      "mail_id": "R10-05"
     },
@@ -2546,6 +2582,18 @@
      "quote": "With 2000 units, at a unit price of 2.95 euros each, FOB Ningbo, this bulk order qualifies for a 30% deposit with the remainder due before shipment, and we come with a 12-month warranty backed by LFGB and ISO 9001 certifications.",
      "mail_id": "R10-10"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 2000.0,
+       "to": null,
+       "each": 2.95,
+       "currency": "EUR"
+      }
+     ],
+     "quote": "With 2000 units, at a unit price of 2.95 euros each, FOB Ningbo, this bulk order qualifies for a 30% deposit with the remainder due before shipment, and we come with a 12-month warranty backed by LFGB and ISO 9001 certifications.",
+     "mail_id": "R10-10"
+    },
     "trade_term": {
      "value": "FOB",
      "quote": "With 2000 units, at a unit price of 2.95 euros each, FOB Ningbo, this bulk order qualifies for a 30% deposit with the remainder due before shipment, and we come with a 12-month warranty backed by LFGB and ISO 9001 certifications.",
@@ -2734,6 +2782,18 @@
      "mail_id": "R10-12",
      "how": "只写了 $，按美元算"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 2000.0,
+       "to": null,
+       "each": 3.55,
+       "currency": "USD"
+      }
+     ],
+     "quote": "We are pleased to provide you with a quotation for your order of 2000 units, measuring 38 x 25 cm, at a unit price of $3.55 US dollars per board.",
+     "mail_id": "R10-12"
+    },
     "trade_term": {
      "value": "DDP",
      "quote": "We offer our cutting boards under the DDP Felixstowe delivery term, which includes all duties, taxes, and insurance charges at the destination.",
@@ -2914,6 +2974,18 @@
     },
     "currency": {
      "value": "USD",
+     "quote": "对于2000块竹制切板（38x25cm），单价3.53美元每块，Felixstowe交货。",
+     "mail_id": "R10-11"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 2000.0,
+       "to": null,
+       "each": 3.53,
+       "currency": "USD"
+      }
+     ],
      "quote": "对于2000块竹制切板（38x25cm），单价3.53美元每块，Felixstowe交货。",
      "mail_id": "R10-11"
     },

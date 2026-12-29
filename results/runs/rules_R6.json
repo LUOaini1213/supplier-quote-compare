@@ -706,6 +706,18 @@
      "quote": "For 20k mailer boxes we can do 0.23/box, CIF Sydney.",
      "mail_id": "R6-I1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 20000.0,
+       "to": null,
+       "each": 0.23,
+       "currency": null
+      }
+     ],
+     "quote": "For 20k mailer boxes we can do 0.23/box, CIF Sydney.",
+     "mail_id": "R6-I1"
+    },
     "trade_term": {
      "value": "CIF",
      "quote": "For 20k mailer boxes we can do 0.23/box, CIF Sydney.",
@@ -798,6 +810,18 @@
      "quote": "亲，飞机盒两万个的话 1.2 元一个，义乌工厂自提，1 万个起做。",
      "mail_id": "R6-F1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 20000.0,
+       "to": null,
+       "each": 1.2,
+       "currency": "CNY"
+      }
+     ],
+     "quote": "亲，飞机盒两万个的话 1.2 元一个，义乌工厂自提，1 万个起做。",
+     "mail_id": "R6-F1"
+    },
     "trade_term": {
      "value": "EXW",
      "quote": "亲，飞机盒两万个的话 1.2 元一个，义乌工厂自提，1 万个起做。",
@@ -875,6 +899,18 @@
     },
     "currency": {
      "value": "USD",
+     "quote": "飞机盒 FOB 广州 0.16 美金一个，我们机器大，3 万个起订。",
+     "mail_id": "R6-H1"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 30000.0,
+       "to": null,
+       "each": 0.16,
+       "currency": "USD"
+      }
+     ],
      "quote": "飞机盒 FOB 广州 0.16 美金一个，我们机器大，3 万个起订。",
      "mail_id": "R6-H1"
     },
@@ -1063,6 +1099,18 @@
     },
     "currency": {
      "value": "USD",
+     "quote": "您好，飞机盒 20000 个，0.17 美元/个，FOB 宁波，起订 10000 个，18 天交货，30% 定金 70% 发货前。",
+     "mail_id": "R6-D1"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 20000.0,
+       "to": null,
+       "each": 0.17,
+       "currency": "USD"
+      }
+     ],
      "quote": "您好，飞机盒 20000 个，0.17 美元/个，FOB 宁波，起订 10000 个，18 天交货，30% 定金 70% 发货前。",
      "mail_id": "R6-D1"
     },

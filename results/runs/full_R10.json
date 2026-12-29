@@ -1547,6 +1547,18 @@
      "quote": "3.42",
      "mail_id": "R10-02"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 2000.0,
+       "to": null,
+       "each": 3.42,
+       "currency": null
+      }
+     ],
+     "quote": "3.42",
+     "mail_id": "R10-02"
+    },
     "trade_term": {
      "value": "CFR",
      "quote": "CFR Felixstowe",
@@ -1916,6 +1928,18 @@
      "quote": "每块竹制切割板的单价为2.85欧元",
      "mail_id": "R10-17"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 2000.0,
+       "to": null,
+       "each": 2.85,
+       "currency": "EUR"
+      }
+     ],
+     "quote": "每块竹制切割板的单价为2.85欧元",
+     "mail_id": "R10-17"
+    },
     "trade_term": {
      "value": "FOB",
      "quote": "FOB Shanghai",
@@ -1988,6 +2012,18 @@
     },
     "currency": {
      "value": "CNY",
+     "quote": "单价17.10元人民币每块",
+     "mail_id": "R10-05"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 2000.0,
+       "to": null,
+       "each": 17.1,
+       "currency": "CNY"
+      }
+     ],
      "quote": "单价17.10元人民币每块",
      "mail_id": "R10-05"
     },
@@ -2546,6 +2582,18 @@
      "quote": "2000 units, at a unit price of 2.95 euros each",
      "mail_id": "R10-10"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 2000.0,
+       "to": null,
+       "each": 2.95,
+       "currency": "EUR"
+      }
+     ],
+     "quote": "2000 units, at a unit price of 2.95 euros each",
+     "mail_id": "R10-10"
+    },
     "trade_term": {
      "value": "FOB",
      "quote": "FOB Ningbo",
@@ -2914,6 +2962,18 @@
     },
     "currency": {
      "value": "USD",
+     "quote": "单价3.53美元每块",
+     "mail_id": "R10-11"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 2000.0,
+       "to": null,
+       "each": 3.53,
+       "currency": "USD"
+      }
+     ],
      "quote": "单价3.53美元每块",
      "mail_id": "R10-11"
     },

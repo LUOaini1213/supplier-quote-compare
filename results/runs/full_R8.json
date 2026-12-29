@@ -264,6 +264,18 @@
      "quote": "美金价 2.33",
      "mail_id": "R8-Q1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 5000.0,
+       "to": null,
+       "each": 2.33,
+       "currency": "USD"
+      }
+     ],
+     "quote": "美金价 2.33",
+     "mail_id": "R8-Q1"
+    },
     "trade_term": {
      "value": "CIF",
      "quote": "哈喽～ 便当包 5000 个，美金价 2.33，到墨尔本港 CIF 哈，运费保险都含了。",
@@ -714,6 +726,18 @@
     },
     "currency": {
      "value": "USD",
+     "quote": "USD 2.42/个（5000 个起这个价）",
+     "mail_id": "R8-E1"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 5000.0,
+       "to": null,
+       "each": 2.42,
+       "currency": "USD"
+      }
+     ],
      "quote": "USD 2.42/个（5000 个起这个价）",
      "mail_id": "R8-E1"
     },
@@ -1256,6 +1280,18 @@
      "quote": "5000pcs 可以给到 $2.35/pc",
      "mail_id": "R8-A1",
      "how": "只写了 $，按美元算"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 5000.0,
+       "to": null,
+       "each": 2.35,
+       "currency": "USD"
+      }
+     ],
+     "quote": "5000pcs 可以给到 $2.35/pc",
+     "mail_id": "R8-A1"
     },
     "trade_term": {
      "value": "FOB",
@@ -2062,6 +2098,18 @@
      "quote": "2.18",
      "mail_id": "R8-D1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 5000.0,
+       "to": null,
+       "each": 2.18,
+       "currency": null
+      }
+     ],
+     "quote": "2.18",
+     "mail_id": "R8-D1"
+    },
     "trade_term": {
      "value": "FOB",
      "quote": "FOB HCMC (Cat Lai)",
@@ -2156,6 +2204,18 @@
      "quote": "饭盒包单价 2.25 刀",
      "mail_id": "R8-H1",
      "how": "只写了 $，按美元算"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 2000.0,
+       "to": null,
+       "each": 2.25,
+       "currency": "USD"
+      }
+     ],
+     "quote": "饭盒包单价 2.25 刀",
+     "mail_id": "R8-H1"
     },
     "trade_term": {
      "value": "FOB",

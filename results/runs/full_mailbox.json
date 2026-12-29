@@ -685,6 +685,18 @@
      "quote": "US$6.10 CIF Hamburg",
      "mail_id": "msg-0078"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 3000.0,
+       "to": null,
+       "each": 6.1,
+       "currency": "USD"
+      }
+     ],
+     "quote": "US$6.10 CIF Hamburg",
+     "mail_id": "msg-0078"
+    },
     "trade_term": {
      "value": "CIF",
      "quote": "CIF Hamburg",
@@ -868,6 +880,18 @@
     },
     "currency": {
      "value": "HKD",
+     "quote": "3000 台，每台港币 49 元",
+     "mail_id": "msg-0044"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 3000.0,
+       "to": null,
+       "each": 49.0,
+       "currency": "HKD"
+      }
+     ],
      "quote": "3000 台，每台港币 49 元",
      "mail_id": "msg-0044"
     },

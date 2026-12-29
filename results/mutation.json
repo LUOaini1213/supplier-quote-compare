@@ -1,6 +1,6 @@
 {
- "total": 83,
- "caught": 83,
+ "total": 84,
+ "caught": 84,
  "list": [
   {
    "broken": "FOB 的海运算成卖家付",
@@ -493,6 +493,12 @@
    "file": "sqc/readers.py",
    "caught": true,
    "by": "tests/test_after_the_exam.py::test_the_second_certificate_sentence_is_not_lost"
+  },
+  {
+   "broken": "网页里不到最低一档也给价",
+   "file": "web/engine.js",
+   "caught": true,
+   "by": "tests/test_page.py::test_page_and_python_agree[change1-R1]"
   },
   {
    "broken": "网页里超过最高一档也给价",

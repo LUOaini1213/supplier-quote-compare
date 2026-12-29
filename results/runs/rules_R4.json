@@ -259,6 +259,18 @@
      "quote": "M12*80 8.8 级 USD 98/千支，FOB 宁波，起订 30000 支，交期 28 天，付款 30% 定金、70% 发货前。",
      "mail_id": "R4-F2"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 30000.0,
+       "to": null,
+       "each": 0.098,
+       "currency": "USD"
+      }
+     ],
+     "quote": "M12*80 8.8 级 USD 98/千支，FOB 宁波，起订 30000 支，交期 28 天，付款 30% 定金、70% 发货前。",
+     "mail_id": "R4-F2"
+    },
     "trade_term": {
      "value": "FOB",
      "quote": "M12*80 8.8 级 USD 98/千支，FOB 宁波，起订 30000 支，交期 28 天，付款 30% 定金、70% 发货前。",
@@ -607,6 +619,18 @@
      "quote": "RM 0.55 each, DAP your warehouse in Shah Alam, minimum 5,000 pcs.",
      "mail_id": "R4-E1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 5000.0,
+       "to": null,
+       "each": 0.55,
+       "currency": "MYR"
+      }
+     ],
+     "quote": "RM 0.55 each, DAP your warehouse in Shah Alam, minimum 5,000 pcs.",
+     "mail_id": "R4-E1"
+    },
     "trade_term": {
      "value": "DAP",
      "quote": "RM 0.55 each, DAP your warehouse in Shah Alam, minimum 5,000 pcs.",
@@ -725,6 +749,18 @@
      "quote": "0,14 EUR per piece, CIF Port Klang, minimum quantity 10.000 pieces, delivery time 3 weeks, certificate 3.1 according to EN 10204 included.",
      "mail_id": "R4-I1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 10000.0,
+       "to": null,
+       "each": 0.14,
+       "currency": "EUR"
+      }
+     ],
+     "quote": "0,14 EUR per piece, CIF Port Klang, minimum quantity 10.000 pieces, delivery time 3 weeks, certificate 3.1 according to EN 10204 included.",
+     "mail_id": "R4-I1"
+    },
     "trade_term": {
      "value": "CIF",
      "quote": "0,14 EUR per piece, CIF Port Klang, minimum quantity 10.000 pieces, delivery time 3 weeks, certificate 3.1 according to EN 10204 included.",
@@ -800,6 +836,18 @@
    "fields": {
     "unit_price": {
      "value": 0.71,
+     "quote": "老板，M12*80 的 0.71 一支，FOB，3 万支起。",
+     "mail_id": "R4-D1"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 30000.0,
+       "to": null,
+       "each": 0.71,
+       "currency": null
+      }
+     ],
      "quote": "老板，M12*80 的 0.71 一支，FOB，3 万支起。",
      "mail_id": "R4-D1"
     },
@@ -1162,6 +1210,18 @@
     },
     "currency": {
      "value": "EUR",
+     "quote": "M12 x 80, 8.8: EUR 0.12 per piece, FOB Leixoes, MOQ 25,000 pieces, lead time 4 weeks, 30% on order and 70% before shipment.",
+     "mail_id": "R4-G1"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 25000.0,
+       "to": null,
+       "each": 0.12,
+       "currency": "EUR"
+      }
+     ],
      "quote": "M12 x 80, 8.8: EUR 0.12 per piece, FOB Leixoes, MOQ 25,000 pieces, lead time 4 weeks, 30% on order and 70% before shipment.",
      "mail_id": "R4-G1"
     },

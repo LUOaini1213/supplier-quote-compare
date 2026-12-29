@@ -30,6 +30,19 @@
    "groups_wrongly_merged": 1,
    "other_projects_listed": 7
   },
+  "onestep": {
+   "chosen_right": false,
+   "verdict_and_reason_right": 0,
+   "suppliers": 20,
+   "eligible_cost_right": 0,
+   "eligible": 5,
+   "ruled_out_reason_right": 0,
+   "ruled_out": 15,
+   "quotation_mails_found": 35,
+   "quotation_mails": 35,
+   "groups_wrongly_merged": 0,
+   "other_projects_listed": 7
+  },
   "lowest": {
    "chosen_right": false,
    "verdict_and_reason_right": 0,

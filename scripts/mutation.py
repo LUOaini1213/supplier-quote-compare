@@ -85,7 +85,7 @@ M = [  # (说明, 文件, 原来的, 改成)
     ("网页里数量变了不换阶梯价", "web/engine.js", "const fit = sorted.filter(s => s.from <= qty);", "const fit = sorted;"),
     ("网页里要求质保后还显示价格", "web/engine.js", "if (!c.basis || lacking(c, req).length) return null;", "if (!c.basis) return null;"),
     ("网页里起订量不起作用", "web/engine.js", "if (f.moq && f.moq.value > req.quantity)", "if (false)"),
-    # 下面 13 处改坏的是看过考题以后改的地方
+    # 下面 14 处改坏的是看过考题以后改的地方
     ("阶梯价没写到的数量，拿最后一档顶替", "sqc/timeline.py", 'return {**hit, "each": None, "missing": "unit_price"}', "return hit"),
     ("最低一档的起点比要买的多，也照用", "sqc/judge.py", 'p = {**p, "each": None, "missing": "unit_price"}', "pass"),
     ("补报更高一档时盖掉原来的一档", "sqc/timeline.py", "if not any(r is hit for r in keep):", "if False:"),
@@ -98,6 +98,7 @@ M = [  # (说明, 文件, 原来的, 改成)
     ("从 1 件起的那一档丢掉", "sqc/clauses.py", 'q["v"] == n and not q.get("hi"):', 'q["v"] == n:'),
     ("许可证号后面的电话也连进去", "sqc/companies.py", 'return re.split(r"[.,;]\\s*(?=[A-Za-z]{3})", s)[0]', "return s"),
     ("证书只抄了一句时不补另一句", "sqc/readers.py", 'q["certificates"] += more', "pass"),
+    ("网页里不到最低一档也给价", "web/engine.js", "if (!fit.length && c.fields.moq && c.fields.moq.value <= qty) return null;", ""),
     ("网页里超过最高一档也给价", "web/engine.js", "hit.to && qty > hit.to ? null : hit.each", "hit.each"),
 ]
 
@@ -115,6 +116,10 @@ def main() -> int:
     start, n = (int(sys.argv[1]) if len(sys.argv) > 1 else 0), (int(sys.argv[2]) if len(sys.argv) > 2 else len(M))
     done = json.loads(OUT.read_text(encoding="utf-8"))["list"] if OUT.exists() and start else []
     done = done[:start]
+    shutil.rmtree(WORK, ignore_errors=True)
+    shutil.copytree(ROOT, WORK, ignore=shutil.ignore_patterns(".git", ".cache", ".mutation_work", "_scratch", "__pycache__", ".pytest_cache"))
+    if red(False)[0] or red(True)[0]:                 # 没改坏时必须全绿，不然后面的“变红”什么也说明不了
+        raise SystemExit("代码还没改坏，测试就是红的，先修好")
     for i, (what, f, a, b) in enumerate(M[start:start + n], start):
         shutil.rmtree(WORK, ignore_errors=True)
         shutil.copytree(ROOT, WORK, ignore=shutil.ignore_patterns(".git", ".cache", ".mutation_work", "_scratch", "__pycache__", ".pytest_cache"))

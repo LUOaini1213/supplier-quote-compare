@@ -399,6 +399,18 @@
      "quote": "1200 把的话给你 52.8 元一把",
      "mail_id": "R1-B1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 1200.0,
+       "to": null,
+       "each": 52.8,
+       "currency": "CNY"
+      }
+     ],
+     "quote": "1200 把的话给你 52.8 元一把",
+     "mail_id": "R1-B1"
+    },
     "trade_term": {
      "value": "EXW",
      "quote": "工厂交货",
@@ -594,6 +606,18 @@
    "fields": {
     "unit_price": {
      "value": 8.1,
+     "quote": "8.10 a chair",
+     "mail_id": "R1-D1"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 1200.0,
+       "to": null,
+       "each": 8.1,
+       "currency": null
+      }
+     ],
      "quote": "8.10 a chair",
      "mail_id": "R1-D1"
     },

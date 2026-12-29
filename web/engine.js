@@ -24,6 +24,7 @@ function priceAt(c, qty) {
   const sorted = [...steps].sort((a, b) => a.from - b.from);
   const fit = sorted.filter(s => s.from <= qty);
   const hit = fit.length ? fit[fit.length - 1] : sorted[0];
+  if (!fit.length && c.fields.moq && c.fields.moq.value <= qty) return null;     // 起订量够了，最低一档却从更多件起：这个数量没报价
   return fit.length === sorted.length && hit.to && qty > hit.to ? null : hit.each;       // 超过最高一档的上限：这个数量没报价
 }
 

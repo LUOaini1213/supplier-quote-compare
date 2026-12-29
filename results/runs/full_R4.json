@@ -803,6 +803,18 @@
      "quote": "0.71 一支",
      "mail_id": "R4-D1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 30000.0,
+       "to": null,
+       "each": 0.71,
+       "currency": null
+      }
+     ],
+     "quote": "0.71 一支",
+     "mail_id": "R4-D1"
+    },
     "trade_term": {
      "value": "FOB",
      "quote": "FOB",

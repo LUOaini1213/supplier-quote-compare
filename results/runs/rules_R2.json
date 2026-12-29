@@ -624,6 +624,18 @@
      "quote": "For 3,000 pcs of the dimmable desk lamp our price is US$6.10 CIF Hamburg.",
      "mail_id": "R2-C1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 3000.0,
+       "to": null,
+       "each": 6.1,
+       "currency": "USD"
+      }
+     ],
+     "quote": "For 3,000 pcs of the dimmable desk lamp our price is US$6.10 CIF Hamburg.",
+     "mail_id": "R2-C1"
+    },
     "trade_term": {
      "value": "CIF",
      "quote": "For 3,000 pcs of the dimmable desk lamp our price is US$6.10 CIF Hamburg.",
@@ -711,6 +723,18 @@
     },
     "currency": {
      "value": "USD",
+     "quote": "贵司询价的 LED 台灯，报价 6.50 美金/台，CIF 宁波，起订量 2000 台，交期 30 天，付款方式 30% 定金 + 70% 发货前，质保 18 个月，CE/RoHS 均有。",
+     "mail_id": "R2-E1"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 2000.0,
+       "to": null,
+       "each": 6.5,
+       "currency": "USD"
+      }
+     ],
      "quote": "贵司询价的 LED 台灯，报价 6.50 美金/台，CIF 宁波，起订量 2000 台，交期 30 天，付款方式 30% 定金 + 70% 发货前，质保 18 个月，CE/RoHS 均有。",
      "mail_id": "R2-E1"
     },
@@ -810,6 +834,18 @@
      "quote": "你好，LED 台灯 3000 台，每台港币 49 元，FOB 香港。",
      "mail_id": "R2-H1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 3000.0,
+       "to": null,
+       "each": 49.0,
+       "currency": "HKD"
+      }
+     ],
+     "quote": "你好，LED 台灯 3000 台，每台港币 49 元，FOB 香港。",
+     "mail_id": "R2-H1"
+    },
     "trade_term": {
      "value": "FOB",
      "quote": "你好，LED 台灯 3000 台，每台港币 49 元，FOB 香港。",
@@ -893,6 +929,18 @@
     },
     "currency": {
      "value": "USD",
+     "quote": "您好，台灯 USD 5.95/台，FOB 上海，起订量 1000 台，交期 30 天，T/T 30% 定金，70% 发货前，质保两年，有 CE 和 RoHS 证书。",
+     "mail_id": "R2-I1"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 1000.0,
+       "to": null,
+       "each": 5.95,
+       "currency": "USD"
+      }
+     ],
      "quote": "您好，台灯 USD 5.95/台，FOB 上海，起订量 1000 台，交期 30 天，T/T 30% 定金，70% 发货前，质保两年，有 CE 和 RoHS 证书。",
      "mail_id": "R2-I1"
     },
@@ -1093,6 +1141,18 @@
      "quote": "Our offer for 3000 nos dimmable LED desk lamps: USD 6.05 per piece FOB Nhava Sheva, minimum 1500 pcs, 35 days, 40% advance and balance against documents.",
      "mail_id": "R2-G1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 3000.0,
+       "to": null,
+       "each": 6.05,
+       "currency": "USD"
+      }
+     ],
+     "quote": "Our offer for 3000 nos dimmable LED desk lamps: USD 6.05 per piece FOB Nhava Sheva, minimum 1500 pcs, 35 days, 40% advance and balance against documents.",
+     "mail_id": "R2-G1"
+    },
     "trade_term": {
      "value": "FOB",
      "quote": "Our offer for 3000 nos dimmable LED desk lamps: USD 6.05 per piece FOB Nhava Sheva, minimum 1500 pcs, 35 days, 40% advance and balance against documents.",
@@ -1282,6 +1342,18 @@
     },
     "currency": {
      "value": "CNY",
+     "quote": "老板你好，台灯 3000 台我这边做 41 块一台，工厂在中山古镇，EXW。",
+     "mail_id": "R2-D1"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 3000.0,
+       "to": null,
+       "each": 41.0,
+       "currency": "CNY"
+      }
+     ],
      "quote": "老板你好，台灯 3000 台我这边做 41 块一台，工厂在中山古镇，EXW。",
      "mail_id": "R2-D1"
     },

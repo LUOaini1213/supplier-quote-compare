@@ -264,6 +264,18 @@
      "quote": "哈喽～ 便当包 5000 个，美金价 2.33，到墨尔本港 CIF 哈，运费保险都含了。",
      "mail_id": "R8-Q1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 5000.0,
+       "to": null,
+       "each": 2.33,
+       "currency": "USD"
+      }
+     ],
+     "quote": "哈喽～ 便当包 5000 个，美金价 2.33，到墨尔本港 CIF 哈，运费保险都含了。",
+     "mail_id": "R8-Q1"
+    },
     "trade_term": {
      "value": "CIF",
      "quote": "哈喽～ 便当包 5000 个，美金价 2.33，到墨尔本港 CIF 哈，运费保险都含了。",
@@ -717,6 +729,18 @@
      "quote": "原价 USD 2.60，现给到 USD 2.42/个（5000 个起这个价）。",
      "mail_id": "R8-E1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 5000.0,
+       "to": null,
+       "each": 2.42,
+       "currency": "USD"
+      }
+     ],
+     "quote": "原价 USD 2.60，现给到 USD 2.42/个（5000 个起这个价）。",
+     "mail_id": "R8-E1"
+    },
     "trade_term": {
      "value": "CIF",
      "quote": "条款：CIF Melbourne；",
@@ -1072,6 +1096,18 @@
      "quote": "你好，lunch bag 報價：HK$17.8/個，FOB 香港，最少 3000 個，交貨期 30 日，付款 30% 訂金 + 70% 出貨前，保用一年，FDA 證書齊。",
      "mail_id": "R8-J1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 3000.0,
+       "to": null,
+       "each": 17.8,
+       "currency": "HKD"
+      }
+     ],
+     "quote": "你好，lunch bag 報價：HK$17.8/個，FOB 香港，最少 3000 個，交貨期 30 日，付款 30% 訂金 + 70% 出貨前，保用一年，FDA 證書齊。",
+     "mail_id": "R8-J1"
+    },
     "trade_term": {
      "value": "FOB",
      "quote": "你好，lunch bag 報價：HK$17.8/個，FOB 香港，最少 3000 個，交貨期 30 日，付款 30% 訂金 + 70% 出貨前，保用一年，FDA 證書齊。",
@@ -1256,6 +1292,18 @@
      "quote": "Hi dear~ 保温包我们有现成的版，5000pcs 可以给到 $2.35/pc，FOB SZ 盐田。",
      "mail_id": "R8-A1",
      "how": "只写了 $，按美元算"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 5000.0,
+       "to": null,
+       "each": 2.35,
+       "currency": "USD"
+      }
+     ],
+     "quote": "Hi dear~ 保温包我们有现成的版，5000pcs 可以给到 $2.35/pc，FOB SZ 盐田。",
+     "mail_id": "R8-A1"
     },
     "trade_term": {
      "value": "FOB",
@@ -1977,6 +2025,18 @@
      "quote": "Dear all, our price for the lunch bag is EUR 2.48 per piece, DAP Melbourne, minimum 1000 pieces.",
      "mail_id": "R8-M1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 1000.0,
+       "to": null,
+       "each": 2.48,
+       "currency": "EUR"
+      }
+     ],
+     "quote": "Dear all, our price for the lunch bag is EUR 2.48 per piece, DAP Melbourne, minimum 1000 pieces.",
+     "mail_id": "R8-M1"
+    },
     "trade_term": {
      "value": "DAP",
      "quote": "Dear all, our price for the lunch bag is EUR 2.48 per piece, DAP Melbourne, minimum 1000 pieces.",
@@ -2059,6 +2119,18 @@
    "fields": {
     "unit_price": {
      "value": 2.18,
+     "quote": "Dear Sir, for cooler bag 5000 pcs price is 2.18 only, very good price for you.",
+     "mail_id": "R8-D1"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 5000.0,
+       "to": null,
+       "each": 2.18,
+       "currency": null
+      }
+     ],
      "quote": "Dear Sir, for cooler bag 5000 pcs price is 2.18 only, very good price for you.",
      "mail_id": "R8-D1"
     },
@@ -2156,6 +2228,18 @@
      "quote": "亲，饭盒包单价 2.25 刀，FOB 厦门，起订量是 2000 个哦。",
      "mail_id": "R8-H1",
      "how": "只写了 $，按美元算"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 2000.0,
+       "to": null,
+       "each": 2.25,
+       "currency": "USD"
+      }
+     ],
+     "quote": "亲，饭盒包单价 2.25 刀，FOB 厦门，起订量是 2000 个哦。",
+     "mail_id": "R8-H1"
     },
     "trade_term": {
      "value": "FOB",

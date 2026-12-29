@@ -78,6 +78,18 @@
      "quote": "For 60 hand pallet trucks: USD 148 per unit, FOB Ningbo, MOQ 10 units, 20 days production, 30% deposit, 70% before shipment, 12 months warranty, CE certificate.",
      "mail_id": "R5-I1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 10.0,
+       "to": null,
+       "each": 148.0,
+       "currency": "USD"
+      }
+     ],
+     "quote": "For 60 hand pallet trucks: USD 148 per unit, FOB Ningbo, MOQ 10 units, 20 days production, 30% deposit, 70% before shipment, 12 months warranty, CE certificate.",
+     "mail_id": "R5-I1"
+    },
     "trade_term": {
      "value": "FOB",
      "quote": "For 60 hand pallet trucks: USD 148 per unit, FOB Ningbo, MOQ 10 units, 20 days production, 30% deposit, 70% before shipment, 12 months warranty, CE certificate.",
@@ -273,6 +285,18 @@
      "quote": "After checking the steel cost I can revise the unit price to USD 158 for your 60 units.",
      "mail_id": "R5-H2"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 60.0,
+       "to": null,
+       "each": 158.0,
+       "currency": "USD"
+      }
+     ],
+     "quote": "After checking the steel cost I can revise the unit price to USD 158 for your 60 units.",
+     "mail_id": "R5-H2"
+    },
     "trade_term": {
      "value": "FOB",
      "quote": "Pallet truck 2500 kg, USD 185/unit FOB Qingdao, MOQ 30 units, 30 days, deposit 30% and 70% against B/L copy, one-year guarantee, CE.",
@@ -460,6 +484,18 @@
     },
     "currency": {
      "value": "USD",
+     "quote": "地牛 2.5 吨的 158 美金一台，FOB 宁波，30 台起，25 天，定金 30%，发货前付尾款。",
+     "mail_id": "R5-E1"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 2.5,
+       "to": null,
+       "each": 158.0,
+       "currency": "USD"
+      }
+     ],
      "quote": "地牛 2.5 吨的 158 美金一台，FOB 宁波，30 台起，25 天，定金 30%，发货前付尾款。",
      "mail_id": "R5-E1"
     },
@@ -763,6 +799,18 @@
      "quote": "2.5 ton pallet truck: $240 each, DAP your warehouse in Singapore.",
      "mail_id": "R5-F1"
     },
+    "price_steps": {
+     "value": [
+      {
+       "from": 2.5,
+       "to": null,
+       "each": 240.0,
+       "currency": null
+      }
+     ],
+     "quote": "2.5 ton pallet truck: $240 each, DAP your warehouse in Singapore.",
+     "mail_id": "R5-F1"
+    },
     "trade_term": {
      "value": "DAP",
      "quote": "2.5 ton pallet truck: $240 each, DAP your warehouse in Singapore.",
@@ -1034,6 +1082,18 @@
     },
     "currency": {
      "value": "EUR",
+     "quote": "hand pallet truck HW 25: EUR 210,00 each, EXW Stuttgart, minimum quantity 10 pieces, delivery time 8 weeks, payment 30% with order, 70% before pick-up, warranty 24 months, CE.",
+     "mail_id": "R5-G1"
+    },
+    "price_steps": {
+     "value": [
+      {
+       "from": 25.0,
+       "to": null,
+       "each": 210.0,
+       "currency": "EUR"
+      }
+     ],
      "quote": "hand pallet truck HW 25: EUR 210,00 each, EXW Stuttgart, minimum quantity 10 pieces, delivery time 8 weeks, payment 30% with order, 70% before pick-up, warranty 24 months, CE.",
      "mail_id": "R5-G1"
     },
