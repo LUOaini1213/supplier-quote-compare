@@ -15,12 +15,17 @@ I = re.I | re.A              # 不分大小写；英文单词的边界只看英�
 
 FIELDS = ["price_lines", "trade_term", "moq", "lead_time", "payment", "warranty", "certificates", "valid_until", "extra_costs"]
 
-WITHDRAW = re.compile(r"\bwithdraw|\bwithdrawn\b|(?:disregard|ignore|cancel|void)\s+(?:our|my|the|this|that)\s+(?:\w+\s+){0,3}(?:offer|quot\w+|price|proposal|e?mail|sheet)|no longer (?:able to )?(?:offer|supply|produce)|"
+WITHDRAW = re.compile(r"\bwithdraw|\bwithdrawn\b|(?:disregard|ignore|cancel|void)\s+(?:our|my|the|this|that)\s+(?:\w+\s+){0,3}(?:offer|quot\w+|price|prices|proposal|e?mail|sheet|figures|numbers)|(?:offer|quotation|quote)\s+(?:is|has been|was)\s+(?:cancelled|withdrawn|void)|no longer (?:able to )?(?:offer|supply|produce)|"
                       r"(?:can ?not|can't|unable to|not able to) (?:supply|take (?:new |any )?orders|accept (?:new |any )?orders|fulfil)|(?:are|is) withdrawn|"
                       r"作废|撤回|撤销报价|取消(?:本次|这次|之前的)?报价|无法供货|供不了货|接不了单|不能接单|不再(?:生产|供应)", I)
 GO_BACK = re.compile(r"(?:original|earlier|first|previous|prior|initial)\s+(?:\w+\s+){0,2}(?:quot\w+|offer|price|sheet|terms|proposal)[^.\n]{0,40}(?:stands?|remains?|holds?|still (?:valid|applies)|applies|is binding|in force)|"
                      r"(?:go|going) back to (?:our|the) (?:original|earlier|first|previous)|revert(?:ing)? to (?:our|the) (?:original|earlier|first|previous)|"
                      r"(?:原来|最初|原先|第一[次份封]|之前|上[次一]?[次份封]?)的?(?:那[份封])?(?:报价|价格)[^。\n]{0,8}(?:为准|继续有效|仍然有效|还有效)|恢复原报价|(?:还是|仍)按(?:原|最初|之前|第一)", I)
+# 收回的是后来那次改价，不是整个报价
+UNDO = re.compile(r"(?:withdraw\w*|retract\w*|scrap|cancel|disregard|ignore|void|drop|take back)\s+(?:(?:our|the|my|that|this|those)\s+)?(?:\w+\s+){0,2}?(?:revis\w+|improved|updated?|new|second|latest|last|amended|reduced)\b|"
+                  r"(?:revis\w+|improved|updated|new|second|latest|amended|reduced)\s+(?:\w+\s+){0,2}(?:is|are|was|were)\s+(?:withdrawn|cancelled|void|no longer valid|retracted)|"
+                  r"(?:proceed|work|go|stay|stick|hold|refer)\s+(?:on|with|from|by|to|at)\s+our\s+(?:\w+\s+){0,2}(?:quotation|quote|offer)\s+(?:dated|of)|"
+                  r"(?:作废|撤回|取消|忽略|别看|不要看)[^。\n]{0,6}(?:修改|更新|新|改后|改过|第二)[^。\n]{0,4}(?:报价|价格|价|那封)|(?:新|修改后|更新后?|改后|改过)的?(?:报价|价格|价|那封)[^。\n]{0,8}(?:作废|撤回|取消|不算|算错)", I)
 SAME_REST = re.compile(r"unchanged|(?:other|remaining|rest|all)[^.\n]{0,30}(?:remain|stay|as before|the same|same as)|as (?:previously )?quoted before|其他[^。\n]{0,8}不变|其余[^。\n]{0,8}不变|(?:价格|条件|条款)[^。\n]{0,4}不变", I)
 CHANGE = re.compile(r"revis|correct(?:ion|ed)|amend|typo|mistake|updated? (?:price|quot|offer)|instead of|forgot|更正|改成|改为|改从|调整|补充|写错|打错|新价|忘了|调价", I)
 SUPERSEDE = re.compile(r"supersed|replaces? (?:our|the|my)|instead of (?:our|the) (?:earlier|previous)|以(?:这|本|此)[封份次]?[^。\n]{0,6}为准", I)
@@ -139,7 +144,7 @@ def kind_by_rules(text: str, price_lines: list[str], has_term: bool) -> str:
     # 撤回信里常提到旧价（“撤回 7.60 美元的报价”），那不是新价
     around = lambda line: next((s for s in sentences(text) if line in s or s in line), line)
     has_price = any(not WITHDRAW.search(plain(around(x))) or NEW_PRICE.search(plain(around(x))) for x in price_lines)
-    if GO_BACK.search(t) and not (has_price and has_term):
+    if (GO_BACK.search(t) or UNDO.search(t)) and not (has_price and has_term) and not (has_price and NEW_PRICE.search(t) and not GO_BACK.search(t)):
         return "go_back"
     if WITHDRAW.search(t):
         return "replace" if has_price and has_term else "change" if has_price else "withdrawal"

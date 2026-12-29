@@ -72,6 +72,19 @@ def test_back_to_the_original():
     assert price(r) == 8.6
 
 
+def test_ways_to_take_back_a_revision():
+    revised = "Improved offer: USD 7.50 per piece, other terms unchanged."
+    for words in ("Please scrap our improved sheet; our original quotation stands.", "We have to retract the revised price, sorry for the confusion.",
+                  "The improved figures are withdrawn. Please work from our quotation dated 10 November.", "Please disregard the revised figures of yesterday and proceed on our quotation of 10 November 2026.",
+                  "改后的报价作废，按之前的报价为准。", "请忽略更新后的那封报价，不好意思。", "新价算错了，还是按原来的报价。"):
+        _, r = after(FIRST, revised, words)
+        assert price(r) == 8.6 and r["verdict"] == "comparable", words
+    _, r = after(FIRST, "We have to withdraw our latest offer.")
+    assert r["reasons"][0]["rule"] == "withdrawn"
+    _, r = after(FIRST, revised, "Those numbers are withdrawn, use the terms below. USD 7.90 per piece, FOB Ningbo, MOQ 800 pcs, lead time 33 days, 30% deposit.")
+    assert price(r) == 7.9 and r["fields"]["moq"]["value"] == 800
+
+
 def test_percent_change():
     _, r = after(FIRST, "Good news, we can reduce the price by 5%. Other terms unchanged.")
     assert price(r) == 8.17

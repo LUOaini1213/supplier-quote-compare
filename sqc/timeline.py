@@ -201,6 +201,8 @@ def build(items: list[dict], req: dict) -> dict:
     for it in items:
         kind, f, mid, date = it["reading"]["kind"], dict(it["fields"]), it["mail"]["id"], it["mail"]["date"][:10]
         full = "price" in f and "term" in f and len(set(f) & {"moq", "lead_time", "payment", "warranty"}) >= 2
+        if kind == "go_back" and len(saved) < 2 and not GO_BACK.search(plain(it["text"])):
+            kind = "withdrawal"                       # 只报过一次，收回的就是那一次
         if kind == "go_back" and saved and not full:
             back = _which_earlier(it["text"], saved)
             state, status, alive = copy.deepcopy(back[2]), "live", list(back[3])
